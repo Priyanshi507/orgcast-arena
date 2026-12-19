@@ -65,6 +65,11 @@ def main(argv=None):
         resolve_due(rounds, now)
         if not (rounds.dir(now.date().isoformat()) / "questions.json").exists():
             open_round(store, rounds, now, skip_repos=failed)
+        try:
+            from .context import capture
+            capture(store, now, root / "data" / "context")
+        except Exception as e:  # richer context is extra; it must never cost a round
+            print(f"context capture failed: {str(e)[:200]}", file=sys.stderr)
     elif args.command == "open":
         open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
     elif args.command == "resolve":

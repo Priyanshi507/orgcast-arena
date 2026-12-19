@@ -51,6 +51,7 @@ arena/            the code (standard library only)
 environments/     software_futures, the training environment
 model-test/       model replies from the "Model test" workflow
 data/prs/         pull request snapshots, one file per project per opening day
+data/context/     each day, the full picture of up to 15 fresh pull requests per project, saved at question time
 rounds/<day>/     questions.json, forecasts/<entrant>.json, SHA256SUMS(.ots), resolutions.json
 docs/             the public leaderboard page
 ```

@@ -58,7 +58,7 @@ The last question must be asked at least 14 days before the snapshots were synce
 
 - Titles are stored as they stand at sync time; a title edited after the question was asked is read in its edited form.
 - Author records start on 30 Sep 2026, so early questions see a shorter history and long-time contributors can look new.
-- The prompt has the title and the author's record, not the description or the diff. Richer context is planned.
+- The prompt has the title and the author's record, not the description or the diff. Since 19 Dec 2026 the arena saves each sampled pull request's description, size, files, labels, draft state and the author's role at question time, before any outcome exists; a later release will use them.
 
 ## License
 
