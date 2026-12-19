@@ -58,6 +58,14 @@ class ModelTestTest(unittest.TestCase):
         self.assertEqual(len(modeltest.load_results(self.dir / "a-m-free.jsonl")), 6)
         self.assertFalse((self.dir / "groq-openai-gpt-oss-120b.jsonl").exists())
 
+    def test_refusal_stops_the_model_after_one_call(self):
+        calls = []
+        def post(m, s, p, k):
+            calls.append(p)
+            raise modeltest.Refused("HTTP 403: error code: 1010")
+        self.go(post, budget=6)
+        self.assertLessEqual(len(calls), 2)
+
     def test_minute_limit_is_retried(self):
         calls = []
         def post(m, s, p, k):

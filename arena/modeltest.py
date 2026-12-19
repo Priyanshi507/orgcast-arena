@@ -34,6 +34,10 @@ class RateLimited(Exception):
     pass
 
 
+class Refused(Exception):
+    """The provider refused the key or the client; every later call would fail the same way."""
+
+
 def provider(model):
     """`groq:openai/gpt-oss-120b` runs on Groq; a model with no prefix runs on OpenRouter."""
     name, _, rest = model.partition(":")
@@ -85,6 +89,8 @@ def chat_post(model, system, prompt, keys, timeout=300):
     req = urllib.request.Request(url, data=body, headers={
         "Authorization": f"Bearer {keys[name]}",
         "Content-Type": "application/json",
+        # Groq's firewall turns away Python's default user agent with "error code: 1010".
+        "User-Agent": "orgcast-arena-model-test/1.0",
     })
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -96,6 +102,8 @@ def chat_post(model, system, prompt, keys, timeout=300):
             if "per-day" in low or "per day" in low:
                 raise DailyCapReached(text) from e
             raise RateLimited(text) from e
+        if e.code in (401, 403):
+            raise Refused(f"HTTP {e.code}: {text}") from e
         raise RuntimeError(f"HTTP {e.code}: {text}") from e
     if "error" in data:
         raise RuntimeError(str(data["error"])[:300])
@@ -147,6 +155,11 @@ def run(rows, models, keys, out_dir, build_prompt, system, parse, budget, minute
             except DailyCapReached as e:
                 if model not in capped:
                     log(f"{model}: daily cap reached, done for today: {str(e)[:160]}")
+                capped.add(model)
+                return
+            except Refused as e:
+                if model not in capped:
+                    log(f"{model}: refused, stopping this model for the run: {str(e)[:200]}")
                 capped.add(model)
                 return
             except Exception as e:  # a provider hiccup: leave the question for the next run
