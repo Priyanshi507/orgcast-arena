@@ -42,8 +42,16 @@ def provider(model):
     return "openrouter", model
 
 
-def keys_from(environ):
-    return {name: environ.get(var, "").strip() for name, (_, var) in PROVIDERS.items()}
+def keys_from(environ, log=print):
+    """A key saved with extra text around it (say, a copied example command) is refused with a clear message."""
+    keys = {}
+    for name, (_, var) in PROVIDERS.items():
+        value = environ.get(var, "").strip()
+        if value and len(value.split()) > 1:
+            log(f"{var} holds more than one word; save only the key itself (a Groq key starts with gsk_). Skipping {name}.")
+            value = ""
+        keys[name] = value
+    return keys
 
 
 def slug(model):

@@ -72,6 +72,9 @@ class ModelTestTest(unittest.TestCase):
         self.assertEqual(modeltest.provider("groq:qwen/qwen3.8-27b"), ("groq", "qwen/qwen3.8-27b"))
         self.assertEqual(modeltest.provider("z-ai/glm-5.3:free"), ("openrouter", "z-ai/glm-5.3:free"))
         self.assertEqual(modeltest.keys_from({"GROQ_API_KEY": " x "})["groq"], "x")
+        said = []
+        self.assertEqual(modeltest.keys_from({"GROQ_API_KEY": "gsk_a\n-H x"}, log=said.append)["groq"], "")
+        self.assertIn("gsk_", said[0])
 
     def test_summary_scores_missing_probability_as_one(self):
         def post(m, s, p, k):
