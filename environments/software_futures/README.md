@@ -2,7 +2,7 @@
 
 A training and evaluation environment where the future is the label. Each task asks a model whether a real pull request in a large open-source project will be merged within 14 days. The answer is what GitHub later recorded, so the reward comes from the world, not from a grader or a human label.
 
-The questions are past rounds of the [OrgCast Arena](../../README.md), rebuilt from stored pull request snapshots under the arena's rules: pull requests opened in the 24 hours before the question, still open, not written by a bot, and only facts known when the question was asked.
+The questions are past rounds of the [OrgCast Arena](https://github.com/Priyanshi507/orgcast-arena), rebuilt from stored pull request snapshots under the arena's rules: pull requests opened in the 24 hours before the question, still open, not written by a bot, and only facts known when the question was asked.
 
 ## Why it is useful
 
