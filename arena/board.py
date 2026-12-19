@@ -78,6 +78,10 @@ def _gain_cell(g):
     return f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f}, n={g['n']})"
 
 
+def _count(n, word):
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
+
+
 def render(table, n_rounds, pending, now_iso):
     body_rows = "\n".join(
         f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
@@ -98,7 +102,7 @@ th{{font-weight:600}} .muted{{color:#666;font-size:.9rem}}
 <p>Every day the arena asks whether fresh pull requests in 20 large open-source projects will be merged within 14 days.
 Each entrant's forecasts are saved in this repository before the answer exists, then scored when GitHub records it.
 Nothing about the answers can be in any model's training data.</p>
-<p class="muted">{n_rounds} rounds so far, {pending} questions waiting for their answer. Updated {html.escape(now_iso)}.</p>
+<p class="muted">{_count(n_rounds, "round")} so far, {_count(pending, "question")} waiting for their answer. Updated {html.escape(now_iso)}.</p>
 <table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>
 {body_rows}
