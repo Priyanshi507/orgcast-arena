@@ -1,0 +1,210 @@
+"""Score chat models on the software-futures test split, resumably, within a daily request budget.
+
+The prompt, the answer parser and the reward are the environment's own, so these scores are what
+`vf-run software-futures` would give. Results are appended per model so a run cut short by a rate
+limit or the job's time limit picks up where it stopped.
+"""
+
+import hashlib
+import json
+import re
+import sys
+import threading
+import time
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from .board import brier, paired_gain
+
+API = "https://openrouter.ai/api/v1/chat/completions"
+START = "<!-- model-test:start -->"
+END = "<!-- model-test:end -->"
+
+
+class DailyCapReached(Exception):
+    pass
+
+
+def slug(model):
+    return re.sub(r"[^a-z0-9.-]+", "-", model.lower()).strip("-")
+
+
+def sample(rows, n):
+    """The same n questions for every model and every run: the first n by a hash of the question id."""
+    return sorted(rows, key=lambda r: hashlib.sha256(r["id"].encode()).hexdigest())[:n]
+
+
+def load_results(path):
+    if not path.exists():
+        return {}
+    out = {}
+    for line in path.read_text().splitlines():
+        if line.strip():
+            r = json.loads(line)
+            out[r["id"]] = r
+    return out
+
+
+def openrouter_post(model, system, prompt, key, timeout=300):
+    body = json.dumps({
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+    }).encode()
+    req = urllib.request.Request(API, data=body, headers={
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        text = e.read().decode(errors="replace")[:500]
+        if e.code == 429 and "per-day" in text.replace("_", "-").lower():
+            raise DailyCapReached(text) from e
+        raise RuntimeError(f"HTTP {e.code}: {text}") from e
+    if "error" in data:
+        raise RuntimeError(str(data["error"])[:300])
+    choice = data["choices"][0]
+    return choice["message"].get("content") or "", choice.get("finish_reason")
+
+
+class Limiter:
+    """At most `per_minute` request starts in any 60 seconds, across threads."""
+
+    def __init__(self, per_minute, clock=time.monotonic, sleep=time.sleep):
+        self.gap, self.clock, self.sleep = 60.0 / per_minute, clock, sleep
+        self.lock, self.next_at = threading.Lock(), 0.0
+
+    def wait(self):
+        with self.lock:
+            now = self.clock()
+            start = max(now, self.next_at)
+            self.next_at = start + self.gap
+        if start > now:
+            self.sleep(start - now)
+
+
+def run(rows, models, key, out_dir, build_prompt, system, parse, budget, minutes,
+        post=openrouter_post, workers=3, per_minute=15, log=print, clock=time.monotonic):
+    """Ask each model every sampled question it has not answered yet, until the budget, the time or the day's cap runs out."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    done = {m: load_results(out_dir / f"{slug(m)}.jsonl") for m in models}
+    jobs = [(m, r) for r in rows for m in models if r["id"] not in done[m]]
+    log(f"{len(jobs)} answers still missing; budget {budget} requests")
+    jobs = jobs[:budget]
+    deadline = clock() + minutes * 60
+    stop = threading.Event()
+    write_lock = threading.Lock()
+    limiter = Limiter(per_minute)
+    counts = {"saved": 0, "failed": 0}
+
+    def one(job):
+        model, row = job
+        if stop.is_set() or clock() > deadline:
+            return
+        limiter.wait()
+        try:
+            reply, finish = post(model, system, build_prompt(row), key)
+        except DailyCapReached as e:
+            log(f"{model}: daily free-request cap reached, stopping: {str(e)[:160]}")
+            stop.set()
+            return
+        except Exception as e:  # a provider hiccup: leave the question for the next run
+            with write_lock:
+                counts["failed"] += 1
+            log(f"{model}: {row['id']} failed: {str(e)[:160]}")
+            return
+        rec = {
+            "id": row["id"], "p": parse(reply), "outcome": row["outcome"], "anchor": row["anchor"],
+            "repo_rate": row["repo_rate"], "finish": finish, "reply": reply,
+        }
+        with write_lock:
+            with (out_dir / f"{slug(model)}.jsonl").open("a") as f:
+                f.write(json.dumps(rec) + "\n")
+            counts["saved"] += 1
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        list(pool.map(one, jobs))
+    log(f"saved {counts['saved']}, failed {counts['failed']}")
+    return counts
+
+
+def summarize(models, out_dir, n_sample):
+    """One row per model, scored as the environment scores it: no parsable probability counts as Brier 1."""
+    table = []
+    for m in models:
+        res = list(load_results(out_dir / f"{slug(m)}.jsonl").values())
+        if not res:
+            continue
+        answered = [r for r in res if r["p"] is not None]
+        rows = [{"id": r["id"], "entrant": "model", "p": r["p"], "o": r["outcome"]} for r in answered]
+        rows += [{"id": r["id"], "entrant": "author-history", "p": r["anchor"], "o": r["outcome"]} for r in answered]
+        table.append({
+            "model": m,
+            "asked": len(res),
+            "of": n_sample,
+            "no_probability": len(res) - len(answered),
+            "brier_env": sum(brier(r["p"], r["outcome"]) if r["p"] is not None else 1.0 for r in res) / len(res),
+            "brier_answered": sum(brier(r["p"], r["outcome"]) for r in answered) / len(answered) if answered else None,
+            "anchor_answered": sum(brier(r["anchor"], r["outcome"]) for r in answered) / len(answered) if answered else None,
+            "repo_rate_answered": sum(brier(r["repo_rate"], r["outcome"]) for r in answered) / len(answered) if answered else None,
+            "gain": paired_gain(rows, "model"),
+        })
+    return table
+
+
+def _f(x):
+    return "n/a" if x is None else f"{x:.3f}"
+
+
+def render(table, n_sample, today):
+    lines = [
+        f"Free models on a fixed sample of {n_sample} test-split questions, with the default prompt (anchor shown). "
+        f"Updated {today}.",
+        "",
+        "| Model | Asked | No probability | Brier, environment scoring | Brier on answered | Anchor on the same questions | Gain over anchor (95% interval) |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for t in table:
+        g = t["gain"]
+        gain = f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f})" if g else "n/a"
+        lines.append(
+            f"| `{t['model']}` | {t['asked']} of {t['of']} | {t['no_probability']} | {_f(t['brier_env'])} | "
+            f"{_f(t['brier_answered'])} | {_f(t['anchor_answered'])} | {gain} |"
+        )
+    lines += [
+        "",
+        "Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. "
+        "A positive gain means the model beat the author-history anchor it was shown. "
+        "Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).",
+    ]
+    return "\n".join(lines)
+
+
+def write_section(readme, body):
+    text = readme.read_text()
+    block = f"{START}\n{body}\n{END}"
+    if START in text and END in text:
+        text = text[: text.index(START)] + block + text[text.index(END) + len(END):]
+    else:
+        text = text.rstrip() + "\n\n## Model results\n\n" + block + "\n"
+    readme.write_text(text)
+
+
+def main(models, n, budget, minutes, key, root, today):
+    from software_futures.taskset import SPLIT_AT, SYSTEM, build_prompt, load_rows, parse_probability
+
+    rows = sample([r for r in load_rows() if r["asked_at"] >= SPLIT_AT], n)
+    env_dir = root / "environments" / "software_futures"
+    out_dir = root / "model-test"
+    if key and models:
+        run(rows, models, key, out_dir, lambda r: build_prompt(r, True), SYSTEM, parse_probability, budget, minutes)
+    elif not key:
+        print("OPENROUTER_API_KEY is not set; only rebuilding the table", file=sys.stderr)
+    table = summarize(models, out_dir, len(rows))
+    if table:
+        write_section(env_dir / "README.md", render(table, len(rows), today))
+    for t in table:
+        print(f"{t['model']}: {t['asked']}/{t['of']} asked, Brier {_f(t['brier_env'])}, anchor {_f(t['anchor_answered'])}")

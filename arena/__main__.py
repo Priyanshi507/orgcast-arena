@@ -38,12 +38,16 @@ def open_round(store, rounds, asked_at, skip_repos=()):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="arena")
-    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest", "export"])
+    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest", "export", "modeltest"])
     ap.add_argument("--asked-at", help="ISO time for `open`; defaults to now")
     ap.add_argument("--from", dest="first", help="first ask time for `backtest` (ISO)")
     ap.add_argument("--days", type=int, default=30, help="rounds to replay in `backtest`")
     ap.add_argument("--to", dest="last", help="last ask time for `export` (ISO)")
     ap.add_argument("--out", help="output file for `export` (.jsonl.gz)")
+    ap.add_argument("--models", default="", help="comma-separated OpenRouter model ids for `modeltest`")
+    ap.add_argument("--n", type=int, default=500, help="test-split questions for `modeltest`")
+    ap.add_argument("--budget", type=int, default=250, help="most requests one `modeltest` run may send")
+    ap.add_argument("--minutes", type=int, default=270, help="stop starting new requests after this long")
     ap.add_argument("--root", default=str(ROOT))
     args = ap.parse_args(argv)
     root = Path(args.root)
@@ -65,6 +69,13 @@ def main(argv=None):
         open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
     elif args.command == "resolve":
         resolve_due(rounds, now)
+    elif args.command == "modeltest":
+        import os
+        from .modeltest import main as modeltest
+        models = [m.strip() for m in args.models.split(",") if m.strip()]
+        modeltest(models, args.n, args.budget, args.minutes, os.environ.get("OPENROUTER_API_KEY", "").strip(),
+                  root, now.date().isoformat())
+        return
     elif args.command == "export":
         from .export import export
         print(f"{export(store, parse_ts(args.first), parse_ts(args.last), args.out)} questions written to {args.out}")

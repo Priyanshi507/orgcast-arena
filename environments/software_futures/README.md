@@ -39,6 +39,12 @@ Options: `--taskset.split train|test|all` (default `test`) and `--taskset.show_a
 
 The taskset ships a plain chat harness with no tools, and it is the default. Use it, or any harness without web access, because each pull request's outcome is public on GitHub and a model that can browse could look it up.
 
+## Model results
+
+<!-- model-test:start -->
+No model has been scored yet. The repository's "Model test" workflow fills this table.
+<!-- model-test:end -->
+
 ## Rebuild the data
 
 From the repository root, after the daily workflow has synced `data/prs/`:

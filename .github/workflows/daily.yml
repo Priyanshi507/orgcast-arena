@@ -41,4 +41,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data rounds docs
           git diff --cached --quiet || git commit -m "Daily round $(date -u +%F)"
+          git pull --rebase --quiet
           git push

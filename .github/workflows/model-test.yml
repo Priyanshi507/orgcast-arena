@@ -1,0 +1,48 @@
+name: Model test
+
+on:
+  schedule:
+    - cron: "17 2,10,18 * * *"
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Comma-separated OpenRouter model ids (blank: the TEST_MODELS variable or the two defaults)"
+        required: false
+      budget:
+        description: "Most requests this run may send"
+        required: false
+        default: "250"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    # Scheduled runs share the account's daily free-request cap with the tournament bot, so they wait for an explicit switch.
+    if: github.event_name == 'workflow_dispatch' || vars.MODEL_TEST_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --quiet "verifiers==0.5.1" -e environments/software_futures
+      - name: Ask the models the questions they have not answered yet
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MODELS: ${{ inputs.models || vars.TEST_MODELS || 'nvidia/nemotron-3-ultra-550b-a55b:free,z-ai/glm-5.3:free' }}
+          BUDGET: ${{ inputs.budget || vars.MODEL_TEST_BUDGET || '250' }}
+        run: python -m arena modeltest --models "$MODELS" --n 500 --budget "$BUDGET" --minutes 270
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add model-test environments/software_futures/README.md
+          git diff --cached --quiet || git commit -m "Model test $(date -u +%F)"
+          git pull --rebase --quiet
+          git push
