@@ -72,5 +72,5 @@
 {"author": "szintak", "closed_at": null, "created_at": "2026-12-08T22:43:50Z", "merged_at": null, "number": 34149, "repo": "ggml-org/llama.cpp", "title": "cuda : stage pageable uploads through pinned buffers"}
 {"author": "max-krasnyansky", "closed_at": null, "created_at": "2026-12-08T22:44:28Z", "merged_at": null, "number": 34150, "repo": "ggml-org/llama.cpp", "title": "llama : avoid extra logit copy for padded vocab (inkling 2)"}
 {"author": "dsproule", "closed_at": null, "created_at": "2026-12-08T22:52:56Z", "merged_at": null, "number": 34151, "repo": "ggml-org/llama.cpp", "title": "opencl: add MALU a850 for all heads"}
-{"author": "AccursedGalaxy", "closed_at": null, "created_at": "2026-12-08T23:08:19Z", "merged_at": null, "number": 34153, "repo": "ggml-org/llama.cpp", "title": "vulkan: optimize scalar flash_attn for AMD RDNA"}
+{"author": "AccursedGalaxy", "closed_at": "2026-12-19T10:10:03Z", "created_at": "2026-12-08T23:08:19Z", "merged_at": "2026-12-19T10:10:03Z", "number": 34153, "repo": "ggml-org/llama.cpp", "title": "vulkan: optimize scalar flash_attn for AMD RDNA"}
 {"author": "gabe-l-hart", "closed_at": null, "created_at": "2026-12-08T23:19:15Z", "merged_at": null, "number": 34154, "repo": "ggml-org/llama.cpp", "title": "fix(granite): Keep ffn_down at F32 precision for large embedding_scale values"}

@@ -8,3 +8,14 @@
 {"author": "pdevine", "closed_at": "2026-12-19T07:55:59Z", "created_at": "2026-12-19T07:11:30Z", "merged_at": "2026-12-19T07:55:59Z", "number": 20680, "repo": "ollama/ollama", "title": "Add muse-glimmer-1.5"}
 {"author": "royalsportsdev", "closed_at": null, "created_at": "2026-12-19T07:47:07Z", "merged_at": null, "number": 20681, "repo": "ollama/ollama", "title": "create: prune replaced and failed safetensors create blobs"}
 {"author": "TrashLoveLucy", "closed_at": "2026-12-19T09:38:30Z", "created_at": "2026-12-19T08:58:19Z", "merged_at": null, "number": 20682, "repo": "ollama/ollama", "title": "docs/integrations: add Agav integration"}
+{"author": "abhishek25-afk", "closed_at": null, "created_at": "2026-12-19T10:19:11Z", "merged_at": null, "number": 20683, "repo": "ollama/ollama", "title": "Adds Agav to community integrations"}
+{"author": "duanqy1995", "closed_at": null, "created_at": "2026-12-19T10:28:42Z", "merged_at": null, "number": 20684, "repo": "ollama/ollama", "title": "docs: add Juxta browser translation extension to Community Integrations"}
+{"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T11:14:33Z", "merged_at": null, "number": 20685, "repo": "ollama/ollama", "title": "tools: decode tool arguments containing raw control characters"}
+{"author": "mdsahelpv", "closed_at": null, "created_at": "2026-12-19T11:45:51Z", "merged_at": null, "number": 20686, "repo": "ollama/ollama", "title": "tools: parse tool arguments containing raw control characters"}
+{"author": "tancheng33", "closed_at": null, "created_at": "2026-12-19T12:00:10Z", "merged_at": null, "number": 20687, "repo": "ollama/ollama", "title": "README: add Tingo to productivity apps"}
+{"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T12:20:59Z", "merged_at": null, "number": 20688, "repo": "ollama/ollama", "title": "server: describe the resolved manifest-list child in /api/tags"}
+{"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T13:24:54Z", "merged_at": null, "number": 20689, "repo": "ollama/ollama", "title": "fs/gguf: read 32-bit lengths and dimensions in GGUF v1"}
+{"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T14:00:48Z", "merged_at": null, "number": 20690, "repo": "ollama/ollama", "title": "server: record the rewritten Llama 3 metadata layer on create"}
+{"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T14:32:05Z", "merged_at": null, "number": 20692, "repo": "ollama/ollama", "title": "server: add OLLAMA_READ_ONLY to reject state-changing requests"}
+{"author": "avirenusurya", "closed_at": null, "created_at": "2026-12-19T15:37:21Z", "merged_at": null, "number": 20693, "repo": "ollama/ollama", "title": "readline: reset wrap markers when replacing history text"}
+{"author": "roli-lpci", "closed_at": null, "created_at": "2026-12-19T15:49:01Z", "merged_at": null, "number": 20694, "repo": "ollama/ollama", "title": "README: add Little Canary to Terminal & CLI"}

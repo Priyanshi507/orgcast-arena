@@ -14,6 +14,6 @@
 {"author": "jaingaurav", "closed_at": "2026-12-10T21:20:33Z", "created_at": "2026-12-10T20:46:44Z", "merged_at": "2026-12-10T21:20:33Z", "number": 20362, "repo": "ollama/ollama", "title": "mlx: read non-contiguous arrays in row-major order"}
 {"author": "johnwschoi", "closed_at": null, "created_at": "2026-12-10T21:17:51Z", "merged_at": null, "number": 20364, "repo": "ollama/ollama", "title": "manifest: use copy-on-write reflinks for local blob imports"}
 {"author": "MntDew1031", "closed_at": null, "created_at": "2026-12-10T22:10:11Z", "merged_at": null, "number": 20365, "repo": "ollama/ollama", "title": "README: add Fusion to Code Editors & Development"}
-{"author": "janik-sauerbier", "closed_at": null, "created_at": "2026-12-10T22:11:05Z", "merged_at": null, "number": 20366, "repo": "ollama/ollama", "title": "README: add Taskdesk to community integrations"}
+{"author": "janik-sauerbier", "closed_at": null, "created_at": "2026-12-10T22:11:05Z", "merged_at": null, "number": 20366, "repo": "ollama/ollama", "title": "README: add Dreamshift to community integrations"}
 {"author": "kvnloo", "closed_at": null, "created_at": "2026-12-10T22:51:13Z", "merged_at": null, "number": 20367, "repo": "ollama/ollama", "title": "middleware: run every web_search call in an assistant turn"}
 {"author": "anra8571", "closed_at": "2026-12-11T00:16:01Z", "created_at": "2026-12-10T23:16:30Z", "merged_at": "2026-12-11T00:16:01Z", "number": 20368, "repo": "ollama/ollama", "title": "docs: add 5 additional errors and improve context"}

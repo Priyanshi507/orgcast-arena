@@ -4,3 +4,8 @@
 {"author": "nmarrs", "closed_at": null, "created_at": "2026-12-19T05:49:49Z", "merged_at": null, "number": 140971, "repo": "grafana/grafana", "title": "Notebooks: Hide server navigation for folder-only grants"}
 {"author": "nmarrs", "closed_at": null, "created_at": "2026-12-19T05:50:36Z", "merged_at": null, "number": 140972, "repo": "grafana/grafana", "title": "Notebooks: Hide client controls for folder-only grants"}
 {"author": "Unknown420-alt", "closed_at": null, "created_at": "2026-12-19T09:12:45Z", "merged_at": null, "number": 140973, "repo": "grafana/grafana", "title": "Util: Strip BOMs from map keys and interface-held strings"}
+{"author": "astrakid", "closed_at": null, "created_at": "2026-12-19T10:07:51Z", "merged_at": null, "number": 140974, "repo": "grafana/grafana", "title": "Live: Preserve query refId on streaming data frames"}
+{"author": "UjjwalTiwari25", "closed_at": null, "created_at": "2026-12-19T10:18:04Z", "merged_at": null, "number": 140975, "repo": "grafana/grafana", "title": "PanelChrome: Add accessible name to panel description icon"}
+{"author": "jackeddisciple", "closed_at": null, "created_at": "2026-12-19T10:23:00Z", "merged_at": null, "number": 140976, "repo": "grafana/grafana", "title": "Stat v2: Stop rebuilding charts on resize and refresh"}
+{"author": "seokjeongeum", "closed_at": null, "created_at": "2026-12-19T12:52:07Z", "merged_at": null, "number": 140977, "repo": "grafana/grafana", "title": "SQL Expressions: Support DATE and fractional DATETIME/TIMESTAMP types"}
+{"author": "Aklile612", "closed_at": null, "created_at": "2026-12-19T17:52:18Z", "merged_at": null, "number": 140979, "repo": "grafana/grafana", "title": "Slider: Accept interface-typed props in Slider and RangeSlider"}

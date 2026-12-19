@@ -191,7 +191,7 @@
 {"author": "MitchBriles", "closed_at": "2026-11-18T07:16:50Z", "created_at": "2026-11-09T17:44:10Z", "merged_at": "2026-11-18T07:16:49Z", "number": 240469, "repo": "llvm/llvm-project", "title": "[CodeGen] Add FREEZE target opcode"}
 {"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:44:55Z", "merged_at": null, "number": 240470, "repo": "llvm/llvm-project", "title": "[CodeGen] Lower FREEZE of a defined value to COPY"}
 {"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:15Z", "merged_at": null, "number": 240471, "repo": "llvm/llvm-project", "title": "[X86] Don't let BUILD_VECTOR pick a value for multi-use freeze(undef)"}
-{"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:27Z", "merged_at": null, "number": 240472, "repo": "llvm/llvm-project", "title": "[SelectionDAG] Don't CSE freeze of undef"}
+{"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:27Z", "merged_at": null, "number": 240472, "repo": "llvm/llvm-project", "title": "[SelectionDAG] Improve handling of freeze(undef)"}
 {"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:36Z", "merged_at": null, "number": 240473, "repo": "llvm/llvm-project", "title": "[CodeGen] Hint to register allocator that FREEZE will become a copy"}
 {"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:42Z", "merged_at": null, "number": 240474, "repo": "llvm/llvm-project", "title": "[AMDGPU] Handle FREEZE like COPY in SIFixSGPRCopies"}
 {"author": "MitchBriles", "closed_at": null, "created_at": "2026-11-09T17:45:49Z", "merged_at": null, "number": 240475, "repo": "llvm/llvm-project", "title": "[AMDGPU] Lower FREEZE of i1 in SILowerI1Copies"}
