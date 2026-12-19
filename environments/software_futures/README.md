@@ -42,7 +42,15 @@ The taskset ships a plain chat harness with no tools, and it is the default. Use
 ## Model results
 
 <!-- model-test:start -->
-No model has been scored yet. The repository's "Model test" workflow fills this table.
+Free-tier models on a fixed sample of 300 test-split questions, with the default prompt (anchor shown). Updated 2026-12-19.
+
+| Model | Asked | No probability | Brier, environment scoring | Brier on answered | Anchor on the same questions | Gain over anchor (95% interval) |
+|---|---|---|---|---|---|---|
+| `groq:openai/gpt-oss-120b` | 10 of 300 | 0 | 0.192 | 0.192 | 0.183 | n/a |
+| `groq:openai/gpt-oss-20b` | 10 of 300 | 0 | 0.191 | 0.191 | 0.183 | n/a |
+| `groq:qwen/qwen3.8-27b` | 8 of 300 | 0 | 0.202 | 0.202 | 0.191 | n/a |
+
+Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. A positive gain means the model beat the author-history anchor it was shown. Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).
 <!-- model-test:end -->
 
 ## Rebuild the data
