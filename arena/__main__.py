@@ -38,10 +38,12 @@ def open_round(store, rounds, asked_at, skip_repos=()):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="arena")
-    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest"])
+    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest", "export"])
     ap.add_argument("--asked-at", help="ISO time for `open`; defaults to now")
     ap.add_argument("--from", dest="first", help="first ask time for `backtest` (ISO)")
     ap.add_argument("--days", type=int, default=30, help="rounds to replay in `backtest`")
+    ap.add_argument("--to", dest="last", help="last ask time for `export` (ISO)")
+    ap.add_argument("--out", help="output file for `export` (.jsonl.gz)")
     ap.add_argument("--root", default=str(ROOT))
     args = ap.parse_args(argv)
     root = Path(args.root)
@@ -63,6 +65,10 @@ def main(argv=None):
         open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
     elif args.command == "resolve":
         resolve_due(rounds, now)
+    elif args.command == "export":
+        from .export import export
+        print(f"{export(store, parse_ts(args.first), parse_ts(args.last), args.out)} questions written to {args.out}")
+        return
     elif args.command == "backtest":
         from .backtest import backtest
         rows, table = backtest(store, parse_ts(args.first), args.days, now)

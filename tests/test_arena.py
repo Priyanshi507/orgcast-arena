@@ -197,3 +197,22 @@ class LlmTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExportTest(unittest.TestCase):
+    def test_rows_use_only_the_past_and_label_with_the_future(self):
+        from arena.export import rows_for_round
+        with tempfile.TemporaryDirectory() as d:
+            s = Store(d)
+            old = T0 - timedelta(days=30)
+            s.upsert([
+                pr(1, old, author="bob", merged=old + timedelta(days=1), closed=old + timedelta(days=1)),
+                pr(2, T0 - timedelta(days=2), author="bob", merged=T0 + timedelta(days=1), closed=T0 + timedelta(days=1)),
+                pr(3, T0 - timedelta(hours=3), author="bob", merged=T0 + timedelta(days=3), closed=T0 + timedelta(days=3)),
+            ])
+            rows = rows_for_round(s, T0)
+            self.assertEqual([r["number"] for r in rows], [3])
+            row = rows[0]
+            self.assertTrue(row["outcome"])
+            self.assertEqual((row["author_merged"], row["author_settled"]), (1, 1))  # PR 2's later merge is unknown
+            self.assertTrue(row["author_returning"])
