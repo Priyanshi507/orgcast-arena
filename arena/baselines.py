@@ -24,8 +24,20 @@ def history_outcomes(prs, asked_at):
     return out
 
 
-def returning_authors(prs, asked_at):
-    return {p.author for p in prs if p.merged_at is not None and p.merged_at < asked_at}
+def first_merges(prs, asked_at):
+    """Each author's first merge in the project that was already known at `asked_at`."""
+    first = {}
+    for p in prs:
+        if p.merged_at is not None and p.merged_at < asked_at:
+            if p.author not in first or p.merged_at < first[p.author]:
+                first[p.author] = p.merged_at
+    return first
+
+
+def is_returning(author, at, first):
+    """A returning author had a merge here before `at`; judging each earlier PR at its own time keeps later merges from leaking in."""
+    seen = first.get(author)
+    return seen is not None and seen < at
 
 
 class Constant:
@@ -49,10 +61,11 @@ class AuthorHistory:
     name = "author-history"
 
     def predict(self, question, ctx):
-        known, returning = ctx["known"], ctx["returning"]
+        known, first, asked_at = ctx["known"], ctx["first"], ctx["asked_at"]
+        age = timedelta(hours=config.HISTORY_AGE_HOURS)
         repo_p = RepoRate().predict(question, ctx)
-        is_returning = question["author"] in returning
-        group = [o for pr, o in known if (pr.author in returning) == is_returning]
+        mine_returning = is_returning(question["author"], asked_at, first)
+        group = [o for pr, o in known if is_returning(pr.author, pr.created_at + age, first) == mine_returning]
         group_p = _rate(sum(group), len(group), repo_p, 8)
         mine = [o for pr, o in known if pr.author == question["author"]]
         return _rate(sum(mine), len(mine), group_p, 4)
@@ -67,4 +80,4 @@ def author_record(question, ctx):
 
 
 def context(prs, asked_at):
-    return {"known": history_outcomes(prs, asked_at), "returning": returning_authors(prs, asked_at)}
+    return {"known": history_outcomes(prs, asked_at), "first": first_merges(prs, asked_at), "asked_at": asked_at}

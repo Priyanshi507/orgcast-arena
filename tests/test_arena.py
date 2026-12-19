@@ -61,8 +61,10 @@ class BaselineTest(unittest.TestCase):
 
     def test_author_history_moves_toward_author_record(self):
         base = T0 - timedelta(days=30)
-        prs = [pr(i, base + timedelta(hours=i), author="alice", merged=base + timedelta(hours=i, days=1),
-                  closed=base + timedelta(hours=i, days=1)) for i in range(10)]
+        prs = [pr(50, base - timedelta(days=10), author="alice", merged=base - timedelta(days=9),
+                  closed=base - timedelta(days=9))]
+        prs += [pr(i, base + timedelta(hours=i), author="alice", merged=base + timedelta(hours=i, days=1),
+                   closed=base + timedelta(hours=i, days=1)) for i in range(10)]
         prs += [pr(100 + i, base + timedelta(hours=i), author=f"new{i}", closed=base + timedelta(hours=i, days=2))
                 for i in range(10)]
         ctx = baselines.context(prs, T0)
@@ -71,7 +73,13 @@ class BaselineTest(unittest.TestCase):
         repo = baselines.RepoRate().predict({"author": "zed"}, ctx)
         self.assertGreater(alice, 0.75)
         self.assertLess(stranger, repo)
-        self.assertEqual(baselines.author_record({"author": "alice"}, ctx), (10, 10))
+        self.assertEqual(baselines.author_record({"author": "alice"}, ctx), (11, 11))
+
+    def test_returning_is_judged_at_each_pr_time(self):
+        first = {"bob": T0 - timedelta(days=5)}
+        self.assertFalse(baselines.is_returning("bob", T0 - timedelta(days=6), first))
+        self.assertTrue(baselines.is_returning("bob", T0, first))
+        self.assertFalse(baselines.is_returning("carol", T0, first))
 
 
 class RoundTest(unittest.TestCase):
