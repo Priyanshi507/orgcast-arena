@@ -18,13 +18,32 @@ from pathlib import Path
 
 from .board import brier, paired_gain
 
-API = "https://openrouter.ai/api/v1/chat/completions"
+PROVIDERS = {
+    "openrouter": ("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY"),
+    "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY"),
+}
 START = "<!-- model-test:start -->"
 END = "<!-- model-test:end -->"
 
 
 class DailyCapReached(Exception):
     pass
+
+
+class RateLimited(Exception):
+    pass
+
+
+def provider(model):
+    """`groq:openai/gpt-oss-120b` runs on Groq; a model with no prefix runs on OpenRouter."""
+    name, _, rest = model.partition(":")
+    if name in PROVIDERS and rest:
+        return name, rest
+    return "openrouter", model
+
+
+def keys_from(environ):
+    return {name: environ.get(var, "").strip() for name, (_, var) in PROVIDERS.items()}
 
 
 def slug(model):
@@ -47,13 +66,16 @@ def load_results(path):
     return out
 
 
-def openrouter_post(model, system, prompt, key, timeout=300):
+def chat_post(model, system, prompt, keys, timeout=300):
+    """One chat completion on any OpenAI-compatible provider in PROVIDERS."""
+    name, model_id = provider(model)
+    url = PROVIDERS[name][0]
     body = json.dumps({
-        "model": model,
+        "model": model_id,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
     }).encode()
-    req = urllib.request.Request(API, data=body, headers={
-        "Authorization": f"Bearer {key}",
+    req = urllib.request.Request(url, data=body, headers={
+        "Authorization": f"Bearer {keys[name]}",
         "Content-Type": "application/json",
     })
     try:
@@ -61,8 +83,11 @@ def openrouter_post(model, system, prompt, key, timeout=300):
             data = json.loads(resp.read())
     except urllib.error.HTTPError as e:
         text = e.read().decode(errors="replace")[:500]
-        if e.code == 429 and "per-day" in text.replace("_", "-").lower():
-            raise DailyCapReached(text) from e
+        if e.code == 429:
+            low = text.replace("_", "-").lower()
+            if "per-day" in low or "per day" in low:
+                raise DailyCapReached(text) from e
+            raise RateLimited(text) from e
         raise RuntimeError(f"HTTP {e.code}: {text}") from e
     if "error" in data:
         raise RuntimeError(str(data["error"])[:300])
@@ -86,35 +111,44 @@ class Limiter:
             self.sleep(start - now)
 
 
-def run(rows, models, key, out_dir, build_prompt, system, parse, budget, minutes,
-        post=openrouter_post, workers=3, per_minute=15, log=print, clock=time.monotonic):
-    """Ask each model every sampled question it has not answered yet, until the budget, the time or the day's cap runs out."""
+def run(rows, models, keys, out_dir, build_prompt, system, parse, budget, minutes,
+        post=chat_post, workers=3, per_minute=15, log=print, clock=time.monotonic, sleep=time.sleep):
+    """Ask each model every sampled question it has not answered yet, until the budget, the time or that model's daily cap runs out."""
     out_dir.mkdir(parents=True, exist_ok=True)
     done = {m: load_results(out_dir / f"{slug(m)}.jsonl") for m in models}
     jobs = [(m, r) for r in rows for m in models if r["id"] not in done[m]]
     log(f"{len(jobs)} answers still missing; budget {budget} requests")
     jobs = jobs[:budget]
     deadline = clock() + minutes * 60
-    stop = threading.Event()
+    capped = set()
     write_lock = threading.Lock()
     limiter = Limiter(per_minute)
     counts = {"saved": 0, "failed": 0}
 
     def one(job):
         model, row = job
-        if stop.is_set() or clock() > deadline:
-            return
-        limiter.wait()
-        try:
-            reply, finish = post(model, system, build_prompt(row), key)
-        except DailyCapReached as e:
-            log(f"{model}: daily free-request cap reached, stopping: {str(e)[:160]}")
-            stop.set()
-            return
-        except Exception as e:  # a provider hiccup: leave the question for the next run
+        for attempt in range(3):
+            if model in capped or clock() > deadline:
+                return
+            limiter.wait()
+            try:
+                reply, finish = post(model, system, build_prompt(row), keys)
+                break
+            except RateLimited:
+                sleep(30 * (attempt + 1))
+            except DailyCapReached as e:
+                if model not in capped:
+                    log(f"{model}: daily cap reached, done for today: {str(e)[:160]}")
+                capped.add(model)
+                return
+            except Exception as e:  # a provider hiccup: leave the question for the next run
+                with write_lock:
+                    counts["failed"] += 1
+                log(f"{model}: {row['id']} failed: {str(e)[:160]}")
+                return
+        else:
             with write_lock:
                 counts["failed"] += 1
-            log(f"{model}: {row['id']} failed: {str(e)[:160]}")
             return
         rec = {
             "id": row["id"], "p": parse(reply), "outcome": row["outcome"], "anchor": row["anchor"],
@@ -161,7 +195,7 @@ def _f(x):
 
 def render(table, n_sample, today):
     lines = [
-        f"Free models on a fixed sample of {n_sample} test-split questions, with the default prompt (anchor shown). "
+        f"Free-tier models on a fixed sample of {n_sample} test-split questions, with the default prompt (anchor shown). "
         f"Updated {today}.",
         "",
         "| Model | Asked | No probability | Brier, environment scoring | Brier on answered | Anchor on the same questions | Gain over anchor (95% interval) |",
@@ -193,18 +227,23 @@ def write_section(readme, body):
     readme.write_text(text)
 
 
-def main(models, n, budget, minutes, key, root, today):
+def main(models, n, budget, minutes, keys, root, today):
     from software_futures.taskset import SPLIT_AT, SYSTEM, build_prompt, load_rows, parse_probability
 
     rows = sample([r for r in load_rows() if r["asked_at"] >= SPLIT_AT], n)
     env_dir = root / "environments" / "software_futures"
     out_dir = root / "model-test"
-    if key and models:
-        run(rows, models, key, out_dir, lambda r: build_prompt(r, True), SYSTEM, parse_probability, budget, minutes)
-    elif not key:
-        print("OPENROUTER_API_KEY is not set; only rebuilding the table", file=sys.stderr)
+    ready = [m for m in models if keys.get(provider(m)[0])]
+    for m in models:
+        if m not in ready:
+            print(f"{m}: no {PROVIDERS[provider(m)[0]][1]} set, skipped; its table row is rebuilt from saved replies", file=sys.stderr)
+    saved = 0
+    if ready:
+        saved = run(rows, ready, keys, out_dir, lambda r: build_prompt(r, True), SYSTEM, parse_probability, budget, minutes)["saved"]
     table = summarize(models, out_dir, len(rows))
-    if table:
-        write_section(env_dir / "README.md", render(table, len(rows), today))
+    readme = env_dir / "README.md"
+    # Rewrite only when there is news, so idle runs don't commit a new date.
+    if table and (saved or "No model has been scored yet" in readme.read_text()):
+        write_section(readme, render(table, len(rows), today))
     for t in table:
         print(f"{t['model']}: {t['asked']}/{t['of']} asked, Brier {_f(t['brier_env'])}, anchor {_f(t['anchor_answered'])}")

@@ -18,8 +18,9 @@ class ModelTestTest(unittest.TestCase):
         self.dir = Path(tempfile.mkdtemp())
 
     def go(self, post, budget=100, models=("a/m:free",)):
-        return modeltest.run(rows(6), list(models), "k", self.dir, lambda r: r["id"], "sys", parse,
-                             budget, 60, post=post, workers=2, per_minute=6000, log=lambda *_: None)
+        return modeltest.run(rows(6), list(models), {"openrouter": "k", "groq": "g"}, self.dir, lambda r: r["id"], "sys",
+                             parse, budget, 60, post=post, workers=2, per_minute=6000, log=lambda *_: None,
+                             sleep=lambda s: None)
 
     def test_sample_is_stable_and_sized(self):
         rs = rows(50)
@@ -47,6 +48,30 @@ class ModelTestTest(unittest.TestCase):
             return "0.4", "stop"
         counts = self.go(flaky)
         self.assertEqual((counts["saved"], counts["failed"]), (5, 1))
+
+    def test_daily_cap_stops_only_that_model(self):
+        def post(m, s, p, k):
+            if m.startswith("groq:"):
+                raise modeltest.DailyCapReached("requests per day (RPD)")
+            return "0.5", "stop"
+        self.go(post, models=("groq:openai/gpt-oss-120b", "a/m:free"))
+        self.assertEqual(len(modeltest.load_results(self.dir / "a-m-free.jsonl")), 6)
+        self.assertFalse((self.dir / "groq-openai-gpt-oss-120b.jsonl").exists())
+
+    def test_minute_limit_is_retried(self):
+        calls = []
+        def post(m, s, p, k):
+            calls.append(p)
+            if len(calls) == 1:
+                raise modeltest.RateLimited("tokens per minute")
+            return "0.5", "stop"
+        counts = self.go(post)
+        self.assertEqual((counts["saved"], counts["failed"]), (6, 0))
+
+    def test_provider_prefix(self):
+        self.assertEqual(modeltest.provider("groq:qwen/qwen3.8-27b"), ("groq", "qwen/qwen3.8-27b"))
+        self.assertEqual(modeltest.provider("z-ai/glm-5.3:free"), ("openrouter", "z-ai/glm-5.3:free"))
+        self.assertEqual(modeltest.keys_from({"GROQ_API_KEY": " x "})["groq"], "x")
 
     def test_summary_scores_missing_probability_as_one(self):
         def post(m, s, p, k):

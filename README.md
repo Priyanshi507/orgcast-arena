@@ -38,7 +38,7 @@ Author history beats the project rate by 0.025 (95% interval 0.020 to 0.029). An
 
 ## Training environment
 
-[`environments/software_futures`](environments/software_futures/README.md) turns past rounds into a training and evaluation environment for Prime Intellect's `verifiers` library: 26,165 answered questions (17,739 train, 8,426 test, split by date), rewarded with 1 minus the Brier score. A model has to beat the author-history baseline's 0.196 Brier on the test split. Rebuild it with `python3 -m arena export`. The "Model test" workflow scores free models on a fixed 500-question sample of the test split and posts the table in the environment's README; every reply is kept in `model-test/`.
+[`environments/software_futures`](environments/software_futures/README.md) turns past rounds into a training and evaluation environment for Prime Intellect's `verifiers` library: 26,165 answered questions (17,739 train, 8,426 test, split by date), rewarded with 1 minus the Brier score. A model has to beat the author-history baseline's 0.196 Brier on the test split. Rebuild it with `python3 -m arena export`. The "Model test" workflow scores free-tier models on a fixed 300-question sample of the test split and posts the table in the environment's README; every reply is kept in `model-test/`.
 
 ## Projects
 

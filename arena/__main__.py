@@ -44,8 +44,8 @@ def main(argv=None):
     ap.add_argument("--days", type=int, default=30, help="rounds to replay in `backtest`")
     ap.add_argument("--to", dest="last", help="last ask time for `export` (ISO)")
     ap.add_argument("--out", help="output file for `export` (.jsonl.gz)")
-    ap.add_argument("--models", default="", help="comma-separated OpenRouter model ids for `modeltest`")
-    ap.add_argument("--n", type=int, default=500, help="test-split questions for `modeltest`")
+    ap.add_argument("--models", default="", help="comma-separated model ids for `modeltest`; prefix `groq:` for Groq, none for OpenRouter")
+    ap.add_argument("--n", type=int, default=300, help="test-split questions for `modeltest`")
     ap.add_argument("--budget", type=int, default=250, help="most requests one `modeltest` run may send")
     ap.add_argument("--minutes", type=int, default=270, help="stop starting new requests after this long")
     ap.add_argument("--root", default=str(ROOT))
@@ -73,8 +73,8 @@ def main(argv=None):
         import os
         from .modeltest import main as modeltest
         models = [m.strip() for m in args.models.split(",") if m.strip()]
-        modeltest(models, args.n, args.budget, args.minutes, os.environ.get("OPENROUTER_API_KEY", "").strip(),
-                  root, now.date().isoformat())
+        from .modeltest import keys_from
+        modeltest(models, args.n, args.budget, args.minutes, keys_from(os.environ), root, now.date().isoformat())
         return
     elif args.command == "export":
         from .export import export
