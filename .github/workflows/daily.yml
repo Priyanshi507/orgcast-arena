@@ -2,7 +2,9 @@ name: Daily round
 
 on:
   schedule:
-    - cron: "41 0 * * *"
+    # GitHub can skip scheduled runs on a quiet repository; later runs on the same day are backups.
+    # A day gets one round and one context capture, however many runs fire.
+    - cron: "41 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
