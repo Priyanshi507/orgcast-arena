@@ -14,10 +14,13 @@ from .sync import sync_repo
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def open_round(store, rounds, asked_at, skip_repos=()):
+def open_round(store, rounds, asked_at, skip_repos=(), saved_context=None):
     round_ = make_questions(store, asked_at, since=rounds.last_asked_at())
     round_["questions"] = [q for q in round_["questions"] if q["repo"] not in skip_repos]
     day = rounds.write_questions(round_)
+    if saved_context is not None:
+        from .context import seal_round_context
+        seal_round_context(rounds.dir(day), round_["questions"], saved_context)
     for name, fc in baseline_forecasts(store, round_).items():
         rounds.write_forecasts(day, name, fc)
     key, models, max_calls = llm.configured()
@@ -63,13 +66,15 @@ def main(argv=None):
                 print(f"{repo}: sync failed: {str(e)[:200]}", file=sys.stderr)
                 failed.append(repo)
         resolve_due(rounds, now)
-        if not (rounds.dir(now.date().isoformat()) / "questions.json").exists():
-            open_round(store, rounds, now, skip_repos=failed)
+        saved = None
         try:
-            from .context import capture
-            capture(store, now, root / "data" / "context")
+            from . import context
+            context.capture(store, now, root / "data" / "context")
+            saved = context.load(root / "data" / "context")
         except Exception as e:  # richer context is extra; it must never cost a round
             print(f"context capture failed: {str(e)[:200]}", file=sys.stderr)
+        if not (rounds.dir(now.date().isoformat()) / "questions.json").exists():
+            open_round(store, rounds, now, skip_repos=failed, saved_context=saved)
     elif args.command == "open":
         open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
     elif args.command == "resolve":

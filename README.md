@@ -13,6 +13,19 @@ Because each question is about something that has not happened yet, no model can
 5. **Resolve.** Fourteen days later the workflow reads each pull request from the GitHub API and records whether it merged in time.
 6. **Score.** `docs/index.html` and `docs/leaderboard.json` rank entrants by Brier score and log loss, and show each entrant's gain over the author-history baseline on the questions both answered, with a 95% bootstrap interval.
 
+## AI-assisted or not
+
+From the round of 20 December 2026, each question also carries a label sealed with the round (`rounds/<day>/context.json`), read from the pull request's description and branch at question time:
+
+| Label | Meaning |
+|---|---|
+| `agent` | A coding agent's own signature: a branch named the way Copilot, Codex, Cursor or Claude Code name theirs, or the line or link those tools add to a description. |
+| `ai-disclosed` | The author says AI helped, as Kubernetes, Airflow, LLVM, llama.cpp and other projects now ask contributors to do. |
+| `no-ai-disclosed` | The author says no AI was used. |
+| `unstated` | Nothing either way. |
+
+The page compares how often pull requests with AI help shown are merged against the rest, and how well each entrant forecasts each side. On the first day's sample, 39 of 256 pull requests (15%) showed AI help. The label only reads what the description and branch say; undisclosed AI use counts as no sign of it.
+
 ## Entrants
 
 | Entrant | What it does |
@@ -51,8 +64,8 @@ arena/            the code (standard library only)
 environments/     software_futures, the training environment
 model-test/       model replies from the "Model test" workflow
 data/prs/         pull request snapshots, one file per project per opening day
-data/context/     each day, the full picture of up to 15 fresh pull requests per project (with any coding-agent signature), saved at question time
-rounds/<day>/     questions.json, forecasts/<entrant>.json, SHA256SUMS(.ots), resolutions.json
+data/context/     each day, the full picture of up to 15 fresh pull requests per project (with its AI-help label), saved at question time
+rounds/<day>/     questions.json, forecasts/<entrant>.json, context.json, SHA256SUMS(.ots), resolutions.json
 docs/             the public leaderboard page
 ```
 

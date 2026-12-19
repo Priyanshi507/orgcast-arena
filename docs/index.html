@@ -12,10 +12,15 @@ th{font-weight:600} .muted{color:#666;font-size:.9rem}
 <p>Every day the arena asks whether fresh pull requests in 20 large open-source projects will be merged within 14 days.
 Each entrant's forecasts are saved in this repository before the answer exists, then scored when GitHub records it.
 Nothing about the answers can be in any model's training data.</p>
-<p class="muted">1 round so far, 144 questions waiting for their answer. Updated 2026-12-19T18:06:00Z.</p>
+<p class="muted">1 round so far, 144 questions waiting for their answer. Updated 2026-12-19T19:04:00Z.</p>
 <table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>
 <tr><td colspan="6">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>
 </tbody></table>
 <p class="muted">Lower Brier and log loss are better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+<h2>AI-assisted or not</h2>
+<p>When each question opens, the arena reads the pull request's description and branch and seals a label with the round:
+AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,
+and can forecasters tell which will be?</p>
+<p class="muted">Labels start with the round of 20 December 2026, so this table fills once those questions are answered.</p>
 </body></html>

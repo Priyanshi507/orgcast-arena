@@ -16,6 +16,7 @@ from .model import iso, question_id
 
 PER_REPO_PER_DAY = 15
 BODY_CHARS = 2000
+TAIL_CHARS = 600  # disclosure sections usually close the description, past the first 2000 characters
 FILES = 30
 
 # Public signs that a coding agent wrote the change: branch prefixes the agents create and links or lines
@@ -43,10 +44,13 @@ def fetch_context(repo, number):
     head = d.get("head") or {}
     head_repo = head.get("repo") or {}
     body = d.get("body") or ""
+    from .aihelp import classify
     return {
         "body": body[:BODY_CHARS],
+        "body_tail": body[max(BODY_CHARS, len(body) - TAIL_CHARS):],
         "head_ref": head.get("ref"),
         "agent": agent_signal(head.get("ref"), body),
+        "ai_help": classify(body, head.get("ref")),
         "draft": bool(d.get("draft")),
         "author_association": d.get("author_association"),
         "additions": d.get("additions"),
@@ -106,4 +110,23 @@ def load(out_dir):
                 if line.strip():
                     r = json.loads(line)
                     out[r["id"]] = r
+    return out
+
+
+SEALED_FIELDS = ("ai_help", "agent", "author_association", "draft", "additions", "deletions", "changed_files")
+
+
+def seal_round_context(day_dir, questions, saved, fetch=fetch_context, log=print):
+    """A few context fields per arena question, written into the round before its checksums, so they are sealed too."""
+    out = {}
+    for q in questions:
+        ctx = saved.get(q["id"])
+        if ctx is None:
+            try:
+                ctx = fetch(q["repo"], q["number"])
+            except Exception as e:
+                log(f"{q['id']}: context failed: {str(e)[:160]}")
+                continue
+        out[q["id"]] = {k: ctx.get(k) for k in SEALED_FIELDS}
+    (day_dir / "context.json").write_text(json.dumps(out, indent=1, sort_keys=True) + "\n")
     return out

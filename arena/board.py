@@ -16,20 +16,46 @@ def log_loss(p, o):
     return -math.log(p if o else 1 - p)
 
 
+def _sealed_context(rounds, day):
+    path = rounds.dir(day) / "context.json"
+    return json.loads(path.read_text()) if path.exists() else {}
+
+
 def collect(rounds):
-    """Rows of (round, question, entrant, probability, outcome) for every resolved question."""
+    """Rows of (round, question, entrant, probability, outcome, AI-help label) for every resolved question."""
     rows = []
     for day in rounds.days():
         res = rounds.resolutions(day)
         if res is None:
             continue
         repo_of = {q["id"]: q["repo"] for q in rounds.questions(day)["questions"]}
+        ctx = _sealed_context(rounds, day)
         for entrant, fc in rounds.forecasts(day).items():
             for qid, p in fc.items():
                 outcome = res.get(qid, {}).get("outcome")
                 if outcome is not None:
-                    rows.append({"day": day, "id": qid, "repo": repo_of[qid], "entrant": entrant, "p": p, "o": outcome})
+                    rows.append({"day": day, "id": qid, "repo": repo_of[qid], "entrant": entrant, "p": p, "o": outcome,
+                                 "ai_help": (ctx.get(qid) or {}).get("ai_help")})
     return rows
+
+
+def by_ai_help(rows):
+    """For questions labelled at question time: how often each side was merged, and each entrant's Brier on it."""
+    from .aihelp import group
+    labelled = [r for r in rows if r.get("ai_help")]
+    out = []
+    for side in ("AI help shown", "No sign of AI help"):
+        mine = [r for r in labelled if group(r["ai_help"]) == side]
+        if not mine:
+            continue
+        outcomes = {r["id"]: r["o"] for r in mine}
+        scores = {}
+        for e in sorted({r["entrant"] for r in mine}):
+            es = [r for r in mine if r["entrant"] == e]
+            scores[e] = sum(brier(r["p"], r["o"]) for r in es) / len(es)
+        out.append({"side": side, "questions": len(outcomes),
+                    "merged": sum(outcomes.values()) / len(outcomes), "brier": scores})
+    return out
 
 
 def paired_gain(rows, entrant, reference=REFERENCE, draws=2000, seed=0):
@@ -63,13 +89,15 @@ def leaderboard(rows):
 def write_site(rounds, out_dir, now_iso):
     rows = collect(rounds)
     table = leaderboard(rows)
+    sides = by_ai_help(rows)
     days = rounds.days()
     pending = sum(len(rounds.questions(d)["questions"]) for d in days if rounds.resolutions(d) is None)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "leaderboard.json").write_text(json.dumps(
-        {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "entrants": table}, indent=1) + "\n")
-    (out / "index.html").write_text(render(table, len(days), pending, now_iso))
+        {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "entrants": table,
+         "ai_help": sides}, indent=1) + "\n")
+    (out / "index.html").write_text(render(table, len(days), pending, now_iso, sides))
 
 
 def _gain_cell(g):
@@ -82,7 +110,22 @@ def _count(n, word):
     return f"{n} {word}" if n == 1 else f"{n} {word}s"
 
 
-def render(table, n_rounds, pending, now_iso):
+def render_ai_help(sides):
+    if not sides:
+        return ("<p class=\"muted\">Labels start with the round of 20 December 2026, so this table fills once "
+                "those questions are answered.</p>")
+    entrants = sorted({e for s in sides for e in s["brier"]})
+    head = "".join(f"<th>{html.escape(e)} Brier</th>" for e in entrants)
+    rows = "\n".join(
+        f"<tr><td>{html.escape(s['side'])}</td><td>{s['questions']}</td><td>{s['merged']:.0%}</td>"
+        + "".join(f"<td>{s['brier'][e]:.3f}</td>" if e in s["brier"] else "<td>–</td>" for e in entrants)
+        + "</tr>"
+        for s in sides
+    )
+    return f"<table><thead><tr><th>Pull requests</th><th>Questions</th><th>Merged</th>{head}</tr></thead><tbody>\n{rows}\n</tbody></table>"
+
+
+def render(table, n_rounds, pending, now_iso, sides=()):
     body_rows = "\n".join(
         f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
         f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
@@ -108,5 +151,10 @@ Nothing about the answers can be in any model's training data.</p>
 {body_rows}
 </tbody></table>
 <p class="muted">Lower Brier and log loss are better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+<h2>AI-assisted or not</h2>
+<p>When each question opens, the arena reads the pull request's description and branch and seals a label with the round:
+AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,
+and can forecasters tell which will be?</p>
+{render_ai_help(sides)}
 </body></html>
 """
