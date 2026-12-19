@@ -39,5 +39,13 @@ class ContextTest(unittest.TestCase):
         self.assertEqual(context.capture(self.store, T0, out, fetch=fetch, log=lambda *_: None), 0)
 
 
+class AgentSignalTest(unittest.TestCase):
+    def test_branch_and_description_signatures(self):
+        self.assertEqual(context.agent_signal("copilot/fix-123", ""), "copilot")
+        self.assertEqual(context.agent_signal("fix-x", "Done.\n\n🤖 Generated with [Claude Code](https://claude.com)"), "claude-code")
+        self.assertEqual(context.agent_signal("main", "See https://chatgpt.com/codex/tasks/abc"), "codex")
+        self.assertIsNone(context.agent_signal("feature/cursor-blink", "Moves the cursor."))
+
+
 if __name__ == "__main__":
     unittest.main()

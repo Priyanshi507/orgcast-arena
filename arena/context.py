@@ -18,13 +18,35 @@ PER_REPO_PER_DAY = 15
 BODY_CHARS = 2000
 FILES = 30
 
+# Public signs that a coding agent wrote the change: branch prefixes the agents create and links or lines
+# they add to descriptions. The raw branch and description are kept too, so the rule can be revised later.
+AGENT_BRANCHES = {"copilot/": "copilot", "codex/": "codex", "cursor/": "cursor", "claude/": "claude-code"}
+AGENT_MARKERS = {"generated with [claude code]": "claude-code", "generated with claude code": "claude-code",
+                 "co-authored-by: claude": "claude-code", "chatgpt.com/codex": "codex", "app.devin.ai": "devin"}
+
+
+def agent_signal(head_ref, body):
+    ref = (head_ref or "").lower()
+    for prefix, name in AGENT_BRANCHES.items():
+        if ref.startswith(prefix):
+            return name
+    text = (body or "").lower()
+    for marker, name in AGENT_MARKERS.items():
+        if marker in text:
+            return name
+    return None
+
 
 def fetch_context(repo, number):
     d = _gh([f"repos/{repo}/pulls/{number}"])
     files = _gh(["-X", "GET", f"repos/{repo}/pulls/{number}/files", "-f", f"per_page={FILES}"])
-    head_repo = (d.get("head") or {}).get("repo") or {}
+    head = d.get("head") or {}
+    head_repo = head.get("repo") or {}
+    body = d.get("body") or ""
     return {
-        "body": (d.get("body") or "")[:BODY_CHARS],
+        "body": body[:BODY_CHARS],
+        "head_ref": head.get("ref"),
+        "agent": agent_signal(head.get("ref"), body),
         "draft": bool(d.get("draft")),
         "author_association": d.get("author_association"),
         "additions": d.get("additions"),
