@@ -1,0 +1,4 @@
+{"author": "1abdala", "closed_at": null, "created_at": "2026-11-22T08:12:04Z", "merged_at": null, "number": 65629, "repo": "microsoft/TypeScript", "title": "Fix JSDoc type predicate inference for arrow functions"}
+{"author": "zzy2008", "closed_at": null, "created_at": "2026-11-22T09:06:19Z", "merged_at": null, "number": 65631, "repo": "microsoft/TypeScript", "title": "Skip implicit-any suggestions for content-mapped modules"}
+{"author": "zzy2008", "closed_at": null, "created_at": "2026-11-22T09:26:49Z", "merged_at": null, "number": 65632, "repo": "microsoft/TypeScript", "title": "Simplify string index signatures outside member resolution"}
+{"author": "zzy2008", "closed_at": null, "created_at": "2026-11-22T09:26:53Z", "merged_at": null, "number": 65633, "repo": "microsoft/TypeScript", "title": "Keep root source files when project references form a cycle"}

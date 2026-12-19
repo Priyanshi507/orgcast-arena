@@ -1,0 +1,2 @@
+{"author": "moezdil", "closed_at": "2026-10-08T05:36:30Z", "created_at": "2026-10-07T20:59:17Z", "merged_at": null, "number": 3178, "repo": "Project-HAMi/HAMi", "title": "feat(monitor): report AMD GPU memory per container and host metrics"}
+{"author": "moezdil", "closed_at": "2026-10-08T02:59:43Z", "created_at": "2026-10-07T21:02:57Z", "merged_at": "2026-10-08T02:59:43Z", "number": 3179, "repo": "Project-HAMi/HAMi", "title": "feat(amd): support gpumem-percentage memory requests"}

@@ -1,0 +1,6 @@
+{"author": "joyeecheung", "closed_at": null, "created_at": "2026-12-19T00:17:32Z", "merged_at": null, "number": 68407, "repo": "nodejs/node", "title": "build: link only the own objects of libv8_debug_helper into the library"}
+{"author": "dsanders11", "closed_at": null, "created_at": "2026-12-19T05:38:06Z", "merged_at": null, "number": 68408, "repo": "nodejs/node", "title": "doc: reserve NMV 157 for Electron 47"}
+{"author": "ThanhNguyxn07", "closed_at": null, "created_at": "2026-12-19T06:05:34Z", "merged_at": null, "number": 68409, "repo": "nodejs/node", "title": "http2: cancel unhandled client push streams"}
+{"author": "sangwook-dev", "closed_at": null, "created_at": "2026-12-19T06:57:39Z", "merged_at": null, "number": 68410, "repo": "nodejs/node", "title": "[v24.x backport] fs: fix readFileSync utf8 overflow on short reads"}
+{"author": "renaesop", "closed_at": null, "created_at": "2026-12-19T07:40:38Z", "merged_at": null, "number": 68411, "repo": "nodejs/node", "title": "stream: speed up pipeTo for async byte sources"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-19T09:36:36Z", "merged_at": null, "number": 68412, "repo": "nodejs/node", "title": "doc: update the collaborator guide"}

@@ -1,0 +1,12 @@
+{"author": "midhatn", "closed_at": null, "created_at": "2026-10-24T01:18:32Z", "merged_at": null, "number": 19255, "repo": "ollama/ollama", "title": "docs: show shared admission for interactive and background clients"}
+{"author": "maxiR8", "closed_at": null, "created_at": "2026-10-24T01:21:38Z", "merged_at": null, "number": 19256, "repo": "ollama/ollama", "title": "README: add Kimiko to Productivity & Apps"}
+{"author": "Links2008", "closed_at": null, "created_at": "2026-10-24T03:48:30Z", "merged_at": null, "number": 19257, "repo": "ollama/ollama", "title": "cmd/launch: honor OpenCode XDG_STATE_HOME"}
+{"author": "RikyZ90", "closed_at": null, "created_at": "2026-10-24T06:14:40Z", "merged_at": null, "number": 19259, "repo": "ollama/ollama", "title": "README: add ShibaClaw to community integrations"}
+{"author": "VG31OP", "closed_at": null, "created_at": "2026-10-24T07:53:27Z", "merged_at": null, "number": 19260, "repo": "ollama/ollama", "title": "fix(openai): honor native think parameter in chat and completion endpoints"}
+{"author": "madebyzan", "closed_at": null, "created_at": "2026-10-24T09:23:55Z", "merged_at": null, "number": 19261, "repo": "ollama/ollama", "title": "README: add Knovum community integration"}
+{"author": "kinqsradio", "closed_at": null, "created_at": "2026-10-24T13:45:09Z", "merged_at": null, "number": 19263, "repo": "ollama/ollama", "title": "llm: preserve memory accounting across log chunks"}
+{"author": "Bhumika-1432006", "closed_at": null, "created_at": "2026-10-24T13:53:10Z", "merged_at": null, "number": 19264, "repo": "ollama/ollama", "title": "app/ui: disable sidebar transitions on initial mount"}
+{"author": "OMD-123", "closed_at": null, "created_at": "2026-10-24T14:31:23Z", "merged_at": null, "number": 19265, "repo": "ollama/ollama", "title": "fix: replace naive token estimate with precise Anthropic Tokenization API and local cache"}
+{"author": "1-DARK", "closed_at": null, "created_at": "2026-10-24T17:10:06Z", "merged_at": null, "number": 19266, "repo": "ollama/ollama", "title": "server: retry /compact after request-body 413 by dropping images and old items"}
+{"author": "TeaLake1O", "closed_at": null, "created_at": "2026-10-24T17:18:31Z", "merged_at": null, "number": 19267, "repo": "ollama/ollama", "title": "mlxrunner: honor stop sequences"}
+{"author": "pierrebrunelle", "closed_at": null, "created_at": "2026-10-24T21:17:10Z", "merged_at": null, "number": 19269, "repo": "ollama/ollama", "title": "README: add Pixeltable to community integrations"}

@@ -1,0 +1,6 @@
+{"author": "sabertooth-123", "closed_at": "2026-10-24T08:36:27Z", "created_at": "2026-10-24T08:15:00Z", "merged_at": "2026-10-24T08:36:27Z", "number": 22557, "repo": "meshery/meshery", "title": "introduction- Pranav Gupta"}
+{"author": "AryaBhatt45", "closed_at": "2026-10-24T09:19:19Z", "created_at": "2026-10-24T08:42:46Z", "merged_at": "2026-10-24T09:19:19Z", "number": 22558, "repo": "meshery/meshery", "title": "[Docs] Introduction - AryaBhatt"}
+{"author": "amrSherif12", "closed_at": "2026-11-11T07:39:42Z", "created_at": "2026-10-24T11:55:13Z", "merged_at": null, "number": 22559, "repo": "meshery/meshery", "title": "fix(mesheryctl): trim line endings from SSE id/event fields + add test"}
+{"author": "TristanBrian", "closed_at": "2026-10-24T13:48:59Z", "created_at": "2026-10-24T13:12:22Z", "merged_at": "2026-10-24T13:48:59Z", "number": 22560, "repo": "meshery/meshery", "title": "docs: add Tristan Brian introduction"}
+{"author": "Tejas123png", "closed_at": null, "created_at": "2026-10-24T19:51:07Z", "merged_at": null, "number": 22563, "repo": "meshery/meshery", "title": "[CI] Fix unreliable release tag selection"}
+{"author": "Karman580", "closed_at": "2026-11-18T05:56:41Z", "created_at": "2026-10-24T21:58:12Z", "merged_at": "2026-11-18T05:56:40Z", "number": 22565, "repo": "meshery/meshery", "title": "[mesheryctl] Validate model search positional arguments"}

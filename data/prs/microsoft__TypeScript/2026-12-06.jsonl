@@ -1,0 +1,2 @@
+{"author": "mia03ther", "closed_at": "2026-12-07T17:04:54Z", "created_at": "2026-12-06T11:23:52Z", "merged_at": null, "number": 65831, "repo": "microsoft/TypeScript", "title": "Fix `tsc --showConfig` failing with TS18068 when tsconfig has contentMappers"}
+{"author": "demike", "closed_at": null, "created_at": "2026-12-06T13:04:46Z", "merged_at": null, "number": 65832, "repo": "microsoft/TypeScript", "title": "parser: remove no-op work in modifier probes and parent fixup"}

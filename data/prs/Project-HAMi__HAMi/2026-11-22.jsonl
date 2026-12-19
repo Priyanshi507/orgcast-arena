@@ -1,0 +1,2 @@
+{"author": "spencercjh", "closed_at": "2026-11-24T05:51:28Z", "created_at": "2026-11-22T09:45:22Z", "merged_at": "2026-11-24T05:51:28Z", "number": 3507, "repo": "Project-HAMi/HAMi", "title": "docs: introduce an agent skill to test with `nvml-mock`"}
+{"author": "loiht2", "closed_at": "2026-11-23T03:29:29Z", "created_at": "2026-11-22T11:25:22Z", "merged_at": "2026-11-23T03:29:29Z", "number": 3509, "repo": "Project-HAMi/HAMi", "title": "feat(scheduler): shut down gracefully on SIGTERM"}

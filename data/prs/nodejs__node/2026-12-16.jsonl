@@ -1,0 +1,16 @@
+{"author": "faizanu94", "closed_at": null, "created_at": "2026-12-16T05:37:59Z", "merged_at": null, "number": 68322, "repo": "nodejs/node", "title": "http: parse requests pipelined behind an ignored upgrade"}
+{"author": "jorgejuniordev", "closed_at": null, "created_at": "2026-12-16T05:40:20Z", "merged_at": null, "number": 68323, "repo": "nodejs/node", "title": "fs: validate read length before int32 coercion"}
+{"author": "Shinyaigeek", "closed_at": null, "created_at": "2026-12-16T08:34:28Z", "merged_at": null, "number": 68325, "repo": "nodejs/node", "title": "module: do not print exception line for caught primitive exceptions"}
+{"author": "IlyasShabi", "closed_at": null, "created_at": "2026-12-16T09:14:50Z", "merged_at": null, "number": 68328, "repo": "nodejs/node", "title": "tls: limit exportKeyingMaterial length to the int32 range"}
+{"author": "IlyasShabi", "closed_at": null, "created_at": "2026-12-16T10:25:56Z", "merged_at": null, "number": 68329, "repo": "nodejs/node", "title": "fs: keep binding read and write lengths within the int32 range"}
+{"author": "bmuenzenmeyer", "closed_at": "2026-12-18T13:15:59Z", "created_at": "2026-12-16T13:04:51Z", "merged_at": "2026-12-18T13:15:59Z", "number": 68331, "repo": "nodejs/node", "title": "tools: follow-up on update_amaro.sh"}
+{"author": "ShogunPanda", "closed_at": "2026-12-18T13:33:31Z", "created_at": "2026-12-16T13:22:09Z", "merged_at": "2026-12-18T13:33:31Z", "number": 68332, "repo": "nodejs/node", "title": "vfs: index ZIP provider directories"}
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-16T13:32:02Z", "merged_at": null, "number": 68333, "repo": "nodejs/node", "title": "tools: update gyp-next to 0.23.0"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-16T15:51:31Z", "merged_at": null, "number": 68336, "repo": "nodejs/node", "title": "tools: use ccache for macOS V8 builds in test-shared"}
+{"author": "joyeecheung", "closed_at": "2026-12-18T16:42:07Z", "created_at": "2026-12-16T16:39:14Z", "merged_at": null, "number": 68337, "repo": "nodejs/node", "title": "build: fix v8_debug_helper gyp targets"}
+{"author": "RafaelGSS", "closed_at": "2026-12-17T09:18:48Z", "created_at": "2026-12-16T17:03:33Z", "merged_at": null, "number": 68338, "repo": "nodejs/node", "title": "[v26.x backport] deps: V8: cherry-pick c00d450dc609"}
+{"author": "rozzilla", "closed_at": null, "created_at": "2026-12-16T17:47:06Z", "merged_at": null, "number": 68340, "repo": "nodejs/node", "title": "test_runner: skip internals and node_modules in coverage files"}
+{"author": "RafaelGSS", "closed_at": "2026-12-17T13:03:06Z", "created_at": "2026-12-16T17:50:08Z", "merged_at": "2026-12-17T13:03:05Z", "number": 68341, "repo": "nodejs/node", "title": "v26.15.1 proposal"}
+{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-16T19:10:26Z", "merged_at": null, "number": 68342, "repo": "nodejs/node", "title": "[v26.x] deps: V8: backport ia32 build fix"}
+{"author": "WevertonCouto", "closed_at": null, "created_at": "2026-12-16T20:29:43Z", "merged_at": null, "number": 68343, "repo": "nodejs/node", "title": "test: cover empty reads in child_process serialization"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-16T23:38:02Z", "merged_at": null, "number": 68344, "repo": "nodejs/node", "title": "net: add DTLS 1.3 PSK hash binding"}

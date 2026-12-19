@@ -1,0 +1,14 @@
+{"author": "armstrongsam25", "closed_at": null, "created_at": "2026-10-01T04:05:05Z", "merged_at": null, "number": 18724, "repo": "ollama/ollama", "title": "model/parsers: preserve partial lfm2 tool call tags"}
+{"author": "m1ab0t", "closed_at": null, "created_at": "2026-10-01T09:37:10Z", "merged_at": null, "number": 18727, "repo": "ollama/ollama", "title": "readme: update twinny link and description"}
+{"author": "kaladinstorm84", "closed_at": null, "created_at": "2026-10-01T13:34:41Z", "merged_at": null, "number": 18730, "repo": "ollama/ollama", "title": "Enable proxy support in HTTP client"}
+{"author": "kaladinstorm84", "closed_at": null, "created_at": "2026-10-01T13:37:50Z", "merged_at": null, "number": 18731, "repo": "ollama/ollama", "title": "Enable proxy from environment in HTTP client"}
+{"author": "saikousoshite-ai", "closed_at": null, "created_at": "2026-10-01T14:55:36Z", "merged_at": null, "number": 18732, "repo": "ollama/ollama", "title": "docs: add OpenNodes for Ollama to community integrations"}
+{"author": "kaladinstorm84", "closed_at": null, "created_at": "2026-10-01T15:26:17Z", "merged_at": null, "number": 18733, "repo": "ollama/ollama", "title": "Enable proxy from environment in redirect.go"}
+{"author": "ashuujha", "closed_at": null, "created_at": "2026-10-01T15:30:29Z", "merged_at": null, "number": 18734, "repo": "ollama/ollama", "title": "README: add dev companion terminal preview"}
+{"author": "XZQ173", "closed_at": null, "created_at": "2026-10-01T16:06:39Z", "merged_at": null, "number": 18735, "repo": "ollama/ollama", "title": "fix(app): don't animate sidebar open on initial load"}
+{"author": "kuhung", "closed_at": null, "created_at": "2026-10-01T16:27:37Z", "merged_at": null, "number": 18736, "repo": "ollama/ollama", "title": "Add PageGrok"}
+{"author": "dhiltgen", "closed_at": "2026-10-01T20:49:47Z", "created_at": "2026-10-01T18:42:09Z", "merged_at": "2026-10-01T20:49:46Z", "number": 18737, "repo": "ollama/ollama", "title": "server: report only decision capability for decision models"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-10-01T20:40:14Z", "merged_at": null, "number": 18738, "repo": "ollama/ollama", "title": "app: finish onboarding with Run Ollama"}
+{"author": "maziluiosif", "closed_at": "2026-10-07T22:41:02Z", "created_at": "2026-10-01T20:55:16Z", "merged_at": "2026-10-07T22:41:02Z", "number": 18739, "repo": "ollama/ollama", "title": "README: add oxi to community integrations"}
+{"author": "ParthSareen", "closed_at": null, "created_at": "2026-10-01T21:10:23Z", "merged_at": null, "number": 18740, "repo": "ollama/ollama", "title": "launch: preserve Pi configuration and guide headless sign-in"}
+{"author": "jmorganca", "closed_at": "2026-10-01T22:52:05Z", "created_at": "2026-10-01T21:47:50Z", "merged_at": "2026-10-01T22:52:05Z", "number": 18741, "repo": "ollama/ollama", "title": "models: add clef support via llama-server"}

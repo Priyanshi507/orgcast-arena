@@ -1,0 +1,4 @@
+{"author": "Trighap52", "closed_at": null, "created_at": "2026-10-09T08:49:26Z", "merged_at": null, "number": 64703, "repo": "microsoft/TypeScript", "title": "Preserve computed property names in isolated declaration emit"}
+{"author": "lixiaoyan", "closed_at": null, "created_at": "2026-10-09T09:16:58Z", "merged_at": null, "number": 64704, "repo": "microsoft/TypeScript", "title": "Restore function signature documentation in native hover"}
+{"author": "ahejlsberg", "closed_at": "2026-10-09T23:51:51Z", "created_at": "2026-10-09T22:43:03Z", "merged_at": "2026-10-09T23:51:51Z", "number": 64711, "repo": "microsoft/TypeScript", "title": "Dense link stores"}
+{"author": "jakebailey", "closed_at": "2026-11-02T21:12:07Z", "created_at": "2026-10-09T23:12:37Z", "merged_at": "2026-11-02T21:12:07Z", "number": 64712, "repo": "microsoft/TypeScript", "title": " Fix compiler option invalidation in incremental builds"}

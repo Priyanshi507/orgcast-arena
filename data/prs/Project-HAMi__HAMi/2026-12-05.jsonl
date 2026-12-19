@@ -1,0 +1,3 @@
+{"author": "G1en-114", "closed_at": "2026-12-06T10:26:10Z", "created_at": "2026-12-05T13:29:22Z", "merged_at": "2026-12-06T10:26:10Z", "number": 3631, "repo": "Project-HAMi/HAMi", "title": "refactor(device-plugin): remove unused NVML, CDI and MPS helpers"}
+{"author": "Kitio-Tek", "closed_at": "2026-12-05T15:20:01Z", "created_at": "2026-12-05T14:51:11Z", "merged_at": null, "number": 3633, "repo": "Project-HAMi/HAMi", "title": "test(device): make four vendor tests pass when run alone"}
+{"author": "Kitio-Tek", "closed_at": "2026-12-08T19:38:16Z", "created_at": "2026-12-05T14:52:11Z", "merged_at": "2026-12-08T19:38:16Z", "number": 3635, "repo": "Project-HAMi/HAMi", "title": "fix(scheduler): deny invalid device requests instead of returning 500"}

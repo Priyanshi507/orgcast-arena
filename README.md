@@ -24,6 +24,18 @@ Because each question is about something that has not happened yet, no model can
 
 Baselines learn only from earlier pull requests whose outcome was settled before the round opened, each asked at the same age (12 hours) as a typical live question.
 
+## Backtest before the first live answers
+
+Replaying 34 past daily rounds (asked 1 Nov to 4 Dec 2026, resolved by 18 Dec) from the stored snapshots, across all 20 projects:
+
+| Entrant | Questions | Brier | Log loss |
+|---|---|---|---|
+| author-history | 4,946 | 0.203 | 0.589 |
+| repo-rate | 4,946 | 0.228 | 0.646 |
+| always-50 | 4,946 | 0.250 | 0.693 |
+
+Author history beats the project rate by 0.025 (95% interval 0.020 to 0.029). An AI entrant has to beat 0.203 to show it reads something the author's record does not. Reproduce with `python3 -m arena backtest --from 2026-11-01T08:51:00Z --days 34`.
+
 ## Projects
 
 kubernetes/kubernetes, vllm-project/vllm, huggingface/transformers, microsoft/vscode, rust-lang/rust, nodejs/node, home-assistant/core, llvm/llvm-project, langchain-ai/langchain, ollama/ollama, grafana/grafana, apache/airflow, elastic/kibana, ray-project/ray, sgl-project/sglang, astral-sh/ruff, microsoft/TypeScript, ggml-org/llama.cpp, meshery/meshery and Project-HAMi/HAMi. Projects that land changes outside GitHub's merge button (PyTorch, Deno) are left out, because GitHub would record their merged pull requests as closed.

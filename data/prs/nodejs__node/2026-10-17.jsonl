@@ -1,0 +1,6 @@
+{"author": "inoway46", "closed_at": "2026-11-05T18:43:40Z", "created_at": "2026-10-17T03:50:27Z", "merged_at": "2026-11-05T18:43:40Z", "number": 66804, "repo": "nodejs/node", "title": "build: use a single producer for shared generated files"}
+{"author": "dsanders11", "closed_at": "2026-10-30T05:31:12Z", "created_at": "2026-10-17T06:19:58Z", "merged_at": "2026-10-30T05:31:12Z", "number": 66805, "repo": "nodejs/node", "title": "build: fix overriding node_path in GN build"}
+{"author": "GroophyLifefor", "closed_at": "2026-10-19T15:51:09Z", "created_at": "2026-10-17T15:47:06Z", "merged_at": "2026-10-19T15:51:09Z", "number": 66807, "repo": "nodejs/node", "title": "tools: add lint rule for unread benchmark `n`"}
+{"author": "inoway46", "closed_at": "2026-10-21T05:21:51Z", "created_at": "2026-10-17T16:18:57Z", "merged_at": "2026-10-21T05:21:51Z", "number": 66808, "repo": "nodejs/node", "title": "meta: label top-level GN build files"}
+{"author": "avivkeller", "closed_at": "2026-12-15T18:42:57Z", "created_at": "2026-10-17T22:09:02Z", "merged_at": null, "number": 66810, "repo": "nodejs/node", "title": "module: await the cycle roots capability promise, if needed"}
+{"author": "hub966", "closed_at": "2026-10-17T23:30:13Z", "created_at": "2026-10-17T22:46:38Z", "merged_at": null, "number": 66811, "repo": "nodejs/node", "title": "Update cryptocurrency documentation"}

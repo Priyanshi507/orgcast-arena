@@ -1,0 +1,7 @@
+{"author": "dhiltgen", "closed_at": "2026-12-08T04:40:56Z", "created_at": "2026-11-19T00:36:06Z", "merged_at": "2026-12-08T04:40:56Z", "number": 19769, "repo": "ollama/ollama", "title": "mlxrunner: batch drafting proposals and recurrent replay"}
+{"author": "rhein1", "closed_at": null, "created_at": "2026-11-19T03:41:47Z", "merged_at": null, "number": 19772, "repo": "ollama/ollama", "title": "llm: report length stops when tool call arguments are incomplete"}
+{"author": "vidiecan", "closed_at": null, "created_at": "2026-11-19T13:05:21Z", "merged_at": null, "number": 19776, "repo": "ollama/ollama", "title": "model/parsers: parse qwen tool calls left unclosed at end of stream"}
+{"author": "sudoeren", "closed_at": "2026-11-21T09:34:27Z", "created_at": "2026-11-19T15:00:00Z", "merged_at": null, "number": 19778, "repo": "ollama/ollama", "title": "README: add Karpa community integration"}
+{"author": "alaskanloosemoose-dotcom", "closed_at": null, "created_at": "2026-11-19T17:05:23Z", "merged_at": null, "number": 19781, "repo": "ollama/ollama", "title": "README: add Athena community integration"}
+{"author": "dhiltgen", "closed_at": null, "created_at": "2026-11-19T22:14:30Z", "merged_at": null, "number": 19783, "repo": "ollama/ollama", "title": "Add Hy4 Flash support and adaptive DFly2 drafting on MLX"}
+{"author": "enricoros", "closed_at": null, "created_at": "2026-11-19T23:39:02Z", "merged_at": null, "number": 19784, "repo": "ollama/ollama", "title": "README: update Big-AGI in community integrations"}

@@ -1,0 +1,13 @@
+{"author": "e-mon", "closed_at": null, "created_at": "2026-11-01T02:33:50Z", "merged_at": null, "number": 19440, "repo": "ollama/ollama", "title": "thinking: treat harmony analysis channel templates as thinking-capable"}
+{"author": "ikaushik817-art", "closed_at": "2026-11-28T01:48:02Z", "created_at": "2026-11-01T05:52:09Z", "merged_at": null, "number": 19441, "repo": "ollama/ollama", "title": "README: add L.A.T.E. to community integrations"}
+{"author": "Joelbit-io", "closed_at": "2026-11-01T07:20:30Z", "created_at": "2026-11-01T07:15:44Z", "merged_at": null, "number": 19442, "repo": "ollama/ollama", "title": "Fix/OpenAI empty list arrays"}
+{"author": "ArrestX", "closed_at": null, "created_at": "2026-11-01T07:52:35Z", "merged_at": null, "number": 19445, "repo": "ollama/ollama", "title": "docs(api): clarify keep_alive duration strings and indefinite loading"}
+{"author": "1-DARK", "closed_at": null, "created_at": "2026-11-01T09:15:10Z", "merged_at": null, "number": 19447, "repo": "ollama/ollama", "title": "server: read tokenizer.ggml.add_{bos,eos}_token in EmbedHandler"}
+{"author": "mert-ogul", "closed_at": null, "created_at": "2026-11-01T10:07:52Z", "merged_at": null, "number": 19448, "repo": "ollama/ollama", "title": "Add Cognito to the list of RAG tools"}
+{"author": "AtharvaKulkarniIT", "closed_at": "2026-11-02T15:54:22Z", "created_at": "2026-11-01T10:15:33Z", "merged_at": null, "number": 19449, "repo": "ollama/ollama", "title": "server: improve scheduler eviction selection"}
+{"author": "AtharvaKulkarniIT", "closed_at": "2026-11-02T15:52:14Z", "created_at": "2026-11-01T11:10:48Z", "merged_at": null, "number": 19450, "repo": "ollama/ollama", "title": "api: add per-model prompt cache budgets"}
+{"author": "paolo-perrone", "closed_at": null, "created_at": "2026-11-01T17:13:39Z", "merged_at": null, "number": 19452, "repo": "ollama/ollama", "title": "openai: accept refusal content parts in chat completions messages"}
+{"author": "sainadh777", "closed_at": null, "created_at": "2026-11-01T18:13:49Z", "merged_at": null, "number": 19453, "repo": "ollama/ollama", "title": "scripts: resume interrupted installer downloads"}
+{"author": "apfivos", "closed_at": null, "created_at": "2026-11-01T18:46:48Z", "merged_at": null, "number": 19454, "repo": "ollama/ollama", "title": "Add Alysis Code"}
+{"author": "houyunsun", "closed_at": null, "created_at": "2026-11-01T21:32:11Z", "merged_at": null, "number": 19456, "repo": "ollama/ollama", "title": "parsers: collect cogito thinking when tools are present"}
+{"author": "heyemlee", "closed_at": "2026-12-16T05:03:23Z", "created_at": "2026-11-01T22:15:54Z", "merged_at": null, "number": 19458, "repo": "ollama/ollama", "title": "llm: return llama-server stream errors from Completion"}

@@ -1,0 +1,2 @@
+{"author": "LeonxLJX", "closed_at": "2026-12-19T06:20:56Z", "created_at": "2026-12-19T06:20:16Z", "merged_at": null, "number": 42535, "repo": "langchain-ai/langchain", "title": "fix(huggingface): support Pydantic schemas in with_structured_output"}
+{"author": "byhow", "closed_at": null, "created_at": "2026-12-19T09:11:33Z", "merged_at": null, "number": 42537, "repo": "langchain-ai/langchain", "title": "fix(core): make tool calls cut off mid-arguments invalid"}

@@ -1,0 +1,2 @@
+{"author": "SquidwardTentacles5", "closed_at": null, "created_at": "2026-12-19T09:25:44Z", "merged_at": null, "number": 52265, "repo": "huggingface/transformers", "title": "[DeepGEMM] Fix UE8M0 block scale coercion on SM90 and unaligned N on SM100"}
+{"author": "SquidwardTentacles5", "closed_at": null, "created_at": "2026-12-19T09:25:51Z", "merged_at": null, "number": 52266, "repo": "huggingface/transformers", "title": "[FlexAttention] Keep LSE in float32 during attention-sink renormalization"}

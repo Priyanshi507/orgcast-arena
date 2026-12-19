@@ -38,8 +38,10 @@ def open_round(store, rounds, asked_at, skip_repos=()):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="arena")
-    ap.add_argument("command", choices=["daily", "open", "resolve", "site"])
+    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest"])
     ap.add_argument("--asked-at", help="ISO time for `open`; defaults to now")
+    ap.add_argument("--from", dest="first", help="first ask time for `backtest` (ISO)")
+    ap.add_argument("--days", type=int, default=30, help="rounds to replay in `backtest`")
     ap.add_argument("--root", default=str(ROOT))
     args = ap.parse_args(argv)
     root = Path(args.root)
@@ -61,6 +63,14 @@ def main(argv=None):
         open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
     elif args.command == "resolve":
         resolve_due(rounds, now)
+    elif args.command == "backtest":
+        from .backtest import backtest
+        rows, table = backtest(store, parse_ts(args.first), args.days, now)
+        for t in table:
+            g = t["vs_reference"]
+            gain = f"  gain {g['gain']:+.4f} ({g['lo']:+.4f} to {g['hi']:+.4f})" if g else ""
+            print(f"{t['entrant']:<16} n={t['questions']:<6} Brier {t['brier']:.4f}  log loss {t['log_loss']:.4f}{gain}")
+        return
     write_site(rounds, root / "docs", iso(now))
 
 

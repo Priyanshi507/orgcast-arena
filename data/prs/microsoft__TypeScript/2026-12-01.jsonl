@@ -1,0 +1,5 @@
+{"author": "jakebailey", "closed_at": null, "created_at": "2026-12-01T00:35:32Z", "merged_at": null, "number": 65746, "repo": "microsoft/TypeScript", "title": "Ignore skipped default library weight in checker partitioning"}
+{"author": "jakebailey", "closed_at": "2026-12-03T19:07:49Z", "created_at": "2026-12-01T06:17:44Z", "merged_at": null, "number": 65748, "repo": "microsoft/TypeScript", "title": "Update HTML Sanitizer and WebTransport DOM types"}
+{"author": "emerardd", "closed_at": null, "created_at": "2026-12-01T09:19:54Z", "merged_at": null, "number": 65749, "repo": "microsoft/TypeScript", "title": "Fix super index reads in downleveled async arrows"}
+{"author": "jakebailey", "closed_at": "2026-12-01T19:36:19Z", "created_at": "2026-12-01T18:35:40Z", "merged_at": "2026-12-01T19:36:19Z", "number": 65750, "repo": "microsoft/TypeScript", "title": "Append decoded AST children into reserved list storage"}
+{"author": "andrewbranch", "closed_at": "2026-12-02T20:56:57Z", "created_at": "2026-12-01T22:49:48Z", "merged_at": "2026-12-02T20:56:57Z", "number": 65753, "repo": "microsoft/TypeScript", "title": "Fix NodeBuilder porting bug"}

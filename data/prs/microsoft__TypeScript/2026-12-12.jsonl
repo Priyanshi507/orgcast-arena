@@ -1,0 +1,1 @@
+{"author": "ahejlsberg", "closed_at": "2026-12-17T14:48:17Z", "created_at": "2026-12-12T23:10:22Z", "merged_at": "2026-12-17T14:48:17Z", "number": 65950, "repo": "microsoft/TypeScript", "title": "Fix reference order dependence in variance computation"}

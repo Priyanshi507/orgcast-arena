@@ -1,0 +1,8 @@
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T02:27:12Z", "merged_at": null, "number": 22174, "repo": "meshery/meshery", "title": "Bump fast-uri in /install/docker-extension/ui"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T05:13:34Z", "merged_at": null, "number": 22175, "repo": "meshery/meshery", "title": "Bump moment from 2.30.1 to 2.31.0 in /ui"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T05:13:35Z", "merged_at": null, "number": 22176, "repo": "meshery/meshery", "title": "Bump moment from 2.30.1 to 2.31.0 in /install/docker-extension/ui"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T05:13:44Z", "merged_at": null, "number": 22177, "repo": "meshery/meshery", "title": "Bump moment from 2.30.1 to 2.31.0 in /provider-ui"}
+{"author": "arnavarya001", "closed_at": "2026-10-07T20:06:44Z", "created_at": "2026-10-01T05:20:36Z", "merged_at": null, "number": 22178, "repo": "meshery/meshery", "title": "[UI] Raise design Actions dropdown above sticky toolbar"}
+{"author": "sahilmane69", "closed_at": null, "created_at": "2026-10-01T05:51:56Z", "merged_at": null, "number": 22179, "repo": "meshery/meshery", "title": "[mesheryctl] Add version comparison boundary tests"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T16:40:24Z", "merged_at": null, "number": 22181, "repo": "meshery/meshery", "title": "Bump brace-expansion in /ui"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-01T21:21:40Z", "merged_at": null, "number": 22182, "repo": "meshery/meshery", "title": "Bump undici in /ui"}

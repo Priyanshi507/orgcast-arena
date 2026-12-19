@@ -1,0 +1,2 @@
+{"author": "falconlee236", "closed_at": "2026-10-29T17:10:51Z", "created_at": "2026-10-25T12:45:38Z", "merged_at": "2026-10-29T17:10:51Z", "number": 3298, "repo": "Project-HAMi/HAMi", "title": "feat(scheduler): honor preferred nodeAffinity in node score"}
+{"author": "loiht2", "closed_at": "2026-10-26T02:22:56Z", "created_at": "2026-10-25T14:58:06Z", "merged_at": "2026-10-26T02:22:56Z", "number": 3299, "repo": "Project-HAMi/HAMi", "title": "deprecation(scheduler): deprecate the limit label of hami_resource_quota_used metric"}

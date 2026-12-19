@@ -1,0 +1,12 @@
+{"author": "AnZhg", "closed_at": null, "created_at": "2026-11-16T03:28:05Z", "merged_at": null, "number": 19715, "repo": "ollama/ollama", "title": "discover: keep pseudo-devices out of backend device numbering"}
+{"author": "ved-earthwardai", "closed_at": null, "created_at": "2026-11-16T08:38:42Z", "merged_at": null, "number": 19717, "repo": "ollama/ollama", "title": "README: add Earthward AI to community integrations"}
+{"author": "ParthSareen", "closed_at": null, "created_at": "2026-11-16T09:02:37Z", "merged_at": null, "number": 19718, "repo": "ollama/ollama", "title": "launch: correct startup recovery and configure-only behavior"}
+{"author": "BurlacuAndrei", "closed_at": null, "created_at": "2026-11-16T10:03:28Z", "merged_at": null, "number": 19719, "repo": "ollama/ollama", "title": "README: add Sparkkeep to Productivity & Apps community integrations"}
+{"author": "alexsergivan", "closed_at": null, "created_at": "2026-11-16T10:21:08Z", "merged_at": null, "number": 19720, "repo": "ollama/ollama", "title": "README: add kwant to community integrations"}
+{"author": "prasanthmj", "closed_at": null, "created_at": "2026-11-16T10:53:18Z", "merged_at": null, "number": 19721, "repo": "ollama/ollama", "title": "Add Rolltop to community integrations"}
+{"author": "Adish90k", "closed_at": "2026-11-20T09:30:53Z", "created_at": "2026-11-16T12:39:25Z", "merged_at": null, "number": 19723, "repo": "ollama/ollama", "title": "server: add opt-in per-request token metrics logging"}
+{"author": "42433422", "closed_at": "2026-11-16T15:51:22Z", "created_at": "2026-11-16T15:04:35Z", "merged_at": null, "number": 19724, "repo": "ollama/ollama", "title": "envconfig: preserve escaped paths in OLLAMA_HOST"}
+{"author": "42433422", "closed_at": "2026-11-16T15:51:22Z", "created_at": "2026-11-16T15:26:02Z", "merged_at": null, "number": 19725, "repo": "ollama/ollama", "title": "parser: preserve boundary tabs in exported Modelfiles"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-11-16T18:15:09Z", "merged_at": null, "number": 19726, "repo": "ollama/ollama", "title": "launch: restore Pi startup picker"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-11-16T18:15:32Z", "merged_at": null, "number": 19727, "repo": "ollama/ollama", "title": "launch: expose available Ollama models in Pi"}
+{"author": "Lebbitheplow", "closed_at": "2026-12-08T18:12:01Z", "created_at": "2026-11-16T22:36:09Z", "merged_at": null, "number": 19728, "repo": "ollama/ollama", "title": "README: add Open Game Master to community integrations"}

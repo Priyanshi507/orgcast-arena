@@ -1,0 +1,8 @@
+{"author": "pdevine", "closed_at": "2026-11-26T06:20:49Z", "created_at": "2026-11-26T01:20:16Z", "merged_at": "2026-11-26T06:20:49Z", "number": 19917, "repo": "ollama/ollama", "title": "bump llama-server"}
+{"author": "rajusem", "closed_at": null, "created_at": "2026-11-26T03:06:23Z", "merged_at": null, "number": 19919, "repo": "ollama/ollama", "title": "model/parsers: preserve tool call tags in Laguna arguments"}
+{"author": "pei711", "closed_at": "2026-12-16T05:15:06Z", "created_at": "2026-11-26T08:19:27Z", "merged_at": null, "number": 19922, "repo": "ollama/ollama", "title": "format: promote rounded values at unit boundaries"}
+{"author": "shubhamgoel27", "closed_at": null, "created_at": "2026-11-26T10:02:29Z", "merged_at": null, "number": 19924, "repo": "ollama/ollama", "title": "server: send the ollama User-Agent on blob chunk downloads"}
+{"author": "chengqiangrd", "closed_at": null, "created_at": "2026-11-26T15:10:39Z", "merged_at": null, "number": 19926, "repo": "ollama/ollama", "title": "anthropic: reject unsupported document blocks"}
+{"author": "markoheijnen", "closed_at": null, "created_at": "2026-11-26T17:34:37Z", "merged_at": null, "number": 19928, "repo": "ollama/ollama", "title": "Support mlx-community int4 affine embed and lm_head"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-11-26T17:46:01Z", "merged_at": null, "number": 19929, "repo": "ollama/ollama", "title": "launch: use the Ollama plugin for OpenCode 2 and support V1"}
+{"author": "chengqiangrd", "closed_at": null, "created_at": "2026-11-26T19:08:23Z", "merged_at": null, "number": 19932, "repo": "ollama/ollama", "title": "app: label models that have not been downloaded"}

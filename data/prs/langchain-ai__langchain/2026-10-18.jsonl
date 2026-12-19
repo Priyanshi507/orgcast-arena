@@ -1,0 +1,1 @@
+{"author": "rjmcgee53192", "closed_at": "2026-10-18T07:58:06Z", "created_at": "2026-10-18T07:57:41Z", "merged_at": null, "number": 41293, "repo": "langchain-ai/langchain", "title": "fix(core): `filter_messages` `exclude_tool_calls` now filters `invalid_tool_calls`"}

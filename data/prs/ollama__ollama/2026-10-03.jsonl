@@ -1,0 +1,7 @@
+{"author": "karthiksenv", "closed_at": null, "created_at": "2026-10-03T03:26:05Z", "merged_at": null, "number": 18767, "repo": "ollama/ollama", "title": "openai: match complete tool result groups by call ID"}
+{"author": "karthiksenv", "closed_at": null, "created_at": "2026-10-03T04:34:53Z", "merged_at": null, "number": 18768, "repo": "ollama/ollama", "title": "decision: accept structured System One criteria"}
+{"author": "Ganesh2325", "closed_at": "2026-10-06T02:55:03Z", "created_at": "2026-10-03T12:39:34Z", "merged_at": null, "number": 18771, "repo": "ollama/ollama", "title": "server: encode colons in host for manifest paths (fixes #4088)"}
+{"author": "cananoo", "closed_at": null, "created_at": "2026-10-03T18:40:54Z", "merged_at": null, "number": 18773, "repo": "ollama/ollama", "title": "discover: keep GPU indexes aligned when skipping pseudo-devices"}
+{"author": "dhiltgen", "closed_at": "2026-10-04T00:48:09Z", "created_at": "2026-10-03T20:25:05Z", "merged_at": "2026-10-04T00:48:09Z", "number": 18776, "repo": "ollama/ollama", "title": "mlx: Decision model improvements"}
+{"author": "Gigrise", "closed_at": "2026-10-07T04:39:35Z", "created_at": "2026-10-03T20:49:02Z", "merged_at": "2026-10-07T04:39:35Z", "number": 18777, "repo": "ollama/ollama", "title": "llama: fix clef head reads past 2GiB on windows"}
+{"author": "Hashim1999164", "closed_at": null, "created_at": "2026-10-03T22:12:20Z", "merged_at": null, "number": 18778, "repo": "ollama/ollama", "title": "Reject trailing garbage after JSON in /api/generate"}

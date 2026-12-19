@@ -1,0 +1,16 @@
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-19T00:58:23Z", "merged_at": null, "number": 199061, "repo": "home-assistant/core", "title": "Update pipdeptree to 4.2.20"}
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-19T00:58:39Z", "merged_at": null, "number": 199062, "repo": "home-assistant/core", "title": "Update pytest-xdist to 3.9.0"}
+{"author": "mikeodr", "closed_at": null, "created_at": "2026-12-19T01:11:51Z", "merged_at": null, "number": 199063, "repo": "home-assistant/core", "title": "Add diagnostics to WeatherFlow"}
+{"author": "abmantis", "closed_at": "2026-12-19T08:41:38Z", "created_at": "2026-12-19T02:36:11Z", "merged_at": "2026-12-19T08:41:38Z", "number": 199064, "repo": "home-assistant/core", "title": "List unchecked rules in the quality scale review comment"}
+{"author": "chris-cald", "closed_at": null, "created_at": "2026-12-19T05:49:34Z", "merged_at": null, "number": 199066, "repo": "home-assistant/core", "title": "Use sync tokens to skip unchanged CalDAV calendar searches"}
+{"author": "lboue", "closed_at": null, "created_at": "2026-12-19T06:36:20Z", "merged_at": null, "number": 199068, "repo": "home-assistant/core", "title": "Add Matter EVSE V2X (vehicle-to-grid) support"}
+{"author": "corrin", "closed_at": null, "created_at": "2026-12-19T07:49:00Z", "merged_at": null, "number": 199069, "repo": "home-assistant/core", "title": "Add Bluetooth support for Schlage Sense BE479 locks"}
+{"author": "MartinHjelmare", "closed_at": "2026-12-19T09:22:08Z", "created_at": "2026-12-19T08:51:00Z", "merged_at": "2026-12-19T09:22:08Z", "number": 199071, "repo": "home-assistant/core", "title": "Fix flaky Sonos position re-poll test"}
+{"author": "Crocmagnon", "closed_at": null, "created_at": "2026-12-19T09:03:11Z", "merged_at": null, "number": 199072, "repo": "home-assistant/core", "title": "Bump data-grand-lyon-ha to 0.9.3"}
+{"author": "Crocmagnon", "closed_at": null, "created_at": "2026-12-19T09:08:37Z", "merged_at": null, "number": 199073, "repo": "home-assistant/core", "title": "Handle unknown TCL alert types in Data Grand Lyon"}
+{"author": "TheJulianJES", "closed_at": null, "created_at": "2026-12-19T09:32:52Z", "merged_at": null, "number": 199075, "repo": "home-assistant/core", "title": "Drop ZHA entity data of a failed setup"}
+{"author": "IsaccoBenedetti", "closed_at": null, "created_at": "2026-12-19T09:36:07Z", "merged_at": null, "number": 199076, "repo": "home-assistant/core", "title": "Bump pysnmp to 7.1.38"}
+{"author": "TheJulianJES", "closed_at": null, "created_at": "2026-12-19T09:37:40Z", "merged_at": null, "number": 199077, "repo": "home-assistant/core", "title": "Set ZHA up again when its options flow closes after a setup error"}
+{"author": "erwindouna", "closed_at": null, "created_at": "2026-12-19T09:46:41Z", "merged_at": null, "number": 199079, "repo": "home-assistant/core", "title": "Reference entity component service strings"}
+{"author": "erwindouna", "closed_at": null, "created_at": "2026-12-19T09:46:43Z", "merged_at": null, "number": 199080, "repo": "home-assistant/core", "title": "Reuse service field strings in ai_task to neopool"}
+{"author": "erwindouna", "closed_at": null, "created_at": "2026-12-19T09:46:45Z", "merged_at": null, "number": 199081, "repo": "home-assistant/core", "title": "Reuse service field strings in qbittorrent to zwave_js"}

@@ -1,0 +1,6 @@
+{"author": "souvik-biswas-dev", "closed_at": "2026-11-05T03:45:10Z", "created_at": "2026-10-15T11:23:21Z", "merged_at": null, "number": 22387, "repo": "meshery/meshery", "title": "chore: upgrade Go to 1.27.1"}
+{"author": "sangramrath", "closed_at": "2026-10-16T06:30:19Z", "created_at": "2026-10-15T13:46:43Z", "merged_at": "2026-10-16T06:30:19Z", "number": 22389, "repo": "meshery/meshery", "title": "Replace expression mode with environment variable mode"}
+{"author": "Prateekyadav011", "closed_at": "2026-10-15T14:45:28Z", "created_at": "2026-10-15T14:35:28Z", "merged_at": null, "number": 22390, "repo": "meshery/meshery", "title": "build(deps): bump go version to 1.27.1"}
+{"author": "shivansh023023", "closed_at": null, "created_at": "2026-10-15T16:20:17Z", "merged_at": null, "number": 22391, "repo": "meshery/meshery", "title": "SERVER: harden state machine context handling"}
+{"author": "Ayush-AM", "closed_at": null, "created_at": "2026-10-15T17:20:23Z", "merged_at": null, "number": 22392, "repo": "meshery/meshery", "title": "[mesheryctl] Return error from ValidateVersion instead of Log.Fatal"}
+{"author": "Maanvi212006", "closed_at": "2026-10-15T22:35:34Z", "created_at": "2026-10-15T21:53:39Z", "merged_at": "2026-10-15T22:35:33Z", "number": 22394, "repo": "meshery/meshery", "title": "[Newcomer's Meet]: Add Maanvi's intro"}

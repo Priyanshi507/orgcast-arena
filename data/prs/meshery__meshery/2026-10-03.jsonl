@@ -1,0 +1,4 @@
+{"author": "kshitij787corporation", "closed_at": "2026-10-03T01:07:58Z", "created_at": "2026-10-03T00:44:13Z", "merged_at": "2026-10-03T01:07:58Z", "number": 22218, "repo": "meshery/meshery", "title": "Kshitij-Jha.md"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-10-03T11:20:19Z", "merged_at": null, "number": 22219, "repo": "meshery/meshery", "title": "Bump axios from 1.18.1 to 1.21.0 in /ui"}
+{"author": "TheCodeHeist-Coder", "closed_at": null, "created_at": "2026-10-03T21:16:13Z", "merged_at": null, "number": 22222, "repo": "meshery/meshery", "title": "[mesheryctl] Return errors from system token list and view"}
+{"author": "schizophrenicmaniac", "closed_at": "2026-10-19T10:34:04Z", "created_at": "2026-10-03T23:00:10Z", "merged_at": null, "number": 22224, "repo": "meshery/meshery", "title": "[Server] Use the selected Kubernetes context in getKubectlDescribe"}

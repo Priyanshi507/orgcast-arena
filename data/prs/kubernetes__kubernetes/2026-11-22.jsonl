@@ -1,0 +1,4 @@
+{"author": "XFlawless1", "closed_at": null, "created_at": "2026-11-22T05:54:17Z", "merged_at": null, "number": 144397, "repo": "kubernetes/kubernetes", "title": "client-go: report informer queue processing errors"}
+{"author": "XFlawless1", "closed_at": null, "created_at": "2026-11-22T06:45:41Z", "merged_at": null, "number": 144398, "repo": "kubernetes/kubernetes", "title": "e2e: tolerate quota recalculation racing with ResourceClaim create"}
+{"author": "aashish254", "closed_at": null, "created_at": "2026-11-22T14:31:26Z", "merged_at": null, "number": 144399, "repo": "kubernetes/kubernetes", "title": "kubelet: check device in-use before TearDownDevice in GenerateUnmapDeviceFunc"}
+{"author": "p0lyn0mial", "closed_at": null, "created_at": "2026-11-22T16:45:46Z", "merged_at": null, "number": 144400, "repo": "kubernetes/kubernetes", "title": "WIP: add watch cache mutation detector"}

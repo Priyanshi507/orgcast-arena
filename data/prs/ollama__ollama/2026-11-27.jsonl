@@ -1,0 +1,11 @@
+{"author": "samarthyadavv", "closed_at": null, "created_at": "2026-11-27T03:18:29Z", "merged_at": null, "number": 19936, "repo": "ollama/ollama", "title": "llm: propagate mid-stream llama-server SSE errors and incomplete streams"}
+{"author": "design-ninja", "closed_at": null, "created_at": "2026-11-27T03:24:49Z", "merged_at": null, "number": 19937, "repo": "ollama/ollama", "title": "README: add Zush to Productivity & Apps"}
+{"author": "bharathvemula", "closed_at": null, "created_at": "2026-11-27T06:01:40Z", "merged_at": null, "number": 19938, "repo": "ollama/ollama", "title": "model/parsers: split FunctionGemma calls at close markers outside escape quotes"}
+{"author": "ibrahimmaq14", "closed_at": null, "created_at": "2026-11-27T06:20:51Z", "merged_at": null, "number": 19939, "repo": "ollama/ollama", "title": "scripts: avoid incompatible NVIDIA driver installation"}
+{"author": "mbakgun", "closed_at": null, "created_at": "2026-11-27T06:40:45Z", "merged_at": null, "number": 19940, "repo": "ollama/ollama", "title": "README: add Heym to Frameworks & Agents"}
+{"author": "ParthSareen", "closed_at": null, "created_at": "2026-11-27T10:05:43Z", "merged_at": null, "number": 19943, "repo": "ollama/ollama", "title": "mlxrunner: support PEFT LoRA adapters for Inkling 2 Mini"}
+{"author": "bharathvemula", "closed_at": null, "created_at": "2026-11-27T11:15:17Z", "merged_at": null, "number": 19944, "repo": "ollama/ollama", "title": "server: binary-search the chat truncation cut point"}
+{"author": "SHAI-Rahul-Bali", "closed_at": null, "created_at": "2026-11-27T11:34:39Z", "merged_at": null, "number": 19946, "repo": "ollama/ollama", "title": "server: return 400 for invalid request options"}
+{"author": "feiiiiii5", "closed_at": null, "created_at": "2026-11-27T17:36:03Z", "merged_at": null, "number": 19951, "repo": "ollama/ollama", "title": "model/parsers: keep glm-4.7 tool markup when no tools are declared"}
+{"author": "pdevine", "closed_at": "2026-11-27T21:07:00Z", "created_at": "2026-11-27T20:37:01Z", "merged_at": "2026-11-27T21:07:00Z", "number": 19953, "repo": "ollama/ollama", "title": "bump llama-server"}
+{"author": "PacketBreaker", "closed_at": "2026-12-11T16:44:04Z", "created_at": "2026-11-27T23:22:33Z", "merged_at": null, "number": 19954, "repo": "ollama/ollama", "title": "server: return 400 for wrong-typed request options"}

@@ -1,0 +1,8 @@
+{"author": "jberg5", "closed_at": "2026-11-14T00:00:08Z", "created_at": "2026-11-13T00:04:25Z", "merged_at": "2026-11-14T00:00:08Z", "number": 19686, "repo": "ollama/ollama", "title": "api: preserve unmodeled tool schema keywords"}
+{"author": "tudor-22", "closed_at": null, "created_at": "2026-11-13T01:27:37Z", "merged_at": null, "number": 19687, "repo": "ollama/ollama", "title": "README: add Bluebird Harness to Community Integrations"}
+{"author": "dhiltgen", "closed_at": "2026-11-16T15:11:10Z", "created_at": "2026-11-13T02:52:32Z", "merged_at": "2026-11-16T15:11:10Z", "number": 19688, "repo": "ollama/ollama", "title": "cmake: support compatible binary MLX-C and XGrammar"}
+{"author": "JaypeeLan", "closed_at": null, "created_at": "2026-11-13T15:31:30Z", "merged_at": null, "number": 19689, "repo": "ollama/ollama", "title": "model/parsers: drop whitespace after </think> that arrives in later chunks"}
+{"author": "recordist-bot", "closed_at": null, "created_at": "2026-11-13T15:50:52Z", "merged_at": null, "number": 19690, "repo": "ollama/ollama", "title": "README: add Recordist to Productivity & Apps community integrations"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-11-13T16:40:55Z", "merged_at": null, "number": 19691, "repo": "ollama/ollama", "title": "launch: add Claude Desktop CLI configuration and launch"}
+{"author": "pseudo-usama", "closed_at": null, "created_at": "2026-11-13T18:00:27Z", "merged_at": null, "number": 19692, "repo": "ollama/ollama", "title": "openai: return logprobs from /v1/completions"}
+{"author": "hoyyeva", "closed_at": null, "created_at": "2026-11-13T19:55:51Z", "merged_at": null, "number": 19693, "repo": "ollama/ollama", "title": "launch: restart managed Codex daemon for desktop model changes"}

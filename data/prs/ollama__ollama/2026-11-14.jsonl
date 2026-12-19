@@ -1,0 +1,7 @@
+{"author": "yangzhiyong00", "closed_at": null, "created_at": "2026-11-14T01:16:46Z", "merged_at": null, "number": 19695, "repo": "ollama/ollama", "title": "Add SelectTranslate to community integrations"}
+{"author": "sathya-sankaran", "closed_at": null, "created_at": "2026-11-14T02:43:20Z", "merged_at": null, "number": 19697, "repo": "ollama/ollama", "title": "README: add inference-vitals to Observability & Monitoring"}
+{"author": "Abdulrehman1978", "closed_at": null, "created_at": "2026-11-14T05:33:16Z", "merged_at": null, "number": 19698, "repo": "ollama/ollama", "title": "server: check HTTP status in downloadChunk and abort on non-retryable errors"}
+{"author": "Ultroncn", "closed_at": null, "created_at": "2026-11-14T06:38:00Z", "merged_at": null, "number": 19699, "repo": "ollama/ollama", "title": "server: fix \"exected\" typo in test failure messages"}
+{"author": "DIIIUA", "closed_at": null, "created_at": "2026-11-14T11:27:44Z", "merged_at": null, "number": 19700, "repo": "ollama/ollama", "title": "README: add ForgeMind to mobile community integrations"}
+{"author": "mataluis2k", "closed_at": null, "created_at": "2026-11-14T16:17:45Z", "merged_at": null, "number": 19702, "repo": "ollama/ollama", "title": "docs: add SynapCores to Database & Embeddings integrations"}
+{"author": "abhishekgml1991", "closed_at": null, "created_at": "2026-11-14T16:31:01Z", "merged_at": null, "number": 19703, "repo": "ollama/ollama", "title": "README: add PipesHub to RAG & Knowledge Bases"}

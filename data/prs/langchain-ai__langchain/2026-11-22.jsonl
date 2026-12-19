@@ -1,0 +1,2 @@
+{"author": "HansG89", "closed_at": "2026-11-22T12:47:22Z", "created_at": "2026-11-22T12:46:55Z", "merged_at": null, "number": 42022, "repo": "langchain-ai/langchain", "title": "fix(deepseek): default `thinking` off when `tool_choice` is set"}
+{"author": "Mansi2221", "closed_at": "2026-11-22T20:15:46Z", "created_at": "2026-11-22T20:15:19Z", "merged_at": null, "number": 42023, "repo": "langchain-ai/langchain", "title": "fix(langchain): MCP tool arguments named `config` or `run_manager` never reach the server"}
