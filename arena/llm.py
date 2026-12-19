@@ -1,0 +1,100 @@
+"""An AI entrant: an LLM reads each question with the baseline's anchor and returns probabilities, one call per project."""
+
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+
+API = "https://openrouter.ai/api/v1/chat/completions"
+
+PROMPT = """You forecast whether pull requests in {repo} will be merged by {resolve_at}.
+Each PR was opened in the last 24 hours and is still open. For each one you get its title, its author,
+the author's record in this project over the last weeks (merged in time / settled), and an anchor:
+a statistical base rate built from that record. Start from the anchor and move it only for reasons you can
+name from the title or author (for example: work in progress, a test or placeholder PR, a cherry-pick to a
+release branch, a large feature from a first-time contributor, a trivial docs or typo fix by a regular).
+
+Reply with JSON only, mapping each PR number to a probability between 0.02 and 0.98:
+{{"12345": 0.71, "12346": 0.18}}
+
+PRs:
+{items}
+"""
+
+
+def _post(model, prompt, key, timeout=180):
+    body = json.dumps({
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.2,
+    }).encode()
+    req = urllib.request.Request(API, data=body, headers={
+        "Authorization": f"Bearer {key}",
+        "Content-Type": "application/json",
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        data = json.loads(resp.read())
+    return data["choices"][0]["message"].get("content") or ""
+
+
+def parse_reply(text, numbers):
+    match = re.search(r"\{.*\}", text, re.S)
+    if not match:
+        return {}
+    try:
+        raw = json.loads(match.group(0))
+    except json.JSONDecodeError:
+        return {}
+    out = {}
+    for k, v in raw.items():
+        try:
+            n, p = int(str(k).lstrip("#")), float(v)
+        except (TypeError, ValueError):
+            continue
+        if n in numbers:
+            out[n] = min(0.98, max(0.02, p))
+    return out
+
+
+def entrant_name(model):
+    return "llm-" + re.sub(r"[^a-z0-9.-]+", "-", model.split("/")[-1].lower()).strip("-")
+
+
+def forecast(round_, anchors, record, model, key, post=_post, max_calls=25, log=print):
+    """anchors: {qid: p}; record: {qid: (merged, settled)}. Returns {qid: p} for the projects that answered."""
+    by_repo = {}
+    for q in round_["questions"]:
+        by_repo.setdefault(q["repo"], []).append(q)
+    out, calls = {}, 0
+    for repo, qs in by_repo.items():
+        if calls >= max_calls:
+            log(f"{model}: call limit reached, {repo} and later projects skipped")
+            break
+        items = "\n".join(
+            f"- #{q['number']} \"{q['title']}\" by {q['author']}; record {record[q['id']][0]}/{record[q['id']][1]}; "
+            f"anchor {anchors[q['id']]:.2f}"
+            for q in qs
+        )
+        prompt = PROMPT.format(repo=repo, resolve_at=round_["resolve_at"], items=items)
+        calls += 1
+        try:
+            reply = post(model, prompt, key)
+        except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as e:
+            log(f"{model}: {repo} failed: {str(e)[:120]}")
+            time.sleep(5)
+            continue
+        got = parse_reply(reply, {q["number"] for q in qs})
+        for q in qs:
+            if q["number"] in got:
+                out[q["id"]] = round(got[q["number"]], 4)
+        time.sleep(4)  # free models allow 20 requests a minute
+    return out
+
+
+def configured():
+    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    models = [m.strip() for m in os.environ.get("ARENA_MODELS", "").split(",") if m.strip()]
+    max_calls = int(os.environ.get("ARENA_MAX_CALLS", "25"))
+    return key, models, max_calls

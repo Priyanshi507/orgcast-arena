@@ -1,0 +1,191 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from arena import baselines, board, config, llm
+from arena.model import PullRequest, iso
+from arena.resolve import resolve_due
+from arena.rounds import Rounds, baseline_forecasts, make_questions
+from arena.store import Store
+
+T0 = datetime(2026, 12, 19, 9, 0, tzinfo=timezone.utc)
+REPO = config.REPOS[0]
+
+
+def pr(n, created, author="alice", closed=None, merged=None, repo=REPO, title="Fix a bug"):
+    return PullRequest(repo, n, title, author, created, closed, merged)
+
+
+class StoreTest(unittest.TestCase):
+    def test_upsert_replaces_by_number_and_loads_by_window(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = Store(d)
+            s.upsert([pr(1, T0 - timedelta(days=2)), pr(2, T0 - timedelta(hours=3))])
+            s.upsert([pr(1, T0 - timedelta(days=2), merged=T0, closed=T0)])
+            got = s.load(REPO, T0 - timedelta(days=3), T0)
+            self.assertEqual([p.number for p in got], [1, 2])
+            self.assertEqual(got[0].merged_at, T0)
+            self.assertEqual(s.load(REPO, T0 - timedelta(days=1), T0)[0].number, 2)
+
+    def test_prune_and_mark(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = Store(d)
+            s.upsert([pr(1, T0 - timedelta(days=90)), pr(2, T0)])
+            s.prune(REPO, T0 - timedelta(days=80))
+            self.assertEqual([p.number for p in s.load(REPO, T0 - timedelta(days=100), T0 + timedelta(days=1))], [2])
+            self.assertIsNone(s.mark(REPO))
+            s.set_mark(REPO, T0)
+            self.assertEqual(s.mark(REPO), T0)
+
+
+class BaselineTest(unittest.TestCase):
+    def test_history_uses_only_answers_known_when_asked(self):
+        old = T0 - timedelta(days=20)
+        recent = T0 - timedelta(days=5)  # its 14-day window has not closed yet
+        prs = [
+            pr(1, old, merged=old + timedelta(days=2), closed=old + timedelta(days=2)),
+            pr(2, recent, merged=recent + timedelta(days=1), closed=recent + timedelta(days=1)),
+            pr(3, old, closed=old + timedelta(hours=1)),  # closed before the 12 h ask, so never a question
+            pr(4, old, author="dependabot[bot]", merged=old + timedelta(days=1), closed=old + timedelta(days=1)),
+        ]
+        known = baselines.history_outcomes(prs, T0)
+        self.assertEqual([(p.number, o) for p, o in known], [(1, True)])
+
+    def test_merge_after_the_ask_does_not_leak(self):
+        created = T0 - timedelta(days=16)
+        late = pr(1, created, merged=T0 + timedelta(days=1), closed=T0 + timedelta(days=1))
+        known = baselines.history_outcomes([late], T0)
+        self.assertEqual([o for _, o in known], [False])
+
+    def test_author_history_moves_toward_author_record(self):
+        base = T0 - timedelta(days=30)
+        prs = [pr(i, base + timedelta(hours=i), author="alice", merged=base + timedelta(hours=i, days=1),
+                  closed=base + timedelta(hours=i, days=1)) for i in range(10)]
+        prs += [pr(100 + i, base + timedelta(hours=i), author=f"new{i}", closed=base + timedelta(hours=i, days=2))
+                for i in range(10)]
+        ctx = baselines.context(prs, T0)
+        alice = baselines.AuthorHistory().predict({"author": "alice"}, ctx)
+        stranger = baselines.AuthorHistory().predict({"author": "zed"}, ctx)
+        repo = baselines.RepoRate().predict({"author": "zed"}, ctx)
+        self.assertGreater(alice, 0.75)
+        self.assertLess(stranger, repo)
+        self.assertEqual(baselines.author_record({"author": "alice"}, ctx), (10, 10))
+
+
+class RoundTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.store = Store(Path(self.tmp.name) / "prs")
+        self.rounds = Rounds(Path(self.tmp.name) / "rounds")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_questions_are_fresh_open_human_prs_and_capped(self):
+        fresh = [pr(i, T0 - timedelta(hours=1 + i % 20)) for i in range(20)]
+        others = [
+            pr(900, T0 - timedelta(hours=2), closed=T0 - timedelta(hours=1)),
+            pr(901, T0 - timedelta(hours=30)),
+            pr(902, T0 - timedelta(hours=2), author="renovate[bot]"),
+            pr(903, T0 - timedelta(hours=2), closed=T0 + timedelta(minutes=5)),  # closed after the ask: still open then
+        ]
+        self.store.upsert(fresh + others)
+        r = make_questions(self.store, T0)
+        numbers = {q["number"] for q in r["questions"]}
+        self.assertEqual(len(numbers), config.QUESTIONS_PER_REPO)
+        self.assertFalse(numbers & {900, 901, 902})
+        self.assertEqual(r["resolve_at"], iso(T0 + timedelta(days=config.HORIZON_DAYS)))
+        self.assertEqual(make_questions(self.store, T0)["questions"], r["questions"])
+
+    def test_since_avoids_asking_twice(self):
+        self.store.upsert([pr(1, T0 - timedelta(hours=10)), pr(2, T0 - timedelta(hours=2))])
+        r = make_questions(self.store, T0, since=T0 - timedelta(hours=5))
+        self.assertEqual([q["number"] for q in r["questions"]], [2])
+
+    def test_full_round_resolves_and_scores(self):
+        self.store.upsert([pr(i, T0 - timedelta(hours=2), author=f"a{i}") for i in range(5)])
+        r = make_questions(self.store, T0)
+        day = self.rounds.write_questions(r)
+        with self.assertRaises(FileExistsError):
+            self.rounds.write_questions(r)
+        for name, fc in baseline_forecasts(self.store, r).items():
+            self.rounds.write_forecasts(day, name, fc)
+        with self.assertRaises(ValueError):
+            self.rounds.write_forecasts(day, "bad", {"nope": 0.5})
+        self.rounds.write_checksums(day)
+
+        merged = {q["number"]: q["number"] % 2 == 0 for q in r["questions"]}
+
+        def fake_fetch(repo, n):
+            when = T0 + timedelta(days=3) if merged[n] else None
+            return pr(n, T0 - timedelta(hours=2), merged=when, closed=when)
+
+        self.assertEqual(resolve_due(self.rounds, T0 + timedelta(days=13), fetch=fake_fetch, log=lambda m: None), [])
+        done = resolve_due(self.rounds, T0 + timedelta(days=15), fetch=fake_fetch, log=lambda m: None)
+        self.assertEqual(done, [day])
+        res = self.rounds.resolutions(day)
+        self.assertEqual(sorted(v["outcome"] for v in res.values()), sorted(merged.values()))
+        rows = board.collect(self.rounds)
+        self.assertEqual(len(rows), 5 * 3)
+        table = board.leaderboard(rows)
+        const = next(t for t in table if t["entrant"] == "always-50")
+        self.assertAlmostEqual(const["brier"], 0.25)
+        board.write_site(self.rounds, Path(self.tmp.name) / "docs", "now")
+        page = (Path(self.tmp.name) / "docs" / "index.html").read_text()
+        self.assertIn("always-50", page)
+        sums = (self.rounds.dir(day) / "SHA256SUMS").read_text()
+        self.assertIn("forecasts/author-history.json", sums)
+        self.assertNotIn("resolutions.json", sums)
+        with self.assertRaises(FileExistsError):
+            self.rounds.write_checksums(day)
+
+
+class BoardTest(unittest.TestCase):
+    def test_paired_gain_needs_enough_questions_and_has_an_interval(self):
+        rows = []
+        for i in range(40):
+            o = i % 2 == 0
+            rows.append({"id": str(i), "entrant": "author-history", "p": 0.5, "o": o})
+            rows.append({"id": str(i), "entrant": "sharp", "p": 0.8 if o else 0.2, "o": o})
+        g = board.paired_gain(rows, "sharp")
+        self.assertAlmostEqual(g["gain"], 0.25 - 0.04)
+        self.assertLessEqual(g["lo"], g["gain"])
+        self.assertIsNone(board.paired_gain(rows[:10], "sharp"))
+
+
+class LlmTest(unittest.TestCase):
+    def test_parse_reply_clips_and_ignores_unknown(self):
+        got = llm.parse_reply('Sure.\n{"12": 0.99, "#13": "0.4", "99": 0.5, "x": 1}', {12, 13})
+        self.assertEqual(got, {12: 0.98, 13: 0.4})
+        self.assertEqual(llm.parse_reply("no json", {1}), {})
+
+    def test_forecast_batches_by_project_and_survives_failures(self):
+        rnd = {"resolve_at": "2027-01-02T00:00:00Z", "questions": [
+            {"id": "a#1@d", "repo": "a", "number": 1, "title": "t", "author": "x"},
+            {"id": "b#2@d", "repo": "b", "number": 2, "title": "t", "author": "y"},
+        ]}
+        calls = []
+
+        def post(model, prompt, key):
+            calls.append(prompt)
+            if "in b" in prompt:
+                raise TimeoutError("slow")
+            return json.dumps({"1": 0.7})
+
+        import arena.llm as m
+        sleep = m.time.sleep
+        m.time.sleep = lambda s: None
+        try:
+            out = llm.forecast(rnd, {"a#1@d": 0.5, "b#2@d": 0.5}, {"a#1@d": (1, 2), "b#2@d": (0, 0)},
+                               "z/model:free", "k", post=post, log=lambda m: None)
+        finally:
+            m.time.sleep = sleep
+        self.assertEqual(out, {"a#1@d": 0.7})
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(llm.entrant_name("openrouter/z-ai/glm-5.3:free"), "llm-glm-5.3-free")
+
+
+if __name__ == "__main__":
+    unittest.main()

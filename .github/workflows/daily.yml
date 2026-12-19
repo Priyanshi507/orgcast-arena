@@ -1,0 +1,44 @@
+name: Daily round
+
+on:
+  schedule:
+    - cron: "41 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-round
+  cancel-in-progress: false
+
+jobs:
+  round:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync, resolve, open today's round, rebuild the page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ARENA_MODELS: ${{ vars.ARENA_MODELS }}
+          ARENA_MAX_CALLS: ${{ vars.ARENA_MAX_CALLS }}
+        run: python -m arena daily
+      - name: Timestamp today's files on Bitcoin with OpenTimestamps
+        # Proof that forecasts existed before their answers, independent of git history. A calendar outage must not stop the round.
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet opentimestamps-client
+          for f in rounds/*/SHA256SUMS; do [ -e "$f.ots" ] || ots stamp "$f" || true; done
+          for f in rounds/*/SHA256SUMS.ots; do ots upgrade "$f" || true; done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data rounds docs
+          git diff --cached --quiet || git commit -m "Daily round $(date -u +%F)"
+          git push

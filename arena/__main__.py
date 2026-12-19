@@ -1,0 +1,68 @@
+import argparse
+import sys
+from pathlib import Path
+
+from . import config, llm
+from .baselines import author_record, context
+from .board import write_site
+from .model import iso, parse_ts, utcnow
+from .resolve import resolve_due
+from .rounds import Rounds, baseline_forecasts, make_questions
+from .store import Store
+from .sync import sync_repo
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def open_round(store, rounds, asked_at, skip_repos=()):
+    round_ = make_questions(store, asked_at, since=rounds.last_asked_at())
+    round_["questions"] = [q for q in round_["questions"] if q["repo"] not in skip_repos]
+    day = rounds.write_questions(round_)
+    for name, fc in baseline_forecasts(store, round_).items():
+        rounds.write_forecasts(day, name, fc)
+    key, models, max_calls = llm.configured()
+    if key and models:
+        from datetime import timedelta
+        floor = asked_at - timedelta(days=config.STORE_DAYS)
+        ctx = {r: context(store.load(r, floor, asked_at), asked_at) for r in config.REPOS}
+        anchors = rounds.forecasts(day)["author-history"]
+        record = {q["id"]: author_record(q, ctx[q["repo"]]) for q in round_["questions"]}
+        for model in models:
+            fc = llm.forecast(round_, anchors, record, model, key, max_calls=max_calls)
+            if fc:
+                rounds.write_forecasts(day, llm.entrant_name(model), fc)
+    rounds.write_checksums(day)
+    print(f"round {day}: {len(round_['questions'])} questions")
+    return day
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="arena")
+    ap.add_argument("command", choices=["daily", "open", "resolve", "site"])
+    ap.add_argument("--asked-at", help="ISO time for `open`; defaults to now")
+    ap.add_argument("--root", default=str(ROOT))
+    args = ap.parse_args(argv)
+    root = Path(args.root)
+    store, rounds = Store(root / "data" / "prs"), Rounds(root / "rounds")
+    now = utcnow().replace(second=0, microsecond=0)
+
+    if args.command == "daily":
+        failed = []
+        for repo in config.REPOS:
+            try:
+                sync_repo(store, repo, now)
+            except Exception as e:  # one project's outage must not stop the round
+                print(f"{repo}: sync failed: {str(e)[:200]}", file=sys.stderr)
+                failed.append(repo)
+        resolve_due(rounds, now)
+        if not (rounds.dir(now.date().isoformat()) / "questions.json").exists():
+            open_round(store, rounds, now, skip_repos=failed)
+    elif args.command == "open":
+        open_round(store, rounds, parse_ts(args.asked_at) if args.asked_at else now)
+    elif args.command == "resolve":
+        resolve_due(rounds, now)
+    write_site(rounds, root / "docs", iso(now))
+
+
+if __name__ == "__main__":
+    main()

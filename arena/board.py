@@ -1,0 +1,108 @@
+import html
+import json
+import math
+import random
+from pathlib import Path
+
+REFERENCE = "author-history"
+
+
+def brier(p, o):
+    return (p - (1.0 if o else 0.0)) ** 2
+
+
+def log_loss(p, o):
+    p = min(1 - 1e-6, max(1e-6, p))
+    return -math.log(p if o else 1 - p)
+
+
+def collect(rounds):
+    """Rows of (round, question, entrant, probability, outcome) for every resolved question."""
+    rows = []
+    for day in rounds.days():
+        res = rounds.resolutions(day)
+        if res is None:
+            continue
+        repo_of = {q["id"]: q["repo"] for q in rounds.questions(day)["questions"]}
+        for entrant, fc in rounds.forecasts(day).items():
+            for qid, p in fc.items():
+                outcome = res.get(qid, {}).get("outcome")
+                if outcome is not None:
+                    rows.append({"day": day, "id": qid, "repo": repo_of[qid], "entrant": entrant, "p": p, "o": outcome})
+    return rows
+
+
+def paired_gain(rows, entrant, reference=REFERENCE, draws=2000, seed=0):
+    """Mean Brier gain over the reference on questions both answered, with a 95% bootstrap interval."""
+    mine = {r["id"]: r for r in rows if r["entrant"] == entrant}
+    ref = {r["id"]: r for r in rows if r["entrant"] == reference}
+    common = sorted(set(mine) & set(ref))
+    if len(common) < 20:
+        return None
+    diffs = [brier(ref[i]["p"], ref[i]["o"]) - brier(mine[i]["p"], mine[i]["o"]) for i in common]
+    rng = random.Random(seed)
+    means = sorted(sum(rng.choice(diffs) for _ in diffs) / len(diffs) for _ in range(draws))
+    return {"n": len(common), "gain": sum(diffs) / len(diffs), "lo": means[int(0.025 * draws)], "hi": means[int(0.975 * draws)]}
+
+
+def leaderboard(rows):
+    entrants = sorted({r["entrant"] for r in rows})
+    table = []
+    for e in entrants:
+        mine = [r for r in rows if r["entrant"] == e]
+        table.append({
+            "entrant": e,
+            "questions": len(mine),
+            "brier": sum(brier(r["p"], r["o"]) for r in mine) / len(mine),
+            "log_loss": sum(log_loss(r["p"], r["o"]) for r in mine) / len(mine),
+            "vs_reference": paired_gain(rows, e) if e != REFERENCE else None,
+        })
+    return sorted(table, key=lambda t: t["brier"])
+
+
+def write_site(rounds, out_dir, now_iso):
+    rows = collect(rounds)
+    table = leaderboard(rows)
+    days = rounds.days()
+    pending = sum(len(rounds.questions(d)["questions"]) for d in days if rounds.resolutions(d) is None)
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "leaderboard.json").write_text(json.dumps(
+        {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "entrants": table}, indent=1) + "\n")
+    (out / "index.html").write_text(render(table, len(days), pending, now_iso))
+
+
+def _gain_cell(g):
+    if g is None:
+        return "–"
+    return f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f}, n={g['n']})"
+
+
+def render(table, n_rounds, pending, now_iso):
+    body_rows = "\n".join(
+        f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
+        f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
+        for i, t in enumerate(table, 1)
+    ) or '<tr><td colspan="6">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>'
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrgCast Arena: live forecasting on open-source software</title>
+<style>
+body{{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#1a1a1a}}
+table{{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}}
+th,td{{text-align:left;padding:.4rem .6rem;border-bottom:1px solid #ddd}}
+th{{font-weight:600}} .muted{{color:#666;font-size:.9rem}}
+@media (prefers-color-scheme:dark){{body{{background:#111;color:#eee}}th,td{{border-color:#333}}.muted{{color:#aaa}}}}
+</style></head><body>
+<h1>OrgCast Arena</h1>
+<p>Every day the arena asks whether fresh pull requests in 20 large open-source projects will be merged within 14 days.
+Each entrant's forecasts are saved in this repository before the answer exists, then scored when GitHub records it.
+Nothing about the answers can be in any model's training data.</p>
+<p class="muted">{n_rounds} rounds so far, {pending} questions waiting for their answer. Updated {html.escape(now_iso)}.</p>
+<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
+<tbody>
+{body_rows}
+</tbody></table>
+<p class="muted">Lower Brier and log loss are better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+</body></html>
+"""

@@ -1,0 +1,55 @@
+# OrgCast Arena
+
+A live forecasting benchmark on real software work. Every day the arena asks whether fresh pull requests in 20 large open-source projects will be merged within 14 days, saves every entrant's forecast in this repository before the answer exists, and scores the forecasts once GitHub records the outcome.
+
+Because each question is about something that has not happened yet, no model can have seen the answer in its training data. Benchmarks built from past data cannot offer that.
+
+## How a round works
+
+1. **Sync.** The daily workflow pulls the latest state of every pull request opened in the last 80 days in each project (`data/prs/`).
+2. **Ask.** It takes pull requests opened since the previous round (at most 24 hours back) that are still open and not written by a bot. A hash of each question's id picks up to 8 per project, so nobody chooses which pull requests are asked about.
+3. **Forecast.** Each entrant gives a probability that the pull request is merged by the resolution time, 14 days after the round opens. Entrants see only what was public when the round opened.
+4. **Seal.** `rounds/<day>/SHA256SUMS` records the hash of the questions and every forecast. It is written once and timestamped on Bitcoin with [OpenTimestamps](https://opentimestamps.org/), so a later edit to a forecast would show even if git history were rewritten.
+5. **Resolve.** Fourteen days later the workflow reads each pull request from the GitHub API and records whether it merged in time.
+6. **Score.** `docs/index.html` and `docs/leaderboard.json` rank entrants by Brier score and log loss, and show each entrant's gain over the author-history baseline on the questions both answered, with a 95% bootstrap interval.
+
+## Entrants
+
+| Entrant | What it does |
+|---|---|
+| `always-50` | Says 50% every time. The floor. |
+| `repo-rate` | The share of the project's recent pull requests that merged in time. |
+| `author-history` | The author's own recent record in the project, pulled toward the rate of authors like them (returning or new). The bar to beat. |
+| `llm-<model>` | A language model that reads the title and author with the author-history anchor and adjusts it. Runs when the repository has an OpenRouter key and the `ARENA_MODELS` variable lists models. |
+
+Baselines learn only from earlier pull requests whose outcome was settled before the round opened, each asked at the same age (12 hours) as a typical live question.
+
+## Projects
+
+kubernetes/kubernetes, vllm-project/vllm, huggingface/transformers, microsoft/vscode, rust-lang/rust, nodejs/node, home-assistant/core, llvm/llvm-project, langchain-ai/langchain, ollama/ollama, grafana/grafana, apache/airflow, elastic/kibana, ray-project/ray, sgl-project/sglang, astral-sh/ruff, microsoft/TypeScript, ggml-org/llama.cpp, meshery/meshery and Project-HAMi/HAMi. Projects that land changes outside GitHub's merge button (PyTorch, Deno) are left out, because GitHub would record their merged pull requests as closed.
+
+## Layout
+
+```
+arena/            the code (standard library only)
+data/prs/         pull request snapshots, one file per project per opening day
+rounds/<day>/     questions.json, forecasts/<entrant>.json, SHA256SUMS(.ots), resolutions.json
+docs/             the public leaderboard page
+```
+
+## Run it yourself
+
+    python3 -m unittest discover -s tests -t .
+    GH_TOKEN=... python3 -m arena daily     # sync, resolve due rounds, open today's round, rebuild the page
+
+The GitHub CLI (`gh`) must be installed; it reads `GH_TOKEN`.
+
+## Known limits
+
+- A title edited after the round opens is stored as it was when the round opened, but an edit made in the hours before the round opened is what entrants see.
+- Search returns each pull request's current state, so the round's "still open" check uses the state at sync time, which runs minutes before the round opens.
+- Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged.
+
+## License
+
+Code: Apache-2.0. Data in `data/`, `rounds/` and `docs/`: CC BY 4.0.
