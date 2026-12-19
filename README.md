@@ -24,7 +24,7 @@ From the round of 20 December 2026, each question also carries a label sealed wi
 | `no-ai-disclosed` | The author says no AI was used. |
 | `unstated` | Nothing either way. |
 
-The page compares how often pull requests with AI help shown are merged against the rest, and how well each entrant forecasts each side. On the first day's sample, 39 of 256 pull requests (15%) showed AI help. The label only reads what the description and branch say; undisclosed AI use counts as no sign of it.
+The page compares how often pull requests with AI help shown are merged against the rest, and how well each entrant forecasts each side. On the first day's sample at least 39 of 256 pull requests (15%) showed AI help; descriptions were cut at 2,000 characters that day, so the true share is likely higher. The label only reads what the description and branch say; undisclosed AI use counts as no sign of it.
 
 ## Entrants
 
