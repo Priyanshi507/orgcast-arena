@@ -96,5 +96,6 @@ def forecast(round_, anchors, record, model, key, post=_post, max_calls=25, log=
 def configured():
     key = os.environ.get("OPENROUTER_API_KEY", "").strip()
     models = [m.strip() for m in os.environ.get("ARENA_MODELS", "").split(",") if m.strip()]
-    max_calls = int(os.environ.get("ARENA_MAX_CALLS", "25"))
+    # An unset repository variable reaches the workflow as an empty string, not as a missing one.
+    max_calls = int(os.environ.get("ARENA_MAX_CALLS") or "25")
     return key, models, max_calls

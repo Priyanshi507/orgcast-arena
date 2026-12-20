@@ -216,3 +216,11 @@ class ExportTest(unittest.TestCase):
             self.assertTrue(row["outcome"])
             self.assertEqual((row["author_merged"], row["author_settled"]), (1, 1))  # PR 2's later merge is unknown
             self.assertTrue(row["author_returning"])
+
+
+class ConfiguredTest(unittest.TestCase):
+    def test_empty_variables_mean_defaults(self):
+        import os
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "", "ARENA_MODELS": "", "ARENA_MAX_CALLS": ""}):
+            self.assertEqual(llm.configured(), ("", [], 25))
