@@ -27,3 +27,5 @@ QUESTIONS_PER_REPO = 8
 HISTORY_AGE_HOURS = 12
 LOOKBACK_DAYS = 45
 STORE_DAYS = 80
+
+REPO_URL = "https://github.com/Priyanshi507/orgcast-arena"

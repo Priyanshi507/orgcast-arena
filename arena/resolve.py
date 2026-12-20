@@ -19,7 +19,8 @@ def resolve_due(rounds, now, fetch=fetch_pr, log=print):
                 # A deleted or hidden PR has no answer; it is left out of every entrant's score.
                 out[q["id"]] = {"outcome": None, "note": str(e)[:200]}
                 continue
-            out[q["id"]] = {"outcome": pr.merged_by(resolve_at), "merged_at": iso(pr.merged_at)}
+            out[q["id"]] = {"outcome": pr.merged_by(resolve_at), "merged_at": iso(pr.merged_at),
+                            "closed_at": iso(pr.closed_at)}
         rounds.write_resolutions(day, out)
         log(f"round {day}: resolved {sum(v['outcome'] is not None for v in out.values())} of {len(out)}")
         done.append(day)

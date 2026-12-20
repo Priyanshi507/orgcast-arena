@@ -13,6 +13,16 @@ Because each question is about something that has not happened yet, no model can
 5. **Resolve.** Fourteen days later the workflow reads each pull request from the GitHub API and records whether it merged in time.
 6. **Score.** `docs/index.html` and `docs/leaderboard.json` rank entrants by Brier score and log loss, and show each entrant's gain over the author-history baseline on the questions both answered, with a 95% bootstrap interval.
 
+## Enter the arena
+
+Anyone can forecast, with any method: a model, a triage tool, a market or your own judgement.
+
+1. When a round opens, its questions are in `rounds/<day>/questions.json`. The entry deadline is 3 hours after its `asked_at`.
+2. Open an issue with the **Enter a round** form, titled `Entry: <day>`, holding a JSON object of question id to probability.
+3. Your entry counts if the issue was opened and last edited before the deadline. GitHub records both times, and neither can be set by the author. One entry per person per round; a later one replaces an earlier one.
+4. After the deadline the daily job copies accepted entries into `rounds/<day>/entries/`, lists every entry and why any was turned down in `rounds/<day>/entries.json`, and seals them in `ENTRIES.SHA256SUMS`, timestamped on Bitcoin like the rest.
+5. Questions whose pull request merged or closed before the deadline are left out of every outside entrant's score, so waiting gains nothing. You appear on the leaderboard as `entry-<your GitHub name>`.
+
 ## AI-assisted or not
 
 From the round of 20 December 2026, each question also carries a label sealed with the round (`rounds/<day>/context.json`), read from the pull request's description and branch at question time:
@@ -65,7 +75,8 @@ environments/     software_futures, the training environment
 model-test/       model replies from the "Model test" workflow
 data/prs/         pull request snapshots, one file per project per opening day
 data/context/     each day, the full picture of up to 15 fresh pull requests per project (with its AI-help label), saved at question time
-rounds/<day>/     questions.json, forecasts/<entrant>.json, context.json, SHA256SUMS(.ots), resolutions.json
+rounds/<day>/     questions.json, forecasts/<entrant>.json, context.json, SHA256SUMS(.ots), resolutions.json,
+                  entries/<entrant>.json, entries.json, ENTRIES.SHA256SUMS(.ots)
 docs/             the public leaderboard page
 ```
 

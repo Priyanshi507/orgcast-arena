@@ -1,0 +1,23 @@
+name: Enter a round
+description: Forecast today's questions. Open this within 3 hours of the round opening, and don't edit it afterwards.
+title: "Entry: YYYY-MM-DD"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Put the round's date in the title, for example `Entry: 2026-12-21`. The questions are in `rounds/<date>/questions.json`, and the entry deadline is 3 hours after its `asked_at`.
+        Your entry counts if this issue is opened and last edited before the deadline. Questions settled before the deadline are left out of your score.
+  - type: textarea
+    id: forecasts
+    attributes:
+      label: Forecasts
+      description: A JSON object mapping question id to the probability that the pull request is merged in time.
+      render: json
+      placeholder: '{"kubernetes/kubernetes#145160@2026-12-21": 0.42}'
+    validations:
+      required: true
+  - type: input
+    id: method
+    attributes:
+      label: Method (optional)
+      description: One line on how the forecasts were made, shown with your score.

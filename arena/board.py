@@ -28,9 +28,13 @@ def collect(rounds):
         res = rounds.resolutions(day)
         if res is None:
             continue
-        repo_of = {q["id"]: q["repo"] for q in rounds.questions(day)["questions"]}
+        from .entries import entry_forecasts, voided
+        round_ = rounds.questions(day)
+        repo_of = {q["id"]: q["repo"] for q in round_["questions"]}
         ctx = _sealed_context(rounds, day)
-        for entrant, fc in rounds.forecasts(day).items():
+        void = voided(round_, res)
+        outside = {e: {q: p for q, p in fc.items() if q not in void} for e, fc in entry_forecasts(rounds, day).items()}
+        for entrant, fc in {**rounds.forecasts(day), **outside}.items():
             for qid, p in fc.items():
                 outcome = res.get(qid, {}).get("outcome")
                 if outcome is not None:
@@ -91,13 +95,18 @@ def write_site(rounds, out_dir, now_iso):
     table = leaderboard(rows)
     sides = by_ai_help(rows)
     days = rounds.days()
+    latest = None
+    if days:
+        from .entries import deadline
+        q = rounds.questions(days[-1])
+        latest = {"day": days[-1], "questions": len(q["questions"]), "deadline": deadline(q).strftime("%Y-%m-%d %H:%M UTC")}
     pending = sum(len(rounds.questions(d)["questions"]) for d in days if rounds.resolutions(d) is None)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "leaderboard.json").write_text(json.dumps(
         {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "entrants": table,
          "ai_help": sides}, indent=1) + "\n")
-    (out / "index.html").write_text(render(table, len(days), pending, now_iso, sides))
+    (out / "index.html").write_text(render(table, len(days), pending, now_iso, sides, latest))
 
 
 def _gain_cell(g):
@@ -125,7 +134,20 @@ def render_ai_help(sides):
     return f"<table><thead><tr><th>Pull requests</th><th>Questions</th><th>Merged</th>{head}</tr></thead><tbody>\n{rows}\n</tbody></table>"
 
 
-def render(table, n_rounds, pending, now_iso, sides=()):
+def render_entry(latest):
+    from . import config
+    if not latest:
+        return ""
+    day = html.escape(latest["day"])
+    return (f"<h2>Enter the arena</h2>\n<p>Anyone can forecast. The newest round, {day}, has {latest['questions']} questions "
+            f"(<a href=\"{config.REPO_URL}/blob/main/rounds/{day}/questions.json\">questions.json</a>). "
+            f"<a href=\"{config.REPO_URL}/issues/new?template=entry.yml\">Open an entry</a> titled "
+            f"<code>Entry: {day}</code> with your probabilities before {html.escape(latest['deadline'])}. "
+            "GitHub's own record of when the issue was opened and last edited decides whether it counts, "
+            "and questions settled before the deadline are left out of your score.</p>")
+
+
+def render(table, n_rounds, pending, now_iso, sides=(), latest=None):
     body_rows = "\n".join(
         f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
         f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
@@ -156,5 +178,6 @@ Nothing about the answers can be in any model's training data.</p>
 AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,
 and can forecasters tell which will be?</p>
 {render_ai_help(sides)}
+{render_entry(latest)}
 </body></html>
 """

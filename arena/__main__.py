@@ -66,6 +66,11 @@ def main(argv=None):
                 print(f"{repo}: sync failed: {str(e)[:200]}", file=sys.stderr)
                 failed.append(repo)
         resolve_due(rounds, now)
+        try:
+            from .entries import fetch_issues, seal_entries
+            seal_entries(rounds, now, fetch_issues())
+        except Exception as e:  # outside entries must never cost a round
+            print(f"entry sealing failed: {str(e)[:200]}", file=sys.stderr)
         saved = None
         try:
             from . import context

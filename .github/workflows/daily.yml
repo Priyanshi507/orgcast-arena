@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: read
 
 concurrency:
   group: daily-round
@@ -35,8 +36,8 @@ jobs:
         continue-on-error: true
         run: |
           python -m pip install --quiet opentimestamps-client
-          for f in rounds/*/SHA256SUMS; do [ -e "$f.ots" ] || ots stamp "$f" || true; done
-          for f in rounds/*/SHA256SUMS.ots; do ots upgrade "$f" || true; done
+          for f in rounds/*/SHA256SUMS rounds/*/ENTRIES.SHA256SUMS; do [ -e "$f" ] || continue; [ -e "$f.ots" ] || ots stamp "$f" || true; done
+          for f in rounds/*/SHA256SUMS.ots rounds/*/ENTRIES.SHA256SUMS.ots; do [ -e "$f" ] || continue; ots upgrade "$f" || true; done
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
