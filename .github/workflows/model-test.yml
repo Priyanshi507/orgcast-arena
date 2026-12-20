@@ -22,7 +22,8 @@ concurrency:
 
 jobs:
   test:
-    # The default models run on Groq's free tier, so they never touch the tournament bot's OpenRouter cap.
+    # The default models run on Groq's and Google's free tiers, so they never touch the tournament bot's OpenRouter cap.
+    # Google counts its free quota per model, and the bot uses a different Gemini model, so the two never compete.
     # With no key set, a run only rebuilds the table from saved replies.
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -35,8 +36,9 @@ jobs:
       - name: Ask the models the questions they have not answered yet
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          MODELS: ${{ inputs.models || vars.TEST_MODELS || 'groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:qwen/qwen3.8-27b' }}
+          MODELS: ${{ inputs.models || vars.TEST_MODELS || 'groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:qwen/qwen3.8-27b,gemini:gemini-3.1-flash-lite' }}
           BUDGET: ${{ inputs.budget || vars.MODEL_TEST_BUDGET || '300' }}
         run: python -m arena modeltest --models "$MODELS" --n 300 --budget "$BUDGET" --minutes 270
       - name: Commit

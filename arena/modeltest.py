@@ -21,6 +21,7 @@ from .board import brier, paired_gain
 PROVIDERS = {
     "openrouter": ("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY"),
     "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY"),
+    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/chat/completions", "GEMINI_API_KEY"),
 }
 START = "<!-- model-test:start -->"
 END = "<!-- model-test:end -->"
@@ -39,7 +40,7 @@ class Refused(Exception):
 
 
 def provider(model):
-    """`groq:openai/gpt-oss-120b` runs on Groq; a model with no prefix runs on OpenRouter."""
+    """`groq:openai/gpt-oss-120b` runs on Groq, `gemini:gemini-3.1-flash-lite` on Google; no prefix runs on OpenRouter."""
     name, _, rest = model.partition(":")
     if name in PROVIDERS and rest:
         return name, rest
@@ -99,7 +100,8 @@ def chat_post(model, system, prompt, keys, timeout=300):
         text = e.read().decode(errors="replace")[:500]
         if e.code == 429:
             low = text.replace("_", "-").lower()
-            if "per-day" in low or "per day" in low:
+            # Gemini names its daily quota "...PerDayPerProjectPerModel-FreeTier".
+            if "per-day" in low or "per day" in low or "perday" in low:
                 raise DailyCapReached(text) from e
             raise RateLimited(text) from e
         if e.code in (401, 403):
@@ -131,6 +133,9 @@ def run(rows, models, keys, out_dir, build_prompt, system, parse, budget, minute
         post=chat_post, workers=3, per_minute=15, log=print, clock=time.monotonic, sleep=time.sleep):
     """Ask each model every sampled question it has not answered yet, until the budget, the time or that model's daily cap runs out."""
     out_dir.mkdir(parents=True, exist_ok=True)
+    for m in [m for m in models if not keys.get(provider(m)[0])]:
+        log(f"{m}: no {PROVIDERS[provider(m)[0]][1]} saved, skipping this model")
+    models = [m for m in models if keys.get(provider(m)[0])]
     done = {m: load_results(out_dir / f"{slug(m)}.jsonl") for m in models}
     jobs = [(m, r) for r in rows for m in models if r["id"] not in done[m]]
     log(f"{len(jobs)} answers still missing; budget {budget} requests")

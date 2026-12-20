@@ -1,5 +1,8 @@
+import io
 import tempfile
+import urllib.error
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from arena import modeltest
@@ -83,6 +86,19 @@ class ModelTestTest(unittest.TestCase):
         said = []
         self.assertEqual(modeltest.keys_from({"GROQ_API_KEY": "gsk_a\n-H x"}, log=said.append)["groq"], "")
         self.assertIn("gsk_", said[0])
+        self.assertEqual(modeltest.provider("gemini:gemini-3.1-flash-lite"), ("gemini", "gemini-3.1-flash-lite"))
+
+    def test_model_without_key_is_skipped(self):
+        asked = []
+        self.go(lambda m, *a: (asked.append(m), ("0.5", "stop"))[1], models=("a/m:free", "gemini:g"))
+        self.assertEqual(set(asked), {"a/m:free"})
+
+    def test_gemini_daily_quota_is_a_daily_cap(self):
+        body = b'{"error": {"code": 429, "details": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}}'
+        error = urllib.error.HTTPError("u", 429, "Too Many Requests", {}, io.BytesIO(body))
+        with mock.patch("urllib.request.urlopen", side_effect=error):
+            with self.assertRaises(modeltest.DailyCapReached):
+                modeltest.chat_post("gemini:g", "s", "p", {"gemini": "k"})
 
     def test_summary_scores_missing_probability_as_one(self):
         def post(m, s, p, k):
