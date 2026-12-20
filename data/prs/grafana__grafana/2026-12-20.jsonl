@@ -1,1 +1,3 @@
 {"author": "Unknown420-alt", "closed_at": null, "created_at": "2026-12-20T05:44:38Z", "merged_at": null, "number": 140984, "repo": "grafana/grafana", "title": "Util: Return an error for truncated payloads in Decrypt"}
+{"author": "ryantxu", "closed_at": null, "created_at": "2026-12-20T10:27:12Z", "merged_at": null, "number": 140985, "repo": "grafana/grafana", "title": "Plugins: Render manifest OpenAPI with plugin SDK v3"}
+{"author": "4evour", "closed_at": null, "created_at": "2026-12-20T10:57:45Z", "merged_at": null, "number": 140986, "repo": "grafana/grafana", "title": "PanelChrome: Add browser regression test for empty subheader"}

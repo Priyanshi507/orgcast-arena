@@ -21,7 +21,7 @@
 {"author": "Dinesh-22", "closed_at": null, "created_at": "2026-12-13T13:07:04Z", "merged_at": null, "number": 68252, "repo": "nodejs/node", "title": "assert: cap memory used by failure diffs"}
 {"author": "vishalranaut", "closed_at": "2026-12-17T10:43:41Z", "created_at": "2026-12-13T15:00:30Z", "merged_at": "2026-12-17T10:43:41Z", "number": 68253, "repo": "nodejs/node", "title": "doc: document spawnSync stdio EOF blocking"}
 {"author": "aduh95", "closed_at": "2026-12-15T15:52:46Z", "created_at": "2026-12-13T15:20:17Z", "merged_at": "2026-12-15T15:52:46Z", "number": 68254, "repo": "nodejs/node", "title": "build: add `--without-yaml` configure flag"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-13T18:04:20Z", "merged_at": null, "number": 68255, "repo": "nodejs/node", "title": "quic: remove redundant Store::CopyFrom"}
+{"author": "jasnell", "closed_at": "2026-12-20T11:00:45Z", "created_at": "2026-12-13T18:04:20Z", "merged_at": null, "number": 68255, "repo": "nodejs/node", "title": "quic: remove redundant Store::CopyFrom"}
 {"author": "martenrichter", "closed_at": null, "created_at": "2026-12-13T18:17:11Z", "merged_at": null, "number": 68256, "repo": "nodejs/node", "title": "capsules: implement capsule protocol"}
 {"author": "Ilyoskhuja", "closed_at": null, "created_at": "2026-12-13T19:51:21Z", "merged_at": null, "number": 68257, "repo": "nodejs/node", "title": "test_runner: fix file detection in tree reporter"}
 {"author": "legendecas", "closed_at": "2026-12-16T15:26:01Z", "created_at": "2026-12-13T20:05:07Z", "merged_at": "2026-12-16T15:26:01Z", "number": 68258, "repo": "nodejs/node", "title": "meta: auto-close automated account PRs"}

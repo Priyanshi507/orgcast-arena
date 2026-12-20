@@ -6,3 +6,5 @@
 {"author": "priy-anshugupta", "closed_at": null, "created_at": "2026-12-20T07:50:18Z", "merged_at": null, "number": 52278, "repo": "huggingface/transformers", "title": "Add CodeReviewer change quality classification and diff tag supervision"}
 {"author": "priy-anshugupta", "closed_at": null, "created_at": "2026-12-20T07:50:54Z", "merged_at": null, "number": 52279, "repo": "huggingface/transformers", "title": "Add Dynamic Head inference with ATSS and a ResNet-50 feature pyramid"}
 {"author": "hikaru0706", "closed_at": null, "created_at": "2026-12-20T08:29:59Z", "merged_at": null, "number": 52280, "repo": "huggingface/transformers", "title": "Fix DEIMv2 to match the original implementation"}
+{"author": "R1r3Br33d", "closed_at": null, "created_at": "2026-12-20T09:24:56Z", "merged_at": null, "number": 52281, "repo": "huggingface/transformers", "title": "King"}
+{"author": "khushi-411", "closed_at": null, "created_at": "2026-12-20T10:42:59Z", "merged_at": null, "number": 52282, "repo": "huggingface/transformers", "title": "[fix] graph breaks in flex attention when attention_mask is passed"}

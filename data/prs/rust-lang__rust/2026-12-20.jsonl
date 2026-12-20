@@ -5,3 +5,10 @@
 {"author": "aokblast", "closed_at": null, "created_at": "2026-12-20T07:11:59Z", "merged_at": null, "number": 167909, "repo": "rust-lang/rust", "title": "Correctly output uname return"}
 {"author": "jhpratt", "closed_at": null, "created_at": "2026-12-20T08:07:15Z", "merged_at": null, "number": 167910, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "RalfJung", "closed_at": null, "created_at": "2026-12-20T08:18:42Z", "merged_at": null, "number": 167911, "repo": "rust-lang/rust", "title": "unix FileDesc/Socket: use cfg_select for set_cloexec, set_nonblocking"}
+{"author": "zakrad", "closed_at": null, "created_at": "2026-12-20T09:10:19Z", "merged_at": null, "number": 167912, "repo": "rust-lang/rust", "title": "Do not gate a recovered error const in an associated item constraint"}
+{"author": "Darksonn", "closed_at": null, "created_at": "2026-12-20T09:39:00Z", "merged_at": null, "number": 167914, "repo": "rust-lang/rust", "title": "Use `swap_nonoverlapping()` for `slice::swap()` when T is large"}
+{"author": "susitsm", "closed_at": "2026-12-20T12:06:22Z", "created_at": "2026-12-20T11:29:23Z", "merged_at": null, "number": 167916, "repo": "rust-lang/rust", "title": " [PERF EXPERIMENT] Faster incremental rebuilds after small edits"}
+{"author": "tshepang", "closed_at": null, "created_at": "2026-12-20T12:08:08Z", "merged_at": null, "number": 167917, "repo": "rust-lang/rust", "title": "rustc-dev-guide subtree update"}
+{"author": "RalfJung", "closed_at": null, "created_at": "2026-12-20T12:18:33Z", "merged_at": null, "number": 167918, "repo": "rust-lang/rust", "title": "turn forbidden_lint_groups into a hard error"}
+{"author": "lapla-cogito", "closed_at": null, "created_at": "2026-12-20T12:19:26Z", "merged_at": null, "number": 167919, "repo": "rust-lang/rust", "title": "Fix ICE on enum variant const arguments with an alias self type"}
+{"author": "RalfJung", "closed_at": null, "created_at": "2026-12-20T12:48:08Z", "merged_at": null, "number": 167920, "repo": "rust-lang/rust", "title": "turn uninhabited_static into a hard error"}

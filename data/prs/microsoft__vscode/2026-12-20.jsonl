@@ -1,6 +1,6 @@
 {"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-20T03:04:32Z", "merged_at": null, "number": 354373, "repo": "microsoft/vscode", "title": "Skip Git probes and Copilot discovery for deleted session worktrees"}
 {"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-20T03:15:35Z", "merged_at": null, "number": 354374, "repo": "microsoft/vscode", "title": "Open folders dropped on the macOS Dock icon in the last active Agents window"}
-{"author": "justschen", "closed_at": null, "created_at": "2026-12-20T04:21:45Z", "merged_at": null, "number": 354377, "repo": "microsoft/vscode", "title": "chat: keep next action suggestions steady on Select All"}
+{"author": "justschen", "closed_at": "2026-12-20T08:51:50Z", "created_at": "2026-12-20T04:21:45Z", "merged_at": "2026-12-20T08:51:49Z", "number": 354377, "repo": "microsoft/vscode", "title": "chat: keep next action suggestions steady on Select All"}
 {"author": "aumi314", "closed_at": null, "created_at": "2026-12-20T04:24:01Z", "merged_at": null, "number": 354378, "repo": "microsoft/vscode", "title": "fix(sessions): keep group header clicks from opening editor"}
 {"author": "deepak-gangwar", "closed_at": null, "created_at": "2026-12-20T05:45:57Z", "merged_at": null, "number": 354379, "repo": "microsoft/vscode", "title": "Fix settings link for deprecated extensions"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-20T05:48:31Z", "merged_at": null, "number": 354380, "repo": "microsoft/vscode", "title": "editor: match the Code Actions footer divider to editor hovers"}
@@ -18,3 +18,5 @@
 {"author": "dmitrivMS", "closed_at": null, "created_at": "2026-12-20T07:18:12Z", "merged_at": null, "number": 354395, "repo": "microsoft/vscode", "title": "editor: Fall back to DOM for oversized WebGL2 surfaces"}
 {"author": "Sami-Juhani", "closed_at": null, "created_at": "2026-12-20T07:58:53Z", "merged_at": null, "number": 354396, "repo": "microsoft/vscode", "title": "mcp: do not return an HTTP error body as the server README"}
 {"author": "Sami-Juhani", "closed_at": null, "created_at": "2026-12-20T08:14:38Z", "merged_at": null, "number": 354398, "repo": "microsoft/vscode", "title": "terminal: ignore unknown OSC 633 P properties instead of adding a buffer mark"}
+{"author": "dmitrivMS", "closed_at": null, "created_at": "2026-12-20T09:25:33Z", "merged_at": null, "number": 354401, "repo": "microsoft/vscode", "title": "editor: Preserve X11 PRIMARY when opening Find"}
+{"author": "dmitrivMS", "closed_at": null, "created_at": "2026-12-20T11:02:19Z", "merged_at": null, "number": 354405, "repo": "microsoft/vscode", "title": "explorer: Enable Paste for files copied from Nemo on Linux"}
