@@ -46,9 +46,10 @@ Free-tier models on a fixed sample of 300 test-split questions, with the default
 
 | Model | Asked | No probability | Brier, environment scoring | Brier on answered | Anchor on the same questions | Gain over anchor (95% interval) |
 |---|---|---|---|---|---|---|
-| `groq:openai/gpt-oss-120b` | 181 of 300 | 0 | 0.183 | 0.183 | 0.173 | -0.009 (-0.015 to -0.003) |
-| `groq:openai/gpt-oss-20b` | 181 of 300 | 0 | 0.178 | 0.178 | 0.173 | -0.005 (-0.012 to +0.002) |
-| `groq:qwen/qwen3.8-27b` | 177 of 300 | 1 | 0.174 | 0.170 | 0.179 | +0.009 (-0.001 to +0.020) |
+| `groq:openai/gpt-oss-120b` | 204 of 300 | 0 | 0.181 | 0.181 | 0.174 | -0.008 (-0.014 to -0.001) |
+| `groq:openai/gpt-oss-20b` | 204 of 300 | 0 | 0.179 | 0.179 | 0.174 | -0.005 (-0.012 to +0.001) |
+| `groq:qwen/qwen3.8-27b` | 199 of 300 | 1 | 0.169 | 0.165 | 0.172 | +0.007 (-0.002 to +0.017) |
+| `gemini:gemini-3.1-flash-lite` | 209 of 300 | 0 | 0.179 | 0.179 | 0.173 | -0.006 (-0.021 to +0.009) |
 
 Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. A positive gain means the model beat the author-history anchor it was shown. Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).
 <!-- model-test:end -->
