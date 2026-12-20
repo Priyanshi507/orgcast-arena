@@ -53,5 +53,5 @@
 {"author": "cuviper", "closed_at": "2026-12-04T19:23:21Z", "created_at": "2026-12-02T22:19:07Z", "merged_at": "2026-12-04T19:23:21Z", "number": 166962, "repo": "rust-lang/rust", "title": "[beta] backports"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-03T02:46:19Z", "created_at": "2026-12-02T22:41:15Z", "merged_at": null, "number": 166963, "repo": "rust-lang/rust", "title": "Rollup of 9 pull requests"}
 {"author": "nnethercote", "closed_at": "2026-12-07T18:59:37Z", "created_at": "2026-12-02T22:53:58Z", "merged_at": "2026-12-07T18:59:37Z", "number": 166964, "repo": "rust-lang/rust", "title": "Optimize `PathKind::extend`"}
-{"author": "paradoxicalguy", "closed_at": null, "created_at": "2026-12-02T23:07:22Z", "merged_at": null, "number": 166965, "repo": "rust-lang/rust", "title": "fix incremental tracking of compiler options"}
+{"author": "paradoxicalguy", "closed_at": "2026-12-20T06:12:42Z", "created_at": "2026-12-02T23:07:22Z", "merged_at": "2026-12-20T06:12:42Z", "number": 166965, "repo": "rust-lang/rust", "title": "fix incremental tracking of compiler options"}
 {"author": "mina86", "closed_at": "2026-12-03T11:10:41Z", "created_at": "2026-12-02T23:50:28Z", "merged_at": null, "number": 166966, "repo": "rust-lang/rust", "title": "ACP: Implement Cow::reserve"}

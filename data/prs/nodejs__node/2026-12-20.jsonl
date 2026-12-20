@@ -1,0 +1,8 @@
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-20T00:15:50Z", "merged_at": null, "number": 68426, "repo": "nodejs/node", "title": "test: update WPT for urlpattern to 985fa51c79"}
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-20T00:29:36Z", "merged_at": null, "number": 68427, "repo": "nodejs/node", "title": "deps: update zlib to 1.4-2ca6c6d"}
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-20T00:29:36Z", "merged_at": null, "number": 68428, "repo": "nodejs/node", "title": "deps: update googletest to 1.18.0"}
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-20T00:29:39Z", "merged_at": null, "number": 68429, "repo": "nodejs/node", "title": "deps: update perfetto to 60.0"}
+{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-20T00:30:30Z", "merged_at": null, "number": 68430, "repo": "nodejs/node", "title": "tools: update nixpkgs-unstable to 1e69be93f90631933f1b6cb823bc985c152"}
+{"author": "magurotuna", "closed_at": null, "created_at": "2026-12-20T04:16:43Z", "merged_at": null, "number": 68431, "repo": "nodejs/node", "title": "url: avoid runtime __proto__ in urlToHttpOptions()"}
+{"author": "magurotuna", "closed_at": null, "created_at": "2026-12-20T04:30:10Z", "merged_at": null, "number": 68432, "repo": "nodejs/node", "title": "stream,http: remove Object.prototype from _events"}
+{"author": "magurotuna", "closed_at": null, "created_at": "2026-12-20T05:25:59Z", "merged_at": null, "number": 68433, "repo": "nodejs/node", "title": "stream: keep Duplex.from() write requests in fast mode"}

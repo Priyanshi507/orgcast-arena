@@ -9,3 +9,7 @@
 {"author": "jackeddisciple", "closed_at": null, "created_at": "2026-12-19T10:23:00Z", "merged_at": null, "number": 140976, "repo": "grafana/grafana", "title": "Stat v2: Stop rebuilding charts on resize and refresh"}
 {"author": "seokjeongeum", "closed_at": null, "created_at": "2026-12-19T12:52:07Z", "merged_at": null, "number": 140977, "repo": "grafana/grafana", "title": "SQL Expressions: Support DATE and fractional DATETIME/TIMESTAMP types"}
 {"author": "Aklile612", "closed_at": null, "created_at": "2026-12-19T17:52:18Z", "merged_at": null, "number": 140979, "repo": "grafana/grafana", "title": "Slider: Accept interface-typed props in Slider and RangeSlider"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-19T21:08:41Z", "merged_at": null, "number": 140980, "repo": "grafana/grafana", "title": "Provisioning: Delete library panels after dashboard updates during full sync"}
+{"author": "stevenk05", "closed_at": null, "created_at": "2026-12-19T22:53:38Z", "merged_at": null, "number": 140981, "repo": "grafana/grafana", "title": "Provisioning: Skip only duplicated dashboards instead of the whole provider"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-19T23:32:52Z", "merged_at": null, "number": 140982, "repo": "grafana/grafana", "title": "Dashboards: Typecheck Playwright specs for new layouts"}
+{"author": "stevenk05", "closed_at": null, "created_at": "2026-12-19T23:42:17Z", "merged_at": null, "number": 140983, "repo": "grafana/grafana", "title": "Geomap: Keep theme switches made while the map is initializing"}

@@ -29,7 +29,7 @@
 {"author": "totomanov", "closed_at": null, "created_at": "2026-12-07T10:37:57Z", "merged_at": null, "number": 33986, "repo": "ggml-org/llama.cpp", "title": "CUDA: add warp-level TOP_K kernel for ncols <= 512, k <= 32"}
 {"author": "tdakhran", "closed_at": "2026-12-16T13:13:57Z", "created_at": "2026-12-07T10:38:17Z", "merged_at": "2026-12-16T13:13:56Z", "number": 33987, "repo": "ggml-org/llama.cpp", "title": "server : typed answers and request options of d1-2B and d1-Omni-2B"}
 {"author": "MeiJiaqi", "closed_at": null, "created_at": "2026-12-07T11:14:17Z", "merged_at": null, "number": 33988, "repo": "ggml-org/llama.cpp", "title": "webgpu : add TOP_K_MASK"}
-{"author": "ggerganov", "closed_at": null, "created_at": "2026-12-07T11:23:24Z", "merged_at": null, "number": 33989, "repo": "ggml-org/llama.cpp", "title": "metal : add BF16 operator support"}
+{"author": "ggerganov", "closed_at": "2026-12-19T18:59:58Z", "created_at": "2026-12-07T11:23:24Z", "merged_at": "2026-12-19T18:59:58Z", "number": 33989, "repo": "ggml-org/llama.cpp", "title": "metal : add BF16 operator support"}
 {"author": "Nn1co", "closed_at": "2026-12-07T15:53:15Z", "created_at": "2026-12-07T11:51:43Z", "merged_at": "2026-12-07T15:53:15Z", "number": 33990, "repo": "ggml-org/llama.cpp", "title": "metal : enable sparse FA path for F8_E4M3 KV cache"}
 {"author": "pepijndevos", "closed_at": null, "created_at": "2026-12-07T12:32:49Z", "merged_at": null, "number": 33992, "repo": "ggml-org/llama.cpp", "title": "hip : support kv_rows flash attention on RDNA3/4"}
 {"author": "pepijndevos", "closed_at": null, "created_at": "2026-12-07T12:32:52Z", "merged_at": null, "number": 33993, "repo": "ggml-org/llama.cpp", "title": "cuda : use small-batch tile kernel for 4-head lightning indexer"}

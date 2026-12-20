@@ -22,7 +22,7 @@
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-17T16:06:04Z", "merged_at": null, "number": 68370, "repo": "nodejs/node", "title": "tls: keep unauthorized state on session resumption"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-17T16:58:30Z", "merged_at": null, "number": 68371, "repo": "nodejs/node", "title": "src: retain buffer memory for pending UDP sends"}
 {"author": "TrevorBurnham", "closed_at": null, "created_at": "2026-12-17T19:47:19Z", "merged_at": null, "number": 68372, "repo": "nodejs/node", "title": "sqlite: warn when closing a database on garbage collection"}
-{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-17T20:31:18Z", "merged_at": null, "number": 68373, "repo": "nodejs/node", "title": "lib: add SafeRegExp to primordials"}
+{"author": "Renegade334", "closed_at": "2026-12-19T20:41:02Z", "created_at": "2026-12-17T20:31:18Z", "merged_at": "2026-12-19T20:41:02Z", "number": 68373, "repo": "nodejs/node", "title": "lib: add SafeRegExp to primordials"}
 {"author": "mertcanaltin", "closed_at": "2026-12-17T20:45:49Z", "created_at": "2026-12-17T20:34:32Z", "merged_at": null, "number": 68374, "repo": "nodejs/node", "title": "doc: add mertcanaltin to collaborators"}
 {"author": "IlyasShabi", "closed_at": null, "created_at": "2026-12-17T21:19:55Z", "merged_at": null, "number": 68375, "repo": "nodejs/node", "title": "crypto: limit setAAD plaintextLength to the int32 range"}
 {"author": "hoodmane", "closed_at": null, "created_at": "2026-12-17T21:48:36Z", "merged_at": null, "number": 68377, "repo": "nodejs/node", "title": "fs: add UTIME_NOW and UTIME_OMIT constants"}

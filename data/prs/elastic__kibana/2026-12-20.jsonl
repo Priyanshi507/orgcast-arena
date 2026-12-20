@@ -1,0 +1,2 @@
+{"author": "CoenWarmer", "closed_at": null, "created_at": "2026-12-20T00:18:53Z", "merged_at": null, "number": 312237, "repo": "elastic/kibana", "title": "[Actions][Telemetry] Report why connector executions fail in usage telemetry"}
+{"author": "CoenWarmer", "closed_at": null, "created_at": "2026-12-20T08:20:52Z", "merged_at": null, "number": 312238, "repo": "elastic/kibana", "title": "[Connector vendor API] Report connectors with only captured sources as captured_only"}

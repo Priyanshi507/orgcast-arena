@@ -1,0 +1,2 @@
+{"author": "suraajsamanta", "closed_at": "2026-12-20T06:11:08Z", "created_at": "2026-12-20T06:10:34Z", "merged_at": null, "number": 42558, "repo": "langchain-ai/langchain", "title": "core: keep RunnableEach.batch/abatch within max_concurrency"}
+{"author": "langchain-oss-model-profiles[bot]", "closed_at": null, "created_at": "2026-12-20T08:08:58Z", "merged_at": null, "number": 42559, "repo": "langchain-ai/langchain", "title": "chore(model-profiles): refresh model profile data"}

@@ -83,7 +83,7 @@
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:16Z", "merged_at": null, "number": 354072, "repo": "microsoft/vscode", "title": "chat: restore pasted images missing a content type"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:18Z", "merged_at": null, "number": 354073, "repo": "microsoft/vscode", "title": "chat: preserve distinct selections in the same request"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:22Z", "merged_at": null, "number": 354074, "repo": "microsoft/vscode", "title": "chat: support browser screenshots without Blob.bytes()"}
-{"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:26Z", "merged_at": null, "number": 354075, "repo": "microsoft/vscode", "title": "chat: preserve textual data in tool results"}
+{"author": "justschen", "closed_at": "2026-12-20T05:34:45Z", "created_at": "2026-12-17T19:23:26Z", "merged_at": null, "number": 354075, "repo": "microsoft/vscode", "title": "chat: preserve textual data in tool results"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:28Z", "merged_at": null, "number": 354076, "repo": "microsoft/vscode", "title": "actionWidget: ignore stale hover previews in action lists"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:37Z", "merged_at": null, "number": 354077, "repo": "microsoft/vscode", "title": "chat: highlight only applied slash prompts in local requests"}
 {"author": "justschen", "closed_at": null, "created_at": "2026-12-17T19:23:41Z", "merged_at": null, "number": 354078, "repo": "microsoft/vscode", "title": "chat: format changed file paths with the label service"}

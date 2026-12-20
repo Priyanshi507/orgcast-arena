@@ -19,3 +19,7 @@
 {"author": "mydd7", "closed_at": null, "created_at": "2026-12-19T14:32:05Z", "merged_at": null, "number": 20692, "repo": "ollama/ollama", "title": "server: add OLLAMA_READ_ONLY to reject state-changing requests"}
 {"author": "avirenusurya", "closed_at": null, "created_at": "2026-12-19T15:37:21Z", "merged_at": null, "number": 20693, "repo": "ollama/ollama", "title": "readline: reset wrap markers when replacing history text"}
 {"author": "roli-lpci", "closed_at": null, "created_at": "2026-12-19T15:49:01Z", "merged_at": null, "number": 20694, "repo": "ollama/ollama", "title": "README: add Little Canary to Terminal & CLI"}
+{"author": "AdityaxDeore", "closed_at": null, "created_at": "2026-12-19T18:44:17Z", "merged_at": null, "number": 20695, "repo": "ollama/ollama", "title": "app: add an About section with the version and a Check for updates button"}
+{"author": "Robotcell", "closed_at": null, "created_at": "2026-12-19T22:36:46Z", "merged_at": null, "number": 20696, "repo": "ollama/ollama", "title": "fix(windows): add RunOnceId to [UninstallRun] entries in ollama.iss"}
+{"author": "tudor-22", "closed_at": null, "created_at": "2026-12-19T23:41:24Z", "merged_at": null, "number": 20697, "repo": "ollama/ollama", "title": "README: add Ergo to the desktop community integrations"}
+{"author": "kwy404", "closed_at": null, "created_at": "2026-12-19T23:45:55Z", "merged_at": null, "number": 20698, "repo": "ollama/ollama", "title": "docs: fix request and config examples that fail when copied"}

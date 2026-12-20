@@ -1,0 +1,7 @@
+{"author": "mejrs", "closed_at": null, "created_at": "2026-12-20T00:28:39Z", "merged_at": null, "number": 167902, "repo": "rust-lang/rust", "title": "Remove (Ast)Target::GlobalAsm"}
+{"author": "yara-blue", "closed_at": null, "created_at": "2026-12-20T01:56:06Z", "merged_at": null, "number": 167904, "repo": "rust-lang/rust", "title": "reflection: add TypeId::align"}
+{"author": "Zalathar", "closed_at": "2026-12-20T06:12:42Z", "created_at": "2026-12-20T01:59:06Z", "merged_at": "2026-12-20T06:12:42Z", "number": 167905, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "aokblast", "closed_at": null, "created_at": "2026-12-20T06:26:49Z", "merged_at": null, "number": 167908, "repo": "rust-lang/rust", "title": "std: Fix fs::tests::nofollow on FreeBSD"}
+{"author": "aokblast", "closed_at": null, "created_at": "2026-12-20T07:11:59Z", "merged_at": null, "number": 167909, "repo": "rust-lang/rust", "title": "Correctly output uname return"}
+{"author": "jhpratt", "closed_at": null, "created_at": "2026-12-20T08:07:15Z", "merged_at": null, "number": 167910, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "RalfJung", "closed_at": null, "created_at": "2026-12-20T08:18:42Z", "merged_at": null, "number": 167911, "repo": "rust-lang/rust", "title": "unix FileDesc/Socket: use cfg_select for set_cloexec, set_nonblocking"}

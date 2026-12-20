@@ -1,7 +1,7 @@
-{"author": "danhalpe", "closed_at": null, "created_at": "2026-12-19T00:33:47Z", "merged_at": null, "number": 167857, "repo": "rust-lang/rust", "title": "aarch64: Map sve2-aes, sve2-sha3 and sve2-bitperm to LLVM sve-* features"}
-{"author": "folkertdev", "closed_at": null, "created_at": "2026-12-19T00:41:42Z", "merged_at": null, "number": 167858, "repo": "rust-lang/rust", "title": "fix aarch64 c-variadic ABI for HFAs"}
+{"author": "danhalpe", "closed_at": "2026-12-19T19:14:20Z", "created_at": "2026-12-19T00:33:47Z", "merged_at": null, "number": 167857, "repo": "rust-lang/rust", "title": "aarch64: Map sve2-aes, sve2-sha3 and sve2-bitperm to LLVM sve-* features"}
+{"author": "folkertdev", "closed_at": "2026-12-20T02:49:02Z", "created_at": "2026-12-19T00:41:42Z", "merged_at": "2026-12-20T02:49:02Z", "number": 167858, "repo": "rust-lang/rust", "title": "fix aarch64 c-variadic ABI for HFAs"}
 {"author": "jhpratt", "closed_at": "2026-12-19T11:16:59Z", "created_at": "2026-12-19T01:02:16Z", "merged_at": null, "number": 167859, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
-{"author": "weihanglo", "closed_at": null, "created_at": "2026-12-19T01:12:33Z", "merged_at": null, "number": 167860, "repo": "rust-lang/rust", "title": "Update cargo submodule"}
+{"author": "weihanglo", "closed_at": "2026-12-19T19:27:07Z", "created_at": "2026-12-19T01:12:33Z", "merged_at": "2026-12-19T19:27:07Z", "number": 167860, "repo": "rust-lang/rust", "title": "Update cargo submodule"}
 {"author": "Sha1rholder", "closed_at": null, "created_at": "2026-12-19T02:26:26Z", "merged_at": null, "number": 167861, "repo": "rust-lang/rust", "title": "Fix descriptions of ValidRawSocket and ValidRawFd"}
 {"author": "Zalathar", "closed_at": "2026-12-19T09:12:01Z", "created_at": "2026-12-19T03:35:46Z", "merged_at": "2026-12-19T09:12:01Z", "number": 167862, "repo": "rust-lang/rust", "title": "Ignore GCC backend in `tests/run-make/lto-dylib-dep`"}
 {"author": "pheki", "closed_at": null, "created_at": "2026-12-19T06:10:34Z", "merged_at": null, "number": 167864, "repo": "rust-lang/rust", "title": "Fix missing ExitStatus::exit_code on process-less `#[cfg(unix)]`"}
@@ -17,6 +17,15 @@
 {"author": "jdonszelmann", "closed_at": null, "created_at": "2026-12-19T12:04:46Z", "merged_at": null, "number": 167878, "repo": "rust-lang/rust", "title": "Nevertypify compiler"}
 {"author": "maxdexh", "closed_at": null, "created_at": "2026-12-19T12:28:30Z", "merged_at": null, "number": 167879, "repo": "rust-lang/rust", "title": "Fix `BufReader::read_to_string` error handling"}
 {"author": "semistrict", "closed_at": null, "created_at": "2026-12-19T13:06:50Z", "merged_at": null, "number": 167880, "repo": "rust-lang/rust", "title": "std: route libc::syscall calls through raw_syscall! and widen 32-bit integer arguments"}
-{"author": "itsfuad", "closed_at": null, "created_at": "2026-12-19T15:50:51Z", "merged_at": null, "number": 167884, "repo": "rust-lang/rust", "title": "Avoid automatic `try_into` fixes for integers before Rust 2021"}
+{"author": "itsfuad", "closed_at": "2026-12-19T23:51:42Z", "created_at": "2026-12-19T15:50:51Z", "merged_at": "2026-12-19T23:51:42Z", "number": 167884, "repo": "rust-lang/rust", "title": "Avoid automatic `try_into` fixes for integers before Rust 2021"}
 {"author": "connortsui20", "closed_at": null, "created_at": "2026-12-19T17:40:47Z", "merged_at": null, "number": 167886, "repo": "rust-lang/rust", "title": "Update the `UnwindSafe` and `RefUnwindSafe` tests"}
 {"author": "connortsui20", "closed_at": null, "created_at": "2026-12-19T18:00:23Z", "merged_at": null, "number": 167887, "repo": "rust-lang/rust", "title": "Add `lint::should_not_be_called_on_const_items` to nonpoison locks"}
+{"author": "orlp", "closed_at": null, "created_at": "2026-12-19T18:44:41Z", "merged_at": null, "number": 167889, "repo": "rust-lang/rust", "title": "Replace heapsort with robust sorted-prefix quicksort"}
+{"author": "cuviper", "closed_at": null, "created_at": "2026-12-19T19:45:51Z", "merged_at": null, "number": 167891, "repo": "rust-lang/rust", "title": "Add release notes for 1.101.0"}
+{"author": "connortsui20", "closed_at": null, "created_at": "2026-12-19T20:03:08Z", "merged_at": null, "number": 167892, "repo": "rust-lang/rust", "title": "Add more ui tests for locks"}
+{"author": "connortsui20", "closed_at": null, "created_at": "2026-12-19T21:44:47Z", "merged_at": null, "number": 167893, "repo": "rust-lang/rust", "title": "Add more intricate lock poisoning tests"}
+{"author": "aokblast", "closed_at": null, "created_at": "2026-12-19T22:22:09Z", "merged_at": null, "number": 167896, "repo": "rust-lang/rust", "title": "std: Fix FreeBSD guard page size"}
+{"author": "aokblast", "closed_at": null, "created_at": "2026-12-19T22:48:33Z", "merged_at": null, "number": 167897, "repo": "rust-lang/rust", "title": "Enable default_uwtable in FreeBSD"}
+{"author": "malezjaa", "closed_at": null, "created_at": "2026-12-19T22:52:43Z", "merged_at": null, "number": 167898, "repo": "rust-lang/rust", "title": "remove MaybeTempDir"}
+{"author": "9SonSteroids", "closed_at": null, "created_at": "2026-12-19T23:28:56Z", "merged_at": null, "number": 167900, "repo": "rust-lang/rust", "title": "Implement const Iterator for range types under const_iter"}
+{"author": "Zalathar", "closed_at": "2026-12-20T02:49:02Z", "created_at": "2026-12-19T23:34:49Z", "merged_at": "2026-12-20T02:49:02Z", "number": 167901, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}

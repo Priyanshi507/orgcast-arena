@@ -7,3 +7,4 @@
 {"author": "RealThanhNguyxn", "closed_at": "2026-12-19T14:21:15Z", "created_at": "2026-12-19T14:20:40Z", "merged_at": null, "number": 42545, "repo": "langchain-ai/langchain", "title": "fix(text-splitters): preserve inline text in HTML headings"}
 {"author": "cosolar", "closed_at": "2026-12-19T15:36:34Z", "created_at": "2026-12-19T15:36:01Z", "merged_at": null, "number": 42548, "repo": "langchain-ai/langchain", "title": "fix(langchain): preserve run limits across interrupt resumes"}
 {"author": "smashsus", "closed_at": "2026-12-19T16:33:16Z", "created_at": "2026-12-19T16:32:42Z", "merged_at": null, "number": 42549, "repo": "langchain-ai/langchain", "title": "feat(langchain): add battle.training MCP example"}
+{"author": "abd1rahmane", "closed_at": "2026-12-19T19:17:09Z", "created_at": "2026-12-19T19:16:33Z", "merged_at": null, "number": 42551, "repo": "langchain-ai/langchain", "title": "fix(anthropic): preserve existing files when filesystem writes fail"}

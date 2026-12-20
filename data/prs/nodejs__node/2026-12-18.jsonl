@@ -10,6 +10,6 @@
 {"author": "baijl9924", "closed_at": null, "created_at": "2026-12-18T17:19:58Z", "merged_at": null, "number": 68399, "repo": "nodejs/node", "title": "vm: validate and snapshot compileFunction arrays"}
 {"author": "huadeng408", "closed_at": null, "created_at": "2026-12-18T18:09:15Z", "merged_at": null, "number": 68401, "repo": "nodejs/node", "title": "tls: support resetAndDestroy on TCP-backed TLS sockets"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-18T21:57:23Z", "merged_at": null, "number": 68403, "repo": "nodejs/node", "title": "module: preserve lazy package.json getters and avoid redundant URL work"}
-{"author": "gurgunday", "closed_at": null, "created_at": "2026-12-18T22:04:05Z", "merged_at": null, "number": 68404, "repo": "nodejs/node", "title": "test: skip vm code cache rejection checks under coverage"}
+{"author": "gurgunday", "closed_at": "2026-12-19T23:39:59Z", "created_at": "2026-12-18T22:04:05Z", "merged_at": "2026-12-19T23:39:59Z", "number": 68404, "repo": "nodejs/node", "title": "test: skip vm code cache rejection checks under coverage"}
 {"author": "evelandy", "closed_at": null, "created_at": "2026-12-18T22:21:13Z", "merged_at": null, "number": 68405, "repo": "nodejs/node", "title": "doc: clarify timersPromises.setInterval behavior with pending ticks"}
 {"author": "GeoffreyBooth", "closed_at": null, "created_at": "2026-12-18T23:21:12Z", "merged_at": null, "number": 68406, "repo": "nodejs/node", "title": "[v27.x] module: remove async module customization hooks"}

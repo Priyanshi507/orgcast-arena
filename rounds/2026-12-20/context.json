@@ -1,0 +1,1271 @@
+{
+ "Project-HAMi/HAMi#3835@2026-12-20": {
+  "additions": 968,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 18,
+  "draft": false
+ },
+ "Project-HAMi/HAMi#3839@2026-12-20": {
+  "additions": 187,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 3,
+  "draft": false
+ },
+ "apache/airflow#79408@2026-12-20": {
+  "additions": 4292,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 27,
+  "deletions": 28,
+  "draft": true
+ },
+ "apache/airflow#79409@2026-12-20": {
+  "additions": 64,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "apache/airflow#79410@2026-12-20": {
+  "additions": 1374,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 12,
+  "deletions": 150,
+  "draft": false
+ },
+ "apache/airflow#79411@2026-12-20": {
+  "additions": 427,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 6,
+  "deletions": 37,
+  "draft": true
+ },
+ "apache/airflow#79415@2026-12-20": {
+  "additions": 3,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "apache/airflow#79416@2026-12-20": {
+  "additions": 401,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 15,
+  "deletions": 69,
+  "draft": false
+ },
+ "apache/airflow#79418@2026-12-20": {
+  "additions": 1686,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 25,
+  "deletions": 72,
+  "draft": false
+ },
+ "apache/airflow#79424@2026-12-20": {
+  "additions": 42,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 8,
+  "deletions": 49,
+  "draft": false
+ },
+ "astral-sh/ruff#32088@2026-12-20": {
+  "additions": 121,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 6,
+  "deletions": 10,
+  "draft": true
+ },
+ "astral-sh/ruff#32094@2026-12-20": {
+  "additions": 426,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 5,
+  "deletions": 38,
+  "draft": true
+ },
+ "astral-sh/ruff#32095@2026-12-20": {
+  "additions": 9,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 0,
+  "draft": false
+ },
+ "astral-sh/ruff#32096@2026-12-20": {
+  "additions": 254,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 120,
+  "draft": false
+ },
+ "astral-sh/ruff#32098@2026-12-20": {
+  "additions": 53,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 8,
+  "deletions": 33,
+  "draft": false
+ },
+ "astral-sh/ruff#32100@2026-12-20": {
+  "additions": 77,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 12,
+  "deletions": 15,
+  "draft": false
+ },
+ "astral-sh/ruff#32103@2026-12-20": {
+  "additions": 540,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 18,
+  "deletions": 198,
+  "draft": true
+ },
+ "astral-sh/ruff#32104@2026-12-20": {
+  "additions": 387,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 8,
+  "deletions": 284,
+  "draft": true
+ },
+ "elastic/kibana#312223@2026-12-20": {
+  "additions": 23,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 8,
+  "draft": false
+ },
+ "elastic/kibana#312225@2026-12-20": {
+  "additions": 40,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "elastic/kibana#312226@2026-12-20": {
+  "additions": 56,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "elastic/kibana#312228@2026-12-20": {
+  "additions": 116,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 2,
+  "draft": false
+ },
+ "elastic/kibana#312230@2026-12-20": {
+  "additions": 19,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 7,
+  "deletions": 31,
+  "draft": false
+ },
+ "elastic/kibana#312231@2026-12-20": {
+  "additions": 98,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 4,
+  "deletions": 6,
+  "draft": false
+ },
+ "elastic/kibana#312236@2026-12-20": {
+  "additions": 6,
+  "agent": "codex",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 0,
+  "draft": true
+ },
+ "elastic/kibana#312237@2026-12-20": {
+  "additions": 1009,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 18,
+  "deletions": 57,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35220@2026-12-20": {
+  "additions": 15,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 5,
+  "deletions": 7,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35221@2026-12-20": {
+  "additions": 40,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35235@2026-12-20": {
+  "additions": 141,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35239@2026-12-20": {
+  "additions": 25,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 12,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35253@2026-12-20": {
+  "additions": 21,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 26,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35268@2026-12-20": {
+  "additions": 117,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "COLLABORATOR",
+  "changed_files": 3,
+  "deletions": 117,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35275@2026-12-20": {
+  "additions": 58,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 43,
+  "draft": false
+ },
+ "ggml-org/llama.cpp#35288@2026-12-20": {
+  "additions": 66,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 5,
+  "deletions": 3,
+  "draft": false
+ },
+ "grafana/grafana#140974@2026-12-20": {
+  "additions": 81,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 7,
+  "draft": false
+ },
+ "grafana/grafana#140975@2026-12-20": {
+  "additions": 47,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 5,
+  "deletions": 3,
+  "draft": false
+ },
+ "grafana/grafana#140977@2026-12-20": {
+  "additions": 133,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 4,
+  "draft": false
+ },
+ "grafana/grafana#140980@2026-12-20": {
+  "additions": 222,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 13,
+  "draft": false
+ },
+ "grafana/grafana#140981@2026-12-20": {
+  "additions": 86,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 6,
+  "deletions": 40,
+  "draft": false
+ },
+ "grafana/grafana#140982@2026-12-20": {
+  "additions": 50,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 2,
+  "draft": false
+ },
+ "grafana/grafana#140983@2026-12-20": {
+  "additions": 125,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 6,
+  "deletions": 4,
+  "draft": false
+ },
+ "grafana/grafana#140984@2026-12-20": {
+  "additions": 111,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 4,
+  "deletions": 12,
+  "draft": false
+ },
+ "home-assistant/core#199097@2026-12-20": {
+  "additions": 332,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 84,
+  "draft": false
+ },
+ "home-assistant/core#199098@2026-12-20": {
+  "additions": 162,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 58,
+  "deletions": 174,
+  "draft": true
+ },
+ "home-assistant/core#199102@2026-12-20": {
+  "additions": 120,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "MEMBER",
+  "changed_files": 4,
+  "deletions": 48,
+  "draft": false
+ },
+ "home-assistant/core#199111@2026-12-20": {
+  "additions": 218,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 17,
+  "draft": false
+ },
+ "home-assistant/core#199114@2026-12-20": {
+  "additions": 127,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 3,
+  "draft": false
+ },
+ "home-assistant/core#199156@2026-12-20": {
+  "additions": 74,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 15,
+  "draft": true
+ },
+ "home-assistant/core#199163@2026-12-20": {
+  "additions": 3,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 3,
+  "draft": false
+ },
+ "home-assistant/core#199174@2026-12-20": {
+  "additions": 131,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 6,
+  "deletions": 9,
+  "draft": true
+ },
+ "huggingface/transformers#52267@2026-12-20": {
+  "additions": 37,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 9,
+  "deletions": 90,
+  "draft": false
+ },
+ "huggingface/transformers#52269@2026-12-20": {
+  "additions": 47,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 7,
+  "draft": false
+ },
+ "huggingface/transformers#52274@2026-12-20": {
+  "additions": 2,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 2,
+  "draft": false
+ },
+ "huggingface/transformers#52276@2026-12-20": {
+  "additions": 61,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 3,
+  "draft": false
+ },
+ "huggingface/transformers#52277@2026-12-20": {
+  "additions": 24,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "huggingface/transformers#52278@2026-12-20": {
+  "additions": 1572,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 12,
+  "deletions": 0,
+  "draft": false
+ },
+ "huggingface/transformers#52279@2026-12-20": {
+  "additions": 727,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 13,
+  "deletions": 0,
+  "draft": false
+ },
+ "huggingface/transformers#52280@2026-12-20": {
+  "additions": 206,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 4,
+  "deletions": 59,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145153@2026-12-20": {
+  "additions": 168,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 12,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145154@2026-12-20": {
+  "additions": 38,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 4,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145155@2026-12-20": {
+  "additions": 234,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 3,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145166@2026-12-20": {
+  "additions": 7,
+  "agent": "codex",
+  "ai_help": "agent",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 2,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145167@2026-12-20": {
+  "additions": 122,
+  "agent": "codex",
+  "ai_help": "agent",
+  "author_association": "NONE",
+  "changed_files": 5,
+  "deletions": 36,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145181@2026-12-20": {
+  "additions": 70,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 6,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145182@2026-12-20": {
+  "additions": 79,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "kubernetes/kubernetes#145189@2026-12-20": {
+  "additions": 60,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 2,
+  "draft": false
+ },
+ "langchain-ai/langchain#42538@2026-12-20": {
+  "additions": 75,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 20,
+  "deletions": 178,
+  "draft": false
+ },
+ "langchain-ai/langchain#42544@2026-12-20": {
+  "additions": 130,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 7,
+  "deletions": 130,
+  "draft": false
+ },
+ "llvm/llvm-project#254426@2026-12-20": {
+  "additions": 1504,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 9,
+  "deletions": 0,
+  "draft": true
+ },
+ "llvm/llvm-project#254456@2026-12-20": {
+  "additions": 63,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "llvm/llvm-project#254503@2026-12-20": {
+  "additions": 4,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 3,
+  "draft": false
+ },
+ "llvm/llvm-project#254523@2026-12-20": {
+  "additions": 909,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "MEMBER",
+  "changed_files": 9,
+  "deletions": 19,
+  "draft": false
+ },
+ "llvm/llvm-project#254543@2026-12-20": {
+  "additions": 543,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 11,
+  "deletions": 108,
+  "draft": false
+ },
+ "llvm/llvm-project#254547@2026-12-20": {
+  "additions": 303,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "llvm/llvm-project#254561@2026-12-20": {
+  "additions": 67,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 2,
+  "draft": false
+ },
+ "llvm/llvm-project#254583@2026-12-20": {
+  "additions": 44,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 7,
+  "draft": false
+ },
+ "meshery/meshery#26074@2026-12-20": {
+  "additions": 243,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 6,
+  "draft": false
+ },
+ "meshery/meshery#26085@2026-12-20": {
+  "additions": 19,
+  "agent": null,
+  "ai_help": "ai-disclosed",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 3,
+  "draft": false
+ },
+ "meshery/meshery#26112@2026-12-20": {
+  "additions": 215,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 3,
+  "draft": false
+ },
+ "meshery/meshery#26114@2026-12-20": {
+  "additions": 8,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "meshery/meshery#26129@2026-12-20": {
+  "additions": 10,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 4,
+  "draft": false
+ },
+ "meshery/meshery#26134@2026-12-20": {
+  "additions": 15,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "meshery/meshery#26150@2026-12-20": {
+  "additions": 647,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 5,
+  "deletions": 29,
+  "draft": false
+ },
+ "meshery/meshery#26158@2026-12-20": {
+  "additions": 481,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "microsoft/TypeScript#66021@2026-12-20": {
+  "additions": 45,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 6,
+  "deletions": 13,
+  "draft": false
+ },
+ "microsoft/vscode#354377@2026-12-20": {
+  "additions": 65,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 5,
+  "deletions": 5,
+  "draft": false
+ },
+ "microsoft/vscode#354381@2026-12-20": {
+  "additions": 1,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 1,
+  "draft": true
+ },
+ "microsoft/vscode#354384@2026-12-20": {
+  "additions": 69,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 6,
+  "draft": true
+ },
+ "microsoft/vscode#354387@2026-12-20": {
+  "additions": 104,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 17,
+  "draft": true
+ },
+ "microsoft/vscode#354388@2026-12-20": {
+  "additions": 5,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 0,
+  "draft": true
+ },
+ "microsoft/vscode#354391@2026-12-20": {
+  "additions": 52,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 4,
+  "deletions": 13,
+  "draft": true
+ },
+ "microsoft/vscode#354395@2026-12-20": {
+  "additions": 54,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 4,
+  "deletions": 6,
+  "draft": true
+ },
+ "microsoft/vscode#354398@2026-12-20": {
+  "additions": 7,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "nodejs/node#68417@2026-12-20": {
+  "additions": 10,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 7,
+  "draft": false
+ },
+ "nodejs/node#68420@2026-12-20": {
+  "additions": 12,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 5,
+  "deletions": 16,
+  "draft": false
+ },
+ "nodejs/node#68421@2026-12-20": {
+  "additions": 34,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 2,
+  "deletions": 19,
+  "draft": false
+ },
+ "nodejs/node#68423@2026-12-20": {
+  "additions": 33,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 2,
+  "deletions": 2,
+  "draft": false
+ },
+ "nodejs/node#68424@2026-12-20": {
+  "additions": 151,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 3,
+  "deletions": 3,
+  "draft": false
+ },
+ "nodejs/node#68426@2026-12-20": {
+  "additions": 24,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "nodejs/node#68428@2026-12-20": {
+  "additions": 560,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 19,
+  "deletions": 395,
+  "draft": false
+ },
+ "nodejs/node#68429@2026-12-20": {
+  "additions": 42060,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 21,
+  "deletions": 320655,
+  "draft": false
+ },
+ "ollama/ollama#20687@2026-12-20": {
+  "additions": 1,
+  "agent": "codex",
+  "ai_help": "agent",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 0,
+  "draft": false
+ },
+ "ollama/ollama#20688@2026-12-20": {
+  "additions": 47,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 3,
+  "draft": false
+ },
+ "ollama/ollama#20689@2026-12-20": {
+  "additions": 39,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 8,
+  "draft": false
+ },
+ "ollama/ollama#20692@2026-12-20": {
+  "additions": 91,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 4,
+  "deletions": 8,
+  "draft": false
+ },
+ "ollama/ollama#20693@2026-12-20": {
+  "additions": 59,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "ollama/ollama#20695@2026-12-20": {
+  "additions": 503,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 13,
+  "deletions": 11,
+  "draft": false
+ },
+ "ollama/ollama#20696@2026-12-20": {
+  "additions": 4,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 4,
+  "draft": false
+ },
+ "ollama/ollama#20699@2026-12-20": {
+  "additions": 4,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 4,
+  "draft": false
+ },
+ "ray-project/ray#69250@2026-12-20": {
+  "additions": 105,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 5,
+  "draft": false
+ },
+ "ray-project/ray#69251@2026-12-20": {
+  "additions": 6,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 2,
+  "draft": false
+ },
+ "ray-project/ray#69252@2026-12-20": {
+  "additions": 16,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 9,
+  "draft": false
+ },
+ "ray-project/ray#69254@2026-12-20": {
+  "additions": 142,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 1,
+  "draft": true
+ },
+ "ray-project/ray#69256@2026-12-20": {
+  "additions": 213,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 0,
+  "draft": false
+ },
+ "ray-project/ray#69257@2026-12-20": {
+  "additions": 1227,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 10,
+  "deletions": 54,
+  "draft": true
+ },
+ "ray-project/ray#69258@2026-12-20": {
+  "additions": 938,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 15,
+  "deletions": 23,
+  "draft": true
+ },
+ "ray-project/ray#69259@2026-12-20": {
+  "additions": 4264,
+  "agent": "claude-code",
+  "ai_help": "agent",
+  "author_association": "COLLABORATOR",
+  "changed_files": 3,
+  "deletions": 0,
+  "draft": false
+ },
+ "rust-lang/rust#167876@2026-12-20": {
+  "additions": 3,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 0,
+  "draft": false
+ },
+ "rust-lang/rust#167879@2026-12-20": {
+  "additions": 41,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 3,
+  "deletions": 9,
+  "draft": false
+ },
+ "rust-lang/rust#167880@2026-12-20": {
+  "additions": 124,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 7,
+  "deletions": 9,
+  "draft": false
+ },
+ "rust-lang/rust#167886@2026-12-20": {
+  "additions": 131,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 1,
+  "deletions": 28,
+  "draft": false
+ },
+ "rust-lang/rust#167887@2026-12-20": {
+  "additions": 20,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 0,
+  "draft": false
+ },
+ "rust-lang/rust#167892@2026-12-20": {
+  "additions": 371,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 3,
+  "deletions": 0,
+  "draft": false
+ },
+ "rust-lang/rust#167898@2026-12-20": {
+  "additions": 16,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 9,
+  "deletions": 55,
+  "draft": false
+ },
+ "rust-lang/rust#167904@2026-12-20": {
+  "additions": 42,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "MEMBER",
+  "changed_files": 6,
+  "deletions": 0,
+  "draft": false
+ },
+ "sgl-project/sglang#59730@2026-12-20": {
+  "additions": 186,
+  "agent": "codex",
+  "ai_help": "agent",
+  "author_association": "COLLABORATOR",
+  "changed_files": 94,
+  "deletions": 175,
+  "draft": true
+ },
+ "sgl-project/sglang#59731@2026-12-20": {
+  "additions": 162,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 5,
+  "deletions": 6,
+  "draft": false
+ },
+ "sgl-project/sglang#59739@2026-12-20": {
+  "additions": 1,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 1,
+  "deletions": 2,
+  "draft": false
+ },
+ "sgl-project/sglang#59749@2026-12-20": {
+  "additions": 75,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "sgl-project/sglang#59768@2026-12-20": {
+  "additions": 106,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 1,
+  "draft": false
+ },
+ "sgl-project/sglang#59817@2026-12-20": {
+  "additions": 161,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "sgl-project/sglang#59829@2026-12-20": {
+  "additions": 1777,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 9,
+  "deletions": 184,
+  "draft": false
+ },
+ "sgl-project/sglang#59854@2026-12-20": {
+  "additions": 1184,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "COLLABORATOR",
+  "changed_files": 7,
+  "deletions": 226,
+  "draft": false
+ },
+ "vllm-project/vllm#75814@2026-12-20": {
+  "additions": 60,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 3,
+  "deletions": 5,
+  "draft": false
+ },
+ "vllm-project/vllm#75851@2026-12-20": {
+  "additions": 48,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 0,
+  "draft": false
+ },
+ "vllm-project/vllm#75856@2026-12-20": {
+  "additions": 54,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 6,
+  "deletions": 9,
+  "draft": false
+ },
+ "vllm-project/vllm#75863@2026-12-20": {
+  "additions": 684,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 4,
+  "deletions": 11,
+  "draft": false
+ },
+ "vllm-project/vllm#75865@2026-12-20": {
+  "additions": 203,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 27,
+  "draft": false
+ },
+ "vllm-project/vllm#75883@2026-12-20": {
+  "additions": 36,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 1,
+  "draft": false
+ },
+ "vllm-project/vllm#75908@2026-12-20": {
+  "additions": 208,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "NONE",
+  "changed_files": 2,
+  "deletions": 5,
+  "draft": false
+ },
+ "vllm-project/vllm#75942@2026-12-20": {
+  "additions": 94,
+  "agent": null,
+  "ai_help": "unstated",
+  "author_association": "CONTRIBUTOR",
+  "changed_files": 4,
+  "deletions": 8,
+  "draft": false
+ }
+}

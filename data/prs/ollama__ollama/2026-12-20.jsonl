@@ -1,0 +1,2 @@
+{"author": "Robotcell", "closed_at": null, "created_at": "2026-12-20T07:10:16Z", "merged_at": null, "number": 20699, "repo": "ollama/ollama", "title": "fix(windows): add RunOnceId to [UninstallRun] entries in ollama.iss"}
+{"author": "BharathK05", "closed_at": null, "created_at": "2026-12-20T07:45:23Z", "merged_at": null, "number": 20700, "repo": "ollama/ollama", "title": "format: roll HumanNumber over to the next unit when rounding off reaches 1000."}
