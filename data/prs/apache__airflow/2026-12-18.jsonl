@@ -27,6 +27,7 @@
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-18T09:18:15Z", "merged_at": null, "number": 79336, "repo": "apache/airflow", "title": "Keep Common AI agent memory in object storage through a connection"}
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-18T09:44:22Z", "merged_at": null, "number": 79337, "repo": "apache/airflow", "title": "Keep Common AI agent memory in object storage through a connection"}
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-18T09:47:41Z", "merged_at": null, "number": 79338, "repo": "apache/airflow", "title": "Skip alias asset event on conflict"}
+{"author": "Yanislava", "closed_at": null, "created_at": "2026-12-18T09:51:33Z", "merged_at": null, "number": 79339, "repo": "apache/airflow", "title": "Execution API: task states response cannot tell a map index from a task with a numbered id"}
 {"author": "aarushvan", "closed_at": null, "created_at": "2026-12-18T10:36:34Z", "merged_at": null, "number": 79341, "repo": "apache/airflow", "title": "Query mapped dependencies once per scheduling pass"}
 {"author": "ephraimbuddy", "closed_at": null, "created_at": "2026-12-18T10:56:33Z", "merged_at": null, "number": 79342, "repo": "apache/airflow", "title": "Answer resent Dag parse results without validating their Dags again"}
 {"author": "Musharraf-nawaz", "closed_at": null, "created_at": "2026-12-18T11:04:25Z", "merged_at": null, "number": 79343, "repo": "apache/airflow", "title": "Exclude MENU from Keycloak permissions on non-menu team resources"}

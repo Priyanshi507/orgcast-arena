@@ -9,6 +9,7 @@
 {"author": "RIYA1001", "closed_at": null, "created_at": "2026-12-13T09:27:35Z", "merged_at": null, "number": 353380, "repo": "microsoft/vscode", "title": "Support download proxies for dedicated SSH agent hosts"}
 {"author": "RIYA1001", "closed_at": null, "created_at": "2026-12-13T09:27:44Z", "merged_at": null, "number": 353381, "repo": "microsoft/vscode", "title": "Flag outdated agent feedback and skip deleted files on submit"}
 {"author": "RIYA1001", "closed_at": null, "created_at": "2026-12-13T09:27:54Z", "merged_at": null, "number": 353382, "repo": "microsoft/vscode", "title": "Accept copied Agents window links in send_remote_message"}
+{"author": "FarhanAhmad9624", "closed_at": "2026-12-20T11:00:12Z", "created_at": "2026-12-13T09:52:01Z", "merged_at": null, "number": 353383, "repo": "microsoft/vscode", "title": "Extension Signature Verification Failed: Python"}
 {"author": "dangdinhbaohoang12", "closed_at": null, "created_at": "2026-12-13T13:15:23Z", "merged_at": null, "number": 353387, "repo": "microsoft/vscode", "title": "Fix silent model switch in main chat session when running subagents"}
 {"author": "jiyul-me", "closed_at": null, "created_at": "2026-12-13T13:57:25Z", "merged_at": null, "number": 353389, "repo": "microsoft/vscode", "title": "cli: release tunnel singleton before respawning after update"}
 {"author": "tiankaima", "closed_at": "2026-12-17T11:18:36Z", "created_at": "2026-12-13T15:53:00Z", "merged_at": null, "number": 353391, "repo": "microsoft/vscode", "title": "Stop the Linux file watcher on IPC disconnect or parent loss"}

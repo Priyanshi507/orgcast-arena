@@ -23,6 +23,7 @@
 {"author": "estella00911", "closed_at": "2026-12-17T16:14:17Z", "created_at": "2026-12-17T08:35:16Z", "merged_at": "2026-12-17T16:14:16Z", "number": 79247, "repo": "apache/airflow", "title": "Add asset-based schedule filter to Dags list"}
 {"author": "judahrand", "closed_at": null, "created_at": "2026-12-17T08:44:53Z", "merged_at": null, "number": 79248, "repo": "apache/airflow", "title": "Add cncf.oras community provider"}
 {"author": "dawit0905", "closed_at": null, "created_at": "2026-12-17T08:45:07Z", "merged_at": null, "number": 79249, "repo": "apache/airflow", "title": "Fail triggers and callbacks that raise CancelledError themselves"}
+{"author": "Andrushika", "closed_at": null, "created_at": "2026-12-17T08:58:10Z", "merged_at": null, "number": 79250, "repo": "apache/airflow", "title": "Add a \"Runtime verification\" section to the AGENTS.md of each area"}
 {"author": "PushyanthKumarMukkala", "closed_at": null, "created_at": "2026-12-17T09:18:27Z", "merged_at": null, "number": 79251, "repo": "apache/airflow", "title": "Preserve historical task instance references for finished triggers"}
 {"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-17T09:26:15Z", "merged_at": null, "number": 79252, "repo": "apache/airflow", "title": "[v3-4-test] Clarify cron schedule date changes in the Airflow 3 upgrade guide (#79110)"}
 {"author": "DevaanshKathuria", "closed_at": null, "created_at": "2026-12-17T09:46:43Z", "merged_at": null, "number": 79253, "repo": "apache/airflow", "title": "Keep the final log lines of finished triggers"}
@@ -53,6 +54,7 @@
 {"author": "AnuragRaut08", "closed_at": null, "created_at": "2026-12-17T17:28:29Z", "merged_at": null, "number": 79287, "repo": "apache/airflow", "title": "Stop SQLite from reusing deleted trigger ids"}
 {"author": "shahar1", "closed_at": "2026-12-17T22:11:02Z", "created_at": "2026-12-17T17:47:03Z", "merged_at": "2026-12-17T22:11:01Z", "number": 79288, "repo": "apache/airflow", "title": "Refuse leading backslash in Azure blob names with empty blob_prefix"}
 {"author": "sameerpandey17", "closed_at": null, "created_at": "2026-12-17T17:56:33Z", "merged_at": null, "number": 79289, "repo": "apache/airflow", "title": "Add Asset Groups tab, group detail view, and URI filtering"}
+{"author": "vaefremov95", "closed_at": null, "created_at": "2026-12-17T18:10:01Z", "merged_at": null, "number": 79290, "repo": "apache/airflow", "title": "Idea: streaming SQL \u2194 object storage via ADBC/COPY with on-the-fly compression and ORC"}
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-17T18:16:55Z", "merged_at": null, "number": 79291, "repo": "apache/airflow", "title": "Speed up Backfill previews and Missing Runs creation"}
 {"author": "devnp2007", "closed_at": null, "created_at": "2026-12-17T18:25:08Z", "merged_at": null, "number": 79292, "repo": "apache/airflow", "title": "Renew OpenTelemetry context_carrier on task retry"}
 {"author": "lazerg", "closed_at": null, "created_at": "2026-12-17T19:21:51Z", "merged_at": null, "number": 79293, "repo": "apache/airflow", "title": "Emit the dag run span when a run fails through dagrun_timeout"}

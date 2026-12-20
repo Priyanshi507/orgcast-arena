@@ -33,6 +33,7 @@
 {"author": "FrancescoCastaldi", "closed_at": null, "created_at": "2026-12-12T10:27:21Z", "merged_at": null, "number": 78814, "repo": "apache/airflow", "title": "Keep backfill creation in a single transaction"}
 {"author": "FrancescoCastaldi", "closed_at": null, "created_at": "2026-12-12T10:27:24Z", "merged_at": null, "number": 78815, "repo": "apache/airflow", "title": "Deprecate unused logging and scheduler config options"}
 {"author": "FrancescoCastaldi", "closed_at": null, "created_at": "2026-12-12T10:29:17Z", "merged_at": null, "number": 78816, "repo": "apache/airflow", "title": "Log discarded superseded executor events at INFO level"}
+{"author": "seanghaeli", "closed_at": null, "created_at": "2026-12-12T11:24:23Z", "merged_at": null, "number": 78818, "repo": "apache/airflow", "title": "A watcher name longer than 1500 characters silently stops its whole Dag file from syncing"}
 {"author": "dcaayushd", "closed_at": null, "created_at": "2026-12-12T12:16:20Z", "merged_at": null, "number": 78823, "repo": "apache/airflow", "title": "Fix restarting task slot accounting"}
 {"author": "ccoliu", "closed_at": null, "created_at": "2026-12-12T12:21:16Z", "merged_at": null, "number": 78824, "repo": "apache/airflow", "title": "Record an import error for Dags with a NUL character on Postgres"}
 {"author": "potiuk", "closed_at": null, "created_at": "2026-12-12T13:17:31Z", "merged_at": null, "number": 78847, "repo": "apache/airflow", "title": "Stage released PROD images in GHCR and publish them in a separate job"}

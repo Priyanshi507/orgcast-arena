@@ -1,3 +1,4 @@
+{"author": "carfeii", "closed_at": null, "created_at": "2026-12-18T03:06:44Z", "merged_at": null, "number": 68380, "repo": "nodejs/node", "title": "http2: client process exits on unhandled error from a pushed stream it never received"}
 {"author": "ysftsdln0", "closed_at": null, "created_at": "2026-12-18T07:09:34Z", "merged_at": null, "number": 68381, "repo": "nodejs/node", "title": "src: strip leading UTF-8 BOM in dotenv parser"}
 {"author": "richiemccoll", "closed_at": null, "created_at": "2026-12-18T11:04:12Z", "merged_at": null, "number": 68385, "repo": "nodejs/node", "title": "lib: fix circular reference detection in node:bench"}
 {"author": "mcollina", "closed_at": null, "created_at": "2026-12-18T12:11:47Z", "merged_at": null, "number": 68389, "repo": "nodejs/node", "title": "[v24.x backport] zlib: add crc32c"}
@@ -7,6 +8,7 @@
 {"author": "huadeng408", "closed_at": "2026-12-18T18:08:28Z", "created_at": "2026-12-18T13:35:59Z", "merged_at": null, "number": 68393, "repo": "nodejs/node", "title": "tls: support resetAndDestroy on TCP-backed TLS sockets"}
 {"author": "mcollina", "closed_at": null, "created_at": "2026-12-18T13:36:50Z", "merged_at": null, "number": 68394, "repo": "nodejs/node", "title": "zlib: add crc64nvme"}
 {"author": "legendecas", "closed_at": null, "created_at": "2026-12-18T15:50:18Z", "merged_at": null, "number": 68396, "repo": "nodejs/node", "title": "node-api: run external string finalizers on JS thread"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-18T16:46:26Z", "merged_at": null, "number": 68398, "repo": "nodejs/node", "title": "ci: intermittent HTTP 429 errors when downloading the nodejs/node archive during job setup"}
 {"author": "baijl9924", "closed_at": null, "created_at": "2026-12-18T17:19:58Z", "merged_at": null, "number": 68399, "repo": "nodejs/node", "title": "vm: validate and snapshot compileFunction arrays"}
 {"author": "huadeng408", "closed_at": null, "created_at": "2026-12-18T18:09:15Z", "merged_at": null, "number": 68401, "repo": "nodejs/node", "title": "tls: support resetAndDestroy on TCP-backed TLS sockets"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-18T21:57:23Z", "merged_at": null, "number": 68403, "repo": "nodejs/node", "title": "module: preserve lazy package.json getters and avoid redundant URL work"}

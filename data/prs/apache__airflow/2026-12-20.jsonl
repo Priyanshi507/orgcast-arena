@@ -10,3 +10,5 @@
 {"author": "gauriiiiiiiiiiii", "closed_at": null, "created_at": "2026-12-20T11:05:44Z", "merged_at": null, "number": 79436, "repo": "apache/airflow", "title": "Name the asset watcher in missing partition key logs"}
 {"author": "choo121600", "closed_at": null, "created_at": "2026-12-20T12:07:56Z", "merged_at": null, "number": 79437, "repo": "apache/airflow", "title": "[v3-4-test] Scope Dags list import errors to the selected folder (#78688)"}
 {"author": "choo121600", "closed_at": null, "created_at": "2026-12-20T12:08:03Z", "merged_at": null, "number": 79438, "repo": "apache/airflow", "title": "[v3-4-test] Show import-error-only folders in the Dags folder filter (#78759)"}
+{"author": "Binit08", "closed_at": null, "created_at": "2026-12-20T16:30:31Z", "merged_at": null, "number": 79450, "repo": "apache/airflow", "title": "HttpOperator fails to serialize paginated responses in deferrable mode"}
+{"author": "potiuk", "closed_at": null, "created_at": "2026-12-20T17:19:37Z", "merged_at": null, "number": 79452, "repo": "apache/airflow", "title": "Status of testing Providers that were prepared on December 20, 2026"}

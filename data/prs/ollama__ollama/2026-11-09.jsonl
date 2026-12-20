@@ -3,6 +3,7 @@
 {"author": "atishaypahadiya", "closed_at": null, "created_at": "2026-11-09T04:08:28Z", "merged_at": null, "number": 19619, "repo": "ollama/ollama", "title": "app/server: keep the port from OLLAMA_HOST when exposing to the network"}
 {"author": "yu2971512385-ui", "closed_at": null, "created_at": "2026-11-09T05:44:20Z", "merged_at": null, "number": 19620, "repo": "ollama/ollama", "title": "cmd: count a glyph once when wrapping the response"}
 {"author": "ernext", "closed_at": null, "created_at": "2026-11-09T12:52:30Z", "merged_at": null, "number": 19622, "repo": "ollama/ollama", "title": "README: add TokenRace to Observability & Monitoring"}
+{"author": "jdelcaribe", "closed_at": null, "created_at": "2026-11-09T13:34:27Z", "merged_at": null, "number": 19623, "repo": "ollama/ollama", "title": "Repeated compaction can retain a summary result without its matching call"}
 {"author": "bunnysayzz", "closed_at": null, "created_at": "2026-11-09T16:18:53Z", "merged_at": null, "number": 19625, "repo": "ollama/ollama", "title": "fix(app): fix updater crash when more than 512 processes are running"}
 {"author": "ZainnQureshii", "closed_at": null, "created_at": "2026-11-09T17:18:27Z", "merged_at": null, "number": 19626, "repo": "ollama/ollama", "title": "docs: require an array for native API stop sequences"}
 {"author": "dhairyajangir", "closed_at": null, "created_at": "2026-11-09T20:46:10Z", "merged_at": null, "number": 19628, "repo": "ollama/ollama", "title": "parser: resolve relative globs from literal Modelfile directory"}
