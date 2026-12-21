@@ -9,3 +9,4 @@
 {"author": "Cindia-blue", "closed_at": null, "created_at": "2026-11-29T16:19:20Z", "merged_at": null, "number": 144533, "repo": "kubernetes/kubernetes", "title": "test(apiserver): verify authentication config reload timestamps"}
 {"author": "Abhinav0905", "closed_at": null, "created_at": "2026-11-29T19:05:52Z", "merged_at": null, "number": 144535, "repo": "kubernetes/kubernetes", "title": "Add tests for API server response size metrics"}
 {"author": "thc1006", "closed_at": null, "created_at": "2026-11-29T19:32:08Z", "merged_at": null, "number": 144536, "repo": "kubernetes/kubernetes", "title": "apf: test request_wait_duration_seconds and fix its execute label for canceled requests"}
+{"author": "apullo777", "closed_at": null, "created_at": "2026-11-29T20:21:00Z", "merged_at": null, "number": 144537, "repo": "kubernetes/kubernetes", "title": "scheduler: ungated Pod in a Basic PodGroup stays SchedulingGated while a sibling is still gated"}

@@ -1,3 +1,4 @@
+{"author": "openjs-meetings-bot[bot]", "closed_at": null, "created_at": "2026-12-18T00:27:00Z", "merged_at": null, "number": 68379, "repo": "nodejs/node", "title": "Node.js QUIC Team Meeting 2026-12-24"}
 {"author": "carfeii", "closed_at": null, "created_at": "2026-12-18T03:06:44Z", "merged_at": null, "number": 68380, "repo": "nodejs/node", "title": "http2: client process exits on unhandled error from a pushed stream it never received"}
 {"author": "ysftsdln0", "closed_at": null, "created_at": "2026-12-18T07:09:34Z", "merged_at": null, "number": 68381, "repo": "nodejs/node", "title": "src: strip leading UTF-8 BOM in dotenv parser"}
 {"author": "richiemccoll", "closed_at": null, "created_at": "2026-12-18T11:04:12Z", "merged_at": null, "number": 68385, "repo": "nodejs/node", "title": "lib: fix circular reference detection in node:bench"}

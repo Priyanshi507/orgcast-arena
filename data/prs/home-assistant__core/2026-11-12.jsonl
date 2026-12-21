@@ -13,6 +13,7 @@
 {"author": "epenet", "closed_at": "2026-11-12T06:41:54Z", "created_at": "2026-11-12T05:56:11Z", "merged_at": "2026-11-12T06:41:54Z", "number": 192150, "repo": "home-assistant/core", "title": "Add action enums to music_assistant"}
 {"author": "epenet", "closed_at": "2026-11-12T06:41:59Z", "created_at": "2026-11-12T06:01:44Z", "merged_at": "2026-11-12T06:41:58Z", "number": 192151, "repo": "home-assistant/core", "title": "Add action enums to netatmo"}
 {"author": "epenet", "closed_at": "2026-11-12T07:21:41Z", "created_at": "2026-11-12T06:04:35Z", "merged_at": null, "number": 192153, "repo": "home-assistant/core", "title": "Add an action enum to nintendo_parental_controls"}
+{"author": "seanomat", "closed_at": null, "created_at": "2026-11-12T06:04:49Z", "merged_at": null, "number": 192154, "repo": "home-assistant/core", "title": "Midea Portasplit \"Follow me\" missing"}
 {"author": "epenet", "closed_at": "2026-11-12T07:46:19Z", "created_at": "2026-11-12T06:06:18Z", "merged_at": "2026-11-12T07:46:19Z", "number": 192155, "repo": "home-assistant/core", "title": "Add action enums to pushover"}
 {"author": "epenet", "closed_at": "2026-11-12T07:18:51Z", "created_at": "2026-11-12T06:08:02Z", "merged_at": "2026-11-12T07:18:51Z", "number": 192156, "repo": "home-assistant/core", "title": "Add action enums to qbittorrent"}
 {"author": "epenet", "closed_at": "2026-11-12T07:18:34Z", "created_at": "2026-11-12T06:10:01Z", "merged_at": "2026-11-12T07:18:34Z", "number": 192157, "repo": "home-assistant/core", "title": "Add action enums to radarr"}

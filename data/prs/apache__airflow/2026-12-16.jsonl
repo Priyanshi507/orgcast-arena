@@ -18,7 +18,11 @@
 {"author": "xchwan", "closed_at": null, "created_at": "2026-12-16T06:53:48Z", "merged_at": null, "number": 79137, "repo": "apache/airflow", "title": "Let remote log handlers report whether an upload stored the file"}
 {"author": "eladkal", "closed_at": "2026-12-16T15:39:18Z", "created_at": "2026-12-16T07:28:34Z", "merged_at": "2026-12-16T15:39:18Z", "number": 79139, "repo": "apache/airflow", "title": "Add specs to mocks in cohere provider tests"}
 {"author": "dabla", "closed_at": null, "created_at": "2026-12-16T08:26:14Z", "merged_at": null, "number": 79141, "repo": "apache/airflow", "title": "Reject async functions in `@task.agent` and the `@task.llm*` decorators"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2026-12-16T08:55:51Z", "merged_at": null, "number": 79143, "repo": "apache/airflow", "title": "New example along storyline: Readings retry"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2026-12-16T08:59:58Z", "merged_at": null, "number": 79144, "repo": "apache/airflow", "title": "New example along storyline: Readings stored"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2026-12-16T09:06:23Z", "merged_at": null, "number": 79145, "repo": "apache/airflow", "title": "New example along storyline: Readings landed"}
 {"author": "amoghrajesh", "closed_at": "2026-12-17T06:26:52Z", "created_at": "2026-12-16T09:12:35Z", "merged_at": null, "number": 79146, "repo": "apache/airflow", "title": "Install shared distributions by path in CI dev dependencies"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2026-12-16T09:18:33Z", "merged_at": null, "number": 79147, "repo": "apache/airflow", "title": "New example along storyline: City reports"}
 {"author": "CodeBySK", "closed_at": null, "created_at": "2026-12-16T09:23:06Z", "merged_at": null, "number": 79148, "repo": "apache/airflow", "title": "Fix NULL handling in SQLColumnCheckOperator"}
 {"author": "dabla", "closed_at": null, "created_at": "2026-12-16T10:15:15Z", "merged_at": null, "number": 79150, "repo": "apache/airflow", "title": "Fix the Airflow version the msgraph retry policy example needs"}
 {"author": "Pebble32", "closed_at": "2026-12-17T10:24:31Z", "created_at": "2026-12-16T10:31:00Z", "merged_at": "2026-12-17T10:24:31Z", "number": 79151, "repo": "apache/airflow", "title": "Raise a clear error when create_session is called under the scheduler's commit guard"}
@@ -65,6 +69,7 @@
 {"author": "sahilSENPAII", "closed_at": null, "created_at": "2026-12-16T19:51:24Z", "merged_at": null, "number": 79204, "repo": "apache/airflow", "title": "Add a skill and eval suite for core REST API route changes"}
 {"author": "tatiana", "closed_at": null, "created_at": "2026-12-16T19:59:08Z", "merged_at": null, "number": 79205, "repo": "apache/airflow", "title": "Let tasks read XComs of a failed attempt awaiting retry"}
 {"author": "potiuk", "closed_at": "2026-12-16T21:46:30Z", "created_at": "2026-12-16T20:03:57Z", "merged_at": "2026-12-16T21:46:30Z", "number": 79206, "repo": "apache/airflow", "title": "Pass the Docker Hub secrets to the reusable release workflow"}
+{"author": "seanghaeli", "closed_at": null, "created_at": "2026-12-16T20:10:48Z", "merged_at": null, "number": 79208, "repo": "apache/airflow", "title": "Metadata database limits: Postgres parameter limit, NUL bytes, long ids and concurrent writes"}
 {"author": "vincbeck", "closed_at": null, "created_at": "2026-12-16T20:20:05Z", "merged_at": null, "number": 79209, "repo": "apache/airflow", "title": "Schedule downstream tasks right after their upstream tasks succeed"}
 {"author": "rajkeshav0012", "closed_at": null, "created_at": "2026-12-16T20:23:27Z", "merged_at": null, "number": 79210, "repo": "apache/airflow", "title": "Return 404 when creating an XCom for a missing task instance"}
 {"author": "vincbeck", "closed_at": null, "created_at": "2026-12-16T20:28:10Z", "merged_at": null, "number": 79211, "repo": "apache/airflow", "title": "Skip scheduler examinations of Dag runs that cannot progress"}
@@ -74,4 +79,5 @@
 {"author": "m1racoli", "closed_at": null, "created_at": "2026-12-16T22:43:31Z", "merged_at": null, "number": 79215, "repo": "apache/airflow", "title": "Cancel Azure Data Factory and Synapse pipeline runs when a deferred task is killed"}
 {"author": "max92110", "closed_at": null, "created_at": "2026-12-16T23:07:35Z", "merged_at": null, "number": 79217, "repo": "apache/airflow", "title": "Compare two Dag runs in Gantt"}
 {"author": "ramitkataria", "closed_at": "2026-12-17T17:41:29Z", "created_at": "2026-12-16T23:20:29Z", "merged_at": "2026-12-17T17:41:29Z", "number": 79218, "repo": "apache/airflow", "title": "Fix dag.test() ignoring the task instance's queue"}
+{"author": "seunggabi", "closed_at": null, "created_at": "2026-12-16T23:23:35Z", "merged_at": null, "number": 79219, "repo": "apache/airflow", "title": "Add \"updated at\" and \"used at\" columns to the Connections and Variables lists"}
 {"author": "saitarrun", "closed_at": null, "created_at": "2026-12-16T23:58:33Z", "merged_at": null, "number": 79220, "repo": "apache/airflow", "title": "Keep JSON-safe user_defined_macros in the serialized Dag"}

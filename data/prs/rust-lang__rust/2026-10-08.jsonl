@@ -16,6 +16,7 @@
 {"author": "Jamesbarford", "closed_at": "2026-10-08T23:32:48Z", "created_at": "2026-10-08T09:45:54Z", "merged_at": "2026-10-08T23:32:47Z", "number": 163979, "repo": "rust-lang/rust", "title": "Add `bf16` to arm features"}
 {"author": "darkraider01", "closed_at": "2026-10-29T11:40:24Z", "created_at": "2026-10-08T09:49:55Z", "merged_at": null, "number": 163980, "repo": "rust-lang/rust", "title": "Move check_rustc_must_implement_one_of validation to attribute parser"}
 {"author": "nnethercote", "closed_at": "2026-10-12T10:54:04Z", "created_at": "2026-10-08T10:27:23Z", "merged_at": "2026-10-12T10:54:04Z", "number": 163981, "repo": "rust-lang/rust", "title": "New solver opts for `diesel`"}
+{"author": "folkertdev", "closed_at": null, "created_at": "2026-10-08T10:32:16Z", "merged_at": null, "number": 163982, "repo": "rust-lang/rust", "title": "Tracking issue for X87 F80 `x87_f80`"}
 {"author": "joboet", "closed_at": "2026-10-23T07:30:50Z", "created_at": "2026-10-08T11:13:57Z", "merged_at": "2026-10-23T07:30:50Z", "number": 163983, "repo": "rust-lang/rust", "title": "std: use `SOCK_NONBLOCK` in `connect_timeout`"}
 {"author": "JonathanBrouwer", "closed_at": "2026-10-08T12:42:04Z", "created_at": "2026-10-08T11:40:12Z", "merged_at": null, "number": 163984, "repo": "rust-lang/rust", "title": "Rollup of 8 pull requests"}
 {"author": "amirHdev", "closed_at": null, "created_at": "2026-10-08T12:30:11Z", "merged_at": null, "number": 163985, "repo": "rust-lang/rust", "title": "move Predicate and Clause into rustc_type_ir"}

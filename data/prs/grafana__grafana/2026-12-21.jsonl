@@ -1,2 +1,4 @@
 {"author": "Rising404", "closed_at": null, "created_at": "2026-12-21T00:14:21Z", "merged_at": null, "number": 140995, "repo": "grafana/grafana", "title": "Docs: Align Row3 Value3 with both bar gauge screenshots in Example 3"}
 {"author": "Rising404", "closed_at": null, "created_at": "2026-12-21T00:14:28Z", "merged_at": null, "number": 140996, "repo": "grafana/grafana", "title": "Docs: Clarify the time range in the status history example with null values"}
+{"author": "lostsecurity", "closed_at": null, "created_at": "2026-12-21T10:00:49Z", "merged_at": null, "number": 141000, "repo": "grafana/grafana", "title": "[Security] SSRF via Datasource Proxy \u2014 Authenticated User Can Reach Internal Network (CVSS 9.1)"}
+{"author": "kevinkifischer", "closed_at": null, "created_at": "2026-12-21T15:22:23Z", "merged_at": null, "number": 141003, "repo": "grafana/grafana", "title": "Dashboard V1 to V2 conversion overwrites AdHoc defaultKeys.value with defaultKeys.text"}

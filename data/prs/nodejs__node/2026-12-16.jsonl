@@ -1,6 +1,7 @@
 {"author": "faizanu94", "closed_at": null, "created_at": "2026-12-16T05:37:59Z", "merged_at": null, "number": 68322, "repo": "nodejs/node", "title": "http: parse requests pipelined behind an ignored upgrade"}
 {"author": "jorgejuniordev", "closed_at": null, "created_at": "2026-12-16T05:40:20Z", "merged_at": null, "number": 68323, "repo": "nodejs/node", "title": "fs: validate read length before int32 coercion"}
 {"author": "Shinyaigeek", "closed_at": null, "created_at": "2026-12-16T08:34:28Z", "merged_at": null, "number": 68325, "repo": "nodejs/node", "title": "module: do not print exception line for caught primitive exceptions"}
+{"author": "chrmarti", "closed_at": "2026-12-21T15:28:29Z", "created_at": "2026-12-16T09:10:07Z", "merged_at": null, "number": 68327, "repo": "nodejs/node", "title": "http, https: proxyEnv doesn't send SNI when connecting to an https:// proxy"}
 {"author": "IlyasShabi", "closed_at": null, "created_at": "2026-12-16T09:14:50Z", "merged_at": null, "number": 68328, "repo": "nodejs/node", "title": "tls: limit exportKeyingMaterial length to the int32 range"}
 {"author": "IlyasShabi", "closed_at": null, "created_at": "2026-12-16T10:25:56Z", "merged_at": null, "number": 68329, "repo": "nodejs/node", "title": "fs: keep binding read and write lengths within the int32 range"}
 {"author": "bmuenzenmeyer", "closed_at": "2026-12-18T13:15:59Z", "created_at": "2026-12-16T13:04:51Z", "merged_at": "2026-12-18T13:15:59Z", "number": 68331, "repo": "nodejs/node", "title": "tools: follow-up on update_amaro.sh"}

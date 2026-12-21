@@ -1,0 +1,2 @@
+{"author": "albertvillanova", "closed_at": null, "created_at": "2026-12-21T10:43:30Z", "merged_at": null, "number": 52297, "repo": "huggingface/transformers", "title": "from_pretrained(config=model.config) fails on a loaded quantized model: 'BitsAndBytesConfig' object has no attribute 'get'"}
+{"author": "albertvillanova", "closed_at": null, "created_at": "2026-12-21T11:39:51Z", "merged_at": null, "number": 52299, "repo": "huggingface/transformers", "title": "GLM-4V processors emit NumPy's `__array__` copy-keyword DeprecationWarning with `return_tensors=\"pt\"`"}

@@ -11,6 +11,7 @@
 {"author": "github-actions[bot]", "closed_at": "2026-12-17T17:24:34Z", "created_at": "2026-12-17T11:56:32Z", "merged_at": "2026-12-17T17:24:34Z", "number": 68357, "repo": "nodejs/node", "title": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha)"}
 {"author": "magurotuna", "closed_at": null, "created_at": "2026-12-17T12:03:47Z", "merged_at": null, "number": 68358, "repo": "nodejs/node", "title": "stream: reuse async generator functions in map and flatMap"}
 {"author": "anshulsharma0707", "closed_at": null, "created_at": "2026-12-17T12:05:40Z", "merged_at": null, "number": 68359, "repo": "nodejs/node", "title": "http: send SNI for HTTPS proxy connections"}
+{"author": "ilyakanevskiy", "closed_at": null, "created_at": "2026-12-17T12:19:01Z", "merged_at": null, "number": 68360, "repo": "nodejs/node", "title": "`node --run` on Windows: every `%` in a positional argument reaches the script as `^%`"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-17T12:20:48Z", "merged_at": null, "number": 68361, "repo": "nodejs/node", "title": "net: keep maxConnections on worker transfer"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-17T12:38:40Z", "merged_at": null, "number": 68362, "repo": "nodejs/node", "title": "http: stop dispatching after socket end"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-17T12:50:21Z", "merged_at": null, "number": 68363, "repo": "nodejs/node", "title": "crypto: require chacha20-poly1305 auth tag"}
