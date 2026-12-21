@@ -156,13 +156,7 @@
      "lo": 6.8,
      "hi": 21.3
     },
-    "reverted_30d": {
-     "k": 87,
-     "n": 206,
-     "pct": 42.2,
-     "lo": 35.7,
-     "hi": 49.1
-    },
+    "reverted_30d": null,
     "median_lines_changed": 236
    },
    "codex": {
@@ -210,13 +204,7 @@
      "lo": 8.1,
      "hi": 32.7
     },
-    "reverted_30d": {
-     "k": 35,
-     "n": 94,
-     "pct": 37.2,
-     "lo": 28.1,
-     "hi": 47.3
-    },
+    "reverted_30d": null,
     "median_lines_changed": 175
    },
    "copilot": {
@@ -264,13 +252,7 @@
      "lo": 10.2,
      "hi": 31.9
     },
-    "reverted_30d": {
-     "k": 22,
-     "n": 70,
-     "pct": 31.4,
-     "lo": 21.8,
-     "hi": 43.0
-    },
+    "reverted_30d": null,
     "median_lines_changed": 49
    },
    "cursor": {
@@ -318,13 +300,7 @@
      "lo": 0,
      "hi": 24.3
     },
-    "reverted_30d": {
-     "k": 30,
-     "n": 91,
-     "pct": 33.0,
-     "lo": 24.2,
-     "hi": 43.1
-    },
+    "reverted_30d": null,
     "median_lines_changed": 332.0
    },
    "devin": {
@@ -366,13 +342,7 @@
      "lo": 23.6,
      "hi": 57.6
     },
-    "reverted_30d": {
-     "k": 31,
-     "n": 67,
-     "pct": 46.3,
-     "lo": 34.9,
-     "hi": 58.1
-    },
+    "reverted_30d": null,
     "median_lines_changed": 219.0
    },
    "opencode": {
@@ -420,13 +390,7 @@
      "lo": 10.1,
      "hi": 43.4
     },
-    "reverted_30d": {
-     "k": 30,
-     "n": 88,
-     "pct": 34.1,
-     "lo": 25.0,
-     "hi": 44.5
-    },
+    "reverted_30d": null,
     "median_lines_changed": 255.5
    },
    "all agents": {
@@ -474,16 +438,10 @@
      "lo": 13.7,
      "hi": 23.7
     },
-    "reverted_30d": {
-     "k": 235,
-     "n": 616,
-     "pct": 38.1,
-     "lo": 34.4,
-     "hi": 42.0
-    },
+    "reverted_30d": null,
     "median_lines_changed": 199
    }
   }
  },
- "generated": "2026-12-21T21:53:00Z"
+ "generated": "2026-12-21T23:04:00.001233Z"
 }

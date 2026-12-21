@@ -42,7 +42,7 @@ From version 0.2, each sealed sample also carries `forecasts.json`: for every pu
 - `self_merged`: for a human author, whether the merge was done by the author's own account.
 - Size (additions, deletions, files) and the repository's star count and owner type, as they are when read.
 
-**At 30 days** after each merge, it counts as `reverted` if, within those 30 days, the repository has a pull request whose description says `Reverts owner/repo#number`, or a commit whose message says `This reverts commit <merge commit>`. Reverts written another way are missed, so this is a lower bound.
+**At 30 days** after each merge, it counts as `reverted` if, within those 30 days, the repository has a pull request whose description says `Reverts owner/repo#number` for exactly that number, or a commit other than the merge commit whose message says `This reverts commit <merge commit>`. Search is used only to find candidates; each candidate's own text is checked, because GitHub search also returns near matches and the merge commit itself. Reverts written another way are missed, so this is a lower bound.
 
 ## Reporting
 

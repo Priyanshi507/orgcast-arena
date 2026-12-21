@@ -302,11 +302,19 @@ def score_merge(r, pull, reviews):
 
 
 def score_revert(r, merge, pr_hits, commit_hits):
-    """Thirty-day revert check: a revert pull request or commit dated within the window."""
+    """Thirty-day revert check. Search only narrows the candidates: a pull request counts only if its own
+    description says `Reverts owner/repo#number` for this number, and a commit only if its message says
+    `This reverts commit <merge sha>` and it is not the merge commit itself."""
+    import re
     merged = parse_ts(merge["merged_at"])
     deadline = merged + timedelta(days=REVERT_DAYS)
-    dates = [parse_ts(h.get("created_at")) for h in pr_hits]
-    dates += [parse_ts(((h.get("commit") or {}).get("committer") or {}).get("date")) for h in commit_hits]
+    sha = (merge.get("merge_commit_sha") or "").lower()
+    says = re.compile(r"reverts\s+" + re.escape(r["id"].lower()) + r"(?!\d)")
+    dates = [parse_ts(h.get("created_at")) for h in pr_hits if says.search((h.get("body") or "").lower())]
+    for h in commit_hits:
+        msg = ((h.get("commit") or {}).get("message") or "").lower()
+        if sha and h.get("sha", "").lower() != sha and f"this reverts commit {sha}" in msg:
+            dates.append(parse_ts(((h.get("commit") or {}).get("committer") or {}).get("date")))
     dates = [d for d in dates if d and merged <= d <= deadline]
     return {"reverted": bool(dates), "reverted_at": iso(min(dates)) if dates else None}
 

@@ -71,7 +71,8 @@ def push(root):
     (folder / "data" / "pull_requests.jsonl").write_text(flat(root))
     try:
         api.upload_folder(folder_path=str(folder), repo_id=repo, repo_type="dataset",
-                          commit_message="Update from orgcast-arena")
+                          commit_message="Update from orgcast-arena",
+                          delete_patterns=["cohorts/**", "retro/**", "data/**"])
     finally:
         (folder / "README.md").unlink()
         (folder / "data" / "pull_requests.jsonl").unlink()

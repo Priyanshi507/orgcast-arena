@@ -85,12 +85,17 @@ class LedgerTest(unittest.TestCase):
         self.assertIsNone(late["merge_commit_sha"])
 
     def test_score_revert_window(self):
-        m = {"merged_at": "2026-12-21T10:00:00Z", "merge_commit_sha": "abc"}
+        m = {"merged_at": "2026-12-21T10:00:00Z", "merge_commit_sha": "abc123"}
         r = {"id": "o/r#1"}
-        self.assertTrue(ledger.score_revert(r, m, [{"created_at": "2026-12-25T00:00:00Z"}], [])["reverted"])
-        self.assertFalse(ledger.score_revert(r, m, [{"created_at": "2027-02-25T00:00:00Z"}], [])["reverted"])
-        c = [{"commit": {"committer": {"date": "2026-12-22T00:00:00Z"}}}]
-        self.assertTrue(ledger.score_revert(r, m, [], c)["reverted"])
+        pr = lambda body, when: {"body": body, "created_at": when}
+        self.assertTrue(ledger.score_revert(r, m, [pr("Reverts o/r#1", "2026-12-25T00:00:00Z")], [])["reverted"])
+        self.assertFalse(ledger.score_revert(r, m, [pr("Reverts o/r#1", "2027-02-25T00:00:00Z")], [])["reverted"])
+        self.assertFalse(ledger.score_revert(r, m, [pr("Reverts o/r#12", "2026-12-25T00:00:00Z")], [])["reverted"])
+        self.assertFalse(ledger.score_revert(r, m, [pr("Reverts o/r#7", "2026-12-25T00:00:00Z")], [])["reverted"])
+        good = {"sha": "def", "commit": {"message": "Revert x\n\nThis reverts commit abc123.", "committer": {"date": "2026-12-22T00:00:00Z"}}}
+        self.assertTrue(ledger.score_revert(r, m, [], [good])["reverted"])
+        merge_itself = {"sha": "abc123", "commit": {"message": "Merge pull request #1", "committer": {"date": "2026-12-21T10:00:00Z"}}}
+        self.assertFalse(ledger.score_revert(r, m, [], [merge_itself])["reverted"])
 
     def test_score_due_resumes_and_summarizes(self):
         search, _ = fake_search()
