@@ -38,7 +38,7 @@ From version 0.2, each sealed sample also carries `forecasts.json`: for every pu
 **At 14 days** after D ends, each pull request is read from the GitHub REST API:
 
 - `merged`: merged within 14 days of being opened; `closed`: closed unmerged within 14 days; `open`: neither; `gone`: no longer readable.
-- `reviewed_by_other`: at least one submitted review by an account other than the author and not a bot.
+- `reviewed_by_other` (read for merged pull requests only): at least one submitted review by an account other than the author and not a bot.
 - `self_merged`: for a human author, whether the merge was done by the author's own account.
 - Size (additions, deletions, files) and the repository's star count and owner type, as they are when read.
 

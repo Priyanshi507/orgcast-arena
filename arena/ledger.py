@@ -292,6 +292,8 @@ def score_revert(r, merge, pr_hits, commit_hits):
 
 def fetch_merge(r):
     pull = _gh([f"repos/{r['repo']}/pulls/{r['number']}"])
+    if not pull.get("merged_at"):
+        return pull, []
     reviews = _gh(["-X", "GET", f"repos/{r['repo']}/pulls/{r['number']}/reviews", "-f", "per_page=100"])
     return pull, reviews
 
