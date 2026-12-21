@@ -49,7 +49,7 @@ Free-tier models on a fixed sample of 300 test-split questions, with the default
 | `groq:openai/gpt-oss-120b` | 250 of 300 | 0 | 0.185 | 0.185 | 0.180 | -0.006 (-0.011 to +0.001) |
 | `groq:openai/gpt-oss-20b` | 250 of 300 | 0 | 0.183 | 0.183 | 0.180 | -0.004 (-0.010 to +0.003) |
 | `groq:qwen/qwen3.8-27b` | 245 of 300 | 1 | 0.177 | 0.173 | 0.180 | +0.007 (-0.001 to +0.016) |
-| `gemini:gemini-3.1-flash-lite` | 258 of 300 | 0 | 0.192 | 0.192 | 0.184 | -0.008 (-0.022 to +0.006) |
+| `gemini:gemini-3.1-flash-lite` | 299 of 300 | 0 | 0.190 | 0.190 | 0.179 | -0.012 (-0.024 to +0.000) |
 
 Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. A positive gain means the model beat the author-history anchor it was shown. Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).
 <!-- model-test:end -->
