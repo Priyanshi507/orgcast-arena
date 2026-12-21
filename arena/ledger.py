@@ -332,8 +332,14 @@ def fetch_revert(r, merge):
     return prs, commits
 
 
-def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fetch_revert):
-    """Score whatever has come due, at most `limit` pull requests a run, resuming where the last run stopped."""
+def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fetch_revert, stop_at=None):
+    """Score whatever has come due, at most `limit` pull requests a run and nothing new after `stop_at`
+    (a time.monotonic() value), resuming where the last run stopped."""
+    import time
+    if stop_at is not None and time.monotonic() >= stop_at:
+        return 0
+    if stop_at is not None:
+        limit = limit if time.monotonic() < stop_at else 0
     done = 0
     for day in ledger.days():
         cohort = ledger.load(day, "cohort.json")
@@ -346,7 +352,7 @@ def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fe
                 for r in cohort["pull_requests"]:
                     if r["id"] in res["results"]:
                         continue
-                    if done >= limit:
+                    if done >= limit or (stop_at is not None and time.monotonic() >= stop_at):
                         break
                     try:
                         res["results"][r["id"]] = score_merge(r, *merge_fn(r))
@@ -371,7 +377,7 @@ def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fe
                 for rid, m in due:
                     if rid in res["results"]:
                         continue
-                    if done >= limit:
+                    if done >= limit or (stop_at is not None and time.monotonic() >= stop_at):
                         break
                     try:
                         res["results"][rid] = score_revert(rows[rid], m, *revert_fn(rows[rid], m))

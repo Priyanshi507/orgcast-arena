@@ -42,7 +42,8 @@ jobs:
           python -m arena ledger \
             --retro-days "${{ inputs.retro_days || '0' }}" \
             --retro-end "${{ inputs.retro_end }}" \
-            --limit "${{ inputs.limit || '220' }}"
+            --limit "${{ inputs.limit || '220' }}" \
+            --minutes 60
       - name: Timestamp sealed samples on Bitcoin with OpenTimestamps
         continue-on-error: true
         run: |

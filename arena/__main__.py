@@ -118,8 +118,10 @@ def main(argv=None):
             print(f"ledger: {core['remaining']} API requests left this hour, scoring at most {limit}")
         except Exception as e:  # the budget check is a courtesy; never let it stop the run
             print(f"ledger: rate check failed: {str(e)[:120]}")
-        n = score_due(live, now, limit=limit)
-        n += score_due(retro, now, limit=max(0, limit - n))
+        import time
+        stop_at = time.monotonic() + 60 * args.minutes
+        n = score_due(live, now, limit=limit, stop_at=stop_at)
+        n += score_due(retro, now, limit=max(0, limit - n), stop_at=stop_at)
         print(f"ledger: scored {n}")
         write(root, root / "docs", iso(now))
         return
