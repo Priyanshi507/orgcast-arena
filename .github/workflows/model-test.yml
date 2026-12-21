@@ -28,7 +28,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
+      # A queued run would otherwise check out the commit it was triggered on and miss the replies
+      # the run before it saved, then fail to push them.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,6 +44,7 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MODELS: ${{ inputs.models || vars.TEST_MODELS || 'groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:qwen/qwen3.8-27b,gemini:gemini-3.1-flash-lite' }}
           BUDGET: ${{ inputs.budget || vars.MODEL_TEST_BUDGET || '300' }}
+          PYTHONUNBUFFERED: "1"
         run: python -m arena modeltest --models "$MODELS" --n 300 --budget "$BUDGET" --minutes 270
       - name: Commit
         run: |
