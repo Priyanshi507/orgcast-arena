@@ -49,6 +49,12 @@ jobs:
           python -m pip install --quiet opentimestamps-client
           for f in ledger/cohorts/*/SHA256SUMS; do [ -e "$f" ] || continue; [ -e "$f.ots" ] || ots stamp "$f" || true; done
           for f in ledger/cohorts/*/SHA256SUMS.ots; do [ -e "$f" ] || continue; ots upgrade "$f" || true; done
+      - name: Mirror to a Hugging Face dataset (only when an HF_TOKEN secret is saved)
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -n "$HF_TOKEN" ]; then python -m pip install --quiet huggingface_hub && python -m arena.hfpush; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
