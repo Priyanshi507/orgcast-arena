@@ -56,6 +56,7 @@
 {"author": "jeffbolznv", "closed_at": null, "created_at": "2026-12-19T19:02:16Z", "merged_at": null, "number": 35244, "repo": "ggml-org/llama.cpp", "title": "vulkan: fix BF16 matmul CI regressions"}
 {"author": "kuhnchris", "closed_at": null, "created_at": "2026-12-19T19:13:47Z", "merged_at": null, "number": 35247, "repo": "ggml-org/llama.cpp", "title": "ggml-cuda : use cuBLAS instead of MMQ for ne11 >= 256 on sm_80"}
 {"author": "WhyNotHugo", "closed_at": null, "created_at": "2026-12-19T19:38:50Z", "merged_at": null, "number": 35249, "repo": "ggml-org/llama.cpp", "title": "vulkan: add option to use system Shaderc"}
+{"author": "kuhnchris", "closed_at": null, "created_at": "2026-12-19T19:59:56Z", "merged_at": null, "number": 35250, "repo": "ggml-org/llama.cpp", "title": "Eval bug: Muse-Glimmer-1.5-30B sometimes emits broken tool_calls"}
 {"author": "ggerganov", "closed_at": null, "created_at": "2026-12-19T20:06:29Z", "merged_at": null, "number": 35251, "repo": "ggml-org/llama.cpp", "title": "skills : add test-backend-ops skill"}
 {"author": "JLuethe", "closed_at": null, "created_at": "2026-12-19T20:08:26Z", "merged_at": null, "number": 35252, "repo": "ggml-org/llama.cpp", "title": "opencl: preserve the global address space of Q4_K scales"}
 {"author": "oalterg", "closed_at": null, "created_at": "2026-12-19T20:13:17Z", "merged_at": null, "number": 35253, "repo": "ggml-org/llama.cpp", "title": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0"}

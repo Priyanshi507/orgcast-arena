@@ -7,6 +7,7 @@
 {"author": "Runze-Xue", "closed_at": null, "created_at": "2026-12-17T03:26:21Z", "merged_at": null, "number": 34963, "repo": "ggml-org/llama.cpp", "title": "CUDA: zero padded K/V rows in Flash Attention"}
 {"author": "am17an", "closed_at": "2026-12-17T12:27:56Z", "created_at": "2026-12-17T03:37:39Z", "merged_at": "2026-12-17T12:27:56Z", "number": 34964, "repo": "ggml-org/llama.cpp", "title": "llama : size the k-pool reserve of a unified KV cache by its stream count"}
 {"author": "kurquhar", "closed_at": null, "created_at": "2026-12-17T03:40:23Z", "merged_at": null, "number": 34965, "repo": "ggml-org/llama.cpp", "title": "hexagon: utilize a ggml toolchain manifest"}
+{"author": "krrishapatel", "closed_at": null, "created_at": "2026-12-17T03:49:11Z", "merged_at": null, "number": 34966, "repo": "ggml-org/llama.cpp", "title": "Misc. bug: server n_probs logprobs are a bit too high (float softmax sum)"}
 {"author": "am17an", "closed_at": null, "created_at": "2026-12-17T04:58:10Z", "merged_at": null, "number": 34968, "repo": "ggml-org/llama.cpp", "title": "vulkan : add the internal ops of the MoE cache and of its CPU share"}
 {"author": "dcaayushd", "closed_at": null, "created_at": "2026-12-17T05:05:42Z", "merged_at": null, "number": 34970, "repo": "ggml-org/llama.cpp", "title": "common : encode HF file path URL components"}
 {"author": "KunalKartik02", "closed_at": null, "created_at": "2026-12-17T05:24:56Z", "merged_at": null, "number": 34971, "repo": "ggml-org/llama.cpp", "title": "metal : add OUT_PROD for F32"}
@@ -17,6 +18,7 @@
 {"author": "forforever73", "closed_at": null, "created_at": "2026-12-17T07:09:12Z", "merged_at": null, "number": 34978, "repo": "ggml-org/llama.cpp", "title": "metal : rebuild and score the fa-vec table from archived sweep logs"}
 {"author": "lhez", "closed_at": "2026-12-18T06:04:43Z", "created_at": "2026-12-17T07:12:16Z", "merged_at": "2026-12-18T06:04:43Z", "number": 34979, "repo": "ggml-org/llama.cpp", "title": "opencl : update Adreno binary kernel library for Windows to 0.0.16"}
 {"author": "gsquarediv", "closed_at": "2026-12-17T13:38:37Z", "created_at": "2026-12-17T07:27:55Z", "merged_at": "2026-12-17T13:38:37Z", "number": 34980, "repo": "ggml-org/llama.cpp", "title": "convert: download chat_template.jinja for --remote models"}
+{"author": "scalvin1", "closed_at": null, "created_at": "2026-12-17T07:58:17Z", "merged_at": null, "number": 34981, "repo": "ggml-org/llama.cpp", "title": "Compile bug: ggml/src/ggml-cuda/internal-ops.cu"}
 {"author": "lzrong0203", "closed_at": null, "created_at": "2026-12-17T08:07:52Z", "merged_at": null, "number": 34982, "repo": "ggml-org/llama.cpp", "title": "CUDA: use small_k MMVQ for more batch-1 shapes on Hopper"}
 {"author": "hkiyomaru", "closed_at": "2026-12-18T09:24:53Z", "created_at": "2026-12-17T08:15:41Z", "merged_at": "2026-12-18T09:24:53Z", "number": 34983, "repo": "ggml-org/llama.cpp", "title": "vocab : add byte fallback path to ugm tokenizer"}
 {"author": "am17an", "closed_at": null, "created_at": "2026-12-17T08:18:44Z", "merged_at": null, "number": 34984, "repo": "ggml-org/llama.cpp", "title": "vulkan : add the lookup, fill and book ops of the MoE cache"}
