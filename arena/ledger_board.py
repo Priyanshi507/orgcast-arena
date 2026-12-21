@@ -39,8 +39,8 @@ def rows(ledger):
 
 def summarize(all_rows):
     agents = {}
-    for agent in AGENTS:
-        rs = [r for r in all_rows if r["agent"] == agent]
+    for agent in AGENTS + ["all agents"]:
+        rs = all_rows if agent == "all agents" else [r for r in all_rows if r["agent"] == agent]
         scored = [r for r in rs if r["merge"] and r["merge"].get("confirmed") and r["merge"]["outcome"] != "gone"]
         merged = [r for r in scored if r["merge"]["outcome"] == "merged"]
         known_self = [r for r in merged if r["merge"].get("self_merged") is not None]
@@ -139,7 +139,9 @@ small{{color:#777}}code{{background:#f4f4f4;padding:0 .2rem}}</style></head><bod
 <p>What happens to pull requests written by coding agents on public GitHub. Every day a sample of the previous day's
 agent pull requests is sealed, with the scoring method's hash, before anyone knows their fate, and timestamped on Bitcoin.
 They are scored 14 days later (merged, reviewed, merged by their own author) and checked for reverts 30 days after merging.
-Figures are per agent only. Ranges are 95% intervals. Method: <a href="https://github.com/Priyanshi507/orgcast-arena/blob/main/ledger/METHOD.md">METHOD.md</a>.</p>
+Figures are per agent only. Ranges are 95% intervals. Method: <a href="https://github.com/Priyanshi507/orgcast-arena/blob/main/ledger/METHOD.md">METHOD.md</a>.
+Data: <a href="https://huggingface.co/datasets/ZenithByte/orgcast-ledger">Hugging Face</a> and the <a href="https://github.com/Priyanshi507/orgcast-arena/tree/main/ledger">repository</a>.
+Check your own repository with the <a href="card.html">report card</a>.</p>
 <h2>Sealed in advance</h2>
 <p>{len(live['days'])} daily samples, {live['pull_requests']} pull requests. First 14-day results come due 14 days after the first sample.</p>
 {table(live)}

@@ -7,6 +7,9 @@ CARD = """---
 license: apache-2.0
 pretty_name: OrgCast Ledger
 tags: [software-engineering, ai-agents, pull-requests, github, forecasting]
+configs:
+- config_name: default
+  data_files: data/pull_requests.jsonl
 ---
 # OrgCast Ledger
 
@@ -14,12 +17,43 @@ Daily samples of public GitHub pull requests signed by coding agents (Claude Cod
 each sealed with its scoring method before any outcome is known and timestamped on Bitcoin, then scored at 14 days
 (merged, reviewed by someone other than its author, merged by its own author) and checked for reverts 30 days after merging.
 
+- `data/pull_requests.jsonl`: one row per sampled pull request with its outcomes so far, for `load_dataset("ZenithByte/orgcast-ledger")`. `counted` marks the rows the published figures use (at most 2 per repository and per human author, per agent and day)
 - `cohorts/<day>/`: sealed samples (`cohort.json`, `forecasts.json`, `SHA256SUMS`, `.ots`) and their outcomes
 - `retro/<day>/`: the same method run on earlier days after the fact, not sealed
 - `METHOD.md`: the method each sample was sealed with
 
 Source, code and live page: https://github.com/Priyanshi507/orgcast-arena. Author accounts appear only as a salted hash.
 """
+
+
+FIELDS = ("outcome", "confirmed", "merged_at", "self_merged", "reviewed_by_other", "additions", "deletions",
+          "changed_files", "repo_stars", "repo_owner_type")
+
+
+def flat(root):
+    """Every sampled pull request as one row with a fixed set of columns, so the dataset viewer can read it."""
+    import json
+    from .ledger import Ledger, capped
+    out = []
+    for kind in ("cohorts", "retro"):
+        led = Ledger(root, kind)
+        for day in led.days():
+            merges = (led.load(day, "merge-14d.json") or {}).get("results", {})
+            reverts = (led.load(day, "revert-30d.json") or {}).get("results", {})
+            prs = led.load(day, "cohort.json")["pull_requests"]
+            kept = {x["id"] for a in {p["agent"] for p in prs} for x in capped([p for p in prs if p["agent"] == a])}
+            for r in prs:
+                m, v = merges.get(r["id"]) or {}, reverts.get(r["id"]) or {}
+                row = {"day": day, "sealed_in_advance": kind == "cohorts", "id": r["id"], "repo": r["repo"],
+                       "number": r["number"], "agent": r["agent"], "signature": r["signature"],
+                       "created_at": r["created_at"], "author_hash": r["author"], "author_is_bot": r["author_is_bot"],
+                       "author_association": r.get("author_association"), "draft": r.get("draft"),
+                       "state_at_seal": r["state_at_seal"], "scored_14d": bool(m),
+                       "counted": r["id"] in kept}
+                row.update({k: m.get(k) for k in FIELDS})
+                row["reverted_30d"] = v.get("reverted")
+                out.append(json.dumps(row, sort_keys=True))
+    return "\n".join(out) + "\n"
 
 
 def push(root):
@@ -33,11 +67,15 @@ def push(root):
     api.create_repo(repo, repo_type="dataset", exist_ok=True)
     folder = Path(root) / "ledger"
     (folder / "README.md").write_text(CARD)
+    (folder / "data").mkdir(exist_ok=True)
+    (folder / "data" / "pull_requests.jsonl").write_text(flat(root))
     try:
         api.upload_folder(folder_path=str(folder), repo_id=repo, repo_type="dataset",
                           commit_message="Update from orgcast-arena")
     finally:
         (folder / "README.md").unlink()
+        (folder / "data" / "pull_requests.jsonl").unlink()
+        (folder / "data").rmdir()
     print(f"hf: pushed to {repo}")
 
 
