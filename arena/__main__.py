@@ -110,8 +110,16 @@ def main(argv=None):
                 day = (last - timedelta(days=i)).isoformat()
                 if retro.seal(day, now):
                     print(f"ledger: retrospective sample {day}")
-        n = score_due(live, now, limit=args.limit)
-        n += score_due(retro, now, limit=max(0, args.limit - n))
+        limit = args.limit
+        try:
+            from .github import _gh
+            core = _gh(["rate_limit"])["resources"]["core"]
+            limit = min(limit, max(0, (core["remaining"] - 50) // 2))
+            print(f"ledger: {core['remaining']} API requests left this hour, scoring at most {limit}")
+        except Exception as e:  # the budget check is a courtesy; never let it stop the run
+            print(f"ledger: rate check failed: {str(e)[:120]}")
+        n = score_due(live, now, limit=limit)
+        n += score_due(retro, now, limit=max(0, limit - n))
         print(f"ledger: scored {n}")
         write(root, root / "docs", iso(now))
         return
