@@ -167,6 +167,8 @@ th{{font-weight:600}} .muted{{color:#666;font-size:.9rem}}
 <p>Every day the arena asks whether fresh pull requests in 20 large open-source projects will be merged within 14 days.
 Each entrant's forecasts are saved in this repository before the answer exists, then scored when GitHub records it.
 Nothing about the answers can be in any model's training data.</p>
+<p>Also here: the <a href="ledger.html">OrgCast Ledger</a>, what happens to AI-agent pull requests across public GitHub,
+and a free <a href="card.html">report card</a> for your own repository.</p>
 <p class="muted">{_count(n_rounds, "round")} so far, {_count(pending, "question")} waiting for their answer. Updated {html.escape(now_iso)}.</p>
 <table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>

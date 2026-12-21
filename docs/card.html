@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI pull request report card · OrgCast Ledger</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#222}
+input{font:inherit;padding:.45rem .6rem;width:min(420px,100%);border:1px solid #bbb;border-radius:6px}
+button{font:inherit;padding:.45rem .9rem;border:0;border-radius:6px;background:#1f4fd1;color:#fff;cursor:pointer}
+button:disabled{background:#999}
+table{border-collapse:collapse;width:100%;margin:1rem 0}td,th{border-bottom:1px solid #ddd;padding:.4rem;text-align:left}
+small,.muted{color:#777}canvas{max-width:100%;border:1px solid #ddd;border-radius:8px;margin-top:.5rem}
+</style>
+</head>
+<body>
+<h1>AI pull request report card</h1>
+<p>Type a public repository (<code>owner/name</code>) or a GitHub username. The page reads public pull requests straight from GitHub in your browser, finds the ones a coding agent signed (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode), and shows how they fared next to the <a href="ledger.html">OrgCast Ledger</a>'s sample of all public GitHub. Nothing is sent anywhere else and nothing is stored.</p>
+<form id="f"><input id="q" placeholder="owner/repo or username" autocomplete="off" required> <button id="go">Make my card</button></form>
+<p id="status" class="muted"></p>
+<div id="out"></div>
+<p><small>Only signed agent work is found: an agent whose user removed its signature counts as no agent. GitHub allows a browser 60 ordinary and 10 search requests an hour and a minute without signing in, so a card covers at most the last 500 pull requests of a repository, or the last 100 of each agent for a user. Merge rate is not a quality score: most agent pull requests on GitHub are merged by their own author.</small></p>
+<script>
+const API = "https://api.github.com";
+const BRANCH = {"claude/":"claude-code","codex/":"codex","cursor/":"cursor","copilot/":"copilot","opencode/":"opencode"};
+const MARKS = ["generated with [claude code]","generated with claude code"];
+const USER_QUERIES = [["claude-code",'"Generated with Claude Code" in:body'],["claude-code","head:claude/"],["codex","head:codex/"],["cursor","head:cursor/"],["copilot","head:copilot/"],["opencode","head:opencode/"]];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function get(path) {
+  const r = await fetch(API + path, {headers: {"Accept": "application/vnd.github+json"}});
+  if (r.status === 403 || r.status === 429) throw new Error("GitHub's limit for this browser is used up for now. Try again in a few minutes.");
+  if (r.status === 404) throw new Error("Not found. Check the spelling, and that it is public.");
+  if (!r.ok) throw new Error("GitHub answered " + r.status + ".");
+  return r.json();
+}
+
+function agentOf(pr) {
+  const ref = ((pr.head || {}).ref || "").toLowerCase();
+  for (const p in BRANCH) if (ref.startsWith(p)) return BRANCH[p];
+  const body = (pr.body || "").toLowerCase();
+  if (MARKS.some(m => body.includes(m))) return "claude-code";
+  if (((pr.user || {}).login || "") === "devin-ai-integration[bot]") return "devin";
+  return null;
+}
+
+function stats(prs, now) {
+  const done = prs.filter(p => p.merged_at || p.closed_at || (now - new Date(p.created_at)) > 14 * 864e5);
+  const merged = prs.filter(p => p.merged_at);
+  const hours = merged.map(p => (new Date(p.merged_at) - new Date(p.created_at)) / 36e5).sort((a, b) => a - b);
+  return {n: prs.length, settled: done.length, merged: merged.length,
+          rate: done.length ? merged.filter(p => done.includes(p)).length / done.length : null,
+          medianHours: hours.length ? hours[Math.floor(hours.length / 2)] : null,
+          reverted: prs.filter(p => p._reverted).length};
+}
+
+async function repoCard(repo) {
+  let prs = [];
+  for (let page = 1; page <= 5; page++) {
+    $("status").textContent = `Reading pull requests of ${repo}, page ${page}…`;
+    const batch = await get(`/repos/${repo}/pulls?state=all&sort=created&direction=desc&per_page=100&page=${page}`);
+    prs = prs.concat(batch);
+    if (batch.length < 100) break;
+  }
+  const reverts = new Set();
+  for (const p of prs) {
+    const m = /reverts\s+[\w.-]+\/[\w.-]+#(\d+)/i.exec(p.body || "");
+    if (m && /^revert\b/i.test(p.title)) reverts.add(Number(m[1]));
+  }
+  prs.forEach(p => { p._reverted = reverts.has(p.number) && !!p.merged_at; p._agent = agentOf(p); });
+  return {kind: "repo", name: repo, prs, since: prs.length ? prs[prs.length - 1].created_at : null};
+}
+
+async function userCard(user) {
+  const seen = new Map();
+  for (const [agent, q] of USER_QUERIES) {
+    $("status").textContent = `Searching ${user}'s public pull requests for ${agent}…`;
+    const res = await get(`/search/issues?q=${encodeURIComponent(`is:pr is:public author:${user} ${q}`)}&per_page=100&sort=created&order=desc`);
+    for (const it of res.items) if (!seen.has(it.html_url)) {
+      seen.set(it.html_url, {created_at: it.created_at, closed_at: it.closed_at, merged_at: (it.pull_request || {}).merged_at, _agent: agent, _reverted: false});
+    }
+    await sleep(6500);
+  }
+  const human = await get(`/search/issues?q=${encodeURIComponent(`is:pr is:public author:${user}`)}&per_page=1`);
+  return {kind: "user", name: user, prs: [...seen.values()], allTotal: human.total_count};
+}
+
+function pct(x) { return x == null ? "–" : (100 * x).toFixed(0) + "%"; }
+
+async function render(card) {
+  const now = new Date();
+  let world = null;
+  try { world = await (await fetch("ledger.json")).json(); } catch (e) {}
+  const pick = s => s && (s.cohorts.agents && Object.values(s.cohorts.agents).some(a => a.scored) ? s.cohorts : s.retro);
+  const base = pick(world);
+  const agents = [...new Set(card.prs.map(p => p._agent).filter(Boolean))].sort();
+  const rows = agents.map(a => ({agent: a, ...stats(card.prs.filter(p => p._agent === a), now)}));
+  const others = card.kind === "repo" ? stats(card.prs.filter(p => !p._agent), now) : null;
+  const all = stats(card.prs.filter(p => p._agent), now);
+  let h = `<h2>${esc(card.name)}</h2>`;
+  if (!agents.length) {
+    h += `<p>No signed agent pull requests found${card.kind === "repo" ? ` in the last ${card.prs.length}` : ""}.</p>`;
+    $("out").innerHTML = h; return;
+  }
+  h += `<table><tr><th>Agent</th><th>Pull requests</th><th>Merged (settled ones)</th><th>Median time to merge</th>${card.kind === "repo" ? "<th>Reverted</th>" : ""}<th>All public GitHub</th></tr>`;
+  for (const r of rows) {
+    const w = base && base.agents[r.agent] && base.agents[r.agent].merged_14d;
+    h += `<tr><td>${esc(r.agent)}</td><td>${r.n}</td><td>${pct(r.rate)}</td><td>${r.medianHours == null ? "–" : r.medianHours < 48 ? r.medianHours.toFixed(1) + " h" : (r.medianHours / 24).toFixed(1) + " d"}</td>${card.kind === "repo" ? `<td>${r.reverted}</td>` : ""}<td>${w ? w.pct + "% merged in 14 days" : "–"}</td></tr>`;
+  }
+  h += `</table>`;
+  if (others) h += `<p>Pull requests without an agent signature in the same window: ${others.n}, ${pct(others.rate)} merged.</p>`;
+  if (card.kind === "repo" && card.since) h += `<p class="muted">Covers pull requests opened since ${esc(card.since.slice(0, 10))}.</p>`;
+  h += `<canvas id="cv" width="1000" height="520"></canvas><p><button id="dl">Download card</button></p>`;
+  $("out").innerHTML = h;
+  draw(card, rows, all, base);
+  $("dl").onclick = () => { const a = document.createElement("a"); a.download = "ai-pr-card.png"; a.href = $("cv").toDataURL("image/png"); a.click(); };
+}
+
+function draw(card, rows, all, base) {
+  const c = $("cv").getContext("2d");
+  c.fillStyle = "#0f172a"; c.fillRect(0, 0, 1000, 520);
+  c.fillStyle = "#fff"; c.font = "bold 38px system-ui"; c.fillText(card.name.slice(0, 40), 50, 80);
+  c.font = "22px system-ui"; c.fillStyle = "#cbd5e1"; c.fillText("AI-agent pull requests: report card", 50, 118);
+  c.font = "bold 64px system-ui"; c.fillStyle = "#7dd3fc"; c.fillText(String(all.n), 50, 210);
+  c.font = "22px system-ui"; c.fillStyle = "#cbd5e1"; c.fillText("signed agent pull requests", 50, 245);
+  c.font = "bold 64px system-ui"; c.fillStyle = "#86efac"; c.fillText(pct(all.rate), 520, 210);
+  c.font = "22px system-ui"; c.fillStyle = "#cbd5e1"; c.fillText("merged, of those settled", 520, 245);
+  let y = 305;
+  c.font = "24px system-ui";
+  for (const r of rows.slice(0, 5)) {
+    c.fillStyle = "#e2e8f0"; c.fillText(r.agent, 50, y);
+    c.fillText(`${r.n} PRs · ${pct(r.rate)} merged`, 300, y);
+    const w = base && base.agents[r.agent] && base.agents[r.agent].merged_14d;
+    if (w) { c.fillStyle = "#94a3b8"; c.fillText(`GitHub-wide ${w.pct}%`, 680, y); }
+    y += 38;
+  }
+  c.font = "18px system-ui"; c.fillStyle = "#94a3b8";
+  c.fillText("OrgCast Ledger · priyanshi507.github.io/orgcast-arena/card.html", 50, 495);
+}
+
+$("f").onsubmit = async e => {
+  e.preventDefault();
+  const q = $("q").value.trim().replace(/^https?:\/\/github\.com\//, "").replace(/\/+$/, "");
+  if (!/^[\w.-]+(\/[\w.-]+)?$/.test(q)) { $("status").textContent = "Type owner/repo or a username."; return; }
+  $("go").disabled = true; $("out").innerHTML = "";
+  try {
+    const card = q.includes("/") ? await repoCard(q) : await userCard(q);
+    $("status").textContent = "";
+    await render(card);
+  } catch (err) { $("status").textContent = err.message; }
+  $("go").disabled = false;
+};
+</script>
+</body>
+</html>
