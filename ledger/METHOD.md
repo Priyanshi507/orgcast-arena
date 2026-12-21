@@ -1,4 +1,4 @@
-# OrgCast Ledger method, version 0.1
+# OrgCast Ledger method, version 0.2
 
 This file is hashed into every sealed daily sample. A change to it is a new version and applies only to samples sealed after the change; earlier samples are always scored by the version they were sealed with.
 
@@ -27,7 +27,11 @@ For day D (UTC), sealed after D ends:
 3. Read each window, oldest first, up to 100 results per window, until 60 candidates are found or the windows run out.
 4. Keep the 30 candidates with the lowest `sha256(owner/repo#number)`. A pull request found by two signatures is kept once, under the first in the table.
 
-The sample, the day's totals and this file's hash are written to `ledger/cohorts/D/cohort.json`, hashed into `SHA256SUMS`, committed, and timestamped on Bitcoin with OpenTimestamps.
+The sample, the day's totals and this file's hash are written to `ledger/cohorts/D/cohort.json`, hashed with the forecasts into `SHA256SUMS`, committed, and timestamped on Bitcoin with OpenTimestamps.
+
+## Forecasts sealed with each sample
+
+From version 0.2, each sealed sample also carries `forecasts.json`: for every pull request still open at sealing, the probability that it is merged within 14 days of being opened. The baseline (`ledger-baseline`) uses only samples whose 14-day results were complete before the day sealed: the agent's merge rate for pull requests open at sealing, refined by the author's association with the repository and by draft state, each level shrunk toward the level above it (two pseudo-observations). Forecasts are hashed into `SHA256SUMS` with the sample and scored by Brier score once that day's 14-day results are complete.
 
 ## Scoring
 

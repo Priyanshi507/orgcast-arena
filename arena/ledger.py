@@ -20,7 +20,7 @@ from pathlib import Path
 from .github import GitHubError, _gh
 from .model import iso, parse_ts
 
-METHOD_VERSION = "0.1"
+METHOD_VERSION = "0.2"
 TARGET = 30
 MAX_WINDOWS = 5
 MIN_WINDOW = 60
@@ -181,11 +181,58 @@ class Ledger:
         }
         self.save(day, "cohort.json", cohort)
         if not self.retro:
+            self.save(day, "forecasts.json", baseline_forecasts(self.root, cohort))
             folder = self.dir(day)
-            lines = [f"{hashlib.sha256((folder / 'cohort.json').read_bytes()).hexdigest()}  cohort.json",
-                     f"{cohort['method_sha256']}  ../../METHOD.md"]
+            lines = [f"{hashlib.sha256((folder / name).read_bytes()).hexdigest()}  {name}"
+                     for name in ("cohort.json", "forecasts.json")]
+            lines.append(f"{cohort['method_sha256']}  ../../METHOD.md")
             (folder / "SHA256SUMS").write_text("\n".join(lines) + "\n")
         return True
+
+
+def _bucket(r):
+    return (r["agent"], r.get("author_association") or "NONE", r.get("draft", False))
+
+
+def history(root, before):
+    """Fourteen-day outcomes of pull requests still open at sealing, from samples whose results are complete."""
+    out = []
+    for kind in ("cohorts", "retro"):
+        led = Ledger(root, kind)
+        for day in led.days():
+            if day >= before:
+                continue
+            merges = led.load(day, "merge-14d.json")
+            if not merges or not merges.get("complete"):
+                continue
+            for r in led.load(day, "cohort.json")["pull_requests"]:
+                m = merges["results"].get(r["id"])
+                if r["state_at_seal"] == "open" and m and m.get("confirmed") and m["outcome"] != "gone":
+                    out.append((r, m["outcome"] == "merged"))
+    return out
+
+
+def baseline_forecasts(root, cohort, prior=2.0):
+    """P(merged within 14 days) for each pull request still open at sealing: its agent's rate, refined by
+    author association and draft state, each level shrunk toward the one above it. Sealed with the sample."""
+    past = history(root, cohort["day"])
+    total = sum(y for _, y in past), len(past)
+    overall = (total[0] + 1) / (total[1] + 2)
+
+    def rate(keyfn, key, parent):
+        ys = [y for r, y in past if keyfn(r) == key]
+        return (sum(ys) + prior * parent) / (len(ys) + prior)
+
+    out = {}
+    for r in cohort["pull_requests"]:
+        if r["state_at_seal"] != "open":
+            continue
+        p = rate(lambda x: x["agent"], r["agent"], overall)
+        p = rate(lambda x: x["agent"] + "|" + (x.get("author_association") or "NONE"),
+                 r["agent"] + "|" + (r.get("author_association") or "NONE"), p)
+        p = rate(_bucket, _bucket(r), p)
+        out[r["id"]] = round(min(0.99, max(0.01, p)), 4)
+    return {"entrant": "ledger-baseline", "trained_on": len(past), "forecasts": out}
 
 
 def _day_end(day):

@@ -56,8 +56,26 @@ def summarize(all_rows):
     return agents
 
 
+def forecast_scores(ledger):
+    """Brier score of the sealed forecasts once their 14-day results are complete, against always saying 50%."""
+    pairs = []
+    for day in ledger.days():
+        fc = ledger.load(day, "forecasts.json")
+        merges = ledger.load(day, "merge-14d.json")
+        if not fc or not merges or not merges.get("complete"):
+            continue
+        for rid, p in fc["forecasts"].items():
+            m = merges["results"].get(rid)
+            if m and m.get("confirmed") and m["outcome"] != "gone":
+                pairs.append((p, 1.0 if m["outcome"] == "merged" else 0.0))
+    if not pairs:
+        return None
+    return {"questions": len(pairs), "brier": round(sum((p - y) ** 2 for p, y in pairs) / len(pairs), 4),
+            "brier_always_50": 0.25}
+
+
 def build(root):
-    data = {}
+    data = {"forecasts": forecast_scores(Ledger(root))}
     for kind in ("cohorts", "retro"):
         led = Ledger(root, kind)
         rs = rows(led)
@@ -71,6 +89,12 @@ def _cell(v):
     if isinstance(v, dict):
         return f"{v['pct']}%<small> ({v['lo']}–{v['hi']}, n={v['n']})</small>"
     return html.escape(str(v))
+
+
+def _forecast_line(f):
+    if not f:
+        return "Each sealed sample also carries a forecast of whether each still-open pull request will merge within 14 days; scores appear when the first results come in."
+    return f"Sealed merge forecasts so far: Brier {f['brier']} on {f['questions']} pull requests (saying 50% every time scores 0.25; lower is better)."
 
 
 COLUMNS = [
@@ -110,6 +134,7 @@ Figures are per agent only. Ranges are 95% intervals. Method: <a href="https://g
 <h2>Sealed in advance</h2>
 <p>{len(live['days'])} daily samples, {live['pull_requests']} pull requests. First 14-day results come due 14 days after the first sample.</p>
 {table(live)}
+<p>{_forecast_line(data["forecasts"])}</p>
 <h2>Retrospective</h2>
 <p>Same method run on earlier days, after the fact. Not sealed in advance, so treat as a first look. {len(retro['days'])} days, {retro['pull_requests']} pull requests.</p>
 {table(retro)}

@@ -120,6 +120,28 @@ class LedgerTest(unittest.TestCase):
         self.assertIn("OrgCast Ledger", (docs / "ledger.html").read_text())
         self.assertEqual(json.loads((docs / "ledger.json").read_text())["cohorts"]["pull_requests"], n)
 
+    def test_forecasts_are_sealed_and_learn_from_past(self):
+        search, _ = fake_search()
+        L = ledger.Ledger(self.root)
+        L.seal("2026-12-20", NOW, search)
+        fc = L.load("2026-12-20", "forecasts.json")
+        self.assertIn("forecasts.json", (self.root / "ledger" / "cohorts" / "2026-12-20" / "SHA256SUMS").read_text())
+        self.assertEqual(fc["trained_on"], 0)
+        self.assertTrue(all(abs(p - 0.5) < 1e-9 for p in fc["forecasts"].values()))
+        c = L.load("2026-12-20", "cohort.json")
+        L.save("2026-12-20", "merge-14d.json", {"complete": True, "results": {
+            r["id"]: {"confirmed": True, "outcome": "merged" if r["agent"] == "codex" else "closed"} for r in c["pull_requests"]}})
+        L.seal("2026-12-21", NOW, search)
+        fc = L.load("2026-12-21", "forecasts.json")["forecasts"]
+        c2 = {r["id"]: r for r in L.load("2026-12-21", "cohort.json")["pull_requests"]}
+        codex = [p for rid, p in fc.items() if c2[rid]["agent"] == "codex"]
+        devin = [p for rid, p in fc.items() if c2[rid]["agent"] == "devin"]
+        self.assertGreater(min(codex), 0.8)
+        self.assertLess(max(devin), 0.2)
+        L.save("2026-12-21", "merge-14d.json", {"complete": True, "results": {
+            rid: {"confirmed": True, "outcome": "merged" if c2[rid]["agent"] == "codex" else "closed"} for rid in c2}})
+        self.assertLess(ledger_board.forecast_scores(L)["brier"], 0.25)
+
     def test_wilson(self):
         w = ledger_board.wilson(5, 10)
         self.assertEqual(w["pct"], 50.0)
