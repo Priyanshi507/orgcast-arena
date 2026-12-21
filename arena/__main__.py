@@ -41,7 +41,7 @@ def open_round(store, rounds, asked_at, skip_repos=(), saved_context=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="arena")
-    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest", "export", "modeltest"])
+    ap.add_argument("command", choices=["daily", "open", "resolve", "site", "backtest", "export", "modeltest", "ledger"])
     ap.add_argument("--asked-at", help="ISO time for `open`; defaults to now")
     ap.add_argument("--from", dest="first", help="first ask time for `backtest` (ISO)")
     ap.add_argument("--days", type=int, default=30, help="rounds to replay in `backtest`")
@@ -51,6 +51,9 @@ def main(argv=None):
     ap.add_argument("--n", type=int, default=300, help="test-split questions for `modeltest`")
     ap.add_argument("--budget", type=int, default=250, help="most requests one `modeltest` run may send")
     ap.add_argument("--minutes", type=int, default=270, help="stop starting new requests after this long")
+    ap.add_argument("--retro-days", type=int, default=0, help="for `ledger`: also sample this many past days, unsealed")
+    ap.add_argument("--retro-end", help="for `ledger`: last retrospective day (YYYY-MM-DD)")
+    ap.add_argument("--limit", type=int, default=220, help="for `ledger`: most pull requests scored in one run")
     ap.add_argument("--root", default=str(ROOT))
     args = ap.parse_args(argv)
     root = Path(args.root)
@@ -90,6 +93,27 @@ def main(argv=None):
         models = [m.strip() for m in args.models.split(",") if m.strip()]
         from .modeltest import keys_from
         modeltest(models, args.n, args.budget, args.minutes, keys_from(os.environ), root, now.date().isoformat())
+        return
+    elif args.command == "ledger":
+        from datetime import timedelta
+        from .ledger import Ledger, score_due
+        from .ledger_board import write
+        live = Ledger(root)
+        yesterday = (now - timedelta(days=1)).date().isoformat()
+        if live.seal(yesterday, now):
+            print(f"ledger: sealed {yesterday}")
+        retro = Ledger(root, "retro")
+        if args.retro_days:
+            from datetime import date
+            last = date.fromisoformat(args.retro_end)
+            for i in range(args.retro_days):
+                day = (last - timedelta(days=i)).isoformat()
+                if retro.seal(day, now):
+                    print(f"ledger: retrospective sample {day}")
+        n = score_due(live, now, limit=args.limit)
+        n += score_due(retro, now, limit=max(0, args.limit - n))
+        print(f"ledger: scored {n}")
+        write(root, root / "docs", iso(now))
         return
     elif args.command == "export":
         from .export import export

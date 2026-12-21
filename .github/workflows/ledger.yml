@@ -1,0 +1,59 @@
+name: Ledger
+
+on:
+  schedule:
+    # Later runs on the same day are backups; a day is sealed once.
+    - cron: "23 3,9,15,21 * * *"
+  workflow_dispatch:
+    inputs:
+      retro_days:
+        description: "Also sample this many past days, unsealed (0 for none)"
+        default: "0"
+      retro_end:
+        description: "Last retrospective day (YYYY-MM-DD)"
+        default: ""
+      limit:
+        description: "Most pull requests scored in this run"
+        default: "220"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Seal yesterday's sample, score what has come due, rebuild the page
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python -m arena ledger \
+            --retro-days "${{ inputs.retro_days || '0' }}" \
+            --retro-end "${{ inputs.retro_end }}" \
+            --limit "${{ inputs.limit || '220' }}"
+      - name: Timestamp sealed samples on Bitcoin with OpenTimestamps
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet opentimestamps-client
+          for f in ledger/cohorts/*/SHA256SUMS; do [ -e "$f" ] || continue; [ -e "$f.ots" ] || ots stamp "$f" || true; done
+          for f in ledger/cohorts/*/SHA256SUMS.ots; do [ -e "$f" ] || continue; ots upgrade "$f" || true; done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ledger docs/ledger.json docs/ledger.html
+          git diff --cached --quiet || git commit -m "Ledger $(date -u +%F)"
+          git pull --rebase --quiet
+          git push

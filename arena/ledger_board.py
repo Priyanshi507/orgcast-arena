@@ -1,0 +1,120 @@
+"""Per-agent summary of the Ledger, written to docs/ledger.json and docs/ledger.html. Agents only, never people."""
+
+import html
+import json
+import math
+from statistics import median
+
+from .ledger import Ledger, SIGNATURES
+
+AGENTS = sorted({a for a, _, _ in SIGNATURES.values()})
+
+
+def wilson(k, n, z=1.96):
+    if not n:
+        return None
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return {"k": k, "n": n, "pct": round(100 * p, 1), "lo": round(100 * max(0, c - h), 1), "hi": round(100 * min(1, c + h), 1)}
+
+
+def rows(ledger):
+    out = []
+    for day in ledger.days():
+        cohort = ledger.load(day, "cohort.json")
+        merges = (ledger.load(day, "merge-14d.json") or {}).get("results", {})
+        reverts = (ledger.load(day, "revert-30d.json") or {}).get("results", {})
+        for r in cohort["pull_requests"]:
+            m = merges.get(r["id"])
+            out.append({**r, "day": day, "merge": m, "revert": reverts.get(r["id"])})
+    return out
+
+
+def summarize(all_rows):
+    agents = {}
+    for agent in AGENTS:
+        rs = [r for r in all_rows if r["agent"] == agent]
+        scored = [r for r in rs if r["merge"] and r["merge"].get("confirmed") and r["merge"]["outcome"] != "gone"]
+        merged = [r for r in scored if r["merge"]["outcome"] == "merged"]
+        known_self = [r for r in merged if r["merge"].get("self_merged") is not None]
+        starred = [r for r in scored if (r["merge"].get("repo_stars") or 0) >= 10]
+        rev = [r for r in merged if r["revert"]]
+        sizes = [(r["merge"].get("additions") or 0) + (r["merge"].get("deletions") or 0) for r in scored]
+        agents[agent] = {
+            "sampled": len(rs),
+            "scored": len(scored),
+            "merged_14d": wilson(len(merged), len(scored)),
+            "closed_unmerged_14d": wilson(sum(r["merge"]["outcome"] == "closed" for r in scored), len(scored)),
+            "merged_reviewed_by_other": wilson(sum(r["merge"]["reviewed_by_other"] for r in merged), len(merged)),
+            "merged_by_own_author": wilson(sum(r["merge"]["self_merged"] for r in known_self), len(known_self)),
+            "merged_14d_in_repos_10_stars": wilson(sum(r["merge"]["outcome"] == "merged" for r in starred), len(starred)),
+            "reverted_30d": wilson(sum(r["revert"]["reverted"] for r in rev), len(rev)),
+            "median_lines_changed": median(sizes) if sizes else None,
+        }
+    return agents
+
+
+def build(root):
+    data = {}
+    for kind in ("cohorts", "retro"):
+        led = Ledger(root, kind)
+        rs = rows(led)
+        data[kind] = {"days": led.days(), "pull_requests": len(rs), "agents": summarize(rs)}
+    return data
+
+
+def _cell(v):
+    if v is None:
+        return "–"
+    if isinstance(v, dict):
+        return f"{v['pct']}%<small> ({v['lo']}–{v['hi']}, n={v['n']})</small>"
+    return html.escape(str(v))
+
+
+COLUMNS = [
+    ("scored", "Scored"),
+    ("merged_14d", "Merged in 14 days"),
+    ("merged_14d_in_repos_10_stars", "Merged, repos with 10+ stars"),
+    ("merged_reviewed_by_other", "Merged with a review by someone else"),
+    ("merged_by_own_author", "Merged by its own author"),
+    ("reverted_30d", "Reverted within 30 days"),
+    ("median_lines_changed", "Median lines changed"),
+]
+
+
+def table(section):
+    head = "".join(f"<th>{html.escape(t)}</th>" for _, t in COLUMNS)
+    body = ""
+    for agent, s in section["agents"].items():
+        body += f"<tr><td>{html.escape(agent)}</td>" + "".join(f"<td>{_cell(s[k])}</td>" for k, _ in COLUMNS) + "</tr>"
+    return f"<table><tr><th>Agent</th>{head}</tr>{body}</table>"
+
+
+def write(root, docs, generated):
+    data = build(root)
+    data["generated"] = generated
+    (docs / "ledger.json").write_text(json.dumps(data, indent=1) + "\n")
+    live, retro = data["cohorts"], data["retro"]
+    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrgCast Ledger: what happens to AI-agent pull requests</title>
+<style>body{{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:#222}}
+table{{border-collapse:collapse;width:100%;margin:1rem 0}}td,th{{border-bottom:1px solid #ddd;padding:.4rem;text-align:left;vertical-align:top}}
+small{{color:#777}}code{{background:#f4f4f4;padding:0 .2rem}}</style></head><body>
+<h1>OrgCast Ledger</h1>
+<p>What happens to pull requests written by coding agents on public GitHub. Every day a sample of the previous day's
+agent pull requests is sealed, with the scoring method's hash, before anyone knows their fate, and timestamped on Bitcoin.
+They are scored 14 days later (merged, reviewed, merged by their own author) and checked for reverts 30 days after merging.
+Figures are per agent only. Ranges are 95% intervals. Method: <a href="https://github.com/Priyanshi507/orgcast-arena/blob/main/ledger/METHOD.md">METHOD.md</a>.</p>
+<h2>Sealed in advance</h2>
+<p>{len(live['days'])} daily samples, {live['pull_requests']} pull requests. First 14-day results come due 14 days after the first sample.</p>
+{table(live)}
+<h2>Retrospective</h2>
+<p>Same method run on earlier days, after the fact. Not sealed in advance, so treat as a first look. {len(retro['days'])} days, {retro['pull_requests']} pull requests.</p>
+{table(retro)}
+<p><small>Updated {html.escape(generated)}. A signature only shows when the agent left one; unsigned agent work is not counted.
+A merge rate is not a quality score on its own: an author merging their own agent's work is common, so that share is shown beside it.</small></p>
+</body></html>
+"""
+    (docs / "ledger.html").write_text(page)

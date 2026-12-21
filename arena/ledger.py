@@ -1,0 +1,315 @@
+"""OrgCast Ledger: what happens to AI-agent pull requests after they are opened, tracked live.
+
+Each day a sample of the previous day's public pull requests that carry a coding agent's signature is
+written down and sealed before anyone knows what will happen to them, together with the hash of the
+method that will score them (ledger/METHOD.md). Fourteen days later each one is scored: merged or not,
+reviewed by anyone other than its author, merged by its own author. Thirty days later every merged one is
+checked for a revert. Because the sample and the method are fixed first, nobody can pick the pull requests
+or the measurement after seeing the results.
+
+Only public data is read, through GitHub's search and REST APIs, within their rate limits. Nothing is
+written to any other repository. Author names are kept only as a salted hash.
+"""
+
+import hashlib
+import json
+import random
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from .github import GitHubError, _gh
+from .model import iso, parse_ts
+
+METHOD_VERSION = "0.1"
+TARGET = 30
+MAX_WINDOWS = 5
+MIN_WINDOW = 60
+MERGE_DAYS = 14
+REVERT_DAYS = 30
+SCORE_LIMIT = 220
+
+# signature -> (agent, search qualifier, how the signature is confirmed)
+SIGNATURES = {
+    "claude-code-line": ("claude-code", '"Generated with Claude Code" in:body', "body"),
+    "claude-code-branch": ("claude-code", "head:claude/", "branch:claude/"),
+    "codex-branch": ("codex", "head:codex/", "branch:codex/"),
+    "cursor-branch": ("cursor", "head:cursor/", "branch:cursor/"),
+    "copilot-branch": ("copilot", "head:copilot/", "branch:copilot/"),
+    "devin-app": ("devin", "author:app/devin-ai-integration", "author:devin-ai-integration[bot]"),
+    "opencode-branch": ("opencode", "head:opencode/", "branch:opencode/"),
+}
+BODY_MARKERS = ("generated with [claude code]", "generated with claude code")
+
+
+def _salt():
+    return "orgcast-ledger-v0"
+
+
+def author_hash(login):
+    return hashlib.sha256(f"{_salt()}|{login.lower()}".encode()).hexdigest()[:16]
+
+
+def search(query, per_page=100, page=1):
+    from .github import PAUSE
+    import time
+    data = _gh(["-X", "GET", "search/issues", "-f", f"q={query}", "-f", f"per_page={per_page}",
+                "-f", f"page={page}", "-f", "sort=created", "-f", "order=asc"])
+    time.sleep(PAUSE)
+    return data
+
+
+def _seed(day, signature):
+    return int(hashlib.sha256(f"{day}|{signature}|{METHOD_VERSION}".encode()).hexdigest()[:16], 16)
+
+
+def windows(day, signature, total, start):
+    """Random windows inside the day, sized so each holds about twice the target; seeded, so anyone can redo them."""
+    length = max(MIN_WINDOW, min(86400, int(86400 * TARGET * 2 / max(total, 1))))
+    rng = random.Random(_seed(day, signature))
+    out = []
+    for _ in range(MAX_WINDOWS):
+        offset = rng.randrange(0, 86400 - length + 1) if length < 86400 else 0
+        a = start + timedelta(seconds=offset)
+        out.append((a, a + timedelta(seconds=length - 1)))
+        if length >= 86400:
+            break
+    return out
+
+
+def _repo(item):
+    return item["repository_url"].split("/repos/", 1)[1]
+
+
+def record(item, signature, sealed_at):
+    agent, _, confirm = SIGNATURES[signature]
+    repo = _repo(item)
+    pr = item.get("pull_request") or {}
+    user = item.get("user") or {}
+    body = (item.get("body") or "").lower()
+    merged_at = parse_ts(pr.get("merged_at"))
+    closed_at = parse_ts(item.get("closed_at"))
+    state = "merged" if merged_at else ("closed" if closed_at else "open")
+    return {
+        "id": f"{repo}#{item['number']}",
+        "repo": repo,
+        "number": item["number"],
+        "agent": agent,
+        "signature": signature,
+        "created_at": item["created_at"],
+        "author": author_hash(user.get("login", "")),
+        "author_is_bot": user.get("type") == "Bot",
+        "author_association": item.get("author_association"),
+        "draft": bool(item.get("draft")),
+        "body_marker": any(m in body for m in BODY_MARKERS),
+        "state_at_seal": state,
+        "sealed_at": iso(sealed_at),
+    }
+
+
+def _pick(items, n):
+    return sorted(items, key=lambda r: hashlib.sha256(r["id"].encode()).hexdigest())[:n]
+
+
+def sample_signature(day, signature, sealed_at, search_fn=search):
+    _, qualifier, confirm = SIGNATURES[signature]
+    start = datetime.fromisoformat(day).replace(tzinfo=timezone.utc)
+    base = f"is:pr is:public {qualifier}"
+    total = search_fn(f"{base} created:{day}", per_page=1)["total_count"]
+    seen = {}
+    for a, b in windows(day, signature, total, start):
+        res = search_fn(f"{base} created:{iso(a)}..{iso(b)}")
+        for it in res["items"]:
+            r = record(it, signature, sealed_at)
+            if confirm == "body" and not r["body_marker"]:
+                continue
+            seen[r["id"]] = r
+        if len(seen) >= TARGET * 2:
+            break
+    return total, _pick(list(seen.values()), TARGET)
+
+
+def method_hash(root):
+    return hashlib.sha256((Path(root) / "ledger" / "METHOD.md").read_bytes()).hexdigest()
+
+
+class Ledger:
+    def __init__(self, root, kind="cohorts"):
+        self.root = Path(root)
+        self.base = self.root / "ledger" / kind
+        self.retro = kind == "retro"
+
+    def dir(self, day):
+        return self.base / day
+
+    def days(self):
+        return sorted(p.name for p in self.base.iterdir() if p.is_dir()) if self.base.exists() else []
+
+    def load(self, day, name):
+        p = self.dir(day) / name
+        return json.loads(p.read_text()) if p.exists() else None
+
+    def save(self, day, name, data):
+        p = self.dir(day) / name
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n")
+
+    def seal(self, day, now, search_fn=search):
+        """Write a day's sample once. Sealed cohorts also get SHA256SUMS, later timestamped on Bitcoin."""
+        if self.load(day, "cohort.json") is not None:
+            return False
+        rows, totals = [], {}
+        for sig in SIGNATURES:
+            try:
+                totals[sig], picked = sample_signature(day, sig, now, search_fn)
+            except GitHubError as e:
+                totals[sig] = None
+                print(f"ledger {day} {sig}: {str(e)[:200]}")
+                continue
+            rows.extend(picked)
+        by_id = {}
+        for r in rows:
+            by_id.setdefault(r["id"], r)
+        cohort = {
+            "day": day,
+            "sealed_at": iso(now),
+            "retrospective": self.retro,
+            "method_version": METHOD_VERSION,
+            "method_sha256": method_hash(self.root),
+            "target_per_signature": TARGET,
+            "daily_totals": totals,
+            "pull_requests": sorted(by_id.values(), key=lambda r: r["id"]),
+        }
+        self.save(day, "cohort.json", cohort)
+        if not self.retro:
+            folder = self.dir(day)
+            lines = [f"{hashlib.sha256((folder / 'cohort.json').read_bytes()).hexdigest()}  cohort.json",
+                     f"{cohort['method_sha256']}  ../../METHOD.md"]
+            (folder / "SHA256SUMS").write_text("\n".join(lines) + "\n")
+        return True
+
+
+def _day_end(day):
+    return datetime.fromisoformat(day).replace(tzinfo=timezone.utc) + timedelta(days=1)
+
+
+def score_merge(r, pull, reviews):
+    """Fourteen-day outcome of one pull request, from its REST record and its reviews."""
+    created = parse_ts(r["created_at"])
+    merged = parse_ts(pull.get("merged_at"))
+    closed = parse_ts(pull.get("closed_at"))
+    deadline = created + timedelta(days=MERGE_DAYS)
+    author = (pull.get("user") or {}).get("login", "")
+    head = ((pull.get("head") or {}).get("ref") or "")
+    confirm = SIGNATURES[r["signature"]][2]
+    if confirm.startswith("branch:"):
+        confirmed = head.lower().startswith(confirm.split(":", 1)[1])
+    elif confirm.startswith("author:"):
+        confirmed = author.lower() == confirm.split(":", 1)[1]
+    else:
+        confirmed = r["body_marker"]
+    if merged and merged <= deadline:
+        outcome = "merged"
+    elif closed and closed <= deadline:
+        outcome = "closed"
+    else:
+        outcome = "open"
+    merger = (pull.get("merged_by") or {}).get("login")
+    human_author = (pull.get("user") or {}).get("type") != "Bot"
+    reviewers = {(x.get("user") or {}).get("login") for x in reviews if x.get("state") != "PENDING"}
+    reviewers = {x for x in reviewers if x and x != author and not x.endswith("[bot]")}
+    base = (pull.get("base") or {}).get("repo") or {}
+    return {
+        "confirmed": confirmed,
+        "outcome": outcome,
+        "merged_at": iso(merged) if merged and merged <= deadline else None,
+        "self_merged": (merger == author) if (outcome == "merged" and human_author and merger) else None,
+        "reviewed_by_other": bool(reviewers),
+        "additions": pull.get("additions"),
+        "deletions": pull.get("deletions"),
+        "changed_files": pull.get("changed_files"),
+        "repo_stars": base.get("stargazers_count"),
+        "repo_owner_type": (base.get("owner") or {}).get("type"),
+        "merge_commit_sha": pull.get("merge_commit_sha") if outcome == "merged" else None,
+    }
+
+
+def score_revert(r, merge, pr_hits, commit_hits):
+    """Thirty-day revert check: a revert pull request or commit dated within the window."""
+    merged = parse_ts(merge["merged_at"])
+    deadline = merged + timedelta(days=REVERT_DAYS)
+    dates = [parse_ts(h.get("created_at")) for h in pr_hits]
+    dates += [parse_ts(((h.get("commit") or {}).get("committer") or {}).get("date")) for h in commit_hits]
+    dates = [d for d in dates if d and merged <= d <= deadline]
+    return {"reverted": bool(dates), "reverted_at": iso(min(dates)) if dates else None}
+
+
+def fetch_merge(r):
+    pull = _gh([f"repos/{r['repo']}/pulls/{r['number']}"])
+    reviews = _gh(["-X", "GET", f"repos/{r['repo']}/pulls/{r['number']}/reviews", "-f", "per_page=100"])
+    return pull, reviews
+
+
+def fetch_revert(r, merge):
+    prs = search(f'repo:{r["repo"]} is:pr "Reverts {r["repo"]}#{r["number"]}"', per_page=20)["items"]
+    commits = []
+    sha = merge.get("merge_commit_sha")
+    if sha:
+        from .github import PAUSE
+        import time
+        commits = _gh(["-X", "GET", "search/commits", "-f", f'q=repo:{r["repo"]} "This reverts commit {sha}"',
+                       "-f", "per_page=20"]).get("items", [])
+        time.sleep(PAUSE)
+    return prs, commits
+
+
+def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fetch_revert):
+    """Score whatever has come due, at most `limit` pull requests a run, resuming where the last run stopped."""
+    done = 0
+    for day in ledger.days():
+        cohort = ledger.load(day, "cohort.json")
+        if not cohort:
+            continue
+        end = _day_end(day)
+        if now >= end + timedelta(days=MERGE_DAYS):
+            res = ledger.load(day, "merge-14d.json") or {"complete": False, "results": {}}
+            if not res["complete"]:
+                for r in cohort["pull_requests"]:
+                    if r["id"] in res["results"]:
+                        continue
+                    if done >= limit:
+                        break
+                    try:
+                        res["results"][r["id"]] = score_merge(r, *merge_fn(r))
+                    except GitHubError as e:
+                        if "404" in str(e) or "Not Found" in str(e):
+                            res["results"][r["id"]] = {"confirmed": False, "outcome": "gone"}
+                        else:
+                            print(f"ledger {r['id']}: {str(e)[:160]}")
+                            continue
+                    done += 1
+                res["complete"] = all(r["id"] in res["results"] for r in cohort["pull_requests"])
+                if res["complete"]:
+                    res["scored_at"] = iso(now)
+                ledger.save(day, "merge-14d.json", res)
+        merges = ledger.load(day, "merge-14d.json")
+        if merges and merges["complete"]:
+            due = [(rid, m) for rid, m in merges["results"].items()
+                   if m.get("outcome") == "merged" and parse_ts(m["merged_at"]) + timedelta(days=REVERT_DAYS) <= now]
+            if due:
+                res = ledger.load(day, "revert-30d.json") or {"results": {}}
+                rows = {r["id"]: r for r in cohort["pull_requests"]}
+                for rid, m in due:
+                    if rid in res["results"]:
+                        continue
+                    if done >= limit:
+                        break
+                    try:
+                        res["results"][rid] = score_revert(rows[rid], m, *revert_fn(rows[rid], m))
+                    except GitHubError as e:
+                        print(f"ledger revert {rid}: {str(e)[:160]}")
+                        continue
+                    done += 1
+                res["complete"] = len(res["results"]) == sum(1 for _, m in merges["results"].items()
+                                                              if m.get("outcome") == "merged")
+                ledger.save(day, "revert-30d.json", res)
+    return done

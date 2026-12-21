@@ -13,6 +13,18 @@ Because each question is about something that has not happened yet, no model can
 5. **Resolve.** Fourteen days later the workflow reads each pull request from the GitHub API and records whether it merged in time.
 6. **Score.** `docs/index.html` and `docs/leaderboard.json` rank entrants by Brier score and log loss, and show each entrant's gain over the author-history baseline on the questions both answered, with a 95% bootstrap interval.
 
+## OrgCast Ledger: what happens to AI-agent pull requests
+
+The arena forecasts 20 projects. The Ledger watches the whole of public GitHub. Every day it takes a sample of the previous day's pull requests that carry a coding agent's signature (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode), and seals it with the hash of its scoring method before anyone knows what will happen to them. Fourteen days later each one is scored: merged or not, reviewed by someone other than its author, merged by its own author. Thirty days after each merge it is checked for a revert.
+
+Studies of agent code so far are one-off snapshots, and one of them showed that a single measurement choice can flip the verdict. Fixing the sample and the method first, and timestamping both on Bitcoin, removes that freedom.
+
+- Method: [`ledger/METHOD.md`](ledger/METHOD.md)
+- Sealed samples: `ledger/cohorts/<day>/` (`cohort.json`, `SHA256SUMS`, `.ots`); outcomes in `merge-14d.json` and `revert-30d.json`
+- Page: [priyanshi507.github.io/orgcast-arena/ledger.html](https://priyanshi507.github.io/orgcast-arena/ledger.html)
+
+It reads public data only, within GitHub's API limits, writes nothing to any other repository, keeps author accounts only as a salted hash, and reports per agent, never per person.
+
 ## Enter the arena
 
 Anyone can forecast, with any method: a model, a triage tool, a market or your own judgement.

@@ -1,0 +1,51 @@
+# OrgCast Ledger method, version 0.1
+
+This file is hashed into every sealed daily sample. A change to it is a new version and applies only to samples sealed after the change; earlier samples are always scored by the version they were sealed with.
+
+## Who counts as an agent
+
+A public pull request counts when it carries one of these signatures, found through GitHub search:
+
+| Signature | Agent | Search | Confirmed at scoring by |
+|---|---|---|---|
+| claude-code-line | Claude Code | `"Generated with Claude Code" in:body` | the line in the description at sealing |
+| claude-code-branch | Claude Code | `head:claude/` | head branch starts with `claude/` |
+| codex-branch | Codex | `head:codex/` | head branch starts with `codex/` |
+| cursor-branch | Cursor | `head:cursor/` | head branch starts with `cursor/` |
+| copilot-branch | Copilot coding agent | `head:copilot/` | head branch starts with `copilot/` |
+| devin-app | Devin | `author:app/devin-ai-integration` | author is `devin-ai-integration[bot]` |
+| opencode-branch | OpenCode | `head:opencode/` | head branch starts with `opencode/` |
+
+Agents that leave no signature, and users who remove it, are not counted. Pull requests whose signature is not confirmed at scoring are dropped from every figure.
+
+## Sampling
+
+For day D (UTC), sealed after D ends:
+
+1. Count the day's matches for each signature (`created:D`).
+2. Choose up to 5 windows inside D, each sized to hold about 60 matches (at least 60 seconds), with start times from a random generator seeded by `sha256(D | signature | version)`. Anyone can recompute them.
+3. Read each window, oldest first, up to 100 results per window, until 60 candidates are found or the windows run out.
+4. Keep the 30 candidates with the lowest `sha256(owner/repo#number)`. A pull request found by two signatures is kept once, under the first in the table.
+
+The sample, the day's totals and this file's hash are written to `ledger/cohorts/D/cohort.json`, hashed into `SHA256SUMS`, committed, and timestamped on Bitcoin with OpenTimestamps.
+
+## Scoring
+
+**At 14 days** after D ends, each pull request is read from the GitHub REST API:
+
+- `merged`: merged within 14 days of being opened; `closed`: closed unmerged within 14 days; `open`: neither; `gone`: no longer readable.
+- `reviewed_by_other`: at least one submitted review by an account other than the author and not a bot.
+- `self_merged`: for a human author, whether the merge was done by the author's own account.
+- Size (additions, deletions, files) and the repository's star count and owner type, as they are when read.
+
+**At 30 days** after each merge, it counts as `reverted` if, within those 30 days, the repository has a pull request whose description says `Reverts owner/repo#number`, or a commit whose message says `This reverts commit <merge commit>`. Reverts written another way are missed, so this is a lower bound.
+
+## Reporting
+
+Figures are per agent, never per person, with 95% Wilson intervals. Author accounts are stored only as a salted hash. Retrospective runs of this method on past days are reported separately and are not sealed.
+
+## Limits
+
+- GitHub search can lag and caps results; windows are read in order of creation.
+- Merge rate is not quality: repositories differ, and authors often merge their own agent's work. The self-merge and review shares are shown so readers can see that.
+- Star counts and sizes are read at scoring time, not at sealing.
