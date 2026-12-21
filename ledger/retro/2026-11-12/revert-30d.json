@@ -1,0 +1,629 @@
+{
+ "complete": false,
+ "results": {
+  "2AMLogic/frenkel#523": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "AArnott/Nerdbank.JsonRpc#183": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "AhmadDaneil/KKK_os#371": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:38:56Z"
+  },
+  "AhmadDaneil/KKK_os#372": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ArcaneArts/Retina#446": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:40:27Z"
+  },
+  "AudeNoiray/AudeNoiray.github.io#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BerriAI/litellm#51407": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BerriAI/litellm#51410": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ChristosAntonopoulos/Anchor#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Clarke-ro/ozaa#90": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Cowastro/Kotlov#201": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:39:55Z"
+  },
+  "Devolutions/devolutions-terminal#66": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Devolutions/jiffshot#93": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DrBradStanfield/roadmap#1435": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T18:15:25Z"
+  },
+  "Fernandofarfan/ai-job-matching-platform#68": {
+   "reverted": true,
+   "reverted_at": "2026-11-14T03:44:12Z"
+  },
+  "Fernandofarfan/ai-job-matching-platform#69": {
+   "reverted": true,
+   "reverted_at": "2026-11-14T03:44:17Z"
+  },
+  "GreatTA1998/explanations.io#89": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Gustah-araujo/fin#50": {
+   "reverted": true,
+   "reverted_at": "2026-11-13T09:43:10Z"
+  },
+  "HoeTee/shipwright#32": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "HowTo-Software/application.panel-ptero#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Idan84/Mercenaires#766": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:52:20Z"
+  },
+  "Jason-ZhangHaobo/data-platform-demo#408": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Jonathanvwersch/open-academy#126": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T16:38:46Z"
+  },
+  "KingOfTheNerds32/home_data_logger#41": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:49:02Z"
+  },
+  "Knihalani/Eden#287": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LSantha/jnode_ai#925": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "MBeji/yahia-quest-content#829": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:49:39Z"
+  },
+  "Miguel-Shinyenyi/umwayi-os#62": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Mubelotix/SimRepo#53": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Muhammadninja/MatorUI-#30": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:56:20Z"
+  },
+  "Nemil21/spigot#74": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "OnurByte/Tehom#28": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/lintel-desktop#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/lintel-desktop#24": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T12:08:09Z"
+  },
+  "Phazzie/streetroyalty#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Quantinuum/hugr#3345": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "RajaSailor/trading-bot#64": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ReouxBok/ScreenAI#249": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Rovinos-AI/rovinos-ai-harness#773": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Rovinos-AI/rovinos-ai-harness#774": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SatanLittleHelper/ai-dev-kit#88": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Shingi-Michael/demesne-cli#618": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:48:20Z"
+  },
+  "SquashMerge/trellis#926": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:42:30Z"
+  },
+  "Stealthx3/icefin-player#122": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SuperStudio/SuperConnectX#336": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:48:53Z"
+  },
+  "Takazudo/zudo-front-builder#4698": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Terb-13/fortis-solutions-group_portal-prototype-chat#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Trasperioooooon/MineDeck#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Tursunov006/EduYuz#23": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:49:12Z"
+  },
+  "Yukoval-Dakia/the-learning-project#2863": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "YuvrajxGarg/lut#2": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:55:14Z"
+  },
+  "YuvrajxGarg/stm#2": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:55:20Z"
+  },
+  "ZiggsAI/sdk#161": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "aa0968111723-prog/forge-bloom-quiet-falcon#141": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "abai45/ai-for-developers-project-387#22": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "abai45/ai-for-developers-project-387#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "abhishekwasu-hue/AdvanceTradingPlatform#1030": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "abuzuhri/GlobalTradeTax#26": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "aiaimimi0920/SpringBok#152": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "akordi/portal#107": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "andrewrong/optdesk#1846": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:08:14Z"
+  },
+  "ann-corporation/Smeta-tizimi#381": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:17:06Z"
+  },
+  "annebringsvaer/Risiko-onboarding-mvp#5": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:45:39Z"
+  },
+  "antgroup/vsag#3339": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "antvis/Sive#35": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#510": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#512": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T18:59:22Z"
+  },
+  "automagik-si/automagik#1131": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:32:33Z"
+  },
+  "b-copeland/untitled-project#119": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "babisingh/artgene-archive#49": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T17:41:33Z"
+  },
+  "benbirt/tlog-viewer#24": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:39:39Z"
+  },
+  "bjornramberg/omakaiju#70": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "calca/caravella#705": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:56:52Z"
+  },
+  "cassia9/bookr#49": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "cjmalloy/jasper-app#374": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "compute-verification/verity#9466": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "compute-verification/verity#9468": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "danything/outboard#29": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "dawninthemoon/ProjectC#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "den-run-ai/pystachy#1362": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "earthboundtrev/integral#276": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T02:56:29Z"
+  },
+  "echohello-dev/backstage#125": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "edsel9ra/bracket-craft#66": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T19:32:02Z"
+  },
+  "ethanhubin/rivo-relay#115": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:39:08Z"
+  },
+  "falmonmickael260-commits/bombshift#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "fsggb/ScoutMap#20": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "genffy/annhub#192": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:31:02Z"
+  },
+  "greg-e/limosa.work#70": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "gregorydcastro-cpu/RFI-iphone#129": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T20:54:48Z"
+  },
+  "gusdecool/ai-skill#52": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "harmony-contrib/ohos-qemu#32": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T11:25:36Z"
+  },
+  "heymrun/heym#892": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#36": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T15:36:58Z"
+  },
+  "hubra-app/hubra.club#17": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:52:23Z"
+  },
+  "hva73/invest#79": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "igorjpimenta/winch#69": {
+   "reverted": true,
+   "reverted_at": "2026-11-13T14:27:46Z"
+  },
+  "inathael-58/SillyTavern-PersonaWeaver#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "intrepion/kata-animal-crossing-new-horizons-clone-codex-openai-gpt-5.5-light#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "intrepion/kata-app-inspired-by-jsfxr-codex-dot#1": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:21:55Z"
+  },
+  "iriss22/ai-for-developers-project-387#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "its-camilo/observatorio-empleo-fce#6": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T20:44:32Z"
+  },
+  "jakildev/IrredenEngine#5065": {
+   "reverted": true,
+   "reverted_at": "2026-11-15T23:57:51Z"
+  },
+  "jamesalmeida/imessage-relay#3": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T20:46:04Z"
+  },
+  "jdk1021/city-model-converter#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "johnarleyburns/parso-workout-ios-app#656": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:18:17Z"
+  },
+  "k-raj-25/mat-legal-network-v2#10": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:14:48Z"
+  },
+  "kavsrd13/operationalize-ml-models-labs#1": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:59:35Z"
+  },
+  "kayhase015497/war-industry-news#283": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:24:15Z"
+  },
+  "keatohn/baggins-and-allies#182": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "keatohn/baggins-and-allies#183": {
+   "reverted": true,
+   "reverted_at": "2026-11-16T20:04:33Z"
+  },
+  "kkklich/OLXAPI#35": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kodmial/continuum#451": {
+   "reverted": true,
+   "reverted_at": "2026-11-14T01:47:38Z"
+  },
+  "kody-hq/kody#5121": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kwesiRutledge/brom_drake-py#88": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T01:32:18Z"
+  },
+  "letterstory/lettersprite#121": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lightdash/lightdash#32451": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "liyongshang44-max/GEOX#3771": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lloydrichards/proj_home-lab#16": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lugosi/FamilyBoard#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "makr-code/ThemisDB#8077": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mdrumond/RSIAgent#444": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mlflow/mlflow#27707": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "monochrome-muncher/hivemind#411": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mvanhorn/agent-tincan#229": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "n-uf/cl_quick_home#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "open-energy-transition/demandcast#385": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "oreusa/usagi-fudosan-media#743": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "overnightworks/songmaker#3031": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "plugye980/MC-Easy-Server#35": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T08:49:03Z"
+  },
+  "potatoman03/busk#32": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rafapignataro/lsystem-plants#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rasidi3112/mars-2100#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rchambers-dev/GTA-Portal#34": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "remioravec/ALexandre-Zuili#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rhisijmuiden/mailfilter#43": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:00:18Z"
+  },
+  "rooholf/kayooh#59": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ryanoverleese/acre-ops#56": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T02:39:22Z"
+  },
+  "semihguresci/VulkanSceneRenderer#128": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:38:51Z"
+  },
+  "severinlindenmann/orch#600": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:42:12Z"
+  },
+  "shihangw/tolean#169": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "shohei0205/yamamuki-data#107": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "srz-zumix/gh-secret-kit#179": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "sthoms12/CF-M365-Barometer#25": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T02:40:20Z"
+  },
+  "szheliab/DNIPRO_CEK_PARSER#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tashivxo/crosswithswag#15": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "taviv/ct_aws_db#46": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "terralist/terralist#1023": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "unautomated-agent/FireLite-IPTV#15": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T16:41:03Z"
+  },
+  "wenwei4046/Venture-Portal#1023": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "woorichicken/CLI_manager#121": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xberg-io/xberg#3032": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xberg-io/xberg#3053": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xdoubleu/tools.xdoubleu.com#3004": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yashaswi-khurana/SyncAlly#272": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T09:40:45Z"
+  },
+  "zehuac2/finance-tools#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "zeroae/ci-runner#1": {
+   "reverted": true,
+   "reverted_at": "2026-11-12T10:16:27Z"
+  }
+ }
+}
