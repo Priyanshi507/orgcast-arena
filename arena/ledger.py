@@ -23,6 +23,7 @@ from .model import iso, parse_ts
 METHOD_VERSION = "0.2"
 TARGET = 30
 MAX_WINDOWS = 5
+PER_SOURCE = 2  # at most this many per repository, and per human author, for each signature and day
 MIN_WINDOW = 60
 MERGE_DAYS = 14
 REVERT_DAYS = 30
@@ -106,8 +107,28 @@ def record(item, signature, sealed_at):
     }
 
 
+def _hash_order(items):
+    return sorted(items, key=lambda r: hashlib.sha256(r["id"].encode()).hexdigest())
+
+
+def capped(items, cap=PER_SOURCE):
+    """Items in hash order, keeping at most `cap` per repository and per human author, so one busy
+    account or repository cannot stand in for everyone."""
+    repos, authors, out = {}, {}, []
+    for r in _hash_order(items):
+        if repos.get(r["repo"], 0) >= cap:
+            continue
+        if not r.get("author_is_bot") and authors.get(r["author"], 0) >= cap:
+            continue
+        repos[r["repo"]] = repos.get(r["repo"], 0) + 1
+        if not r.get("author_is_bot"):
+            authors[r["author"]] = authors.get(r["author"], 0) + 1
+        out.append(r)
+    return out
+
+
 def _pick(items, n):
-    return sorted(items, key=lambda r: hashlib.sha256(r["id"].encode()).hexdigest())[:n]
+    return capped(items)[:n]
 
 
 def sample_signature(day, signature, sealed_at, search_fn=search):

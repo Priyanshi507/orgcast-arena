@@ -25,7 +25,7 @@ For day D (UTC), sealed after D ends:
 1. Count the day's matches for each signature (`created:D`).
 2. Choose up to 5 windows inside D, each sized to hold about 60 matches (at least 60 seconds), with start times from a random generator seeded by `sha256(D | signature | version)`. Anyone can recompute them.
 3. Read each window, oldest first, up to 100 results per window, until 60 candidates are found or the windows run out.
-4. Keep the 30 candidates with the lowest `sha256(owner/repo#number)`. A pull request found by two signatures is kept once, under the first in the table.
+4. Go through the candidates in order of `sha256(owner/repo#number)`, skipping any whose repository, or whose human author, already has 2 in that signature's sample, and keep the first 30. One busy account or repository therefore cannot stand in for everyone. A pull request found by two signatures is kept once, under the first in the table.
 
 The sample, the day's totals and this file's hash are written to `ledger/cohorts/D/cohort.json`, hashed with the forecasts into `SHA256SUMS`, committed, and timestamped on Bitcoin with OpenTimestamps.
 
@@ -46,7 +46,7 @@ From version 0.2, each sealed sample also carries `forecasts.json`: for every pu
 
 ## Reporting
 
-Figures are per agent, never per person, with 95% Wilson intervals. Author accounts are stored only as a salted hash. Retrospective runs of this method on past days are reported separately and are not sealed.
+Figures are per agent, never per person, with 95% Wilson intervals. The same cap of 2 per repository and per human author, per agent and day, is applied when reading any sample, including retrospective ones drawn before the cap existed. Review shares are also shown for repositories with 10 or more stars, because most signed agent pull requests are in small personal repositories. Author accounts are stored only as a salted hash. Retrospective runs of this method on past days are reported separately and are not sealed.
 
 ## Limits
 

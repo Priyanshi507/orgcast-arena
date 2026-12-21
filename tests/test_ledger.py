@@ -118,7 +118,7 @@ class LedgerTest(unittest.TestCase):
         docs.mkdir()
         ledger_board.write(self.root, docs, "now")
         self.assertIn("OrgCast Ledger", (docs / "ledger.html").read_text())
-        self.assertEqual(json.loads((docs / "ledger.json").read_text())["cohorts"]["pull_requests"], n)
+        self.assertEqual(json.loads((docs / "ledger.json").read_text())["cohorts"]["pull_requests"], n - 2)
 
     def test_forecasts_are_sealed_and_learn_from_past(self):
         search, _ = fake_search()
@@ -141,6 +141,16 @@ class LedgerTest(unittest.TestCase):
         L.save("2026-12-21", "merge-14d.json", {"complete": True, "results": {
             rid: {"confirmed": True, "outcome": "merged" if c2[rid]["agent"] == "codex" else "closed"} for rid in c2}})
         self.assertLess(ledger_board.forecast_scores(L)["brier"], 0.25)
+
+    def test_cap_per_repo_and_author(self):
+        rs = [{"id": f"o/r{i % 3}#{i}", "repo": f"o/r{i % 3}", "author": "a" if i < 10 else f"u{i}", "author_is_bot": False}
+              for i in range(30)]
+        kept = ledger.capped(rs)
+        from collections import Counter
+        self.assertLessEqual(max(Counter(r["repo"] for r in kept).values()), 2)
+        self.assertLessEqual(Counter(r["author"] for r in kept)["a"], 2)
+        bots = [{"id": f"o/r{i}#1", "repo": f"o/r{i}", "author": "bot", "author_is_bot": True} for i in range(10)]
+        self.assertEqual(len(ledger.capped(bots)), 10)
 
     def test_wilson(self):
         w = ledger_board.wilson(5, 10)

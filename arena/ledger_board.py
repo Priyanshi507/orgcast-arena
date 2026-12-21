@@ -5,7 +5,7 @@ import json
 import math
 from statistics import median
 
-from .ledger import Ledger, SIGNATURES
+from .ledger import Ledger, SIGNATURES, capped
 
 AGENTS = sorted({a for a, _, _ in SIGNATURES.values()})
 
@@ -21,12 +21,17 @@ def wilson(k, n, z=1.96):
 
 
 def rows(ledger):
+    """Every sampled pull request with its outcomes. Within a day and agent, each repository and human
+    author counts at most twice, the same cap new samples are drawn with, so older samples are read alike."""
     out = []
     for day in ledger.days():
         cohort = ledger.load(day, "cohort.json")
         merges = (ledger.load(day, "merge-14d.json") or {}).get("results", {})
         reverts = (ledger.load(day, "revert-30d.json") or {}).get("results", {})
-        for r in cohort["pull_requests"]:
+        kept = []
+        for agent in sorted({r["agent"] for r in cohort["pull_requests"]}):
+            kept += capped([r for r in cohort["pull_requests"] if r["agent"] == agent])
+        for r in kept:
             m = merges.get(r["id"])
             out.append({**r, "day": day, "merge": m, "revert": reverts.get(r["id"])})
     return out
@@ -50,6 +55,9 @@ def summarize(all_rows):
             "merged_reviewed_by_other": wilson(sum(r["merge"]["reviewed_by_other"] for r in merged), len(merged)),
             "merged_by_own_author": wilson(sum(r["merge"]["self_merged"] for r in known_self), len(known_self)),
             "merged_14d_in_repos_10_stars": wilson(sum(r["merge"]["outcome"] == "merged" for r in starred), len(starred)),
+            "merged_reviewed_by_other_repos_10_stars": wilson(
+                sum(r["merge"]["reviewed_by_other"] for r in merged if (r["merge"].get("repo_stars") or 0) >= 10),
+                sum(1 for r in merged if (r["merge"].get("repo_stars") or 0) >= 10)),
             "reverted_30d": wilson(sum(r["revert"]["reverted"] for r in rev), len(rev)),
             "median_lines_changed": median(sizes) if sizes else None,
         }
@@ -102,6 +110,7 @@ COLUMNS = [
     ("merged_14d", "Merged in 14 days"),
     ("merged_14d_in_repos_10_stars", "Merged, repos with 10+ stars"),
     ("merged_reviewed_by_other", "Merged with a review by someone else"),
+    ("merged_reviewed_by_other_repos_10_stars", "Same, repos with 10+ stars"),
     ("merged_by_own_author", "Merged by its own author"),
     ("reverted_30d", "Reverted within 30 days"),
     ("median_lines_changed", "Median lines changed"),
