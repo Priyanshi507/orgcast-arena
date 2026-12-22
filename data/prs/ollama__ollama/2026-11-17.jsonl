@@ -6,6 +6,7 @@
 {"author": "remote-controlled-man", "closed_at": null, "created_at": "2026-11-17T07:37:59Z", "merged_at": null, "number": 19736, "repo": "ollama/ollama", "title": "api: grow streaming response buffers on demand"}
 {"author": "Dani-Google", "closed_at": null, "created_at": "2026-11-17T11:30:44Z", "merged_at": null, "number": 19737, "repo": "ollama/ollama", "title": "README: fix dead LLocal.in link"}
 {"author": "DRVBSS", "closed_at": null, "created_at": "2026-11-17T13:22:48Z", "merged_at": null, "number": 19739, "repo": "ollama/ollama", "title": "readme: add AITerm to community integrations"}
+{"author": "Doga0", "closed_at": null, "created_at": "2026-11-17T17:20:06Z", "merged_at": null, "number": 19740, "repo": "ollama/ollama", "title": "/v1/systemone: d1-2B runs with a 512 batch, so multi-image requests fail with a misleading \"context length\" error and images are downscaled"}
 {"author": "hoyyeva", "closed_at": "2026-11-20T21:34:10Z", "created_at": "2026-11-17T18:32:58Z", "merged_at": "2026-11-20T21:34:10Z", "number": 19742, "repo": "ollama/ollama", "title": "test: stabilize Pi catalog timeout regressions"}
 {"author": "KaimLee", "closed_at": null, "created_at": "2026-11-17T19:49:23Z", "merged_at": null, "number": 19743, "repo": "ollama/ollama", "title": "llm: size whole-prompt batches for decision models"}
 {"author": "dhiltgen", "closed_at": "2026-12-08T22:27:19Z", "created_at": "2026-11-17T21:05:31Z", "merged_at": null, "number": 19744, "repo": "ollama/ollama", "title": "mlxrunner: shut down runners gracefully"}

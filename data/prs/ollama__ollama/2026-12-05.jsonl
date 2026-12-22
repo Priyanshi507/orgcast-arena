@@ -2,6 +2,7 @@
 {"author": "suryacks", "closed_at": null, "created_at": "2026-12-05T01:27:41Z", "merged_at": null, "number": 20188, "repo": "ollama/ollama", "title": "llm: cap num_thread at the number of CPUs"}
 {"author": "cd34", "closed_at": null, "created_at": "2026-12-05T04:52:30Z", "merged_at": null, "number": 20189, "repo": "ollama/ollama", "title": "llm: map vram accounting to llama-server's filtered device names"}
 {"author": "cd34", "closed_at": null, "created_at": "2026-12-05T05:17:01Z", "merged_at": null, "number": 20190, "repo": "ollama/ollama", "title": "llm: include OLLAMA_GPU_OVERHEAD in llama-server fit target"}
+{"author": "codewithcid", "closed_at": null, "created_at": "2026-12-05T05:22:40Z", "merged_at": null, "number": 20191, "repo": "ollama/ollama", "title": "qwen3-embedding: inputs that aren't NFC-normalized get different embeddings (Bengali, Hindi, Punjabi, accented Latin)"}
 {"author": "CriticalRegion", "closed_at": null, "created_at": "2026-12-05T05:34:06Z", "merged_at": null, "number": 20192, "repo": "ollama/ollama", "title": "llm: honor use_mmap=true on Linux integrated GPUs"}
 {"author": "omerbek", "closed_at": null, "created_at": "2026-12-05T07:05:07Z", "merged_at": null, "number": 20193, "repo": "ollama/ollama", "title": "fix: sidebar animates opening on load instead of appearing open (issue #12954)"}
 {"author": "rohankhanna", "closed_at": null, "created_at": "2026-12-05T07:31:54Z", "merged_at": null, "number": 20195, "repo": "ollama/ollama", "title": "launch: prevent metadata discovery from starving Codex reasoning levels"}

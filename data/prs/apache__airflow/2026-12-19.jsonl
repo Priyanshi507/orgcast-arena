@@ -10,6 +10,7 @@
 {"author": "rjgoyln", "closed_at": null, "created_at": "2026-12-19T06:34:33Z", "merged_at": null, "number": 79400, "repo": "apache/airflow", "title": "Run the BaseOperator partial() parity check against the Task SDK"}
 {"author": "seanghaeli", "closed_at": null, "created_at": "2026-12-19T07:01:04Z", "merged_at": null, "number": 79401, "repo": "apache/airflow", "title": "Show trigger log lines from every triggerer host that still serves them"}
 {"author": "naitik2043", "closed_at": null, "created_at": "2026-12-19T07:10:43Z", "merged_at": null, "number": 79402, "repo": "apache/airflow", "title": "Fix/stale bundle cleanup resilience"}
+{"author": "morgan-dgk", "closed_at": null, "created_at": "2026-12-19T07:28:09Z", "merged_at": null, "number": 79403, "repo": "apache/airflow", "title": "[Task SDK] Context TypedDict should be annotated correctly"}
 {"author": "DawnStar04", "closed_at": null, "created_at": "2026-12-19T08:10:18Z", "merged_at": null, "number": 79404, "repo": "apache/airflow", "title": "Show remaining task logs when S3 or GCS refuses to list them"}
 {"author": "Tarantula471", "closed_at": null, "created_at": "2026-12-19T08:23:30Z", "merged_at": null, "number": 79405, "repo": "apache/airflow", "title": "Stop a task process that keeps running after its task defers or is re\u2026"}
 {"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-19T09:06:16Z", "merged_at": null, "number": 79406, "repo": "apache/airflow", "title": "[v3-4-test] Fix Import Variables modal overflow on narrow viewports (#79302)"}
