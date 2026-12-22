@@ -1,0 +1,24 @@
+name: Test the OrgCast report action
+
+on:
+  workflow_dispatch:
+    inputs:
+      repository:
+        description: Public repository to report on (owner/name)
+        default: ""
+  pull_request:
+    paths: ["action/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./action
+        with:
+          repository: ${{ inputs.repository }}
+          output: report.json
+      - run: cat report.json

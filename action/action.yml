@@ -1,0 +1,40 @@
+name: OrgCast report
+description: How your repository's AI-agent pull requests fare, next to your other pull requests and to all public GitHub.
+branding:
+  icon: bar-chart-2
+  color: blue
+inputs:
+  repository:
+    description: Repository to report on (owner/name). Defaults to the one the workflow runs in.
+    required: false
+  token:
+    description: Token used to read pull requests. The workflow's own token is enough.
+    required: false
+    default: ${{ github.token }}
+  days:
+    description: How many days of pull requests to include.
+    required: false
+    default: "90"
+  max-review-checks:
+    description: Most merged pull requests to check for reviews (one API request each).
+    required: false
+    default: "200"
+  output:
+    description: Optional path to write the figures as JSON.
+    required: false
+outputs:
+  agent-pull-requests:
+    description: Number of agent pull requests found.
+    value: ${{ steps.report.outputs.agent-pull-requests }}
+runs:
+  using: composite
+  steps:
+    - id: report
+      shell: bash
+      env:
+        INPUT_REPOSITORY: ${{ inputs.repository }}
+        INPUT_TOKEN: ${{ inputs.token }}
+        INPUT_DAYS: ${{ inputs.days }}
+        INPUT_MAX_REVIEW_CHECKS: ${{ inputs.max-review-checks }}
+        INPUT_OUTPUT: ${{ inputs.output }}
+      run: python3 "${{ github.action_path }}/report.py"
