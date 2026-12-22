@@ -354,36 +354,44 @@ def is_fix_message(message):
 
 
 def score_fix(r, merge, pr_files, commits):
-    """Thirty-day fix check. A later commit on the base branch counts as a fix when its first line reads as a
-    fix and it either names this pull request or removes or rewrites at least 2 of the lines the pull request
-    added (matched by content, so no line renumbering is needed). Also records whether any later commit
-    rewrote 2 or more of those lines, fix or not."""
+    """Thirty-day fix check. A later commit on the base branch counts as a fix when the first line of its
+    message reads as a fix and either names this pull request, or removes or rewrites at least 2 of the lines
+    the pull request added (matched by text) with those lines making up at least half of the meaningful lines
+    the commit removed. The second test keeps a large unrelated change that brushes a pull request from
+    counting. `revised` records whether any later commit rewrote 2 or more of those lines, fix or not.
+    The first fix's commit, title and matched-line count are kept so each flag can be checked by hand."""
     import re
     merged = parse_ts(merge["merged_at"])
     deadline = merged + timedelta(days=FIX_DAYS)
     mine = added_lines(pr_files)
-    num = r["number"]
-    names = re.compile(r"(#|/pull/)" + str(num) + r"(?!\d)")
-    fixed_at, revised_at = [], []
+    names = re.compile(r"(#|/pull/)" + str(r["number"]) + r"(?!\d)")
+    fixes, revised = [], False
     for c in commits:
         when = parse_ts(((c.get("commit") or {}).get("committer") or {}).get("date"))
         if not when or not (merged < when <= deadline) or c.get("sha") == merge.get("merge_commit_sha"):
             continue
         msg = (c.get("commit") or {}).get("message") or ""
-        touched = set()
+        touched, removed = set(), 0
         for f in c.get("files") or []:
-            ours = mine.get(f.get("filename"))
-            if not ours:
+            if _SKIP_FILES.search(f.get("filename", "")):
                 continue
+            ours = mine.get(f.get("filename"), set())
             for ln in (f.get("patch") or "").splitlines():
-                if ln.startswith("-") and not ln.startswith("---") and ln[1:].strip() in ours:
-                    touched.add((f["filename"], ln[1:].strip()))
+                if ln.startswith("-") and not ln.startswith("---") and _meaningful(ln[1:]):
+                    removed += 1
+                    if ln[1:].strip() in ours:
+                        touched.add((f["filename"], ln[1:].strip()))
         if len(touched) >= 2:
-            revised_at.append(when)
-        if is_fix_message(msg) and (len(touched) >= 2 or names.search(msg)):
-            fixed_at.append(when)
-    return {"fixed": bool(fixed_at), "fixed_at": iso(min(fixed_at)) if fixed_at else None,
-            "revised": bool(revised_at), "lines_tracked": sum(len(v) for v in mine.values()),
+            revised = True
+        named = bool(names.search(msg))
+        overlap = len(touched) >= 2 and len(touched) >= 0.5 * removed
+        if is_fix_message(msg) and (named or overlap):
+            fixes.append((when, c.get("sha"), msg.splitlines()[0][:120], len(touched), named))
+    first = min(fixes) if fixes else None
+    return {"fixed": bool(fixes), "fixed_at": iso(first[0]) if first else None,
+            "fix_sha": first[1] if first else None, "fix_title": first[2] if first else None,
+            "fix_lines_matched": first[3] if first else None, "fix_names_pr": first[4] if first else None,
+            "revised": revised, "lines_tracked": sum(len(v) for v in mine.values()),
             "commits_checked": len(commits)}
 
 

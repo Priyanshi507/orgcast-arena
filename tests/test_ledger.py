@@ -124,6 +124,12 @@ class LedgerTest(unittest.TestCase):
         f = ledger.score_fix(r, m, pr_files, [commit("fix: deps", "2026-12-05T00:00:00Z",
                                                      '-    "lodash": "4"\n-x = 1', name="package-lock.json")])
         self.assertFalse(f["fixed"])
+        big = commit("fix: rework module", "2026-12-05T00:00:00Z",
+                     "-def area(w, h):\n-    return w * h\n" + "".join(f"-other_line_{i} = {i}\n" for i in range(10)))
+        f = ledger.score_fix(r, m, pr_files, [big])
+        self.assertEqual((f["fixed"], f["revised"]), (False, True))
+        f = ledger.score_fix(r, m, pr_files, [commit("fix: negative area", "2026-12-05T00:00:00Z", both, sha="abc")])
+        self.assertEqual((f["fix_sha"], f["fix_lines_matched"], f["fix_names_pr"]), ("abc", 2, False))
         self.assertTrue(ledger.is_fix_message("Fixes #12"))
         self.assertFalse(ledger.is_fix_message("Prefix handling"))
         self.assertFalse(ledger.is_fix_message("Add debugger panel"))
