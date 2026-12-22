@@ -1,0 +1,689 @@
+{
+ "complete": false,
+ "results": {
+  "13cristianaguilar-bot/content-hub#84": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "A000000000001/Playground2#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "AffineFoundation/affine#108": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Andresmaldonadonormelli/real-estate-portal#26": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "AutoDevJapan/cc-pc-tools-rs#709": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Backpacked333/furygym#5": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BerriAI/litellm#51500": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BerriAI/litellm#51501": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Chronona/one-button-run#85": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Chronona/one-button-run#86": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Civ13/civ13-wiki#421": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Cognition-Partner-Workshops/otterworks#2828": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DongsungJang/sstc#120": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "FIAP-15SOAT-GabrielHelton/auth-serverless-fase4#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Fernandofarfan/ai-job-matching-platform#87": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Fernandofarfan/ai-job-matching-platform#89": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Francis1998/agentic-career-search#348": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Francis1998/nexus-llm-router#355": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Ghoscro/ai-moe-encyclopedia#196": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Gustah-araujo/fin#52": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Gustah-araujo/fin#54": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "HakanSeven12/OpenCADStudio#2943": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "HephzibahBehulahHQ/AdigunElectroCAD#194": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "IbukunSanni/ChromaCraft#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "IncoherentThoughts/TuvaVideos#215": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Irneh0001/the-unresolved-index#57": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "JaeTheBoo/daggerfall-online#1672": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Kymek77/Meet-up-Planner#11": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LSantha/jnode_ai#931": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LSantha/jnode_ai#933": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Laith0003/neva#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LorenzoSun-V/aoi-flywheel#27": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "MarshalNeubauer/DailyWardrobe#334": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Mr-Higgs/devins-demo#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Open-MBEE/OpenSysML#2180": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ParabolInc/parabol#14205": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/lintel-desktop#32": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/rubric-desktop#175": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "RichardScottOZ/quadtree-minimum-curvature-gridding#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Ryan81127/amway-life-game#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SDK432/boost-f1#162": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SacredRebel/dashboard-tools-#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Starfie1d1272/Mizar#883": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "TayoAki/Motion#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Thai2229/Physics-Engine#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "The-CMP-Branch/News#36": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Unjuno/babelshelf#68": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "XSGZLS711/MultiDockController#43": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "YEowo-Y/weapp-shipmate#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "YuTakane256/Life-Quest#967": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ZedjeK/Aria-JDR#34": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ZeyFro/gamenight#434": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "aaciyoni-bot/pokerten#121": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "agentydragon/ducktape#16101": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "agkhayyam01/questboard-home-assistant#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "agkhayyam01/questboard-home-assistant#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ahmedrowaihi/ir-kit#123": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "alexdubaev-web/engine.cmteh.ru#50": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "alibaba/TorchEasyRec#747": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "andreograves/andregraves.com#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "antonioDs96/MyLampo#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "app-vitals/shipwright#5073": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "aws-user-groups-austria/aws-community-austria-website#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baguscandrautamamr/site-survey#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "balebbae/meta#11": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "balebbae/meta#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bananahana720/scrapkeep#961": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bavishhh/bavishhh.github.io#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "beneath-the-surface-tech/japan-prayer-guide#206": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bowerbird-app/RecordingStudio_Dropbox#11": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bpmcginley/InternshipFinder#652": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "braydenanderson2014/C-Arduino-Libraries#278": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "cartesia-ai/cartesia-mcp#140": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "casazen/frontend#559": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "danilaKazimir/ai-for-developers-project-387#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "danilaKazimir/ai-for-developers-project-387#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "debs-obrien/debbie.codes#709": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "drmaas/drmaas.me#63": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "dsillman2000/axle-build-tool#58": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "dsillman2000/axle-build-tool#59": {
+   "reverted": true,
+   "reverted_at": "2026-11-13T12:55:43Z"
+  },
+  "dudedankdave/docker-reskate-server#98": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "edsel9ra/bracket-craft#69": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "elvisw/ppt-master#139": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "faderud/mirrorsmusic#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "faizbenbenyapol/Sky_Website#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "fennec-language/fennec#1569": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "genellect/cytellect#203": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "geniusdynamics/ns8-xibosignage#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "geniusdynamics/ns8-zusam#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ginomoretta/bosque-en-pie#54": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ginomoretta/bosque-en-pie#55": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "github/gh-aw#77351": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "githubnext/gh-cao#20760": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "goscribe/fantastic-broccoli#243": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "goscribe/fantastic-broccoli#246": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "gtonkinhill/tracs#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "guilu/skynet#297": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hardimpactdev/orbit-php#3613": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "heymrun/heym#896": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "homelab-next/homelab-next#383": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hrygo/heluo-forge#298": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "igorjpimenta/winch#70": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "invokable/laravel-copilot-sdk#591": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jbaruch/software-factory#140": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "joairess/climatec-app#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jumpstreet25/OnlyMonkes#130": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "justinpennington/penningtonj.com#65": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "k2iogroup-byte/K2#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kaishi00/hermes-conduit-notifier#759": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "knowyourremedy/knowyourremedy#1147": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kujolang/paperclip#97": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "leanguyen2504/ueb.management#71": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lertivaint/lertivaint#620": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lertivaint/lertivaint#621": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lester47/ai-food-course#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lsm/HyperNeo#10570": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mansourdxb/mynutririse-website#11": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mapfixua/MAPFIX#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "maxbec/pipeline#130": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mcconnellentllc-cloud/colorado-corn-growers2#67": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mgagp/ezkey#1354": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "microsoft/openvmm#5073": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "migzcervvv/giveaway-picker#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mmletgo/Spexcode#101": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mohamedetaiw-ops/TeamBeats#231": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mohui666/lom_modkit#63": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "morluto/rea#10419": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "muniperez/selfrun#102": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "myhonosai/honos#297": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "nm792/pkarbs#289": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "notkainoa/5CDining#27": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "nugh75/counselorbot-sbs#877": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "omar-fathalla/Tashil-Data-Sharing#118": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "omar-fathalla/Tashil-Data-Sharing#143": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "pabloapcv/latitude-yachts#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "petonexus/tocs-vr-releases#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "pompomon/Cardgame#168": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "pragmaticalabs/temper#52": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "protoconal/llms-for-vaults#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "quantvn/quantvn-vn-markets#5": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rachelgramlich/grocery-manager#505": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rahulsom/grooves#1790": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rhenness/huebloom-player#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rodrigobispoeng-a11y/estructo#315": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "roeehrl/hopsesh#151": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "roeehrl/hopsesh#153": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "royaraqamia/royaraqamia#1363": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "royaraqamia/royaraqamia#1404": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rsalgado0006/06-open-daycare#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rsalgado0006/06-open-daycare#7": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "shinhoonkyoglong/-Pleos_DriveProbe#16": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "skanditravels/SKANDI-TRAVELS#107": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "smith3v/stream14#81": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tellomi/teamgram-server#356": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "thanoslabs/herdr-idle#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "thivy/boardroom-sketch#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tialkan/kazuistcom#82": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tinkermonkey/documentation_robotics#1120": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tioperfumes07/IH35-TMS#29241": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tmeng53/wildcard#851": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ui-insight/vandalizer#1145": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "uist1idrju3i/RBOS#43": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "unautomated-agent/FireLite-IPTV#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "unautomated-agent/FireLite-IPTV#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vbarter/mistake-book#101": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vllm-project/vllm-dashboard#290": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vllm-project/vllm-omni#10302": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vsreddyh/portfolio-resume#47": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xuanbai01/Market-Analysis-Agent#96": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "zackphillips/zackphillips.github.io#98": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "zuhthebeg/games#48": {
+   "reverted": false,
+   "reverted_at": null
+  }
+ }
+}

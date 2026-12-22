@@ -113,335 +113,377 @@
   "agents": {
    "claude-code": {
     "sampled": 835,
-    "scored": 655,
+    "scored": 715,
     "merged_14d": {
-     "k": 607,
-     "n": 655,
-     "pct": 92.7,
-     "lo": 90.4,
-     "hi": 94.4
+     "k": 665,
+     "n": 715,
+     "pct": 93.0,
+     "lo": 90.9,
+     "hi": 94.7
     },
     "closed_unmerged_14d": {
-     "k": 27,
-     "n": 655,
-     "pct": 4.1,
-     "lo": 2.8,
-     "hi": 5.9
+     "k": 28,
+     "n": 715,
+     "pct": 3.9,
+     "lo": 2.7,
+     "hi": 5.6
     },
     "merged_reviewed_by_other": {
-     "k": 17,
-     "n": 607,
-     "pct": 2.8,
-     "lo": 1.8,
-     "hi": 4.4
+     "k": 18,
+     "n": 665,
+     "pct": 2.7,
+     "lo": 1.7,
+     "hi": 4.2
     },
     "merged_by_own_author": {
-     "k": 563,
-     "n": 598,
-     "pct": 94.1,
-     "lo": 92.0,
+     "k": 618,
+     "n": 656,
+     "pct": 94.2,
+     "lo": 92.1,
      "hi": 95.8
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 81,
-     "n": 95,
-     "pct": 85.3,
-     "lo": 76.8,
-     "hi": 91.0
+     "k": 86,
+     "n": 100,
+     "pct": 86.0,
+     "lo": 77.9,
+     "hi": 91.5
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 10,
-     "n": 81,
-     "pct": 12.3,
-     "lo": 6.8,
-     "hi": 21.3
+     "n": 86,
+     "pct": 11.6,
+     "lo": 6.4,
+     "hi": 20.1
     },
-    "reverted_30d": null,
-    "median_lines_changed": 236
+    "reverted_30d": {
+     "k": 0,
+     "n": 232,
+     "pct": 0.0,
+     "lo": 0,
+     "hi": 1.6
+    },
+    "median_lines_changed": 230
    },
    "codex": {
     "sampled": 419,
-    "scored": 329,
+    "scored": 359,
     "merged_14d": {
-     "k": 292,
-     "n": 329,
-     "pct": 88.8,
-     "lo": 84.9,
-     "hi": 91.7
+     "k": 315,
+     "n": 359,
+     "pct": 87.7,
+     "lo": 83.9,
+     "hi": 90.7
     },
     "closed_unmerged_14d": {
      "k": 16,
-     "n": 329,
-     "pct": 4.9,
-     "lo": 3.0,
-     "hi": 7.8
+     "n": 359,
+     "pct": 4.5,
+     "lo": 2.8,
+     "hi": 7.1
     },
     "merged_reviewed_by_other": {
      "k": 12,
-     "n": 292,
-     "pct": 4.1,
-     "lo": 2.4,
-     "hi": 7.0
+     "n": 315,
+     "pct": 3.8,
+     "lo": 2.2,
+     "hi": 6.5
     },
     "merged_by_own_author": {
-     "k": 272,
-     "n": 289,
-     "pct": 94.1,
-     "lo": 90.8,
+     "k": 294,
+     "n": 312,
+     "pct": 94.2,
+     "lo": 91.1,
      "hi": 96.3
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 35,
-     "n": 44,
-     "pct": 79.5,
-     "lo": 65.5,
-     "hi": 88.8
+     "k": 36,
+     "n": 46,
+     "pct": 78.3,
+     "lo": 64.4,
+     "hi": 87.7
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 6,
-     "n": 35,
-     "pct": 17.1,
-     "lo": 8.1,
-     "hi": 32.7
+     "n": 36,
+     "pct": 16.7,
+     "lo": 7.9,
+     "hi": 31.9
     },
-    "reverted_30d": null,
-    "median_lines_changed": 175
+    "reverted_30d": {
+     "k": 0,
+     "n": 99,
+     "pct": 0.0,
+     "lo": 0,
+     "hi": 3.7
+    },
+    "median_lines_changed": 192
    },
    "copilot": {
     "sampled": 409,
-    "scored": 319,
+    "scored": 349,
     "merged_14d": {
-     "k": 205,
-     "n": 319,
-     "pct": 64.3,
-     "lo": 58.9,
-     "hi": 69.3
+     "k": 230,
+     "n": 349,
+     "pct": 65.9,
+     "lo": 60.8,
+     "hi": 70.7
     },
     "closed_unmerged_14d": {
-     "k": 52,
-     "n": 319,
-     "pct": 16.3,
-     "lo": 12.7,
-     "hi": 20.8
+     "k": 54,
+     "n": 349,
+     "pct": 15.5,
+     "lo": 12.1,
+     "hi": 19.6
     },
     "merged_reviewed_by_other": {
-     "k": 27,
-     "n": 205,
-     "pct": 13.2,
-     "lo": 9.2,
-     "hi": 18.5
+     "k": 28,
+     "n": 230,
+     "pct": 12.2,
+     "lo": 8.6,
+     "hi": 17.0
     },
     "merged_by_own_author": {
-     "k": 138,
-     "n": 145,
-     "pct": 95.2,
-     "lo": 90.4,
-     "hi": 97.6
+     "k": 161,
+     "n": 168,
+     "pct": 95.8,
+     "lo": 91.7,
+     "hi": 98.0
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 48,
-     "n": 64,
-     "pct": 75.0,
-     "lo": 63.2,
-     "hi": 84.0
+     "k": 51,
+     "n": 69,
+     "pct": 73.9,
+     "lo": 62.5,
+     "hi": 82.8
     },
     "merged_reviewed_by_other_repos_10_stars": {
-     "k": 9,
-     "n": 48,
-     "pct": 18.8,
-     "lo": 10.2,
-     "hi": 31.9
+     "k": 10,
+     "n": 51,
+     "pct": 19.6,
+     "lo": 11.0,
+     "hi": 32.5
     },
-    "reverted_30d": null,
-    "median_lines_changed": 49
+    "reverted_30d": {
+     "k": 0,
+     "n": 83,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 4.4
+    },
+    "median_lines_changed": 48
    },
    "cursor": {
     "sampled": 412,
-    "scored": 322,
+    "scored": 352,
     "merged_14d": {
-     "k": 256,
-     "n": 322,
-     "pct": 79.5,
-     "lo": 74.8,
-     "hi": 83.6
+     "k": 285,
+     "n": 352,
+     "pct": 81.0,
+     "lo": 76.5,
+     "hi": 84.7
     },
     "closed_unmerged_14d": {
-     "k": 17,
-     "n": 322,
-     "pct": 5.3,
+     "k": 18,
+     "n": 352,
+     "pct": 5.1,
      "lo": 3.3,
-     "hi": 8.3
+     "hi": 7.9
     },
     "merged_reviewed_by_other": {
      "k": 2,
-     "n": 256,
-     "pct": 0.8,
+     "n": 285,
+     "pct": 0.7,
      "lo": 0.2,
-     "hi": 2.8
+     "hi": 2.5
     },
     "merged_by_own_author": {
-     "k": 168,
-     "n": 251,
-     "pct": 66.9,
-     "lo": 60.9,
-     "hi": 72.5
+     "k": 193,
+     "n": 280,
+     "pct": 68.9,
+     "lo": 63.3,
+     "hi": 74.1
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 12,
-     "n": 15,
-     "pct": 80.0,
-     "lo": 54.8,
-     "hi": 93.0
+     "k": 13,
+     "n": 16,
+     "pct": 81.2,
+     "lo": 57.0,
+     "hi": 93.4
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 0,
-     "n": 12,
+     "n": 13,
      "pct": 0.0,
      "lo": 0,
-     "hi": 24.3
+     "hi": 22.8
     },
-    "reverted_30d": null,
-    "median_lines_changed": 332.0
+    "reverted_30d": {
+     "k": 0,
+     "n": 106,
+     "pct": 0.0,
+     "lo": 0,
+     "hi": 3.5
+    },
+    "median_lines_changed": 319.0
    },
    "devin": {
     "sampled": 386,
-    "scored": 296,
+    "scored": 326,
     "merged_14d": {
-     "k": 227,
-     "n": 296,
-     "pct": 76.7,
-     "lo": 71.5,
-     "hi": 81.1
+     "k": 251,
+     "n": 326,
+     "pct": 77.0,
+     "lo": 72.1,
+     "hi": 81.2
     },
     "closed_unmerged_14d": {
      "k": 24,
-     "n": 296,
-     "pct": 8.1,
-     "lo": 5.5,
-     "hi": 11.8
+     "n": 326,
+     "pct": 7.4,
+     "lo": 5.0,
+     "hi": 10.7
     },
     "merged_reviewed_by_other": {
-     "k": 19,
-     "n": 227,
-     "pct": 8.4,
-     "lo": 5.4,
-     "hi": 12.7
+     "k": 22,
+     "n": 251,
+     "pct": 8.8,
+     "lo": 5.9,
+     "hi": 12.9
     },
     "merged_by_own_author": null,
     "merged_14d_in_repos_10_stars": {
-     "k": 28,
-     "n": 41,
-     "pct": 68.3,
-     "lo": 53.0,
-     "hi": 80.4
+     "k": 33,
+     "n": 46,
+     "pct": 71.7,
+     "lo": 57.5,
+     "hi": 82.7
     },
     "merged_reviewed_by_other_repos_10_stars": {
-     "k": 11,
-     "n": 28,
-     "pct": 39.3,
-     "lo": 23.6,
-     "hi": 57.6
+     "k": 13,
+     "n": 33,
+     "pct": 39.4,
+     "lo": 24.7,
+     "hi": 56.3
     },
-    "reverted_30d": null,
-    "median_lines_changed": 219.0
+    "reverted_30d": {
+     "k": 0,
+     "n": 71,
+     "pct": 0.0,
+     "lo": 0,
+     "hi": 5.1
+    },
+    "median_lines_changed": 216.0
    },
    "opencode": {
     "sampled": 356,
-    "scored": 266,
+    "scored": 296,
     "merged_14d": {
-     "k": 223,
-     "n": 266,
-     "pct": 83.8,
-     "lo": 78.9,
-     "hi": 87.8
+     "k": 250,
+     "n": 296,
+     "pct": 84.5,
+     "lo": 79.9,
+     "hi": 88.1
     },
     "closed_unmerged_14d": {
-     "k": 22,
-     "n": 266,
-     "pct": 8.3,
-     "lo": 5.5,
-     "hi": 12.2
+     "k": 23,
+     "n": 296,
+     "pct": 7.8,
+     "lo": 5.2,
+     "hi": 11.4
     },
     "merged_reviewed_by_other": {
-     "k": 13,
-     "n": 223,
-     "pct": 5.8,
-     "lo": 3.4,
-     "hi": 9.7
+     "k": 16,
+     "n": 250,
+     "pct": 6.4,
+     "lo": 4.0,
+     "hi": 10.1
     },
     "merged_by_own_author": {
-     "k": 132,
-     "n": 139,
-     "pct": 95.0,
-     "lo": 90.0,
-     "hi": 97.5
+     "k": 153,
+     "n": 160,
+     "pct": 95.6,
+     "lo": 91.2,
+     "hi": 97.9
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 22,
-     "n": 24,
-     "pct": 91.7,
-     "lo": 74.2,
-     "hi": 97.7
+     "k": 24,
+     "n": 26,
+     "pct": 92.3,
+     "lo": 75.9,
+     "hi": 97.9
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 5,
-     "n": 22,
-     "pct": 22.7,
-     "lo": 10.1,
-     "hi": 43.4
+     "n": 24,
+     "pct": 20.8,
+     "lo": 9.2,
+     "hi": 40.5
     },
-    "reverted_30d": null,
-    "median_lines_changed": 255.5
+    "reverted_30d": {
+     "k": 1,
+     "n": 101,
+     "pct": 1.0,
+     "lo": 0.2,
+     "hi": 5.4
+    },
+    "median_lines_changed": 262.5
    },
    "all agents": {
     "sampled": 2817,
-    "scored": 2187,
+    "scored": 2397,
     "merged_14d": {
-     "k": 1810,
-     "n": 2187,
-     "pct": 82.8,
-     "lo": 81.1,
-     "hi": 84.3
+     "k": 1996,
+     "n": 2397,
+     "pct": 83.3,
+     "lo": 81.7,
+     "hi": 84.7
     },
     "closed_unmerged_14d": {
-     "k": 158,
-     "n": 2187,
-     "pct": 7.2,
-     "lo": 6.2,
-     "hi": 8.4
+     "k": 163,
+     "n": 2397,
+     "pct": 6.8,
+     "lo": 5.9,
+     "hi": 7.9
     },
     "merged_reviewed_by_other": {
-     "k": 90,
-     "n": 1810,
-     "pct": 5.0,
-     "lo": 4.1,
-     "hi": 6.1
+     "k": 98,
+     "n": 1996,
+     "pct": 4.9,
+     "lo": 4.0,
+     "hi": 5.9
     },
     "merged_by_own_author": {
-     "k": 1273,
-     "n": 1422,
-     "pct": 89.5,
-     "lo": 87.8,
-     "hi": 91.0
+     "k": 1419,
+     "n": 1576,
+     "pct": 90.0,
+     "lo": 88.5,
+     "hi": 91.4
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 226,
-     "n": 283,
-     "pct": 79.9,
-     "lo": 74.8,
-     "hi": 84.1
+     "k": 243,
+     "n": 303,
+     "pct": 80.2,
+     "lo": 75.3,
+     "hi": 84.3
     },
     "merged_reviewed_by_other_repos_10_stars": {
-     "k": 41,
-     "n": 226,
+     "k": 44,
+     "n": 243,
      "pct": 18.1,
-     "lo": 13.7,
-     "hi": 23.7
+     "lo": 13.8,
+     "hi": 23.4
     },
-    "reverted_30d": null,
-    "median_lines_changed": 199
+    "reverted_30d": {
+     "k": 1,
+     "n": 692,
+     "pct": 0.1,
+     "lo": 0.0,
+     "hi": 0.8
+    },
+    "median_lines_changed": 198
    }
   }
  },
- "generated": "2026-12-21T23:04:00.001233Z"
+ "generated": "2026-12-21T23:04:00Z"
 }
