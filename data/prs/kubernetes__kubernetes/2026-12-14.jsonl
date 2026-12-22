@@ -14,4 +14,5 @@
 {"author": "xw19", "closed_at": null, "created_at": "2026-12-14T18:57:47Z", "merged_at": null, "number": 144941, "repo": "kubernetes/kubernetes", "title": "kubelet: Skip device allocation for zero requests"}
 {"author": "kAvEh--", "closed_at": null, "created_at": "2026-12-14T20:39:33Z", "merged_at": null, "number": 144942, "repo": "kubernetes/kubernetes", "title": "feat: pass context to kubelet object manager operations - part 1"}
 {"author": "0x89Parth", "closed_at": null, "created_at": "2026-12-14T21:16:09Z", "merged_at": null, "number": 144943, "repo": "kubernetes/kubernetes", "title": "HPA inherits the recommendation history of a deleted HPA with the same name"}
+{"author": "eliranw", "closed_at": null, "created_at": "2026-12-14T21:51:36Z", "merged_at": null, "number": 144944, "repo": "kubernetes/kubernetes", "title": "DRA device metadata: include each device's CDI device IDs"}
 {"author": "fionera", "closed_at": null, "created_at": "2026-12-14T22:56:28Z", "merged_at": null, "number": 144946, "repo": "kubernetes/kubernetes", "title": "kubelet: guard against nil NetworkInterfaceUsage in CRI pod network stats"}

@@ -24,6 +24,7 @@
 {"author": "Iyanuoluwa007", "closed_at": null, "created_at": "2026-12-16T09:26:14Z", "merged_at": null, "number": 20574, "repo": "ollama/ollama", "title": "model/parsers: flush withheld functiongemma text when the stream ends"}
 {"author": "samyak-commits", "closed_at": null, "created_at": "2026-12-16T10:18:13Z", "merged_at": null, "number": 20575, "repo": "ollama/ollama", "title": "README: add wardenIQ to community integrations"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-16T11:17:26Z", "merged_at": null, "number": 20577, "repo": "ollama/ollama", "title": "mlxrunner: protect pending checkpoints during soft cache eviction"}
+{"author": "jhedenstedt", "closed_at": null, "created_at": "2026-12-16T11:33:31Z", "merged_at": null, "number": 20578, "repo": "ollama/ollama", "title": "gemma4: tool call dropped when the model writes an extra `<|\"|>` before the closing brackets"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-16T11:40:10Z", "merged_at": null, "number": 20579, "repo": "ollama/ollama", "title": "model/parsers: repair duplicated gemma4 string delimiter before closing brackets"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-16T13:13:17Z", "merged_at": null, "number": 20581, "repo": "ollama/ollama", "title": "model/renderers: preserve extra tool schema keywords for gemma4"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-16T15:42:41Z", "merged_at": null, "number": 20583, "repo": "ollama/ollama", "title": "llm: reserve VRAM for dflash drafts and fall back on startup OOM"}
