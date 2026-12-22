@@ -1,4 +1,4 @@
-# OrgCast Ledger method, version 0.2
+# OrgCast Ledger method, version 0.3
 
 This file is hashed into every sealed daily sample. A change to it is a new version and applies only to samples sealed after the change; earlier samples are always scored by the version they were sealed with.
 
@@ -42,7 +42,9 @@ From version 0.2, each sealed sample also carries `forecasts.json`: for every pu
 - `self_merged`: for a human author, whether the merge was done by the author's own account.
 - Size (additions, deletions, files) and the repository's star count and owner type, as they are when read.
 
-**At 30 days** after each merge, it counts as `reverted` if, within those 30 days, the repository has a pull request whose description says `Reverts owner/repo#number` for exactly that number, or a commit other than the merge commit whose message says `This reverts commit <merge commit>`. Search is used only to find candidates; each candidate's own text is checked, because GitHub search also returns near matches and the merge commit itself. Reverts written another way are missed, so this is a lower bound.
+**At 30 days** after each merge, it counts as `reverted` if, within those 30 days, the repository has a pull request whose description says `Reverts owner/repo#number` for exactly that number, or a commit other than the merge commit whose message says `This reverts commit <merge commit>`. Search is used only to find candidates; each candidate's own text is checked, because GitHub search also returns near matches and the merge commit itself.
+
+**Fixed within 30 days** (added in version 0.3, 22 December 2026). Reverts are rare and miss most merges that needed repair, so each merged pull request is also checked for a later fix. The pull request's added lines are read from its file patches, ignoring lock, vendored, generated, minified and image files and lines with fewer than four characters or no letters or digits. For up to 10 of its files, the base branch's commits on that file in the 30 days after the merge are listed, and up to 15 of them are read with their diffs. A commit counts as a fix when the first line of its message reads as a fix (fix, bug, bugfix, hotfix, regression, broken, crash, repair; not a revert, and not a typo, lint, formatting, comment or docs change) and it either names the pull request (`#number`) or removes or rewrites at least 2 of the pull request's added lines, matched by their text. `revised` records whether any later commit, fix or not, rewrote at least 2 of those lines. Fixes whose message does not say fix, and fixes made outside the base branch, are missed, so this is a lower bound. Samples sealed before this version are checked too, and those figures are marked as added after sealing. Reverts written another way are missed, so this is a lower bound.
 
 ## Reporting
 

@@ -40,6 +40,7 @@ def flat(root):
         for day in led.days():
             merges = (led.load(day, "merge-14d.json") or {}).get("results", {})
             reverts = (led.load(day, "revert-30d.json") or {}).get("results", {})
+            fixes = (led.load(day, "fix-30d.json") or {}).get("results", {})
             prs = led.load(day, "cohort.json")["pull_requests"]
             kept = {x["id"] for a in {p["agent"] for p in prs} for x in capped([p for p in prs if p["agent"] == a])}
             for r in prs:
@@ -52,6 +53,9 @@ def flat(root):
                        "counted": r["id"] in kept}
                 row.update({k: m.get(k) for k in FIELDS})
                 row["reverted_30d"] = v.get("reverted")
+                fx = fixes.get(r["id"]) or {}
+                row["fixed_30d"] = fx.get("fixed")
+                row["revised_30d"] = fx.get("revised")
                 out.append(json.dumps(row, sort_keys=True))
     return "\n".join(out) + "\n"
 

@@ -20,7 +20,7 @@ from pathlib import Path
 from .github import GitHubError, _gh
 from .model import iso, parse_ts
 
-METHOD_VERSION = "0.2"
+METHOD_VERSION = "0.3"
 TARGET = 30
 MAX_WINDOWS = 5
 PER_SOURCE = 2  # at most this many per repository, and per human author, for each signature and day
@@ -319,6 +319,94 @@ def score_revert(r, merge, pr_hits, commit_hits):
     return {"reverted": bool(dates), "reverted_at": iso(min(dates)) if dates else None}
 
 
+FIX_DAYS = 30
+FIX_FILES = 10
+FIX_CANDIDATES = 15
+_FIX_WORDS = __import__("re").compile(r"(^|[^a-z])(fix(es|ed|ing)?|bug(fix)?|hotfix|regression|broken|crash(es|ed)?|repair(s|ed)?)([^a-z]|$)")
+_SKIP_FILES = __import__("re").compile(r"(^|/)(vendor|node_modules|dist|build)/|\.(lock|min\.js|min\.css|map|svg|png|jpg|gif|pdf)$|(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|poetry\.lock|cargo\.lock|go\.sum)$", __import__("re").I)
+
+
+def _meaningful(line):
+    t = line.strip()
+    return len(t) >= 4 and any(c.isalnum() for c in t)
+
+
+def added_lines(files):
+    """Per file, the set of non-trivial lines a pull request added, from its patches."""
+    out = {}
+    for f in files:
+        if _SKIP_FILES.search(f.get("filename", "")):
+            continue
+        lines = {ln[1:].strip() for ln in (f.get("patch") or "").splitlines()
+                 if ln.startswith("+") and not ln.startswith("+++") and _meaningful(ln[1:])}
+        if lines:
+            out[f["filename"]] = lines
+    return out
+
+
+_TRIVIAL = __import__("re").compile(r"typo|spelling|lint|format|whitespace|indent|comment|docs?\b|readme|style")
+
+
+def is_fix_message(message):
+    """A fix in the first line of the message, not a revert, and not a typo, lint or formatting touch-up."""
+    first = (message or "").splitlines()[0].lower() if message else ""
+    return bool(_FIX_WORDS.search(first)) and not first.startswith("revert") and not _TRIVIAL.search(first)
+
+
+def score_fix(r, merge, pr_files, commits):
+    """Thirty-day fix check. A later commit on the base branch counts as a fix when its first line reads as a
+    fix and it either names this pull request or removes or rewrites at least 2 of the lines the pull request
+    added (matched by content, so no line renumbering is needed). Also records whether any later commit
+    rewrote 2 or more of those lines, fix or not."""
+    import re
+    merged = parse_ts(merge["merged_at"])
+    deadline = merged + timedelta(days=FIX_DAYS)
+    mine = added_lines(pr_files)
+    num = r["number"]
+    names = re.compile(r"(#|/pull/)" + str(num) + r"(?!\d)")
+    fixed_at, revised_at = [], []
+    for c in commits:
+        when = parse_ts(((c.get("commit") or {}).get("committer") or {}).get("date"))
+        if not when or not (merged < when <= deadline) or c.get("sha") == merge.get("merge_commit_sha"):
+            continue
+        msg = (c.get("commit") or {}).get("message") or ""
+        touched = set()
+        for f in c.get("files") or []:
+            ours = mine.get(f.get("filename"))
+            if not ours:
+                continue
+            for ln in (f.get("patch") or "").splitlines():
+                if ln.startswith("-") and not ln.startswith("---") and ln[1:].strip() in ours:
+                    touched.add((f["filename"], ln[1:].strip()))
+        if len(touched) >= 2:
+            revised_at.append(when)
+        if is_fix_message(msg) and (len(touched) >= 2 or names.search(msg)):
+            fixed_at.append(when)
+    return {"fixed": bool(fixed_at), "fixed_at": iso(min(fixed_at)) if fixed_at else None,
+            "revised": bool(revised_at), "lines_tracked": sum(len(v) for v in mine.values()),
+            "commits_checked": len(commits)}
+
+
+def fetch_fix(r, merge):
+    """The pull request's files, then the base branch's commits on up to 10 of those files in the 30 days
+    after the merge, each read with its diff (at most 15)."""
+    pull = _gh([f"repos/{r['repo']}/pulls/{r['number']}"])
+    base = (pull.get("base") or {}).get("ref")
+    files = _gh(["-X", "GET", f"repos/{r['repo']}/pulls/{r['number']}/files", "-f", "per_page=100"])
+    merged = parse_ts(merge["merged_at"])
+    tracked = [f["filename"] for f in files if f["filename"] in added_lines([f])][:FIX_FILES]
+    shas = []
+    for path in tracked:
+        listed = _gh(["-X", "GET", f"repos/{r['repo']}/commits", "-f", f"sha={base}", "-f", f"path={path}",
+                      "-f", f"since={iso(merged + timedelta(seconds=1))}",
+                      "-f", f"until={iso(merged + timedelta(days=FIX_DAYS))}", "-f", "per_page=30"])
+        for c in listed:
+            if c["sha"] not in shas and c["sha"] != merge.get("merge_commit_sha"):
+                shas.append(c["sha"])
+    commits = [_gh([f"repos/{r['repo']}/commits/{sha}"]) for sha in shas[:FIX_CANDIDATES]]
+    return files, commits
+
+
 def fetch_merge(r):
     pull = _gh([f"repos/{r['repo']}/pulls/{r['number']}"])
     if not pull.get("merged_at"):
@@ -340,7 +428,8 @@ def fetch_revert(r, merge):
     return prs, commits
 
 
-def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fetch_revert, stop_at=None):
+def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fetch_revert, stop_at=None,
+              fix_fn=fetch_fix):
     """Score whatever has come due, at most `limit` pull requests a run and nothing new after `stop_at`
     (a time.monotonic() value), resuming where the last run stopped."""
     import time
@@ -396,4 +485,22 @@ def score_due(ledger, now, limit=SCORE_LIMIT, merge_fn=fetch_merge, revert_fn=fe
                 res["complete"] = len(res["results"]) == sum(1 for _, m in merges["results"].items()
                                                               if m.get("outcome") == "merged")
                 ledger.save(day, "revert-30d.json", res)
+                fixes = ledger.load(day, "fix-30d.json") or {"results": {}}
+                for rid, m in due:
+                    if rid in fixes["results"]:
+                        continue
+                    if done >= limit or (stop_at is not None and time.monotonic() >= stop_at):
+                        break
+                    try:
+                        fixes["results"][rid] = score_fix(rows[rid], m, *fix_fn(rows[rid], m))
+                    except GitHubError as e:
+                        if "404" in str(e) or "Not Found" in str(e):
+                            fixes["results"][rid] = {"fixed": None, "error": "gone"}
+                        else:
+                            print(f"ledger fix {rid}: {str(e)[:160]}")
+                            continue
+                    done += 1
+                fixes["complete"] = len(fixes["results"]) == sum(1 for _, m in merges["results"].items()
+                                                                 if m.get("outcome") == "merged")
+                ledger.save(day, "fix-30d.json", fixes)
     return done

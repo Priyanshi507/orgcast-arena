@@ -97,6 +97,39 @@ class LedgerTest(unittest.TestCase):
         merge_itself = {"sha": "abc123", "commit": {"message": "Merge pull request #1", "committer": {"date": "2026-12-21T10:00:00Z"}}}
         self.assertFalse(ledger.score_revert(r, m, [], [merge_itself])["reverted"])
 
+    def test_score_fix(self):
+        m = {"merged_at": "2026-12-01T10:00:00Z", "merge_commit_sha": "m1"}
+        r = {"id": "o/r#5", "number": 5}
+        pr_files = [{"filename": "a.py", "patch": "@@ -0,0 +3 @@\n+def area(w, h):\n+    return w * h\n+x = 1"},
+                    {"filename": "package-lock.json", "patch": "+    \"lodash\": \"4\""}]
+        def commit(msg, when, patch, sha="c1", name="a.py"):
+            return {"sha": sha, "commit": {"message": msg, "committer": {"date": when}},
+                    "files": [{"filename": name, "patch": patch}]}
+        both = "-def area(w, h):\n-    return w * h\n+def area(w, h):\n+    return abs(w * h)"
+        one = "-    return w * h\n+    return abs(w * h)"
+        f = ledger.score_fix(r, m, pr_files, [commit("fix: negative area", "2026-12-05T00:00:00Z", both)])
+        self.assertEqual((f["fixed"], f["revised"]), (True, True))
+        f = ledger.score_fix(r, m, pr_files, [commit("refactor area", "2026-12-05T00:00:00Z", both)])
+        self.assertEqual((f["fixed"], f["revised"]), (False, True))
+        f = ledger.score_fix(r, m, pr_files, [commit("fix typo", "2026-12-05T00:00:00Z", one)])
+        self.assertFalse(f["fixed"])
+        f = ledger.score_fix(r, m, pr_files, [commit("Fix crash from #5", "2026-12-05T00:00:00Z", one)])
+        self.assertTrue(f["fixed"])
+        f = ledger.score_fix(r, m, pr_files, [commit("Fix crash from #55", "2026-12-05T00:00:00Z", one)])
+        self.assertFalse(f["fixed"])
+        f = ledger.score_fix(r, m, pr_files, [commit("fix: area", "2027-01-15T00:00:00Z", both)])
+        self.assertFalse(f["fixed"])
+        f = ledger.score_fix(r, m, pr_files, [commit("Revert \"fix\"", "2026-12-05T00:00:00Z", both)])
+        self.assertFalse(f["fixed"])
+        f = ledger.score_fix(r, m, pr_files, [commit("fix: deps", "2026-12-05T00:00:00Z",
+                                                     '-    "lodash": "4"\n-x = 1', name="package-lock.json")])
+        self.assertFalse(f["fixed"])
+        self.assertTrue(ledger.is_fix_message("Fixes #12"))
+        self.assertFalse(ledger.is_fix_message("Prefix handling"))
+        self.assertFalse(ledger.is_fix_message("Add debugger panel"))
+        self.assertFalse(ledger.is_fix_message("fix typo in README"))
+        self.assertFalse(ledger.is_fix_message("fix lint"))
+
     def test_score_due_resumes_and_summarizes(self):
         search, _ = fake_search()
         L = ledger.Ledger(self.root)
@@ -113,12 +146,14 @@ class LedgerTest(unittest.TestCase):
         ledger.score_due(L, later, limit=1000, merge_fn=merge_fn)
         self.assertTrue(L.load("2026-12-20", "merge-14d.json")["complete"])
         much_later = NOW + timedelta(days=60)
-        ledger.score_due(L, much_later, limit=1000, merge_fn=merge_fn, revert_fn=lambda r, m: ([], []))
+        ledger.score_due(L, much_later, limit=1000, merge_fn=merge_fn, revert_fn=lambda r, m: ([], []),
+                         fix_fn=lambda r, m: ([], []))
         rev = L.load("2026-12-20", "revert-30d.json")
         self.assertTrue(rev["complete"])
         s = ledger_board.summarize(ledger_board.rows(L))
         self.assertEqual(s["codex"]["merged_14d"]["pct"], 100.0)
         self.assertEqual(s["codex"]["reverted_30d"]["pct"], 0.0)
+        self.assertEqual(s["codex"]["fixed_30d"]["pct"], 0.0)
         docs = self.root / "docs"
         docs.mkdir()
         ledger_board.write(self.root, docs, "now")

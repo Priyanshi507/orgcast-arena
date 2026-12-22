@@ -28,12 +28,13 @@ def rows(ledger):
         cohort = ledger.load(day, "cohort.json")
         merges = (ledger.load(day, "merge-14d.json") or {}).get("results", {})
         reverts = (ledger.load(day, "revert-30d.json") or {}).get("results", {})
+        fixes = (ledger.load(day, "fix-30d.json") or {}).get("results", {})
         kept = []
         for agent in sorted({r["agent"] for r in cohort["pull_requests"]}):
             kept += capped([r for r in cohort["pull_requests"] if r["agent"] == agent])
         for r in kept:
             m = merges.get(r["id"])
-            out.append({**r, "day": day, "merge": m, "revert": reverts.get(r["id"])})
+            out.append({**r, "day": day, "merge": m, "revert": reverts.get(r["id"]), "fix": fixes.get(r["id"])})
     return out
 
 
@@ -46,6 +47,7 @@ def summarize(all_rows):
         known_self = [r for r in merged if r["merge"].get("self_merged") is not None]
         starred = [r for r in scored if (r["merge"].get("repo_stars") or 0) >= 10]
         rev = [r for r in merged if r["revert"]]
+        fx = [r for r in merged if r.get("fix") and r["fix"].get("fixed") is not None]
         sizes = [(r["merge"].get("additions") or 0) + (r["merge"].get("deletions") or 0) for r in scored]
         agents[agent] = {
             "sampled": len(rs),
@@ -59,6 +61,8 @@ def summarize(all_rows):
                 sum(r["merge"]["reviewed_by_other"] for r in merged if (r["merge"].get("repo_stars") or 0) >= 10),
                 sum(1 for r in merged if (r["merge"].get("repo_stars") or 0) >= 10)),
             "reverted_30d": wilson(sum(r["revert"]["reverted"] for r in rev), len(rev)),
+            "fixed_30d": wilson(sum(r["fix"]["fixed"] for r in fx), len(fx)),
+            "revised_30d": wilson(sum(r["fix"]["revised"] for r in fx), len(fx)),
             "median_lines_changed": median(sizes) if sizes else None,
         }
     return agents
@@ -113,6 +117,7 @@ COLUMNS = [
     ("merged_reviewed_by_other_repos_10_stars", "Same, repos with 10+ stars"),
     ("merged_by_own_author", "Merged by its own author"),
     ("reverted_30d", "Reverted within 30 days"),
+    ("fixed_30d", "Fixed within 30 days"),
     ("median_lines_changed", "Median lines changed"),
 ]
 
