@@ -42,14 +42,14 @@ The taskset ships a plain chat harness with no tools, and it is the default. Use
 ## Model results
 
 <!-- model-test:start -->
-Free-tier models on a fixed sample of 300 test-split questions, with the default prompt (anchor shown). Updated 2026-12-21.
+Free-tier models on a fixed sample of 300 test-split questions, with the default prompt (anchor shown). Updated 2026-12-22.
 
 | Model | Asked | No probability | Brier, environment scoring | Brier on answered | Anchor on the same questions | Gain over anchor (95% interval) |
 |---|---|---|---|---|---|---|
-| `groq:openai/gpt-oss-120b` | 294 of 300 | 0 | 0.187 | 0.187 | 0.181 | -0.006 (-0.011 to +0.000) |
-| `groq:openai/gpt-oss-20b` | 294 of 300 | 0 | 0.183 | 0.183 | 0.181 | -0.002 (-0.009 to +0.004) |
-| `groq:qwen/qwen3.8-27b` | 281 of 300 | 1 | 0.177 | 0.174 | 0.179 | +0.005 (-0.001 to +0.013) |
-| `gemini:gemini-3.1-flash-lite` | 299 of 300 | 0 | 0.190 | 0.190 | 0.179 | -0.012 (-0.024 to +0.000) |
+| `groq:openai/gpt-oss-120b` | 300 of 300 | 0 | 0.184 | 0.184 | 0.178 | -0.006 (-0.011 to -0.000) |
+| `groq:openai/gpt-oss-20b` | 300 of 300 | 0 | 0.182 | 0.182 | 0.178 | -0.003 (-0.009 to +0.003) |
+| `groq:qwen/qwen3.8-27b` | 296 of 300 | 1 | 0.178 | 0.175 | 0.180 | +0.005 (-0.002 to +0.013) |
+| `gemini:gemini-3.1-flash-lite` | 300 of 300 | 0 | 0.190 | 0.190 | 0.178 | -0.012 (-0.024 to +0.001) |
 
 Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. A positive gain means the model beat the author-history anchor it was shown. Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).
 <!-- model-test:end -->
