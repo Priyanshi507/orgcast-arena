@@ -1,5 +1,7 @@
 # OrgCast report
 
+The maintained copy now lives at [Priyanshi507/orgcast-report](https://github.com/Priyanshi507/orgcast-report); use that one.
+
 A GitHub Action that shows how your repository's AI-agent pull requests fare: how often and how fast they are merged, who merges them, whether anyone else reviewed them, and how many were reverted, next to your other pull requests and to the [OrgCast Ledger](https://priyanshi507.github.io/orgcast-arena/ledger.html)'s sample of all public GitHub.
 
 It only reads your repository's pull requests with the workflow's own token, and writes the report to the run's summary page. It posts no comments and changes nothing.
