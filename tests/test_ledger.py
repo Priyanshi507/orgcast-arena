@@ -130,6 +130,10 @@ class LedgerTest(unittest.TestCase):
         self.assertEqual((f["fixed"], f["revised"]), (False, True))
         f = ledger.score_fix(r, m, pr_files, [commit("fix: negative area", "2026-12-05T00:00:00Z", both, sha="abc")])
         self.assertEqual((f["fix_sha"], f["fix_lines_matched"], f["fix_names_pr"]), ("abc", 2, False))
+        merge_c = commit("Merge remote-tracking branch 'origin/main' into fix/x", "2026-12-05T00:00:00Z", both)
+        self.assertFalse(ledger.score_fix(r, m, pr_files, [merge_c])["fixed"])
+        merge_c = {**commit("fix: area", "2026-12-05T00:00:00Z", both), "parents": [{}, {}]}
+        self.assertFalse(ledger.score_fix(r, m, pr_files, [merge_c])["fixed"])
         self.assertTrue(ledger.is_fix_message("Fixes #12"))
         self.assertFalse(ledger.is_fix_message("Prefix handling"))
         self.assertFalse(ledger.is_fix_message("Add debugger panel"))

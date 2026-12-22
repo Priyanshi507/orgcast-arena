@@ -371,6 +371,8 @@ def score_fix(r, merge, pr_files, commits):
         if not when or not (merged < when <= deadline) or c.get("sha") == merge.get("merge_commit_sha"):
             continue
         msg = (c.get("commit") or {}).get("message") or ""
+        if len(c.get("parents") or []) > 1 or msg.startswith("Merge "):
+            continue  # a merge carries other people's changes and branch names, not a fix of its own
         touched, removed = set(), 0
         for f in c.get("files") or []:
             if _SKIP_FILES.search(f.get("filename", "")):

@@ -1391,17 +1391,6 @@
    "lines_tracked": 44,
    "revised": false
   },
-  "moleculeprotocol/elgora-skills#4": {
-   "commits_checked": 8,
-   "fix_lines_matched": 2,
-   "fix_names_pr": false,
-   "fix_sha": "b3f88a825f3637a6d60adedb3f2adaf3e9afd253",
-   "fix_title": "Merge remote-tracking branch 'origin/main' into fix/poster-skill-review-claims",
-   "fixed": true,
-   "fixed_at": "2026-11-18T22:39:08Z",
-   "lines_tracked": 11,
-   "revised": true
-  },
   "mrbarnaclebot-ux/shoptcg-app#15": {
    "commits_checked": 15,
    "fix_lines_matched": null,
