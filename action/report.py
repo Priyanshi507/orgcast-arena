@@ -49,14 +49,25 @@ def agent_of(pr):
     return BOTS.get(((pr.get("user") or {}).get("login") or "").lower())
 
 
-def pulls(repo, token, since, max_pages=5):
+MAX_PAGES = 5
+
+
+def pulls(repo, token, since, max_pages=MAX_PAGES):
+    """Pull requests opened since `since`, newest first, and whether the page limit cut the window short."""
     out = []
     for page in range(1, max_pages + 1):
         batch = get(f"/repos/{repo}/pulls", token, f"?state=all&sort=created&direction=desc&per_page=100&page={page}")
         out += [p for p in batch if ts(p["created_at"]) >= since]
         if len(batch) < 100 or ts(batch[-1]["created_at"]) < since:
-            break
-    return out
+            return out, False
+    return out, True
+
+
+def check_merged(repo, pr, token):
+    """Who merged it (the list endpoint leaves this out) and whether anyone but its author reviewed it."""
+    detail = get(f"/repos/{repo}/pulls/{pr['number']}", token)
+    pr["merged_by"] = detail.get("merged_by")
+    return reviewed_by_other(repo, pr, token)
 
 
 def reviewed_by_other(repo, pr, token):
@@ -96,7 +107,7 @@ def pct(k, n):
     return f"{100 * k / n:.0f}% ({k} of {n})" if n else "–"
 
 
-def markdown(repo, days, groups, world):
+def markdown(repo, days, groups, world, oldest=None, capped=False):
     a, h = groups["agent"], groups["other"]
     w = (world or {}).get("all agents") or {}
     wcell = lambda key: f"{w[key]['pct']}%" if w.get(key) else "–"
@@ -112,14 +123,17 @@ def markdown(repo, days, groups, world):
         ("Merged, then reverted with GitHub's Revert button", pct(a["reverted"], a["merged"]), pct(h["reverted"], h["merged"]), "–"),
     ]
     lines = [f"## OrgCast report for {repo}", "",
-             f"Pull requests opened in the last {days} days. An agent pull request carries a coding agent's signature "
+             (f"The newest {groups['agent']['pull_requests'] + groups['other']['pull_requests']} pull requests, opened since "
+              f"{oldest:%d %b %Y} (the report reads at most {MAX_PAGES * 100}). " if capped and oldest else
+              f"Pull requests opened in the last {days} days. ") + "An agent pull request carries a coding agent's signature "
              "(Claude Code, Codex, Cursor, Copilot, Devin, OpenCode); agent work without one counts as other.", "",
              "| | Agent pull requests | Other pull requests | All public GitHub (OrgCast Ledger) |", "|---|---|---|---|"]
     lines += [f"| {r[0]} | {r[1]} | {r[2]} | {r[3]} |" for r in rows]
     by = groups.get("by_agent", {})
     if by:
         lines += ["", "By agent: " + ", ".join(f"{k} {v}" for k, v in sorted(by.items()))]
-    lines += ["", "Merged pull requests are checked for reviews up to the limit set by `max-review-checks`. "
+    lines += ["", "Who merged and who reviewed are read for the newest merged pull requests, up to `max-review-checks` "
+              "(half for agent pull requests); the shares above count only those. "
               "Figures for all public GitHub come from the Ledger's sample of agent pull requests: "
               "https://priyanshi507.github.io/orgcast-arena/ledger.html"]
     return "\n".join(lines) + "\n"
@@ -131,7 +145,7 @@ def main():
     days = int(os.environ.get("INPUT_DAYS") or 90)
     max_checks = int(os.environ.get("INPUT_MAX_REVIEW_CHECKS") or 200)
     now = datetime.now(timezone.utc)
-    prs = pulls(repo, token, now - timedelta(days=days))
+    prs, capped = pulls(repo, token, now - timedelta(days=days))
     reverted = {int(m.group(1)) for p in prs if (p.get("title") or "").lower().startswith("revert")
                 for m in REVERTS.finditer(p.get("body") or "")}
     for p in prs:
@@ -144,7 +158,7 @@ def main():
     reviews = {}
     for p in first + merged_other[:max_checks - len(first)]:
         try:
-            reviews[p["number"]] = reviewed_by_other(repo, p, token)
+            reviews[p["number"]] = check_merged(repo, p, token)
         except urllib.error.HTTPError as e:
             print(f"reviews for #{p['number']}: {e}", file=sys.stderr)
     groups = {"agent": summarize(agent, now, reviews, reverted), "other": summarize(other, now, reviews, reverted)}
@@ -159,7 +173,8 @@ def main():
         world = (led["cohorts"]["agents"] if (led["cohorts"]["agents"].get("all agents") or {}).get("scored") else led["retro"]["agents"])
     except Exception as e:
         print(f"Ledger figures unavailable: {e}", file=sys.stderr)
-    text = markdown(repo, days, groups, world)
+    oldest = min((ts(p["created_at"]) for p in prs), default=None)
+    text = markdown(repo, days, groups, world, oldest, capped)
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
