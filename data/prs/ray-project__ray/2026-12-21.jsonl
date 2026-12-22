@@ -2,3 +2,4 @@
 {"author": "ygr9237", "closed_at": null, "created_at": "2026-12-21T03:47:47Z", "merged_at": null, "number": 69263, "repo": "ray-project/ray", "title": "[Serve][LLM] SGLangServer ignores max_completion_tokens in chat requests"}
 {"author": "dujl", "closed_at": null, "created_at": "2026-12-21T08:05:19Z", "merged_at": null, "number": 69274, "repo": "ray-project/ray", "title": "[Core] LocalGC waits for the GIL on the driver\u2019s worker.io thread and delays task completion even with background GC enabled"}
 {"author": "changfan2757", "closed_at": null, "created_at": "2026-12-21T12:31:02Z", "merged_at": null, "number": 69279, "repo": "ray-project/ray", "title": "[Core] Move RedisGetKeySync implementation out of the Cython declaration"}
+{"author": "seekersh", "closed_at": null, "created_at": "2026-12-21T17:59:39Z", "merged_at": null, "number": 69286, "repo": "ray-project/ray", "title": "[Ray Data] Update the model in both OpenAI API request payloads"}

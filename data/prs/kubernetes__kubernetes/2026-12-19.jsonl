@@ -16,6 +16,7 @@
 {"author": "seokjeongeum", "closed_at": null, "created_at": "2026-12-19T13:46:39Z", "merged_at": null, "number": 145155, "repo": "kubernetes/kubernetes", "title": "kubelet: stop status manager 404 GET floods for deleted pods"}
 {"author": "ThanhNguyxn07", "closed_at": null, "created_at": "2026-12-19T15:13:12Z", "merged_at": null, "number": 145156, "repo": "kubernetes/kubernetes", "title": "Preserve null object members in JSON merge patch arrays"}
 {"author": "Pcmhacker-piro", "closed_at": null, "created_at": "2026-12-19T15:16:01Z", "merged_at": null, "number": 145157, "repo": "kubernetes/kubernetes", "title": "gce: preload br_netfilter when KUBE_PROXY_MODE=ipvs"}
+{"author": "Caycon", "closed_at": null, "created_at": "2026-12-19T16:34:10Z", "merged_at": null, "number": 145158, "repo": "kubernetes/kubernetes", "title": "Admission policy paramKind authorization check is satisfied by RBAC `resourceNames: [\"*\"]`"}
 {"author": "arnavarya001", "closed_at": null, "created_at": "2026-12-19T16:50:04Z", "merged_at": null, "number": 145159, "repo": "kubernetes/kubernetes", "title": "kubelet: Document out of scope causes of failure"}
 {"author": "arnavarya001", "closed_at": null, "created_at": "2026-12-19T17:12:06Z", "merged_at": null, "number": 145160, "repo": "kubernetes/kubernetes", "title": "Track etcd watch decode errors in an alpha metric"}
 {"author": "arnavarya001", "closed_at": null, "created_at": "2026-12-19T17:14:56Z", "merged_at": null, "number": 145161, "repo": "kubernetes/kubernetes", "title": "Add a command to insert missing boilerplate headers"}

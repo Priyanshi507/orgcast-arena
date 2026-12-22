@@ -14,6 +14,7 @@
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-04T09:48:56Z", "merged_at": null, "number": 20163, "repo": "ollama/ollama", "title": "middleware: report final prompt size as responses web search input usage"}
 {"author": "MattKent-cloud", "closed_at": null, "created_at": "2026-12-04T11:27:54Z", "merged_at": null, "number": 20165, "repo": "ollama/ollama", "title": "README: add ScreenBrief to community integrations"}
 {"author": "seeARMS", "closed_at": null, "created_at": "2026-12-04T14:06:53Z", "merged_at": null, "number": 20167, "repo": "ollama/ollama", "title": "README: list Keystone in community integrations"}
+{"author": "iloving", "closed_at": null, "created_at": "2026-12-04T16:53:13Z", "merged_at": null, "number": 20170, "repo": "ollama/ollama", "title": "Unable to pull MLX models from huggingface"}
 {"author": "invertedsoftware", "closed_at": null, "created_at": "2026-12-04T17:41:24Z", "merged_at": null, "number": 20171, "repo": "ollama/ollama", "title": "README: add Quillwright to community integrations"}
 {"author": "kshgrshrn", "closed_at": null, "created_at": "2026-12-04T17:55:56Z", "merged_at": null, "number": 20172, "repo": "ollama/ollama", "title": "model/parsers: test Qwen3.5 thinking across chunk boundaries"}
 {"author": "CimTS", "closed_at": null, "created_at": "2026-12-04T19:11:45Z", "merged_at": null, "number": 20174, "repo": "ollama/ollama", "title": "server: scope VRAM recovery to the retiring GPU"}

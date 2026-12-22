@@ -1,0 +1,2 @@
+{"author": "GremlinMesh", "closed_at": "2026-12-21T19:59:25Z", "created_at": "2026-12-21T19:59:09Z", "merged_at": null, "number": 42590, "repo": "langchain-ai/langchain", "title": "30 min to falsify an agent-governance idea (or confirm it)"}
+{"author": "efekamak", "closed_at": "2026-12-21T20:26:25Z", "created_at": "2026-12-21T20:26:11Z", "merged_at": null, "number": 42591, "repo": "langchain-ai/langchain", "title": "BM25 tool search drops non-ASCII letters from queries and descriptions"}
