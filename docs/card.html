@@ -16,6 +16,7 @@ small,.muted{color:#777}canvas{max-width:100%;border:1px solid #ddd;border-radiu
 <body>
 <h1>AI pull request report card</h1>
 <p>Type a public repository (<code>owner/name</code>) or a GitHub username. The page reads public pull requests straight from GitHub in your browser, finds the ones a coding agent signed (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode), and shows how they fared next to the <a href="ledger.html">OrgCast Ledger</a>'s sample of all public GitHub. Nothing is sent anywhere else and nothing is stored.</p>
+<p>Want this every week inside your own repository? Add the free <a href="https://github.com/Priyanshi507/orgcast-arena/tree/main/action">OrgCast report action</a>; it only reads your pull requests and writes the report to the run page.</p>
 <form id="f"><input id="q" placeholder="owner/repo or username" autocomplete="off" required> <button id="go">Make my card</button></form>
 <p id="status" class="muted"></p>
 <div id="out"></div>

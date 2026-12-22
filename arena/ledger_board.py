@@ -146,7 +146,8 @@ agent pull requests is sealed, with the scoring method's hash, before anyone kno
 They are scored 14 days later (merged, reviewed, merged by their own author) and checked for reverts 30 days after merging.
 Figures are per agent only. Ranges are 95% intervals. Method: <a href="https://github.com/Priyanshi507/orgcast-arena/blob/main/ledger/METHOD.md">METHOD.md</a>.
 Data: <a href="https://huggingface.co/datasets/ZenithByte/orgcast-ledger">Hugging Face</a> and the <a href="https://github.com/Priyanshi507/orgcast-arena/tree/main/ledger">repository</a>.
-Check your own repository with the <a href="card.html">report card</a>.</p>
+Check your own repository with the <a href="card.html">report card</a>, or add the free
+<a href="https://github.com/Priyanshi507/orgcast-arena/tree/main/action">OrgCast report action</a> to get it every week inside GitHub.</p>
 <h2>Sealed in advance</h2>
 <p>{len(live['days'])} daily samples, {live['pull_requests']} pull requests. First 14-day results come due 14 days after the first sample.</p>
 {table(live)}

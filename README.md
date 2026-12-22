@@ -23,7 +23,7 @@ Studies of agent code so far are one-off snapshots, and one of them showed that 
 - Sealed samples: `ledger/cohorts/<day>/` (`cohort.json`, `SHA256SUMS`, `.ots`); outcomes in `merge-14d.json` and `revert-30d.json`
 - Page: [priyanshi507.github.io/orgcast-arena/ledger.html](https://priyanshi507.github.io/orgcast-arena/ledger.html)
 - Dataset mirror: [ZenithByte/orgcast-ledger](https://huggingface.co/datasets/ZenithByte/orgcast-ledger) on Hugging Face
-- Report card for your own repository: [card.html](https://priyanshi507.github.io/orgcast-arena/card.html)
+- Report card for your own repository: [card.html](https://priyanshi507.github.io/orgcast-arena/card.html), or every week inside GitHub with the [OrgCast report action](action/)
 
 It reads public data only, within GitHub's API limits, writes nothing to any other repository, keeps author accounts only as a salted hash, and reports per agent, never per person.
 
