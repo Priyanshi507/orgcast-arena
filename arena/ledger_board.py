@@ -82,8 +82,10 @@ def forecast_scores(ledger):
                 pairs.append((p, 1.0 if m["outcome"] == "merged" else 0.0))
     if not pairs:
         return None
+    from .board import auc
+    a = auc([(p, y == 1.0) for p, y in pairs])
     return {"questions": len(pairs), "brier": round(sum((p - y) ** 2 for p, y in pairs) / len(pairs), 4),
-            "brier_always_50": 0.25}
+            "brier_always_50": 0.25, "auc": None if a is None else round(a, 4)}
 
 
 def build(root):
@@ -106,7 +108,9 @@ def _cell(v):
 def _forecast_line(f):
     if not f:
         return "Each sealed sample also carries a forecast of whether each still-open pull request will merge within 14 days; scores appear when the first results come in."
-    return f"Sealed merge forecasts so far: Brier {f['brier']} on {f['questions']} pull requests (saying 50% every time scores 0.25; lower is better)."
+    auc = "" if f.get("auc") is None else f" AUC {f['auc']} (0.5 is guessing, higher is better)."
+    return (f"Sealed merge forecasts so far: Brier {f['brier']} on {f['questions']} pull requests "
+            f"(saying 50% every time scores 0.25; lower is better).{auc}")
 
 
 COLUMNS = [

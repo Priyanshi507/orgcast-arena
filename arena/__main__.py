@@ -135,7 +135,7 @@ def main(argv=None):
         for t in table:
             g = t["vs_reference"]
             gain = f"  gain {g['gain']:+.4f} ({g['lo']:+.4f} to {g['hi']:+.4f})" if g else ""
-            print(f"{t['entrant']:<16} n={t['questions']:<6} Brier {t['brier']:.4f}  log loss {t['log_loss']:.4f}{gain}")
+            print(f"{t['entrant']:<16} n={t['questions']:<6} Brier {t['brier']:.4f}  log loss {t['log_loss']:.4f}  AUC {t['auc'] if t['auc'] is None else round(t['auc'], 4)}{gain}")
         return
     write_site(rounds, root / "docs", iso(now))
 

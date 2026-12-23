@@ -16,6 +16,24 @@ def log_loss(p, o):
     return -math.log(p if o else 1 - p)
 
 
+def auc(pairs):
+    """Chance a merged pull request got a higher probability than an unmerged one; ties count half."""
+    ranked = sorted(pairs, key=lambda t: t[0])
+    pos = sum(1 for _, o in ranked if o)
+    neg = len(ranked) - pos
+    if not pos or not neg:
+        return None
+    rank_sum, i = 0.0, 0
+    while i < len(ranked):
+        j = i
+        while j < len(ranked) and ranked[j][0] == ranked[i][0]:
+            j += 1
+        mid = (i + 1 + j) / 2
+        rank_sum += mid * sum(1 for _, o in ranked[i:j] if o)
+        i = j
+    return (rank_sum - pos * (pos + 1) / 2) / (pos * neg)
+
+
 def _sealed_context(rounds, day):
     path = rounds.dir(day) / "context.json"
     return json.loads(path.read_text()) if path.exists() else {}
@@ -85,6 +103,7 @@ def leaderboard(rows):
             "questions": len(mine),
             "brier": sum(brier(r["p"], r["o"]) for r in mine) / len(mine),
             "log_loss": sum(log_loss(r["p"], r["o"]) for r in mine) / len(mine),
+            "auc": auc([(r["p"], r["o"]) for r in mine]),
             "vs_reference": paired_gain(rows, e) if e != REFERENCE else None,
         })
     return sorted(table, key=lambda t: t["brier"])
@@ -113,6 +132,10 @@ def _gain_cell(g):
     if g is None:
         return "–"
     return f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f}, n={g['n']})"
+
+
+def _auc_cell(a):
+    return "–" if a is None else f"{a:.3f}"
 
 
 def _count(n, word):
@@ -150,9 +173,9 @@ def render_entry(latest):
 def render(table, n_rounds, pending, now_iso, sides=(), latest=None):
     body_rows = "\n".join(
         f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
-        f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
+        f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_auc_cell(t['auc'])}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
         for i, t in enumerate(table, 1)
-    ) or '<tr><td colspan="6">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>'
+    ) or '<tr><td colspan="7">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>'
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OrgCast Arena: live forecasting on open-source software</title>
@@ -170,11 +193,11 @@ Nothing about the answers can be in any model's training data.</p>
 <p>Also here: the <a href="ledger.html">OrgCast Ledger</a>, what happens to AI-agent pull requests across public GitHub,
 and a free <a href="card.html">report card</a> for your own repository.</p>
 <p class="muted">{_count(n_rounds, "round")} so far, {_count(pending, "question")} waiting for their answer. Updated {html.escape(now_iso)}.</p>
-<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
+<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>AUC</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>
 {body_rows}
 </tbody></table>
-<p class="muted">Lower Brier and log loss are better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+<p class="muted">Lower Brier and log loss are better. AUC is the chance that a merged pull request got a higher forecast than an unmerged one: 0.5 is guessing, 1 is perfect, higher is better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
 <h2>AI-assisted or not</h2>
 <p>When each question opens, the arena reads the pull request's description and branch and seals a label with the round:
 AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,

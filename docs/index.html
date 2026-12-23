@@ -14,12 +14,12 @@ Each entrant's forecasts are saved in this repository before the answer exists, 
 Nothing about the answers can be in any model's training data.</p>
 <p>Also here: the <a href="ledger.html">OrgCast Ledger</a>, what happens to AI-agent pull requests across public GitHub,
 and a free <a href="card.html">report card</a> for your own repository.</p>
-<p class="muted">5 rounds so far, 644 questions waiting for their answer. Updated 2026-12-23T06:28:00Z.</p>
-<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>Gain over author history (95% interval)</th></tr></thead>
+<p class="muted">5 rounds so far, 644 questions waiting for their answer. Updated 2026-12-23T10:46:00Z.</p>
+<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>AUC</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>
-<tr><td colspan="6">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>
+<tr><td colspan="7">No round has resolved yet. The first answers arrive 14 days after the first round.</td></tr>
 </tbody></table>
-<p class="muted">Lower Brier and log loss are better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+<p class="muted">Lower Brier and log loss are better. AUC is the chance that a merged pull request got a higher forecast than an unmerged one: 0.5 is guessing, 1 is perfect, higher is better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
 <h2>AI-assisted or not</h2>
 <p>When each question opens, the arena reads the pull request's description and branch and seals a label with the round:
 AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,

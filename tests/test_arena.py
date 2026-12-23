@@ -224,3 +224,15 @@ class ConfiguredTest(unittest.TestCase):
         from unittest import mock
         with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "", "ARENA_MODELS": "", "ARENA_MAX_CALLS": ""}):
             self.assertEqual(llm.configured(), ("", [], 25))
+
+
+def test_auc_matches_pairwise_count_with_ties():
+    import itertools
+    from arena.board import auc
+    pairs = [(0.9, True), (0.8, False), (0.8, True), (0.4, True), (0.3, False), (0.1, False), (0.4, False)]
+    pos = [p for p, o in pairs if o]
+    neg = [p for p, o in pairs if not o]
+    expect = sum(1.0 if a > b else 0.5 if a == b else 0.0 for a, b in itertools.product(pos, neg)) / (len(pos) * len(neg))
+    assert abs(auc(pairs) - expect) < 1e-12
+    assert auc([(0.2, True), (0.7, True)]) is None
+    assert auc([(0.1, False), (0.9, True)]) == 1.0
