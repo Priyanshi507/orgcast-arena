@@ -1,4 +1,126 @@
 {
  "complete": false,
- "results": {}
+ "results": {
+  "0X30EF9/imu_yzf143_ros2#1": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 668,
+   "revised": false
+  },
+  "1mscuzbot/2026-8p-engenharia-de-software#3": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 349,
+   "revised": false
+  },
+  "4444J99/journal-handwritten-web#159": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 306,
+   "revised": false
+  },
+  "7474/SRC-Data#36": {
+   "commits_checked": 10,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 204,
+   "revised": true
+  },
+  "AetherForge-Ai/aetherforgeai#688": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 272,
+   "revised": false
+  },
+  "Agozie180/Melit#2": {
+   "commits_checked": 12,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1057,
+   "revised": true
+  },
+  "AlekseiGerasimov/ai-for-developers-project-387#13": {
+   "commits_checked": 1,
+   "fix_lines_matched": 4,
+   "fix_names_pr": false,
+   "fix_sha": "dbfa786d30c4319ab6441b9e66d5d0946dcedf70",
+   "fix_title": "fix: address topic performance and agent budget review (#4, #11)",
+   "fixed": true,
+   "fixed_at": "2026-11-16T12:19:40Z",
+   "lines_tracked": 721,
+   "revised": true
+  },
+  "AlexanderHawkins-tech/dubplate-style#7": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 587,
+   "revised": false
+  },
+  "AlphaWallet/Web3E#35": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 3516,
+   "revised": true
+  },
+  "AndrewGrayYouNeeK/youneek-pro-radarYNK222#35": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 518,
+   "revised": false
+  },
+  "ArcticSlayy/doop#14": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 71,
+   "revised": false
+  }
+ }
 }
