@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "results": {
   "2AMLogic/frenkel#523": {
    "reverted": false,
@@ -322,6 +322,10 @@
    "reverted_at": null
   },
   "den-run-ai/pystachy#1362": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "earthboundtrev/integral#275": {
    "reverted": false,
    "reverted_at": null
   },

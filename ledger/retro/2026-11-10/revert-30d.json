@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "results": {
   "ADVRHumanoids/modular_hhcm#14": {
    "reverted": false,
@@ -366,6 +366,10 @@
    "reverted_at": null
   },
   "hmsket/kif-damari#22": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "howardweale/lightyear-carddemo-modernization#540": {
    "reverted": false,
    "reverted_at": null
   },

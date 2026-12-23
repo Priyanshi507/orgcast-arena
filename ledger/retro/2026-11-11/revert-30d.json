@@ -137,6 +137,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "ORNL-AMO/AMO-Tools-Desktop#9093": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "OWASP/wrongsecrets-binaries#239": {
    "reverted": false,
    "reverted_at": null

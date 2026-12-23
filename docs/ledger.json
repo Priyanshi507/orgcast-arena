@@ -129,102 +129,102 @@
   "agents": {
    "claude-code": {
     "sampled": 835,
-    "scored": 775,
+    "scored": 784,
     "merged_14d": {
-     "k": 724,
-     "n": 775,
+     "k": 732,
+     "n": 784,
      "pct": 93.4,
-     "lo": 91.5,
-     "hi": 95.0
+     "lo": 91.4,
+     "hi": 94.9
     },
     "closed_unmerged_14d": {
      "k": 29,
-     "n": 775,
+     "n": 784,
      "pct": 3.7,
      "lo": 2.6,
      "hi": 5.3
     },
     "merged_reviewed_by_other": {
      "k": 18,
-     "n": 724,
+     "n": 732,
      "pct": 2.5,
      "lo": 1.6,
      "hi": 3.9
     },
     "merged_by_own_author": {
-     "k": 672,
-     "n": 713,
-     "pct": 94.2,
-     "lo": 92.3,
-     "hi": 95.7
+     "k": 680,
+     "n": 721,
+     "pct": 94.3,
+     "lo": 92.4,
+     "hi": 95.8
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 94,
-     "n": 108,
-     "pct": 87.0,
-     "lo": 79.4,
-     "hi": 92.1
+     "k": 95,
+     "n": 109,
+     "pct": 87.2,
+     "lo": 79.6,
+     "hi": 92.2
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 10,
-     "n": 94,
-     "pct": 10.6,
-     "lo": 5.9,
-     "hi": 18.5
+     "n": 95,
+     "pct": 10.5,
+     "lo": 5.8,
+     "hi": 18.3
     },
     "reverted_30d": {
      "k": 0,
-     "n": 338,
+     "n": 340,
      "pct": 0.0,
      "lo": 0,
      "hi": 1.1
     },
     "fixed_30d": {
-     "k": 6,
-     "n": 280,
+     "k": 7,
+     "n": 334,
      "pct": 2.1,
      "lo": 1.0,
-     "hi": 4.6
+     "hi": 4.3
     },
     "revised_30d": {
-     "k": 124,
-     "n": 280,
-     "pct": 44.3,
-     "lo": 38.6,
-     "hi": 50.1
+     "k": 156,
+     "n": 334,
+     "pct": 46.7,
+     "lo": 41.4,
+     "hi": 52.1
     },
-    "median_lines_changed": 224
+    "median_lines_changed": 223.5
    },
    "codex": {
     "sampled": 419,
-    "scored": 389,
+    "scored": 398,
     "merged_14d": {
-     "k": 339,
-     "n": 389,
-     "pct": 87.1,
-     "lo": 83.5,
-     "hi": 90.1
+     "k": 348,
+     "n": 398,
+     "pct": 87.4,
+     "lo": 83.8,
+     "hi": 90.3
     },
     "closed_unmerged_14d": {
      "k": 17,
-     "n": 389,
-     "pct": 4.4,
+     "n": 398,
+     "pct": 4.3,
      "lo": 2.7,
-     "hi": 6.9
+     "hi": 6.7
     },
     "merged_reviewed_by_other": {
      "k": 13,
-     "n": 339,
-     "pct": 3.8,
-     "lo": 2.3,
-     "hi": 6.4
+     "n": 348,
+     "pct": 3.7,
+     "lo": 2.2,
+     "hi": 6.3
     },
     "merged_by_own_author": {
-     "k": 316,
-     "n": 335,
-     "pct": 94.3,
-     "lo": 91.3,
-     "hi": 96.3
+     "k": 325,
+     "n": 344,
+     "pct": 94.5,
+     "lo": 91.5,
+     "hi": 96.4
     },
     "merged_14d_in_repos_10_stars": {
      "k": 42,
@@ -242,71 +242,71 @@
     },
     "reverted_30d": {
      "k": 1,
-     "n": 146,
+     "n": 147,
      "pct": 0.7,
      "lo": 0.1,
      "hi": 3.8
     },
     "fixed_30d": {
-     "k": 5,
-     "n": 121,
-     "pct": 4.1,
-     "lo": 1.8,
-     "hi": 9.3
+     "k": 6,
+     "n": 143,
+     "pct": 4.2,
+     "lo": 1.9,
+     "hi": 8.9
     },
     "revised_30d": {
-     "k": 50,
-     "n": 121,
+     "k": 59,
+     "n": 143,
      "pct": 41.3,
-     "lo": 32.9,
-     "hi": 50.2
+     "lo": 33.5,
+     "hi": 49.5
     },
-    "median_lines_changed": 208
+    "median_lines_changed": 215.5
    },
    "copilot": {
     "sampled": 409,
-    "scored": 379,
+    "scored": 386,
     "merged_14d": {
-     "k": 248,
-     "n": 379,
-     "pct": 65.4,
-     "lo": 60.5,
-     "hi": 70.0
+     "k": 252,
+     "n": 386,
+     "pct": 65.3,
+     "lo": 60.4,
+     "hi": 69.9
     },
     "closed_unmerged_14d": {
-     "k": 57,
-     "n": 379,
+     "k": 58,
+     "n": 386,
      "pct": 15.0,
      "lo": 11.8,
-     "hi": 19.0
+     "hi": 18.9
     },
     "merged_reviewed_by_other": {
      "k": 28,
-     "n": 248,
-     "pct": 11.3,
-     "lo": 7.9,
-     "hi": 15.8
+     "n": 252,
+     "pct": 11.1,
+     "lo": 7.8,
+     "hi": 15.6
     },
     "merged_by_own_author": {
-     "k": 177,
-     "n": 184,
-     "pct": 96.2,
-     "lo": 92.4,
-     "hi": 98.1
+     "k": 181,
+     "n": 188,
+     "pct": 96.3,
+     "lo": 92.5,
+     "hi": 98.2
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 53,
-     "n": 71,
-     "pct": 74.6,
-     "lo": 63.4,
-     "hi": 83.3
+     "k": 54,
+     "n": 72,
+     "pct": 75.0,
+     "lo": 63.9,
+     "hi": 83.6
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 10,
-     "n": 53,
-     "pct": 18.9,
-     "lo": 10.6,
-     "hi": 31.4
+     "n": 54,
+     "pct": 18.5,
+     "lo": 10.4,
+     "hi": 30.8
     },
     "reverted_30d": {
      "k": 0,
@@ -317,57 +317,57 @@
     },
     "fixed_30d": {
      "k": 1,
-     "n": 99,
-     "pct": 1.0,
+     "n": 117,
+     "pct": 0.9,
      "lo": 0.2,
-     "hi": 5.5
+     "hi": 4.7
     },
     "revised_30d": {
-     "k": 30,
-     "n": 99,
-     "pct": 30.3,
-     "lo": 22.1,
-     "hi": 40.0
+     "k": 35,
+     "n": 117,
+     "pct": 29.9,
+     "lo": 22.4,
+     "hi": 38.7
     },
-    "median_lines_changed": 49
+    "median_lines_changed": 48.0
    },
    "cursor": {
     "sampled": 412,
-    "scored": 382,
+    "scored": 388,
     "merged_14d": {
-     "k": 312,
-     "n": 382,
-     "pct": 81.7,
-     "lo": 77.5,
-     "hi": 85.2
+     "k": 316,
+     "n": 388,
+     "pct": 81.4,
+     "lo": 77.3,
+     "hi": 85.0
     },
     "closed_unmerged_14d": {
-     "k": 19,
-     "n": 382,
-     "pct": 5.0,
-     "lo": 3.2,
-     "hi": 7.6
+     "k": 20,
+     "n": 388,
+     "pct": 5.2,
+     "lo": 3.4,
+     "hi": 7.8
     },
     "merged_reviewed_by_other": {
      "k": 2,
-     "n": 312,
+     "n": 316,
      "pct": 0.6,
      "lo": 0.2,
      "hi": 2.3
     },
     "merged_by_own_author": {
-     "k": 209,
-     "n": 307,
-     "pct": 68.1,
-     "lo": 62.7,
-     "hi": 73.0
+     "k": 212,
+     "n": 311,
+     "pct": 68.2,
+     "lo": 62.8,
+     "hi": 73.1
     },
     "merged_14d_in_repos_10_stars": {
      "k": 14,
-     "n": 18,
-     "pct": 77.8,
-     "lo": 54.8,
-     "hi": 91.0
+     "n": 19,
+     "pct": 73.7,
+     "lo": 51.2,
+     "hi": 88.2
     },
     "merged_reviewed_by_other_repos_10_stars": {
      "k": 0,
@@ -378,65 +378,65 @@
     },
     "reverted_30d": {
      "k": 0,
-     "n": 153,
+     "n": 154,
      "pct": 0.0,
-     "lo": 0,
+     "lo": 0.0,
      "hi": 2.4
     },
     "fixed_30d": {
-     "k": 7,
-     "n": 131,
-     "pct": 5.3,
-     "lo": 2.6,
-     "hi": 10.6
+     "k": 9,
+     "n": 153,
+     "pct": 5.9,
+     "lo": 3.1,
+     "hi": 10.8
     },
     "revised_30d": {
-     "k": 68,
-     "n": 131,
-     "pct": 51.9,
-     "lo": 43.4,
-     "hi": 60.3
+     "k": 80,
+     "n": 153,
+     "pct": 52.3,
+     "lo": 44.4,
+     "hi": 60.0
     },
-    "median_lines_changed": 328.0
+    "median_lines_changed": 344.5
    },
    "devin": {
     "sampled": 386,
-    "scored": 356,
+    "scored": 366,
     "merged_14d": {
-     "k": 277,
-     "n": 356,
-     "pct": 77.8,
-     "lo": 73.2,
-     "hi": 81.8
+     "k": 280,
+     "n": 366,
+     "pct": 76.5,
+     "lo": 71.9,
+     "hi": 80.6
     },
     "closed_unmerged_14d": {
-     "k": 24,
-     "n": 356,
-     "pct": 6.7,
-     "lo": 4.6,
-     "hi": 9.8
+     "k": 27,
+     "n": 366,
+     "pct": 7.4,
+     "lo": 5.1,
+     "hi": 10.5
     },
     "merged_reviewed_by_other": {
-     "k": 22,
-     "n": 277,
-     "pct": 7.9,
-     "lo": 5.3,
-     "hi": 11.7
+     "k": 23,
+     "n": 280,
+     "pct": 8.2,
+     "lo": 5.5,
+     "hi": 12.0
     },
     "merged_by_own_author": null,
     "merged_14d_in_repos_10_stars": {
-     "k": 40,
-     "n": 54,
-     "pct": 74.1,
-     "lo": 61.1,
-     "hi": 83.9
+     "k": 41,
+     "n": 55,
+     "pct": 74.5,
+     "lo": 61.7,
+     "hi": 84.2
     },
     "merged_reviewed_by_other_repos_10_stars": {
-     "k": 13,
-     "n": 40,
-     "pct": 32.5,
-     "lo": 20.1,
-     "hi": 48.0
+     "k": 14,
+     "n": 41,
+     "pct": 34.1,
+     "lo": 21.6,
+     "hi": 49.5
     },
     "reverted_30d": {
      "k": 0,
@@ -446,50 +446,50 @@
      "hi": 3.1
     },
     "fixed_30d": {
-     "k": 3,
-     "n": 95,
-     "pct": 3.2,
-     "lo": 1.1,
-     "hi": 8.9
+     "k": 4,
+     "n": 121,
+     "pct": 3.3,
+     "lo": 1.3,
+     "hi": 8.2
     },
     "revised_30d": {
-     "k": 46,
-     "n": 95,
-     "pct": 48.4,
-     "lo": 38.6,
-     "hi": 58.3
+     "k": 61,
+     "n": 121,
+     "pct": 50.4,
+     "lo": 41.6,
+     "hi": 59.2
     },
     "median_lines_changed": 217.0
    },
    "opencode": {
     "sampled": 356,
-    "scored": 326,
+    "scored": 334,
     "merged_14d": {
-     "k": 272,
-     "n": 326,
-     "pct": 83.4,
-     "lo": 79.0,
-     "hi": 87.1
+     "k": 275,
+     "n": 334,
+     "pct": 82.3,
+     "lo": 77.9,
+     "hi": 86.1
     },
     "closed_unmerged_14d": {
-     "k": 30,
-     "n": 326,
-     "pct": 9.2,
-     "lo": 6.5,
-     "hi": 12.8
+     "k": 35,
+     "n": 334,
+     "pct": 10.5,
+     "lo": 7.6,
+     "hi": 14.2
     },
     "merged_reviewed_by_other": {
      "k": 18,
-     "n": 272,
-     "pct": 6.6,
+     "n": 275,
+     "pct": 6.5,
      "lo": 4.2,
-     "hi": 10.2
+     "hi": 10.1
     },
     "merged_by_own_author": {
-     "k": 166,
-     "n": 175,
+     "k": 168,
+     "n": 177,
      "pct": 94.9,
-     "lo": 90.5,
+     "lo": 90.6,
      "hi": 97.3
     },
     "merged_14d_in_repos_10_stars": {
@@ -515,89 +515,89 @@
     },
     "fixed_30d": {
      "k": 7,
-     "n": 124,
-     "pct": 5.6,
-     "lo": 2.8,
-     "hi": 11.2
+     "n": 145,
+     "pct": 4.8,
+     "lo": 2.4,
+     "hi": 9.6
     },
     "revised_30d": {
-     "k": 59,
-     "n": 124,
-     "pct": 47.6,
-     "lo": 39.0,
-     "hi": 56.3
+     "k": 66,
+     "n": 145,
+     "pct": 45.5,
+     "lo": 37.6,
+     "hi": 53.6
     },
     "median_lines_changed": 246.0
    },
    "all agents": {
     "sampled": 2817,
-    "scored": 2607,
+    "scored": 2656,
     "merged_14d": {
-     "k": 2172,
-     "n": 2607,
-     "pct": 83.3,
-     "lo": 81.8,
-     "hi": 84.7
+     "k": 2203,
+     "n": 2656,
+     "pct": 82.9,
+     "lo": 81.5,
+     "hi": 84.3
     },
     "closed_unmerged_14d": {
-     "k": 176,
-     "n": 2607,
-     "pct": 6.8,
-     "lo": 5.9,
-     "hi": 7.8
+     "k": 186,
+     "n": 2656,
+     "pct": 7.0,
+     "lo": 6.1,
+     "hi": 8.0
     },
     "merged_reviewed_by_other": {
-     "k": 101,
-     "n": 2172,
-     "pct": 4.7,
+     "k": 102,
+     "n": 2203,
+     "pct": 4.6,
      "lo": 3.8,
      "hi": 5.6
     },
     "merged_by_own_author": {
-     "k": 1540,
-     "n": 1714,
-     "pct": 89.8,
-     "lo": 88.3,
-     "hi": 91.2
+     "k": 1566,
+     "n": 1741,
+     "pct": 89.9,
+     "lo": 88.4,
+     "hi": 91.3
     },
     "merged_14d_in_repos_10_stars": {
-     "k": 270,
-     "n": 335,
-     "pct": 80.6,
+     "k": 273,
+     "n": 339,
+     "pct": 80.5,
      "lo": 76.0,
-     "hi": 84.5
+     "hi": 84.4
     },
     "merged_reviewed_by_other_repos_10_stars": {
-     "k": 45,
-     "n": 270,
-     "pct": 16.7,
-     "lo": 12.7,
-     "hi": 21.6
+     "k": 46,
+     "n": 273,
+     "pct": 16.8,
+     "lo": 12.9,
+     "hi": 21.7
     },
     "reverted_30d": {
      "k": 2,
-     "n": 1022,
+     "n": 1026,
      "pct": 0.2,
      "lo": 0.1,
      "hi": 0.7
     },
     "fixed_30d": {
-     "k": 29,
-     "n": 850,
+     "k": 34,
+     "n": 1013,
      "pct": 3.4,
      "lo": 2.4,
-     "hi": 4.9
+     "hi": 4.7
     },
     "revised_30d": {
-     "k": 377,
-     "n": 850,
-     "pct": 44.4,
-     "lo": 41.0,
-     "hi": 47.7
+     "k": 457,
+     "n": 1013,
+     "pct": 45.1,
+     "lo": 42.1,
+     "hi": 48.2
     },
-    "median_lines_changed": 199
+    "median_lines_changed": 206.5
    }
   }
  },
- "generated": "2026-12-23T10:28:00Z"
+ "generated": "2026-12-23T20:46:00Z"
 }
