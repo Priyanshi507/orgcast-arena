@@ -1,0 +1,1 @@
+{"author": "hamzakargin", "closed_at": null, "created_at": "2026-12-23T10:19:36Z", "merged_at": null, "number": 68545, "repo": "nodejs/node", "title": "fs: glob drops matches when patterns overlap"}
