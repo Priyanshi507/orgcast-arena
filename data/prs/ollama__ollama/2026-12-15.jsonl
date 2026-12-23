@@ -9,6 +9,7 @@
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-15T04:02:26Z", "merged_at": null, "number": 20514, "repo": "ollama/ollama", "title": "openai: report output-limited responses as incomplete"}
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-15T04:03:43Z", "merged_at": null, "number": 20515, "repo": "ollama/ollama", "title": "openai: report context_length_exceeded in responses"}
 {"author": "Masterm3u", "closed_at": "2026-12-19T12:43:55Z", "created_at": "2026-12-15T04:28:26Z", "merged_at": null, "number": 20516, "repo": "ollama/ollama", "title": "Add Ollama-Turbo-RTX to Community Integrations"}
+{"author": "jmitz5", "closed_at": null, "created_at": "2026-12-15T04:33:05Z", "merged_at": null, "number": 20517, "repo": "ollama/ollama", "title": "MLX runner: DFlash2 models drop the whole prefix cache on any small rewind once the prompt passes the draft's sliding window (qwen4:35b-a3b-dflash2-nvfp4)"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:26Z", "merged_at": null, "number": 20518, "repo": "ollama/ollama", "title": "app/ui: show model file size in model picker"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:29Z", "merged_at": null, "number": 20519, "repo": "ollama/ollama", "title": "app/ui: show model name below assistant responses"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:42Z", "merged_at": null, "number": 20520, "repo": "ollama/ollama", "title": "app/ui: add search input to chat sidebar"}

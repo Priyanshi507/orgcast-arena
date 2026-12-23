@@ -1,0 +1,1 @@
+{"author": "Subham-KRLX", "closed_at": null, "created_at": "2026-12-23T04:02:59Z", "merged_at": null, "number": 79654, "repo": "apache/airflow", "title": "Bulk delete and recreate reports success but leaves the connection missing"}

@@ -1,0 +1,2 @@
+{"author": "Abyss-lord", "closed_at": null, "created_at": "2026-12-23T01:09:14Z", "merged_at": null, "number": 69330, "repo": "ray-project/ray", "title": "[Question] How do you handle authorization for Daft workloads on Ray in a multimodal data lake?"}
+{"author": "mullerhai", "closed_at": null, "created_at": "2026-12-23T01:34:24Z", "merged_at": null, "number": 69331, "repo": "ray-project/ray", "title": "JavaCPP translation of Ray 2.53.0 C++ API available for review (bytedeco/ray-java)"}

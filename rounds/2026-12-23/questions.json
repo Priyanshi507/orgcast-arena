@@ -1,0 +1,1177 @@
+{
+ "asked_at": "2026-12-23T06:28:00Z",
+ "resolve_at": "2027-01-06T06:28:00Z",
+ "question": "Will this pull request be merged by 2027-01-06T06:28:00Z?",
+ "questions": [
+  {
+   "id": "kubernetes/kubernetes#145271@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145271,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145271",
+   "title": "`apiserver_resource_size_estimate_bytes` for events keeps a stale explicit timestamp, and Prometheus fails the whole apiserver scrape",
+   "author": "nickytd",
+   "created_at": "2026-12-22T12:35:12Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145265@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145265,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145265",
+   "title": "client-go: HTTP/2 health check silently disabled after CA rotation (Go 1.27)",
+   "author": "antonipp",
+   "created_at": "2026-12-22T10:58:40Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145267@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145267,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145267",
+   "title": "kubectl replace --force --subresource deletes and recreates the whole object",
+   "author": "shirzady1934",
+   "created_at": "2026-12-22T11:23:57Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145275@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145275,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145275",
+   "title": "EndpointSlice controller retains stale named port mappings after dynamic container removal",
+   "author": "PersistentJZH",
+   "created_at": "2026-12-22T13:28:22Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145266@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145266,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145266",
+   "title": "apimachinery/util/proxy: rewriteResponse computes ContentLength before closing gzip/flate writers and closes resp.Body on unknown Content-Encoding",
+   "author": "macarronesc",
+   "created_at": "2026-12-22T11:06:23Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145257@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145257,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145257",
+   "title": "kubectl create, replace and delete ignore --dry-run with --raw",
+   "author": "shirzady1934",
+   "created_at": "2026-12-22T08:06:42Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145273@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145273,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145273",
+   "title": "Make scheduler aware of node sysctl allowlists to avoid kubelet rejections",
+   "author": "Vallabh2909",
+   "created_at": "2026-12-22T12:44:46Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145279@2026-12-23",
+   "repo": "kubernetes/kubernetes",
+   "number": 145279,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145279",
+   "title": "[Flaking Test] [sig-node] Containers Lifecycle image update during termination specs fail with pod not found (ci-kubernetes-node-e2e-containerd)",
+   "author": "dims",
+   "created_at": "2026-12-22T13:47:27Z"
+  },
+  {
+   "id": "vllm-project/vllm#76910@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 76910,
+   "url": "https://github.com/vllm-project/vllm/pull/76910",
+   "title": "[Bug]: MooncakeConnectorWorker.unregister_kv_caches() during sleep does not drain _sender_executor transfers or gate incoming pulls",
+   "author": "Niezehua",
+   "created_at": "2026-12-22T16:01:00Z"
+  },
+  {
+   "id": "vllm-project/vllm#77092@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 77092,
+   "url": "https://github.com/vllm-project/vllm/pull/77092",
+   "title": "[Bug]: MooncakeConnector bootstrap query uses request-controlled remote_bootstrap_addr without destination validation (SSRF)",
+   "author": "HDTX-code",
+   "created_at": "2026-12-23T05:01:43Z"
+  },
+  {
+   "id": "vllm-project/vllm#77109@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 77109,
+   "url": "https://github.com/vllm-project/vllm/pull/77109",
+   "title": "[RFC]: [ROCm] Track Muse Glimmer 1.5 30B and DFlash2 enablement on RDNA 3, 3.5 and 4",
+   "author": "big-yellow-duck",
+   "created_at": "2026-12-23T06:20:38Z"
+  },
+  {
+   "id": "vllm-project/vllm#76918@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 76918,
+   "url": "https://github.com/vllm-project/vllm/pull/76918",
+   "title": "[Feature][Platform] Allow Platform to control ParallelConfig.use_sequence_parallel_moe admission",
+   "author": "hmhsu",
+   "created_at": "2026-12-22T17:12:39Z"
+  },
+  {
+   "id": "vllm-project/vllm#76902@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 76902,
+   "url": "https://github.com/vllm-project/vllm/pull/76902",
+   "title": "[Bug][Rust Frontend]: text-only Qwen models fall back to the Python frontend when their path contains \"vl\", e.g. `/data/vllm/Qwen3-8B`",
+   "author": "YiboZh",
+   "created_at": "2026-12-22T15:12:48Z"
+  },
+  {
+   "id": "vllm-project/vllm#77096@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 77096,
+   "url": "https://github.com/vllm-project/vllm/pull/77096",
+   "title": "[Bug]: [Spec Decode] GDN draft model state is not rolled back after partial acceptance with `method=\"draft_model\"`",
+   "author": "hfitzybu",
+   "created_at": "2026-12-23T05:15:52Z"
+  },
+  {
+   "id": "vllm-project/vllm#77002@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 77002,
+   "url": "https://github.com/vllm-project/vllm/pull/77002",
+   "title": "[Bug]: olmo3 tool parser loses calls to tools with a hyphen in the name (`get-weather`), and streaming returns an empty message",
+   "author": "YiboZh",
+   "created_at": "2026-12-23T02:29:17Z"
+  },
+  {
+   "id": "vllm-project/vllm#76883@2026-12-23",
+   "repo": "vllm-project/vllm",
+   "number": 76883,
+   "url": "https://github.com/vllm-project/vllm/pull/76883",
+   "title": "[Bug]: --fault-tolerance-config silently leaves fault tolerance disabled and /v1/fault_tolerance/* routes unregistered",
+   "author": "uberstoic",
+   "created_at": "2026-12-22T14:06:29Z"
+  },
+  {
+   "id": "huggingface/transformers#52319@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52319,
+   "url": "https://github.com/huggingface/transformers/pull/52319",
+   "title": "[Feature Request] Add optional thin wrapper OptimizerNames.ZIPSR_ADAMW for external zipsr-adamw package",
+   "author": "LngelKyo",
+   "created_at": "2026-12-22T18:05:49Z"
+  },
+  {
+   "id": "huggingface/transformers#52332@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52332,
+   "url": "https://github.com/huggingface/transformers/pull/52332",
+   "title": "ZAYA1-8B: FP16 key norm overflows in ZayaQKNorm and silently zeroes a full key head",
+   "author": "Dogson-Two",
+   "created_at": "2026-12-23T03:45:32Z"
+  },
+  {
+   "id": "huggingface/transformers#52335@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52335,
+   "url": "https://github.com/huggingface/transformers/pull/52335",
+   "title": "Inkling 2 configs saved by transformers can't be read by vLLM, and an edited `loop_num_passes` is lost on reload",
+   "author": "albertvillanova",
+   "created_at": "2026-12-23T05:44:04Z"
+  },
+  {
+   "id": "huggingface/transformers#52330@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52330,
+   "url": "https://github.com/huggingface/transformers/pull/52330",
+   "title": "PretrainedConfig silently replaces custom id2label/label2id when num_labels disagrees with the map length",
+   "author": "rohit-harness1208",
+   "created_at": "2026-12-23T01:32:58Z"
+  },
+  {
+   "id": "huggingface/transformers#52329@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52329,
+   "url": "https://github.com/huggingface/transformers/pull/52329",
+   "title": "Add literature references to the MinPLogitsWarper docstring",
+   "author": "RylanSchaeffer",
+   "created_at": "2026-12-23T01:27:27Z"
+  },
+  {
+   "id": "huggingface/transformers#52315@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52315,
+   "url": "https://github.com/huggingface/transformers/pull/52315",
+   "title": "Torchvision image processors are about 2x slower for PIL images since 5.21",
+   "author": "ncoevoet",
+   "created_at": "2026-12-22T13:00:02Z"
+  },
+  {
+   "id": "huggingface/transformers#52322@2026-12-23",
+   "repo": "huggingface/transformers",
+   "number": 52322,
+   "url": "https://github.com/huggingface/transformers/pull/52322",
+   "title": "Add supported reasoning efforts and roles to GenerationConfig",
+   "author": "YassinNouh21",
+   "created_at": "2026-12-22T21:42:41Z"
+  },
+  {
+   "id": "microsoft/vscode#354585@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354585,
+   "url": "https://github.com/microsoft/vscode/pull/354585",
+   "title": "runPlaywrightCode: snippets fail with \"ReferenceError: URL is not defined\"",
+   "author": "singh-gobind",
+   "created_at": "2026-12-22T20:29:12Z"
+  },
+  {
+   "id": "microsoft/vscode#354547@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354547,
+   "url": "https://github.com/microsoft/vscode/pull/354547",
+   "title": "Customizable taskbar icon color/badge per VS Code window",
+   "author": "romanzdarek-unitron",
+   "created_at": "2026-12-22T11:50:57Z"
+  },
+  {
+   "id": "microsoft/vscode#354588@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354588,
+   "url": "https://github.com/microsoft/vscode/pull/354588",
+   "title": "[Python Environments] I don't see the run button on the top right of the editor screen",
+   "author": "vishwapaul8-cloud",
+   "created_at": "2026-12-22T20:46:09Z"
+  },
+  {
+   "id": "microsoft/vscode#354612@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354612,
+   "url": "https://github.com/microsoft/vscode/pull/354612",
+   "title": "Agent Host: cold chat restore takes ~90s due to a correlated SQLite subquery in readOlderBuildCopySource",
+   "author": "alexander-shepel",
+   "created_at": "2026-12-23T04:02:18Z"
+  },
+  {
+   "id": "microsoft/vscode#354558@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354558,
+   "url": "https://github.com/microsoft/vscode/pull/354558",
+   "title": "Cannot choose AI model",
+   "author": "yijohn-msft",
+   "created_at": "2026-12-22T16:09:35Z"
+  },
+  {
+   "id": "microsoft/vscode#354536@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354536,
+   "url": "https://github.com/microsoft/vscode/pull/354536",
+   "title": "Restored chat sessions lose custom agent selection",
+   "author": "tsgit18",
+   "created_at": "2026-12-22T09:11:54Z"
+  },
+  {
+   "id": "microsoft/vscode#354596@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354596,
+   "url": "https://github.com/microsoft/vscode/pull/354596",
+   "title": "Auto-cancelled password prompt in run_in_terminal ends the whole agent turn",
+   "author": "olegius88",
+   "created_at": "2026-12-22T22:28:38Z"
+  },
+  {
+   "id": "microsoft/vscode#354532@2026-12-23",
+   "repo": "microsoft/vscode",
+   "number": 354532,
+   "url": "https://github.com/microsoft/vscode/pull/354532",
+   "title": "Feature Request: Show line count or short preview on Terminal Selection chat attachment pills",
+   "author": "CrawlSmith",
+   "created_at": "2026-12-22T07:55:33Z"
+  },
+  {
+   "id": "rust-lang/rust#168037@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168037,
+   "url": "https://github.com/rust-lang/rust/pull/168037",
+   "title": "[autodiff] #[autodiff_reverse] over compile-time fixed loops emits raw libc malloc/free, bypassing #[global_allocator] and breaking #![no_std]",
+   "author": "sanjeevi0078",
+   "created_at": "2026-12-22T10:17:22Z"
+  },
+  {
+   "id": "rust-lang/rust#168050@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168050,
+   "url": "https://github.com/rust-lang/rust/pull/168050",
+   "title": "Cleanup closure signature mismatch errors with the trait solver",
+   "author": "lcnr",
+   "created_at": "2026-12-22T12:45:53Z"
+  },
+  {
+   "id": "rust-lang/rust#168054@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168054,
+   "url": "https://github.com/rust-lang/rust/pull/168054",
+   "title": "current_exe() can return another hard-link name on Solaris, breaking bootstrap and tool lookup",
+   "author": "vlmarek",
+   "created_at": "2026-12-22T13:21:15Z"
+  },
+  {
+   "id": "rust-lang/rust#168046@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168046,
+   "url": "https://github.com/rust-lang/rust/pull/168046",
+   "title": "Lazily compute the source of region errors, similar to trait errors",
+   "author": "lcnr",
+   "created_at": "2026-12-22T12:27:30Z"
+  },
+  {
+   "id": "rust-lang/rust#168049@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168049,
+   "url": "https://github.com/rust-lang/rust/pull/168049",
+   "title": "Support incr comp for ThinLTO without requiring frontend incremental comp",
+   "author": "bjorn3",
+   "created_at": "2026-12-22T12:43:47Z"
+  },
+  {
+   "id": "rust-lang/rust#168057@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168057,
+   "url": "https://github.com/rust-lang/rust/pull/168057",
+   "title": "Tracking Issue for future-incompatibility lint `method_call_on_diverging_infer_var`",
+   "author": "WaffleLapkin",
+   "created_at": "2026-12-22T13:48:40Z"
+  },
+  {
+   "id": "rust-lang/rust#168048@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168048,
+   "url": "https://github.com/rust-lang/rust/pull/168048",
+   "title": "Tracking Issue for post `-Znext-solver` stabilization cleanup",
+   "author": "lcnr",
+   "created_at": "2026-12-22T12:42:07Z"
+  },
+  {
+   "id": "rust-lang/rust#168055@2026-12-23",
+   "repo": "rust-lang/rust",
+   "number": 168055,
+   "url": "https://github.com/rust-lang/rust/pull/168055",
+   "title": "[ICE]: `TypeTestError` in generics.rs",
+   "author": "xXAnnihilator80Xx",
+   "created_at": "2026-12-22T13:30:51Z"
+  },
+  {
+   "id": "nodejs/node#68521@2026-12-23",
+   "repo": "nodejs/node",
+   "number": 68521,
+   "url": "https://github.com/nodejs/node/pull/68521",
+   "title": "fs.cp and fs.cpSync delete the existing destination file when the copy fails",
+   "author": "Anshikakalpana",
+   "created_at": "2026-12-22T14:03:25Z"
+  },
+  {
+   "id": "nodejs/node#68528@2026-12-23",
+   "repo": "nodejs/node",
+   "number": 68528,
+   "url": "https://github.com/nodejs/node/pull/68528",
+   "title": "fs: recursive `fs.watch` on Linux throws an uncaught ENOTDIR when a watched directory is replaced by a file",
+   "author": "antoine-berger",
+   "created_at": "2026-12-22T17:48:36Z"
+  },
+  {
+   "id": "home-assistant/core#199485@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199485,
+   "url": "https://github.com/home-assistant/core/pull/199485",
+   "title": "homekit_controller: KeyError: None in HomeKitClimateEntity.hvac_mode with Tado thermostats",
+   "author": "hashtagsandro",
+   "created_at": "2026-12-22T16:14:05Z"
+  },
+  {
+   "id": "home-assistant/core#199562@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199562,
+   "url": "https://github.com/home-assistant/core/pull/199562",
+   "title": "Satel Integra czujki ruchu bledy",
+   "author": "bartekbladek-arch",
+   "created_at": "2026-12-23T00:45:32Z"
+  },
+  {
+   "id": "home-assistant/core#199465@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199465,
+   "url": "https://github.com/home-assistant/core/pull/199465",
+   "title": "Pressing Start in Miele Integration works, but gives an Error message in the Frontend",
+   "author": "daniel-finger",
+   "created_at": "2026-12-22T13:07:00Z"
+  },
+  {
+   "id": "home-assistant/core#199433@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199433,
+   "url": "https://github.com/home-assistant/core/pull/199433",
+   "title": "LG ThinQ: deleted device keeps showing stale state instead of becoming unavailable (ALREADY_DEVICE_DELETED 1217)",
+   "author": "wll1234",
+   "created_at": "2026-12-22T10:11:14Z"
+  },
+  {
+   "id": "home-assistant/core#199487@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199487,
+   "url": "https://github.com/home-assistant/core/pull/199487",
+   "title": "HomeWizard 2 same kWh meters showing different entities",
+   "author": "wpee",
+   "created_at": "2026-12-22T16:17:34Z"
+  },
+  {
+   "id": "home-assistant/core#199478@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199478,
+   "url": "https://github.com/home-assistant/core/pull/199478",
+   "title": "ping integration reports sensors not being provided anymore",
+   "author": "garethhowell",
+   "created_at": "2026-12-22T15:12:20Z"
+  },
+  {
+   "id": "home-assistant/core#199568@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199568,
+   "url": "https://github.com/home-assistant/core/pull/199568",
+   "title": "Theben Conexa Smart Meter Gateway integration",
+   "author": "MaikSunny",
+   "created_at": "2026-12-23T02:40:10Z"
+  },
+  {
+   "id": "home-assistant/core#199551@2026-12-23",
+   "repo": "home-assistant/core",
+   "number": 199551,
+   "url": "https://github.com/home-assistant/core/pull/199551",
+   "title": "Comelit SimpleHome: Whole-house power sensor incorrectly associated with washing machine",
+   "author": "9cvczkrjcc-arch",
+   "created_at": "2026-12-22T22:39:33Z"
+  },
+  {
+   "id": "llvm/llvm-project#255168@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255168,
+   "url": "https://github.com/llvm/llvm-project/pull/255168",
+   "title": "[AArch64] `ReconstructShuffleWithRuntimeMask` miscompiles when the table's type differs from the result's",
+   "author": "mmirj",
+   "created_at": "2026-12-22T06:59:12Z"
+  },
+  {
+   "id": "llvm/llvm-project#255527@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255527,
+   "url": "https://github.com/llvm/llvm-project/pull/255527",
+   "title": "[MLIR] ROCDL `permlanex16` accepts non-i32 control operands and aborts on export",
+   "author": "mossfield123",
+   "created_at": "2026-12-23T03:22:53Z"
+  },
+  {
+   "id": "llvm/llvm-project#255226@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255226,
+   "url": "https://github.com/llvm/llvm-project/pull/255226",
+   "title": "HotColdSplitting miscompiles inline asm with \"+r\" constraint on rsp",
+   "author": "ramosian-glider",
+   "created_at": "2026-12-22T10:33:40Z"
+  },
+  {
+   "id": "llvm/llvm-project#255510@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255510,
+   "url": "https://github.com/llvm/llvm-project/pull/255510",
+   "title": "[InstSimplify] Simplifying '(X + Y) < X' to 'Y < 0' keeps 'samesign', falsely assuming Y >= 0 and folding it to false",
+   "author": "santoshn",
+   "created_at": "2026-12-23T02:06:11Z"
+  },
+  {
+   "id": "llvm/llvm-project#255500@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255500,
+   "url": "https://github.com/llvm/llvm-project/pull/255500",
+   "title": "[AMDGPU] SIPreEmitPeephole removes the execz skip around an MFMA, which ignores EXEC",
+   "author": "francois141",
+   "created_at": "2026-12-23T01:17:12Z"
+  },
+  {
+   "id": "llvm/llvm-project#255523@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255523,
+   "url": "https://github.com/llvm/llvm-project/pull/255523",
+   "title": "[LoopFlatten] CanFlattenLoopPair accepts a loop nest whose inner loop is skipped by a guard, causing non-termination when the inner trip count is zero",
+   "author": "jelvani",
+   "created_at": "2026-12-23T03:08:42Z"
+  },
+  {
+   "id": "llvm/llvm-project#255421@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255421,
+   "url": "https://github.com/llvm/llvm-project/pull/255421",
+   "title": "[X86] llc runs out of memory or crashes on 64-bit-only intrinsics (e.g. llvm.x86.rdrand.64) for i686",
+   "author": "slavek-is-hyperreal",
+   "created_at": "2026-12-22T20:09:41Z"
+  },
+  {
+   "id": "llvm/llvm-project#255222@2026-12-23",
+   "repo": "llvm/llvm-project",
+   "number": 255222,
+   "url": "https://github.com/llvm/llvm-project/pull/255222",
+   "title": "[mlir][SPIR-V] Serializer emits OpLoopMerge without the literal for DependencyLength",
+   "author": "Mnwa",
+   "created_at": "2026-12-22T10:30:24Z"
+  },
+  {
+   "id": "langchain-ai/langchain#42606@2026-12-23",
+   "repo": "langchain-ai/langchain",
+   "number": 42606,
+   "url": "https://github.com/langchain-ai/langchain/pull/42606",
+   "title": "Async callback handler's rejection in `on_tool_start` is swallowed for sync tools, so the rejected tool still runs",
+   "author": "Vancir",
+   "created_at": "2026-12-23T04:45:31Z"
+  },
+  {
+   "id": "langchain-ai/langchain#42604@2026-12-23",
+   "repo": "langchain-ai/langchain",
+   "number": 42604,
+   "url": "https://github.com/langchain-ai/langchain/pull/42604",
+   "title": "Human-approval middleware does not apply to agents wrapped with as_tool",
+   "author": "aT0ngMu",
+   "created_at": "2026-12-23T02:16:38Z"
+  },
+  {
+   "id": "langchain-ai/langchain#42603@2026-12-23",
+   "repo": "langchain-ai/langchain",
+   "number": 42603,
+   "url": "https://github.com/langchain-ai/langchain/pull/42603",
+   "title": "`ModelCallLimitMiddleware`: retries and summaries are not counted, so a run can exceed `run_limit`",
+   "author": "zzlexp",
+   "created_at": "2026-12-23T01:53:55Z"
+  },
+  {
+   "id": "langchain-ai/langchain#42605@2026-12-23",
+   "repo": "langchain-ai/langchain",
+   "number": 42605,
+   "url": "https://github.com/langchain-ai/langchain/pull/42605",
+   "title": "PIIMiddleware(apply_to_output=True) does not check tool-call arguments",
+   "author": "aT0ngMu",
+   "created_at": "2026-12-23T02:18:48Z"
+  },
+  {
+   "id": "ollama/ollama#20818@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20818,
+   "url": "https://github.com/ollama/ollama/pull/20818",
+   "title": "Bug Desc: llama.cpp runner configuration inaccessible and prompt cache exceeds available system memory",
+   "author": "devarcon",
+   "created_at": "2026-12-22T22:00:56Z"
+  },
+  {
+   "id": "ollama/ollama#20788@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20788,
+   "url": "https://github.com/ollama/ollama/pull/20788",
+   "title": "Desktop app: optional local rendering for user-provided URLs in web_fetch",
+   "author": "luowenxi76-coder",
+   "created_at": "2026-12-22T08:42:03Z"
+  },
+  {
+   "id": "ollama/ollama#20793@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20793,
+   "url": "https://github.com/ollama/ollama/pull/20793",
+   "title": "Mistral 5 cloud models",
+   "author": "yajo",
+   "created_at": "2026-12-22T09:55:35Z"
+  },
+  {
+   "id": "ollama/ollama#20787@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20787,
+   "url": "https://github.com/ollama/ollama/pull/20787",
+   "title": "console window flashes when opening Apps tab (Windows)",
+   "author": "qazshy",
+   "created_at": "2026-12-22T06:44:15Z"
+  },
+  {
+   "id": "ollama/ollama#20796@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20796,
+   "url": "https://github.com/ollama/ollama/pull/20796",
+   "title": "HTTP embedding APIs accept negative dimensions as full-vector requests",
+   "author": "bettersoul",
+   "created_at": "2026-12-22T11:32:09Z"
+  },
+  {
+   "id": "ollama/ollama#20829@2026-12-23",
+   "repo": "ollama/ollama",
+   "number": 20829,
+   "url": "https://github.com/ollama/ollama/pull/20829",
+   "title": "github.com/topics/android",
+   "author": "plooolp",
+   "created_at": "2026-12-23T02:57:28Z"
+  },
+  {
+   "id": "grafana/grafana#141038@2026-12-23",
+   "repo": "grafana/grafana",
+   "number": 141038,
+   "url": "https://github.com/grafana/grafana/pull/141038",
+   "title": "When removing the selected value in a MultiCombobox variable, the default value should be picked and not the first one",
+   "author": "marzagheddon",
+   "created_at": "2026-12-22T10:34:00Z"
+  },
+  {
+   "id": "grafana/grafana#141067@2026-12-23",
+   "repo": "grafana/grafana",
+   "number": 141067,
+   "url": "https://github.com/grafana/grafana/pull/141067",
+   "title": "Login failed: User sync failed",
+   "author": "flixman",
+   "created_at": "2026-12-22T18:08:17Z"
+  },
+  {
+   "id": "grafana/grafana#141030@2026-12-23",
+   "repo": "grafana/grafana",
+   "number": 141030,
+   "url": "https://github.com/grafana/grafana/pull/141030",
+   "title": "Logs Field Pagination follow up",
+   "author": "matyax",
+   "created_at": "2026-12-22T09:28:23Z"
+  },
+  {
+   "id": "grafana/grafana#141024@2026-12-23",
+   "repo": "grafana/grafana",
+   "number": 141024,
+   "url": "https://github.com/grafana/grafana/pull/141024",
+   "title": "Dashboards: Panel editor still fetches alert rules when Unified Alerting is disabled, causing 404 notifications",
+   "author": "c-kr",
+   "created_at": "2026-12-22T09:02:04Z"
+  },
+  {
+   "id": "grafana/grafana#141069@2026-12-23",
+   "repo": "grafana/grafana",
+   "number": 141069,
+   "url": "https://github.com/grafana/grafana/pull/141069",
+   "title": "64 Bit values get rounded causing them to display differently to the actual data in the database",
+   "author": "MergenStudios",
+   "created_at": "2026-12-22T21:05:21Z"
+  },
+  {
+   "id": "apache/airflow#79643@2026-12-23",
+   "repo": "apache/airflow",
+   "number": 79643,
+   "url": "https://github.com/apache/airflow/pull/79643",
+   "title": "Loop-aware task clears repeat mapped dependency queries",
+   "author": "anarchivist",
+   "created_at": "2026-12-22T22:43:17Z"
+  },
+  {
+   "id": "apache/airflow#79625@2026-12-23",
+   "repo": "apache/airflow",
+   "number": 79625,
+   "url": "https://github.com/apache/airflow/pull/79625",
+   "title": "HttpAsyncHook does not retry connection errors or timeouts, although its docstring says it does",
+   "author": "sahilgupta630",
+   "created_at": "2026-12-22T17:42:46Z"
+  },
+  {
+   "id": "apache/airflow#79619@2026-12-23",
+   "repo": "apache/airflow",
+   "number": 79619,
+   "url": "https://github.com/apache/airflow/pull/79619",
+   "title": "format=\"password\" Dag Param masking is incomplete on main \u2014 Backfill API, audit log, and version fallback",
+   "author": "ZSH402",
+   "created_at": "2026-12-22T16:53:17Z"
+  },
+  {
+   "id": "apache/airflow#79654@2026-12-23",
+   "repo": "apache/airflow",
+   "number": 79654,
+   "url": "https://github.com/apache/airflow/pull/79654",
+   "title": "Bulk delete and recreate reports success but leaves the connection missing",
+   "author": "Subham-KRLX",
+   "created_at": "2026-12-23T04:02:59Z"
+  },
+  {
+   "id": "apache/airflow#79616@2026-12-23",
+   "repo": "apache/airflow",
+   "number": 79616,
+   "url": "https://github.com/apache/airflow/pull/79616",
+   "title": "Support Hugging Face Buckets in ObjectStoragePath",
+   "author": "mbaizhakyp",
+   "created_at": "2026-12-22T16:21:47Z"
+  },
+  {
+   "id": "elastic/kibana#312442@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312442,
+   "url": "https://github.com/elastic/kibana/pull/312442",
+   "title": "[Search boost] Add a Search boost tab to the index details page",
+   "author": "SoniaSanzV",
+   "created_at": "2026-12-22T09:12:29Z"
+  },
+  {
+   "id": "elastic/kibana#312525@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312525,
+   "url": "https://github.com/elastic/kibana/pull/312525",
+   "title": "[Discover] Centralize Discover session error handling",
+   "author": "bartoval",
+   "created_at": "2026-12-22T15:32:01Z"
+  },
+  {
+   "id": "elastic/kibana#312551@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312551,
+   "url": "https://github.com/elastic/kibana/pull/312551",
+   "title": "[Discover] Sessions with more than 100 columns can't be saved through the session HTTP API",
+   "author": "kertal",
+   "created_at": "2026-12-22T17:54:39Z"
+  },
+  {
+   "id": "elastic/kibana#312477@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312477,
+   "url": "https://github.com/elastic/kibana/pull/312477",
+   "title": "[Security Solution][Bug] 'Add observable' modal shows incorrect validation message 'Value is required' under the Type field when Type is unselected but Value is populated",
+   "author": "chetnarajput-qasource",
+   "created_at": "2026-12-22T11:44:06Z"
+  },
+  {
+   "id": "elastic/kibana#312542@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312542,
+   "url": "https://github.com/elastic/kibana/pull/312542",
+   "title": "[APM] Schema settings tab loads forever when the migration check fails",
+   "author": "MiriamAparicio",
+   "created_at": "2026-12-22T16:19:33Z"
+  },
+  {
+   "id": "elastic/kibana#312491@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312491,
+   "url": "https://github.com/elastic/kibana/pull/312491",
+   "title": "Failing test: EDR Workflows - Metadata Integration Tests - Serverless Env - Complete.x-pack/solutions/security/test_suites/test-suites-security-solution-apis/test_suites/edr_workflows/metadata/trial_license_complete_tier/metadata\u00b7ts - Endpoint plugin @ess @serverless @skipInServerlessMKI test metada",
+   "author": "kibanamachine",
+   "created_at": "2026-12-22T12:38:43Z"
+  },
+  {
+   "id": "elastic/kibana#312545@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312545,
+   "url": "https://github.com/elastic/kibana/pull/312545",
+   "title": "[Agent Builder] Threads: create dashboards for threads adoption",
+   "author": "SiddharthMantri",
+   "created_at": "2026-12-22T16:38:29Z"
+  },
+  {
+   "id": "elastic/kibana#312504@2026-12-23",
+   "repo": "elastic/kibana",
+   "number": 312504,
+   "url": "https://github.com/elastic/kibana/pull/312504",
+   "title": "[Lens] Metric compare feature in metric secondary metric accepts any palette name",
+   "author": "dej611",
+   "created_at": "2026-12-22T13:45:15Z"
+  },
+  {
+   "id": "ray-project/ray#69331@2026-12-23",
+   "repo": "ray-project/ray",
+   "number": 69331,
+   "url": "https://github.com/ray-project/ray/pull/69331",
+   "title": "JavaCPP translation of Ray 2.53.0 C++ API available for review (bytedeco/ray-java)",
+   "author": "mullerhai",
+   "created_at": "2026-12-23T01:34:24Z"
+  },
+  {
+   "id": "ray-project/ray#69311@2026-12-23",
+   "repo": "ray-project/ray",
+   "number": 69311,
+   "url": "https://github.com/ray-project/ray/pull/69311",
+   "title": "[Serve] Documented, supported hook for async replica shutdown/teardown logic",
+   "author": "spavlick-hinge",
+   "created_at": "2026-12-22T16:56:03Z"
+  },
+  {
+   "id": "ray-project/ray#69302@2026-12-23",
+   "repo": "ray-project/ray",
+   "number": 69302,
+   "url": "https://github.com/ray-project/ray/pull/69302",
+   "title": "[Data] Split Iceberg V2 tests into a dedicated suite",
+   "author": "viiccwen",
+   "created_at": "2026-12-22T08:54:03Z"
+  },
+  {
+   "id": "ray-project/ray#69301@2026-12-23",
+   "repo": "ray-project/ray",
+   "number": 69301,
+   "url": "https://github.com/ray-project/ray/pull/69301",
+   "title": "[Data] Disk shuffle teardown schedules cleanup tasks on non-participating nodes, causing unnecessary worker startup",
+   "author": "Yin-1022",
+   "created_at": "2026-12-22T07:59:55Z"
+  },
+  {
+   "id": "ray-project/ray#69330@2026-12-23",
+   "repo": "ray-project/ray",
+   "number": 69330,
+   "url": "https://github.com/ray-project/ray/pull/69330",
+   "title": "[Question] How do you handle authorization for Daft workloads on Ray in a multimodal data lake?",
+   "author": "Abyss-lord",
+   "created_at": "2026-12-23T01:09:14Z"
+  },
+  {
+   "id": "sgl-project/sglang#60730@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60730,
+   "url": "https://github.com/sgl-project/sglang/pull/60730",
+   "title": "[Bug] [CPU] fused_sigmoid_gating_delta_rule_update_cpu divides by zero on zero heads",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:39:28Z"
+  },
+  {
+   "id": "sgl-project/sglang#60794@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60794,
+   "url": "https://github.com/sgl-project/sglang/pull/60794",
+   "title": "[Roadmap] HiSparse V2: Compatibility & Decode Performance Optimization",
+   "author": "jojoakm",
+   "created_at": "2026-12-23T05:17:47Z"
+  },
+  {
+   "id": "sgl-project/sglang#60598@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60598,
+   "url": "https://github.com/sgl-project/sglang/pull/60598",
+   "title": "[Bug] disaggregation: PD never checks that both sides agree on the DSA index-K preshuffle layout",
+   "author": "EricKing626",
+   "created_at": "2026-12-22T17:00:20Z"
+  },
+  {
+   "id": "sgl-project/sglang#60672@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60672,
+   "url": "https://github.com/sgl-project/sglang/pull/60672",
+   "title": "[Bug] [CPU] fused_experts_cpu indexes the MoE histogram with unvalidated expert ids",
+   "author": "YZS17",
+   "created_at": "2026-12-23T00:42:38Z"
+  },
+  {
+   "id": "sgl-project/sglang#60786@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60786,
+   "url": "https://github.com/sgl-project/sglang/pull/60786",
+   "title": "[Bug] pythonic tool-call parser returns the call as text when the tool name has a hyphen or a dot",
+   "author": "YiboZh",
+   "created_at": "2026-12-23T04:27:32Z"
+  },
+  {
+   "id": "sgl-project/sglang#60748@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60748,
+   "url": "https://github.com/sgl-project/sglang/pull/60748",
+   "title": "[Bug] [CPU] fused_qk_norm_rope_cpu indexes cos_sin_cache with unvalidated position_ids",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:45:39Z"
+  },
+  {
+   "id": "sgl-project/sglang#60482@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60482,
+   "url": "https://github.com/sgl-project/sglang/pull/60482",
+   "title": "[Bug] Pythonic parser misses the entire tool call list when the first keyword has a space before =",
+   "author": "andyliu040601yq",
+   "created_at": "2026-12-22T07:24:45Z"
+  },
+  {
+   "id": "sgl-project/sglang#60729@2026-12-23",
+   "repo": "sgl-project/sglang",
+   "number": 60729,
+   "url": "https://github.com/sgl-project/sglang/pull/60729",
+   "title": "[Bug] [CPU] fused_linear_sigmoid_mul divides by zero on zero feature width",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:39:25Z"
+  },
+  {
+   "id": "astral-sh/ruff#32197@2026-12-23",
+   "repo": "astral-sh/ruff",
+   "number": 32197,
+   "url": "https://github.com/astral-sh/ruff/pull/32197",
+   "title": "misleading error message \"invalid-syntax: Expected `,`, found string\"",
+   "author": "phalberg",
+   "created_at": "2026-12-22T14:23:23Z"
+  },
+  {
+   "id": "astral-sh/ruff#32200@2026-12-23",
+   "repo": "astral-sh/ruff",
+   "number": 32200,
+   "url": "https://github.com/astral-sh/ruff/pull/32200",
+   "title": "`PLW1641` false positive for frozen attrs classes with a custom `__eq__`",
+   "author": "AdrianSosic",
+   "created_at": "2026-12-22T15:23:02Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66042@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66042,
+   "url": "https://github.com/microsoft/TypeScript/pull/66042",
+   "title": "Content mappers: let a mapper provide JavaScript output for tsc to emit",
+   "author": "remorses",
+   "created_at": "2026-12-22T19:08:32Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66037@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66037,
+   "url": "https://github.com/microsoft/TypeScript/pull/66037",
+   "title": "Find All References still shows a file I excluded in a base tsconfig",
+   "author": "viktortnk",
+   "created_at": "2026-12-22T10:51:33Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66040@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66040,
+   "url": "https://github.com/microsoft/TypeScript/pull/66040",
+   "title": "TS 7 declaration emit inlines a CommonJS class instead of \"typeof import()\" when its file has a @typedef",
+   "author": "alexander-akait",
+   "created_at": "2026-12-22T14:51:17Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66043@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66043,
+   "url": "https://github.com/microsoft/TypeScript/pull/66043",
+   "title": "The checker does not terminate on a module augmentation with `export default` beside `export =` of an undeclared name (7.1.2, 7.2.0-dev; 5.9.3 ends)",
+   "author": "Seungup",
+   "created_at": "2026-12-23T06:11:41Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66038@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66038,
+   "url": "https://github.com/microsoft/TypeScript/pull/66038",
+   "title": "`tsc --watch` keeps an outdated `.d.ts` when it changes during the rebuild that first imports it",
+   "author": "YGTao",
+   "created_at": "2026-12-22T12:07:22Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66036@2026-12-23",
+   "repo": "microsoft/TypeScript",
+   "number": 66036,
+   "url": "https://github.com/microsoft/TypeScript/pull/66036",
+   "title": "Content mappers: `tsc --watch` transforms every mapped file again when one changes",
+   "author": "Taragryen",
+   "created_at": "2026-12-22T07:42:28Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35605@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35605,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35605",
+   "title": "JavaCPP full Java binding for llama.cpp v1.2.0 (CUDA GPU inference, examples & stress suite) \u2014 donated to bytedeco/llama.cpp-java",
+   "author": "mullerhai",
+   "created_at": "2026-12-23T01:58:35Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35626@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35626,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35626",
+   "title": "Misc. bug: ggml_roll \u9225?roll on zero-width tensor",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:40:47Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35562@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35562,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35562",
+   "title": "CUDA: flash attention output shrinks with long context and large ubatch (half precision accumulator in fattn-mma-f16)",
+   "author": "xploit9",
+   "created_at": "2026-12-22T16:22:07Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35639@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35639,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35639",
+   "title": "Misc. bug: stablelm GGUF key_length=0",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:41:17Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35631@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35631,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35631",
+   "title": "Misc. bug: ggml_tri \u9225?triangular mask on non-square tensor",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:40:58Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35537@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35537,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35537",
+   "title": "Misc. bug: [SYCL] several ops abort or return wrong values on non-contiguous inputs",
+   "author": "LyriC-spec",
+   "created_at": "2026-12-22T12:13:22Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35625@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35625,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35625",
+   "title": "Misc. bug: ggml_pool_2d stride 0 reaches a negative output-size assert",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:40:44Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#35609@2026-12-23",
+   "repo": "ggml-org/llama.cpp",
+   "number": 35609,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/35609",
+   "title": "Misc. bug: exaone GGUF rope.dimension_count=4",
+   "author": "YZS17",
+   "created_at": "2026-12-23T02:40:09Z"
+  },
+  {
+   "id": "meshery/meshery#26501@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26501,
+   "url": "https://github.com/meshery/meshery/pull/26501",
+   "title": "[UI] Add aria-label to add and expand/collapse IconButtons in RJSF ObjectFieldTemplate",
+   "author": "SachinyadavAug20",
+   "created_at": "2026-12-23T03:56:30Z"
+  },
+  {
+   "id": "meshery/meshery#26466@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26466,
+   "url": "https://github.com/meshery/meshery/pull/26466",
+   "title": "[Server] MeshSync snapshot of a recreated object is dropped when its UID differs",
+   "author": "VanshajPoonia",
+   "created_at": "2026-12-22T18:22:34Z"
+  },
+  {
+   "id": "meshery/meshery#26494@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26494,
+   "url": "https://github.com/meshery/meshery/pull/26494",
+   "title": "[mesheryctl] environment view is broken",
+   "author": "lekaf974",
+   "created_at": "2026-12-23T02:29:36Z"
+  },
+  {
+   "id": "meshery/meshery#26386@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26386,
+   "url": "https://github.com/meshery/meshery/pull/26386",
+   "title": "[Security] Docker Extension proxy exposes Meshery auth token to unauthenticated callers",
+   "author": "minowau",
+   "created_at": "2026-12-22T06:49:34Z"
+  },
+  {
+   "id": "meshery/meshery#26393@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26393,
+   "url": "https://github.com/meshery/meshery/pull/26393",
+   "title": "[ui] Extensions page keeps the Catalog Content switch on the unsaved value when saving fails",
+   "author": "madhavzanwar",
+   "created_at": "2026-12-22T08:56:42Z"
+  },
+  {
+   "id": "meshery/meshery#26452@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26452,
+   "url": "https://github.com/meshery/meshery/pull/26452",
+   "title": "[mesheryctl]",
+   "author": "ksoha",
+   "created_at": "2026-12-22T16:34:39Z"
+  },
+  {
+   "id": "meshery/meshery#26404@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26404,
+   "url": "https://github.com/meshery/meshery/pull/26404",
+   "title": "[UI] Second environment with the same name gets dropped when selecting it for a connection",
+   "author": "krishbuilds01",
+   "created_at": "2026-12-22T09:48:40Z"
+  },
+  {
+   "id": "meshery/meshery#26444@2026-12-23",
+   "repo": "meshery/meshery",
+   "number": 26444,
+   "url": "https://github.com/meshery/meshery/pull/26444",
+   "title": "[mesheryctl] connection create reports success when the server did not import the context",
+   "author": "Darshanpawar7",
+   "created_at": "2026-12-22T16:05:22Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3889@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3889,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3889",
+   "title": "Allow explicit release of an idle HAMi-owned dynamic MIG instance",
+   "author": "GregTMJ",
+   "created_at": "2026-12-22T14:34:06Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3881@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3881,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3881",
+   "title": "fix(nvidia): mask zero-GPU containers in mixed GPU pods",
+   "author": "AyushSrivastava1818",
+   "created_at": "2026-12-22T09:07:57Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3910@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3910,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3910",
+   "title": "vGPUmonitor unknown-process metric fails on every scrape on cgroup-mode nodes",
+   "author": "arshil42",
+   "created_at": "2026-12-23T03:45:01Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3887@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3887,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3887",
+   "title": "vGPUmonitor whole-GPU mode attributes a legacy (pre-v2.9) pod's GPU to its init container",
+   "author": "asadjan4611",
+   "created_at": "2026-12-22T12:36:14Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3908@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3908,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3908",
+   "title": "Follow-up: remaining topology gang and hard-filter issues after #3574",
+   "author": "MaHongwei-hub",
+   "created_at": "2026-12-23T01:10:49Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3888@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3888,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3888",
+   "title": "Enflame whole-card GCU scheduling ignores enflame.com/use-gpuuuid / enflame.com/nouse-gpuuuid",
+   "author": "asadjan4611",
+   "created_at": "2026-12-22T12:37:56Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3890@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3890,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3890",
+   "title": "[Bug] onAddPodLocked overwrites pending Filter allocation when a stale pod-add event arrives",
+   "author": "Akshitasagar07",
+   "created_at": "2026-12-22T14:42:56Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#3886@2026-12-23",
+   "repo": "Project-HAMi/HAMi",
+   "number": 3886,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/3886",
+   "title": "AMD mock e2e: allocation helper fails when the scheduler retries a bind",
+   "author": "moezdil",
+   "created_at": "2026-12-22T11:50:40Z"
+  }
+ ]
+}

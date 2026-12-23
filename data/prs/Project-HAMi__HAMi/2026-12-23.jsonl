@@ -1,0 +1,2 @@
+{"author": "MaHongwei-hub", "closed_at": null, "created_at": "2026-12-23T01:10:49Z", "merged_at": null, "number": 3908, "repo": "Project-HAMi/HAMi", "title": "Follow-up: remaining topology gang and hard-filter issues after #3574"}
+{"author": "arshil42", "closed_at": null, "created_at": "2026-12-23T03:45:01Z", "merged_at": null, "number": 3910, "repo": "Project-HAMi/HAMi", "title": "vGPUmonitor unknown-process metric fails on every scrape on cgroup-mode nodes"}
