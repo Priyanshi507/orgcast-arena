@@ -42,6 +42,7 @@
 {"author": "afternoon238", "closed_at": null, "created_at": "2026-12-07T15:35:39Z", "merged_at": null, "number": 352388, "repo": "microsoft/vscode", "title": "Extension Signature Verification Failed"}
 {"author": "chrmarti", "closed_at": "2026-12-08T13:04:42Z", "created_at": "2026-12-07T15:48:54Z", "merged_at": "2026-12-08T13:04:42Z", "number": 352391, "repo": "microsoft/vscode", "title": "chat: put Copy and Continue on in a Share menu of the response toolbar"}
 {"author": "ayushhagarwal", "closed_at": null, "created_at": "2026-12-07T16:02:56Z", "merged_at": null, "number": 352394, "repo": "microsoft/vscode", "title": "mcp: list and open children of root directory resources"}
+{"author": "metawrap-dev", "closed_at": null, "created_at": "2026-12-07T16:05:17Z", "merged_at": null, "number": 352395, "repo": "microsoft/vscode", "title": "Copilot chat switched to expensive model without consent"}
 {"author": "chrmarti", "closed_at": "2026-12-07T17:45:50Z", "created_at": "2026-12-07T16:06:30Z", "merged_at": "2026-12-07T17:45:50Z", "number": 352396, "repo": "microsoft/vscode", "title": "telemetry: declare pseudonymized ID endpoints as endPoint"}
 {"author": "chryw", "closed_at": "2026-12-08T06:28:47Z", "created_at": "2026-12-07T16:11:19Z", "merged_at": null, "number": 352398, "repo": "microsoft/vscode", "title": "Give the Appearance flyout the frosted menu background"}
 {"author": "ab1nv", "closed_at": null, "created_at": "2026-12-07T16:12:10Z", "merged_at": null, "number": 352399, "repo": "microsoft/vscode", "title": "fix: clean up orphaned profile folders"}

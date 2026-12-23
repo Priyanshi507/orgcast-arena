@@ -3,3 +3,5 @@
 {"author": "HadrienG2", "closed_at": null, "created_at": "2026-12-23T09:51:58Z", "merged_at": null, "number": 168103, "repo": "rust-lang/rust", "title": "Unreliable next().unwrap_unchecked() optimization on zip of slice::Iter"}
 {"author": "maciekglowka", "closed_at": null, "created_at": "2026-12-23T10:59:00Z", "merged_at": null, "number": 168108, "repo": "rust-lang/rust", "title": "[ICE]: incremental compilation error with evaluate_obligation"}
 {"author": "paradoxicalguy", "closed_at": null, "created_at": "2026-12-23T11:51:51Z", "merged_at": null, "number": 168111, "repo": "rust-lang/rust", "title": "thin and fat LTO cause linker failures when upstream rlibs share the same filename"}
+{"author": "fmease", "closed_at": null, "created_at": "2026-12-23T15:15:35Z", "merged_at": null, "number": 168121, "repo": "rust-lang/rust", "title": "rustdoc: ICE on contradicting `*Fn*` bounds on inlined cross-crate re-exported items"}
+{"author": "winterqt", "closed_at": null, "created_at": "2026-12-23T22:47:18Z", "merged_at": null, "number": 168136, "repo": "rust-lang/rust", "title": "Documenting `alloc` and `core` for `bpfel-unknown-none` on `aarch64-apple-darwin` fails"}
