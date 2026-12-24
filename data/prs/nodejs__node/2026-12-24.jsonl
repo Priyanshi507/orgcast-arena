@@ -1,2 +1,5 @@
 {"author": "rotu", "closed_at": null, "created_at": "2026-12-24T02:14:19Z", "merged_at": null, "number": 68567, "repo": "nodejs/node", "title": "ReadableStreamBYOBReader read() throws when `byteLength` overridden"}
 {"author": "archidoge0", "closed_at": null, "created_at": "2026-12-24T04:15:37Z", "merged_at": null, "number": 68571, "repo": "nodejs/node", "title": "v8: Maglev OSR produces wrong result when inlined closure mutates outer context slot"}
+{"author": "lingkaix", "closed_at": null, "created_at": "2026-12-24T07:03:30Z", "merged_at": null, "number": 68575, "repo": "nodejs/node", "title": "Maglev: loop over String.fromCodePoint(s.codePointAt(i)) exits early, wrong result (v26.13.1, v26.15.1)"}
+{"author": "michaelhazan", "closed_at": null, "created_at": "2026-12-24T10:07:03Z", "merged_at": null, "number": 68579, "repo": "nodejs/node", "title": "Intl.DateTimeFormat formatToParts aborts the process (\"unreachable code\") for gd and te-u-ca-hebrew"}
+{"author": "rogierschouten", "closed_at": null, "created_at": "2026-12-24T13:48:27Z", "merged_at": null, "number": 68584, "repo": "nodejs/node", "title": "Please keep up to date with tz data updates"}

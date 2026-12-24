@@ -1,2 +1,4 @@
 {"author": "YGTao", "closed_at": null, "created_at": "2026-12-24T05:23:32Z", "merged_at": null, "number": 66048, "repo": "microsoft/TypeScript", "title": "`tsc --lsp`: packages installed with `npm ci` after a file was edited stay missing (TS2307)"}
 {"author": "akfakf0509", "closed_at": null, "created_at": "2026-12-24T05:59:58Z", "merged_at": null, "number": 66049, "repo": "microsoft/TypeScript", "title": "Assignability of a local type alias depends on a shadowed import of the same name"}
+{"author": "praffiii", "closed_at": null, "created_at": "2026-12-24T06:49:39Z", "merged_at": null, "number": 66050, "repo": "microsoft/TypeScript", "title": "tsc panics on a regex literal with a backslash before U+2028 or U+2029"}
+{"author": "wjccst", "closed_at": null, "created_at": "2026-12-24T11:49:14Z", "merged_at": null, "number": 66051, "repo": "microsoft/TypeScript", "title": "\"Implement all unimplemented interfaces\" quick fix emits duplicate property declarations"}

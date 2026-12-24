@@ -1,3 +1,4 @@
+{"author": "wguo7", "closed_at": null, "created_at": "2026-12-13T00:09:19Z", "merged_at": null, "number": 69027, "repo": "ray-project/ray", "title": "[Serve] Typed application builders receive a dict when the module uses from __future__ import annotations"}
 {"author": "wguo7", "closed_at": null, "created_at": "2026-12-13T00:09:24Z", "merged_at": null, "number": 69028, "repo": "ray-project/ray", "title": "[serve] Resolve string annotations on application builders"}
 {"author": "AlexRozdolskiy", "closed_at": null, "created_at": "2026-12-13T00:09:58Z", "merged_at": null, "number": 69029, "repo": "ray-project/ray", "title": "[Data] Fail disk shuffle at plan time when pyarrow.flight cannot be imported"}
 {"author": "rayo5o", "closed_at": null, "created_at": "2026-12-13T08:39:21Z", "merged_at": null, "number": 69031, "repo": "ray-project/ray", "title": "[Data] Don't fail local reads when fsspec's HTTP module can't be imported"}

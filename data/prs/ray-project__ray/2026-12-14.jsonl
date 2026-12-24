@@ -1,3 +1,4 @@
+{"author": "wguo7", "closed_at": null, "created_at": "2026-12-14T00:11:19Z", "merged_at": null, "number": 69043, "repo": "ray-project/ray", "title": "[Serve] set_default_tags on ray.serve.metrics edits the caller's dict and returns None"}
 {"author": "wguo7", "closed_at": null, "created_at": "2026-12-14T00:11:24Z", "merged_at": null, "number": 69044, "repo": "ray-project/ray", "title": "[serve] Return the metric from set_default_tags and leave the caller's dict unchanged"}
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2026-12-14T01:09:12Z", "merged_at": null, "number": 69045, "repo": "ray-project/ray", "title": "[Data] Decode read_lerobot video on GPUs with decode_device=\"cuda\""}
 {"author": "elliot-barn", "closed_at": "2026-12-14T05:44:53Z", "created_at": "2026-12-14T02:49:54Z", "merged_at": "2026-12-14T05:44:53Z", "number": 69046, "repo": "ray-project/ray", "title": "[release] Give cluster launcher test nodes the job's Python with uv"}

@@ -1,1 +1,2 @@
 {"author": "shuenrui", "closed_at": null, "created_at": "2026-12-24T03:20:00Z", "merged_at": null, "number": 20867, "repo": "ollama/ollama", "title": "decision: /v1/systemone rejects empty state for clef (and other non-vllm-d3 encodings)"}
+{"author": "robit-man", "closed_at": null, "created_at": "2026-12-24T07:42:53Z", "merged_at": null, "number": 20873, "repo": "ollama/ollama", "title": "Support Dory2.0 (dory2 architecture): NVIDIA-Nemotron-Labs-Dory2.0-4B"}

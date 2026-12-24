@@ -1,1 +1,5 @@
 {"author": "AyushSrivastava1818", "closed_at": null, "created_at": "2026-12-24T06:03:09Z", "merged_at": null, "number": 3941, "repo": "Project-HAMi/HAMi", "title": "enflame: ResourceQuota unit mismatch (GiB in admission vs MiB in Fit) rejects admitted pods"}
+{"author": "100milliongold", "closed_at": null, "created_at": "2026-12-24T06:57:25Z", "merged_at": null, "number": 3942, "repo": "Project-HAMi/HAMi", "title": "Add Vulkan support to HAMi on Kubernetes - Part 1"}
+{"author": "100milliongold", "closed_at": null, "created_at": "2026-12-24T07:17:08Z", "merged_at": null, "number": 3945, "repo": "Project-HAMi/HAMi", "title": "Add Vulkan support to HAMi on Kubernetes - Part 2"}
+{"author": "100milliongold", "closed_at": null, "created_at": "2026-12-24T07:34:23Z", "merged_at": null, "number": 3946, "repo": "Project-HAMi/HAMi", "title": "[Discussion] how to support Vulkan workloads in HAMi"}
+{"author": "moezdil", "closed_at": null, "created_at": "2026-12-24T10:31:22Z", "merged_at": null, "number": 3954, "repo": "Project-HAMi/HAMi", "title": "GPUReservation: the wrong Pod can use it up when several match podSelector"}
