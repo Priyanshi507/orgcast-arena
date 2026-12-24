@@ -1,6 +1,0 @@
-{"author": "muskan-creates352", "closed_at": "2026-11-03T13:15:28Z", "created_at": "2026-10-04T08:55:31Z", "merged_at": "2026-11-03T13:15:28Z", "number": 22226, "repo": "meshery/meshery", "title": "[Docs] Update outdated Playwright E2E testing guide references"}
-{"author": "Src-Bhavesh", "closed_at": null, "created_at": "2026-10-04T11:53:11Z", "merged_at": null, "number": 22227, "repo": "meshery/meshery", "title": "[Docs] Add Kubernetes resource and CRD examples"}
-{"author": "maverickaayush", "closed_at": null, "created_at": "2026-10-04T14:04:07Z", "merged_at": null, "number": 22228, "repo": "meshery/meshery", "title": "[CI] Diagnose missing Kubernetes wizard permission in E2E"}
-{"author": "AnimeshPriyanshu", "closed_at": "2026-11-14T21:42:57Z", "created_at": "2026-10-04T17:32:57Z", "merged_at": null, "number": 22230, "repo": "meshery/meshery", "title": "feat(mesheryctl): add system uninstall command"}
-{"author": "shivansh023023", "closed_at": null, "created_at": "2026-10-04T18:25:31Z", "merged_at": null, "number": 22231, "repo": "meshery/meshery", "title": "[mesheryctl] Support generic Kubernetes kubeconfig connections"}
-{"author": "NaimurRahmannn", "closed_at": null, "created_at": "2026-10-04T18:26:42Z", "merged_at": null, "number": 22232, "repo": "meshery/meshery", "title": "[mesheryctl] Preserve design names in list output"}

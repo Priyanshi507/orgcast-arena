@@ -1,0 +1,1 @@
+{"author": "XiaoyuanWang111", "closed_at": null, "created_at": "2026-12-24T02:00:46Z", "merged_at": null, "number": 69358, "repo": "ray-project/ray", "title": "[Data] `Dataset.join` can silently lose and duplicate rows when a reduce worker dies (master and `releases/2.62.0`)"}

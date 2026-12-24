@@ -1,0 +1,2 @@
+{"author": "rotu", "closed_at": null, "created_at": "2026-12-24T02:14:19Z", "merged_at": null, "number": 68567, "repo": "nodejs/node", "title": "ReadableStreamBYOBReader read() throws when `byteLength` overridden"}
+{"author": "archidoge0", "closed_at": null, "created_at": "2026-12-24T04:15:37Z", "merged_at": null, "number": 68571, "repo": "nodejs/node", "title": "v8: Maglev OSR produces wrong result when inlined closure mutates outer context slot"}

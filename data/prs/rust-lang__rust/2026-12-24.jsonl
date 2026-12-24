@@ -1,0 +1,2 @@
+{"author": "cyrus-", "closed_at": null, "created_at": "2026-12-24T01:25:38Z", "merged_at": null, "number": 168141, "repo": "rust-lang/rust", "title": "Compiler hangs in drop check on a small non-regular type that contains a reference"}
+{"author": "vrtgs", "closed_at": null, "created_at": "2026-12-24T03:44:03Z", "merged_at": null, "number": 168144, "repo": "rust-lang/rust", "title": "Private inner const fn called from pub const fn loses internal linkage / fastcc and emits @GOTPCREL indirect calls in lib crates"}

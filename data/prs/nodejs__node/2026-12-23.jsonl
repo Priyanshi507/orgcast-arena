@@ -1,3 +1,4 @@
 {"author": "hamzakargin", "closed_at": null, "created_at": "2026-12-23T10:19:36Z", "merged_at": null, "number": 68545, "repo": "nodejs/node", "title": "fs: glob drops matches when patterns overlap"}
 {"author": "shblue21", "closed_at": null, "created_at": "2026-12-23T17:00:18Z", "merged_at": null, "number": 68558, "repo": "nodejs/node", "title": "http2: session.destroy() hits ERR_INTERNAL_ASSERTION while a Duplex is shutting down"}
 {"author": "BourgoisMickael", "closed_at": null, "created_at": "2026-12-23T19:46:05Z", "merged_at": null, "number": 68561, "repo": "nodejs/node", "title": "v24.x: `ArrayBuffer.isView()` returns false for a DataView once optimized by TurboFan (please cherry-pick V8 0a1b49ff47fd)"}
+{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T23:28:56Z", "merged_at": null, "number": 68565, "repo": "nodejs/node", "title": "`fs.glob()`/`path.matchesGlob()` and case sensitivity"}

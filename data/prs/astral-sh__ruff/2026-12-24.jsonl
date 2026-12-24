@@ -1,0 +1,1 @@
+{"author": "Moisan", "closed_at": null, "created_at": "2026-12-24T02:01:10Z", "merged_at": null, "number": 32274, "repo": "astral-sh/ruff", "title": "Rule proposal: `manual-batching` to enforce using `itertools.batched` instead of `range`."}
