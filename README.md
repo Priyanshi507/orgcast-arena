@@ -105,7 +105,7 @@ The GitHub CLI (`gh`) must be installed; it reads `GH_TOKEN`.
 
 - A title edited after the round opens is stored as it was when the round opened, but an edit made in the hours before the round opened is what entrants see.
 - Search returns each pull request's current state, so the round's "still open" check uses the state at sync time, which runs minutes before the round opens.
-- Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged, as each sealed round's question says. Node.js does this with its own landing tool: in a GitHub search of pull requests opened from 1 to 20 November 2026, 29 of the 241 it accepted were closed with a "Landed in" note instead of merged. Resolution flags such pull requests (`landed_outside_github`) without changing their score, so the effect can be measured.
+- Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged, as each sealed round's question says. Node.js does this with its own landing tool: in a GitHub search of pull requests opened from 1 to 20 November 2026, 212 were merged and at least 21 more were closed with a "Landed in" note and a commit instead. Resolution flags such pull requests (`landed_outside_github`) without changing their score, so the effect can be measured.
 
 ## Changes and incidents
 
