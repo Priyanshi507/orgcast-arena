@@ -1,6 +1,6 @@
 [project]
 name = "software-futures"
-version = "0.1.0"
+version = "0.2.0"
 description = "software-futures — forecast whether real open-source pull requests get merged; the future is the label (single-turn, Brier reward)."
 readme = "README.md"
 requires-python = ">=3.11"

@@ -3,6 +3,7 @@ import unittest
 
 from software_futures.taskset import (
     SPLIT_AT,
+    split_of,
     SoftwareFuturesConfig,
     SoftwareFuturesTaskset,
     brier_reward,
@@ -31,9 +32,14 @@ class DataTest(unittest.TestCase):
     def test_splits_are_disjoint_by_date(self):
         train = list(SoftwareFuturesTaskset(SoftwareFuturesConfig(split="train")).load())
         test = list(SoftwareFuturesTaskset(SoftwareFuturesConfig(split="test")).load())
-        self.assertEqual(len(train) + len(test), len(self.rows))
-        self.assertTrue(all(r["asked_at"] < SPLIT_AT for r in self.rows[: len(train)]))
+        self.assertEqual(len(train) + len(test), sum(split_of(r) is not None for r in self.rows))
         self.assertFalse({t.data.id for t in train} & {t.data.id for t in test})
+
+    def test_no_training_label_is_settled_inside_the_test_period(self):
+        train = [r for r in self.rows if split_of(r) == "train"]
+        self.assertTrue(train)
+        self.assertTrue(all(r["resolve_at"] <= SPLIT_AT for r in train))
+        self.assertTrue(all(r["asked_at"] >= SPLIT_AT for r in self.rows if split_of(r) == "test"))
 
     def test_prompt_never_contains_the_outcome_and_anchor_can_be_hidden(self):
         row = self.rows[0]

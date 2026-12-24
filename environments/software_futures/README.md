@@ -6,7 +6,7 @@ The questions are past rounds of the [OrgCast Arena](https://github.com/Priyansh
 
 ## Why it is useful
 
-- **Unlimited fresh data.** Twenty projects open about 1,500 pull requests a day between them. The arena keeps adding answered questions every day, and none of them can be in a model's training data before their answer exists.
+- **Fresh data every day.** The twenty projects opened about 1,490 pull requests a day between them in November 2026. Each day's questions can be added once their 14 days have passed, and no question can be in a model's training data before its answer exists. This release is a fixed snapshot; rebuild it as below for newer questions.
 - **A proper reward.** The reward is 1 minus the Brier score of the stated probability. It is bounded in [0, 1] and highest for honest, calibrated forecasts, so a model cannot game it by being overconfident.
 - **A skill coding agents need.** Predicting whether maintainers will accept a change is the judgement a coding agent needs before it opens a pull request.
 
@@ -14,10 +14,12 @@ The questions are past rounds of the [OrgCast Arena](https://github.com/Priyansh
 
 | Split | Questions asked | Questions | Share merged |
 |---|---|---|---|
-| train | 15 Oct to 19 Nov 2026 | 17,739 | 48.2% |
-| test | 20 Nov to 5 Dec 2026 | 8,426 | 45.8% |
+| train | 15 Oct to 5 Nov 2026 | 10,842 | 48.4% |
+| test | 20 Nov to 5 Dec 2026 | 8,426 | 46.0% |
 
-Each row of `software_futures/data/questions.jsonl.gz` holds: `id`, `repo`, `number`, `title`, `author`, `asked_at`, `resolve_at`, `author_merged` and `author_settled` (the author's recent record), `author_returning`, `repo_rate`, `anchor` (the author-history baseline) and `outcome`. At most 40 questions per project per day, picked by a hash of the question id.
+The 6,897 questions asked from 6 to 19 November are left out of both splits. Their answers only became known inside the test period, so training on them would let a model learn what happened after the test questions were asked. Every training answer was settled by 20 November.
+
+Each row of `software_futures/data/questions.jsonl.gz` holds: `id`, `repo`, `number`, `title`, `author`, `asked_at`, `resolve_at`, `author_merged` and `author_settled` (the author's recent record), `author_returning`, `repo_rate`, `anchor` (the author-history baseline), `outcome` and `landed_outside_github`. At most 40 questions per project per day, picked by a hash of the question id.
 
 ## Scores to beat on the test split
 
@@ -38,6 +40,10 @@ The `skill_over_baseline` metric records, per question, how far the model's rewa
 Options: `--taskset.split train|test|all` (default `test`) and `--taskset.show_anchor false` to hide the baseline's estimate for a harder task.
 
 The taskset ships a plain chat harness with no tools, and it is the default. Use it, or any harness without web access, because each pull request's outcome is public on GitHub and a model that can browse could look it up.
+
+## Changes
+
+- 0.2.0: training questions answered inside the test period are left out; Node.js pull requests landed outside GitHub's merge button count as merged. The test split's questions are unchanged.
 
 ## Model results
 
@@ -64,6 +70,8 @@ From the repository root, after the daily workflow has synced `data/prs/`:
 The last question must be asked at least 14 days before the snapshots were synced.
 
 ## Limits
+
+- Node.js lands some pull requests with its own tool and then closes them, so GitHub shows them as closed rather than merged. In 0.2.0, 41 Node questions whose pull request has a "Landed in" note with a commit, closed before the resolution time, count as merged and carry `landed_outside_github: true`. They were found with GitHub's search, so a landing noted some other way may be missed.
 
 - Titles are stored as they stand at sync time; a title edited after the question was asked is read in its edited form.
 - Author records start on 30 Sep 2026, so early questions see a shorter history and long-time contributors can look new.

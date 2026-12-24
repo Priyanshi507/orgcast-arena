@@ -23,8 +23,15 @@ SYSTEM = (
     "given, then end with <probability>P</probability>, where P is a number between 0 and 1."
 )
 _PROB = re.compile(r"<probability>\s*([0-9]*\.?[0-9]+)\s*</probability>", re.IGNORECASE)
-# Before this date rows are for training; from it on they are held out.
+# Questions asked from this date on are held out. Training keeps only questions whose answer was
+# already known by then, so no training label comes from inside the test period.
 SPLIT_AT = "2026-11-20"
+
+
+def split_of(row: dict) -> str | None:
+    if row["asked_at"] >= SPLIT_AT:
+        return "test"
+    return "train" if row["resolve_at"] <= SPLIT_AT else None
 
 
 def parse_probability(text: str) -> float | None:
@@ -108,10 +115,8 @@ class SoftwareFuturesConfig(vf.TasksetConfig):
 class SoftwareFuturesTaskset(vf.Taskset[SoftwareFuturesTask, SoftwareFuturesConfig]):
     def load(self) -> Iterator[SoftwareFuturesTask]:
         for row in load_rows():
-            is_train = row["asked_at"] < SPLIT_AT
-            if self.config.split == "train" and not is_train:
-                continue
-            if self.config.split == "test" and is_train:
+            split = split_of(row)
+            if split is None or (self.config.split != "all" and self.config.split != split):
                 continue
             yield SoftwareFuturesTask(
                 SoftwareFuturesData(
