@@ -6,7 +6,7 @@ The questions are past rounds of the [OrgCast Arena](https://github.com/Priyansh
 
 ## Why it is useful
 
-- **Fresh data every day.** The twenty projects opened about 1,490 pull requests a day between them in November 2026. Each day's questions can be added once their 14 days have passed, and no question can be in a model's training data before its answer exists. This release is a fixed snapshot; rebuild it as below for newer questions.
+- **Fresh data every day.** The twenty projects opened about 1,470 pull requests a day between them in November 2026. Each day's questions can be added once their 14 days have passed, and no question can be in a model's training data before its answer exists. This release is a fixed snapshot; rebuild it as below for newer questions.
 - **A proper reward.** The reward is 1 minus the Brier score of the stated probability. It is bounded in [0, 1] and highest for honest, calibrated forecasts, so a model cannot game it by being overconfident.
 - **A skill coding agents need.** Predicting whether maintainers will accept a change is the judgement a coding agent needs before it opens a pull request.
 
