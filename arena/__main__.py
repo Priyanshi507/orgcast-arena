@@ -23,17 +23,21 @@ def open_round(store, rounds, asked_at, skip_repos=(), saved_context=None):
         seal_round_context(rounds.dir(day), round_["questions"], saved_context)
     for name, fc in baseline_forecasts(store, round_).items():
         rounds.write_forecasts(day, name, fc)
-    key, models, max_calls = llm.configured()
-    if models:
-        from datetime import timedelta
-        floor = asked_at - timedelta(days=config.STORE_DAYS)
-        ctx = {r: context(store.load(r, floor, asked_at), asked_at) for r in config.REPOS}
-        anchors = rounds.forecasts(day)["author-history"]
-        record = {q["id"]: author_record(q, ctx[q["repo"]]) for q in round_["questions"]}
-        for model in models:
-            fc = llm.forecast(round_, anchors, record, model, key, max_calls=max_calls)
-            if fc:
-                rounds.write_forecasts(day, llm.entrant_name(model), fc)
+    try:
+        key, models, max_calls = llm.configured()
+        if models:
+            from datetime import timedelta
+            floor = asked_at - timedelta(days=config.STORE_DAYS)
+            ctx = {r: context(store.load(r, floor, asked_at), asked_at) for r in config.REPOS}
+            anchors = rounds.forecasts(day)["author-history"]
+            record = {q["id"]: author_record(q, ctx[q["repo"]]) for q in round_["questions"]}
+            for model in models:
+                fc = llm.forecast(round_, anchors, record, model, key, max_calls=max_calls)
+                if fc:
+                    rounds.write_forecasts(day, llm.entrant_name(model), fc)
+                print(f"round {day}: {llm.entrant_name(model)} forecast {len(fc)} questions")
+    except Exception as e:  # model entrants are extra; the round must still be sealed
+        print(f"model entrants failed: {str(e)[:200]}", file=sys.stderr)
     rounds.write_checksums(day)
     print(f"round {day}: {len(round_['questions'])} questions")
     return day
