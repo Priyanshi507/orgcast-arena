@@ -1,3 +1,4 @@
+import re
 import json
 import subprocess
 import time
@@ -63,12 +64,55 @@ def search_prs(repo, field, start, end):
         page += 1
     if total > SEARCH_CAP:
         raise GitHubError(f"{query}: {total} results in under a minute, cannot split further")
-    return [to_pr(repo, it) for it in items]
+    return only_pull_requests(repo, items)
+
+
+def list_updated_prs(repo, since, max_pages=30):
+    """Pull requests updated at or after `since`, newest first, from the pulls list (which holds only pull requests)."""
+    out = []
+    for page in range(1, max_pages + 1):
+        batch = _gh(["-X", "GET", f"repos/{repo}/pulls", "-f", "state=all", "-f", "sort=updated",
+                     "-f", "direction=desc", "-f", "per_page=100", "-f", f"page={page}"])
+        for d in batch:
+            if parse_ts(d["updated_at"]) < since:
+                return out
+            out.append(_pr(repo, d))
+        if len(batch) < 100:
+            return out
+    raise GitHubError(f"{repo}: more than {max_pages * 100} pull requests updated since {iso(since)}")
+
+
+class NotPullRequests(GitHubError):
+    pass
+
+
+def only_pull_requests(repo, items):
+    """Search can hand back issues for an is:pr query (it did for this workflow's token from 20 Dec 2026), so check each item."""
+    prs = [to_pr(repo, it) for it in items if it.get("pull_request")]
+    if len(prs) < len(items):
+        raise NotPullRequests(f"{repo}: search returned {len(items) - len(prs)} issues among {len(items)} results for an is:pr query")
+    return prs
+
+
+LANDED = re.compile(r"Landed (?:manually )?in\W*(?:https://github\.com/[^/\s]+/[^/\s]+/commit/)?[0-9a-f]{7,40}", re.IGNORECASE)
+
+
+def landed_outside_github(body):
+    """Node.js-style landings: the commit is pushed by a tool and the pull request is closed with a "Landed in <sha>" note."""
+    return bool(LANDED.search(body or ""))
+
+
+def fetch_pr_detail(repo, number):
+    d = _gh([f"repos/{repo}/pulls/{number}"])
+    return _pr(repo, d), d
 
 
 def fetch_pr(repo, number):
     """Current state of one PR from the REST API, used to resolve questions."""
-    d = _gh([f"repos/{repo}/pulls/{number}"])
+    return fetch_pr_detail(repo, number)[0]
+
+
+def _pr(repo, d):
     return PullRequest(
         repo=repo,
         number=d["number"],

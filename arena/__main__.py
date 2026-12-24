@@ -68,6 +68,8 @@ def main(argv=None):
             except Exception as e:  # one project's outage must not stop the round
                 print(f"{repo}: sync failed: {str(e)[:200]}", file=sys.stderr)
                 failed.append(repo)
+        if len(failed) == len(config.REPOS):
+            sys.exit("every project failed to sync; no round opened")
         resolve_due(rounds, now)
         try:
             from .entries import fetch_issues, seal_entries

@@ -125,16 +125,22 @@ class RoundTest(unittest.TestCase):
         self.rounds.write_checksums(day)
 
         merged = {q["number"]: q["number"] % 2 == 0 for q in r["questions"]}
+        landed = next(n for n, m in merged.items() if not m)
 
         def fake_fetch(repo, n):
             when = T0 + timedelta(days=3) if merged[n] else None
-            return pr(n, T0 - timedelta(hours=2), merged=when, closed=when)
+            body = "Landed in 1a2b3c4d" if n == landed else ""
+            closed = T0 + timedelta(days=2) if n == landed else when
+            return pr(n, T0 - timedelta(hours=2), merged=when, closed=closed), {"body": body}
 
         self.assertEqual(resolve_due(self.rounds, T0 + timedelta(days=13), fetch=fake_fetch, log=lambda m: None), [])
         done = resolve_due(self.rounds, T0 + timedelta(days=15), fetch=fake_fetch, log=lambda m: None)
         self.assertEqual(done, [day])
         res = self.rounds.resolutions(day)
         self.assertEqual(sorted(v["outcome"] for v in res.values()), sorted(merged.values()))
+        flagged = [k for k, v in res.items() if v.get("landed_outside_github")]
+        self.assertEqual(len(flagged), 1)
+        self.assertFalse(res[flagged[0]]["outcome"])
         rows = board.collect(self.rounds)
         self.assertEqual(len(rows), 5 * 3)
         table = board.leaderboard(rows)
@@ -236,3 +242,28 @@ def test_auc_matches_pairwise_count_with_ties():
     assert abs(auc(pairs) - expect) < 1e-12
     assert auc([(0.2, True), (0.7, True)]) is None
     assert auc([(0.1, False), (0.9, True)]) == 1.0
+
+
+def _item(n, pr=True, updated="2026-12-24T10:00:00Z"):
+    d = {"number": n, "title": "t", "user": {"login": "a"}, "created_at": "2026-12-24T09:00:00Z",
+         "closed_at": None, "merged_at": None, "updated_at": updated}
+    if pr:
+        d["pull_request"] = {"merged_at": None}
+    return d
+
+
+def test_search_results_with_issues_are_refused():
+    import pytest
+    from arena import github
+    assert len(github.only_pull_requests("o/r", [_item(1), _item(2)])) == 2
+    with pytest.raises(github.NotPullRequests):
+        github.only_pull_requests("o/r", [_item(1), _item(2, pr=False)])
+
+
+def test_pull_list_stops_at_the_last_sync(monkeypatch):
+    from arena import github
+    from arena.model import parse_ts
+    pages = [[_item(5, updated="2026-12-24T12:00:00Z"), _item(4, updated="2026-12-24T08:00:00Z"), _item(3, updated="2026-12-23T00:00:00Z")]]
+    monkeypatch.setattr(github, "_gh", lambda args: pages[0])
+    got = github.list_updated_prs("o/r", parse_ts("2026-12-24T07:00:00Z"))
+    assert [p.number for p in got] == [5, 4]

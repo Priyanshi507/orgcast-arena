@@ -1,8 +1,8 @@
-from .github import GitHubError, fetch_pr
+from .github import GitHubError, fetch_pr_detail, landed_outside_github
 from .model import iso, parse_ts
 
 
-def resolve_due(rounds, now, fetch=fetch_pr, log=print):
+def resolve_due(rounds, now, fetch=fetch_pr_detail, log=print):
     done = []
     for day in rounds.days():
         if rounds.resolutions(day) is not None:
@@ -14,13 +14,16 @@ def resolve_due(rounds, now, fetch=fetch_pr, log=print):
         out = {}
         for q in round_["questions"]:
             try:
-                pr = fetch(q["repo"], q["number"])
+                pr, detail = fetch(q["repo"], q["number"])
             except GitHubError as e:
                 # A deleted or hidden PR has no answer; it is left out of every entrant's score.
                 out[q["id"]] = {"outcome": None, "note": str(e)[:200]}
                 continue
             out[q["id"]] = {"outcome": pr.merged_by(resolve_at), "merged_at": iso(pr.merged_at),
                             "closed_at": iso(pr.closed_at)}
+            # Scored as the sealed rule says (not merged on GitHub); flagged so the score page can show the effect.
+            if pr.merged_at is None and pr.closed_at and pr.closed_at <= resolve_at and landed_outside_github(detail.get("body")):
+                out[q["id"]]["landed_outside_github"] = True
         rounds.write_resolutions(day, out)
         log(f"round {day}: resolved {sum(v['outcome'] is not None for v in out.values())} of {len(out)}")
         done.append(day)

@@ -44,6 +44,18 @@ class Store:
             day += timedelta(days=1)
         return sorted(out, key=lambda p: (p.created_at, p.number))
 
+    def remove(self, repo, numbers):
+        """Drops the given numbers from every file of the repo; returns how many were removed."""
+        numbers, n = set(numbers), 0
+        for path in sorted(self._dir(repo).glob("*.jsonl")):
+            current = self._read(path)
+            keep = {k: v for k, v in current.items() if k not in numbers}
+            if len(keep) < len(current):
+                n += len(current) - len(keep)
+                ordered = sorted(keep.values(), key=lambda p: (p.created_at, p.number))
+                path.write_text("".join(json.dumps(p.to_json(), sort_keys=True) + "\n" for p in ordered))
+        return n
+
     def prune(self, repo, before):
         for path in self._dir(repo).glob("*.jsonl"):
             if path.stem < before.date().isoformat():
