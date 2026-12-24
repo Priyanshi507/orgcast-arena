@@ -65,13 +65,13 @@ Baselines learn only from earlier pull requests whose outcome was settled before
 
 Replaying 34 past daily rounds (asked 1 Nov to 4 Dec 2026, resolved by 18 Dec) from the stored snapshots, across all 20 projects:
 
-| Entrant | Questions | Brier | Log loss |
-|---|---|---|---|
-| author-history | 4,946 | 0.203 | 0.589 |
-| repo-rate | 4,946 | 0.228 | 0.646 |
-| always-50 | 4,946 | 0.250 | 0.693 |
+| Entrant | Questions | Brier | Log loss | AUC |
+|---|---|---|---|---|
+| author-history | 4,946 | 0.204 | 0.591 | 0.744 |
+| repo-rate | 4,946 | 0.227 | 0.645 | 0.658 |
+| always-50 | 4,946 | 0.250 | 0.693 | 0.500 |
 
-Author history beats the project rate by 0.025 (95% interval 0.020 to 0.029). An AI entrant has to beat 0.203 to show it reads something the author's record does not. Reproduce with `python3 -m arena backtest --from 2026-11-01T08:51:00Z --days 34`.
+Author history beats the project rate by 0.023 (95% interval 0.016 to 0.032, resampling whole projects). An AI entrant has to beat 0.204 to show it reads something the author's record does not. Rerun on 24 December 2026 after the store repair; the first run on 19 December gave 0.203 and 0.228 on the same 4,946 questions. Reproduce with `python3 -m arena backtest --from 2026-11-01T08:51:00Z --days 34`.
 
 ## Training environment
 
