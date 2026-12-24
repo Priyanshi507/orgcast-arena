@@ -105,7 +105,15 @@ The GitHub CLI (`gh`) must be installed; it reads `GH_TOKEN`.
 
 - A title edited after the round opens is stored as it was when the round opened, but an edit made in the hours before the round opened is what entrants see.
 - Search returns each pull request's current state, so the round's "still open" check uses the state at sync time, which runs minutes before the round opens.
-- Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged.
+- Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged, as each sealed round's question says. Node.js does this with its own landing tool: in a GitHub search of pull requests opened from 1 to 20 November 2026, 29 of the 241 it accepted were closed with a "Landed in" note instead of merged. Resolution flags such pull requests (`landed_outside_github`) without changing their score, so the effect can be measured.
+
+## Changes and incidents
+
+Sealed files are never edited. Every change that touches what a round asks or how it is scored is listed here.
+
+- **20 to 24 December 2026: issues saved as pull requests.** From the afternoon of 20 December the daily workflow's GitHub searches for `is:pr` returned issues, and the store saved them as pull requests. The round of 21 December is partly affected and the rounds of 22, 23 and 24 December ask only about issues. Issues cannot be merged, so these questions resolve to no answer and are left out of every entrant's score; [`rounds/void.json`](rounds/void.json) lists each one. Fixed on 24 December: updates now read GitHub's pull request list, any search result that is an issue is refused, and the saved issues were removed with `arena/repair.py`. Found by checking why the AI-help labels of those rounds were empty.
+- **AI-help rules.** Rounds of 20 and 21 December were labelled with rules 1. From 24 December, rules 2 also read plain sentences such as "AI assistance was used" or "Codex assisted with the tests", and plain denials. Each sealed label carries its rules number (`ai_help_rules`; missing means 1). Relabelled with rules 2, the round of 20 December would show AI help on 52 of 141 pull requests instead of 37.
+- **24 December 2026: score page.** Intervals now resample whole projects instead of single questions, and AUC and calibration are reported. No round had been scored before this change.
 
 ## License
 

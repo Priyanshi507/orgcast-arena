@@ -51,3 +51,18 @@ class SidesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_rules_two_reads_plain_disclosures_and_denials():
+    from arena.aihelp import classify
+    yes = ["AI assistance was used for investigation, implementation and testing.",
+           "OpenAI Codex assisted with implementation and verification.",
+           "This PR was written in part with the assistance of generative AI.",
+           "found by llm, implemented by me"]
+    for body in yes:
+        assert classify(body, rules=2) == "ai-disclosed", body
+        assert classify(body, rules=1) == "unstated", body
+    assert classify("No LLM was used for this PR.", rules=2) == "no-ai-disclosed"
+    for body in ["In a Copilot agent session, wait for a suggested reply.", "No AI assistance was used.",
+                 "The parser silently emits {\"cursor\": 12345}.", "Ray Serve LLM forwarded client-supplied params."]:
+        assert classify(body, rules=2) != "ai-disclosed", body

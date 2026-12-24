@@ -81,16 +81,44 @@ def by_ai_help(rows):
 
 
 def paired_gain(rows, entrant, reference=REFERENCE, draws=2000, seed=0):
-    """Mean Brier gain over the reference on questions both answered, with a 95% bootstrap interval."""
+    """Mean Brier gain over the reference on questions both answered.
+
+    The 95% interval resamples whole projects, not single questions: questions from one project move
+    together (a release freeze, a busy maintainer), so treating them as independent makes the interval
+    too narrow.
+    """
     mine = {r["id"]: r for r in rows if r["entrant"] == entrant}
     ref = {r["id"]: r for r in rows if r["entrant"] == reference}
     common = sorted(set(mine) & set(ref))
     if len(common) < 20:
         return None
-    diffs = [brier(ref[i]["p"], ref[i]["o"]) - brier(mine[i]["p"], mine[i]["o"]) for i in common]
+    by_repo = {}
+    for i in common:
+        repo = mine[i].get("repo") or i.split("#")[0]
+        by_repo.setdefault(repo, []).append(brier(ref[i]["p"], ref[i]["o"]) - brier(mine[i]["p"], mine[i]["o"]))
+    groups = list(by_repo.values())
+    diffs = [d for g in groups for d in g]
     rng = random.Random(seed)
-    means = sorted(sum(rng.choice(diffs) for _ in diffs) / len(diffs) for _ in range(draws))
-    return {"n": len(common), "gain": sum(diffs) / len(diffs), "lo": means[int(0.025 * draws)], "hi": means[int(0.975 * draws)]}
+    means = []
+    for _ in range(draws):
+        pick = [rng.choice(groups) for _ in groups]
+        means.append(sum(sum(g) for g in pick) / sum(len(g) for g in pick))
+    means.sort()
+    return {"n": len(common), "projects": len(groups), "gain": sum(diffs) / len(diffs),
+            "lo": means[int(0.025 * draws)], "hi": means[int(0.975 * draws)]}
+
+
+def calibration(rows, entrant, bins=10):
+    """Mean forecast against the share merged, in equal-width probability bins."""
+    out = []
+    mine = [r for r in rows if r["entrant"] == entrant]
+    for b in range(bins):
+        lo, hi = b / bins, (b + 1) / bins
+        inside = [r for r in mine if lo <= r["p"] < hi or (b == bins - 1 and r["p"] == 1.0)]
+        if inside:
+            out.append({"from": lo, "to": hi, "n": len(inside), "forecast": sum(r["p"] for r in inside) / len(inside),
+                        "merged": sum(r["o"] for r in inside) / len(inside)})
+    return out
 
 
 def leaderboard(rows):
@@ -105,6 +133,7 @@ def leaderboard(rows):
             "log_loss": sum(log_loss(r["p"], r["o"]) for r in mine) / len(mine),
             "auc": auc([(r["p"], r["o"]) for r in mine]),
             "vs_reference": paired_gain(rows, e) if e != REFERENCE else None,
+            "calibration": calibration(rows, e),
         })
     return sorted(table, key=lambda t: t["brier"])
 
@@ -131,7 +160,7 @@ def write_site(rounds, out_dir, now_iso):
 def _gain_cell(g):
     if g is None:
         return "–"
-    return f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f}, n={g['n']})"
+    return f"{g['gain']:+.3f} ({g['lo']:+.3f} to {g['hi']:+.3f}, n={g['n']}, {g['projects']} projects)"
 
 
 def _auc_cell(a):
@@ -197,7 +226,7 @@ and a free <a href="card.html">report card</a> for your own repository.</p>
 <tbody>
 {body_rows}
 </tbody></table>
-<p class="muted">Lower Brier and log loss are better. AUC is the chance that a merged pull request got a higher forecast than an unmerged one: 0.5 is guessing, 1 is perfect, higher is better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline.</p>
+<p class="muted">Lower Brier and log loss are better. AUC is the chance that a merged pull request got a higher forecast than an unmerged one: 0.5 is guessing, 1 is perfect, higher is better. Gain is measured on the questions both forecasters answered; a positive gain means fewer errors than the author-history baseline. Its interval resamples whole projects, because questions from one project are not independent. Each entrant's calibration (forecast against share merged, in tenths) is in <a href="leaderboard.json">leaderboard.json</a>.</p>
 <h2>AI-assisted or not</h2>
 <p>When each question opens, the arena reads the pull request's description and branch and seals a label with the round:
 AI help shown (a coding agent's signature, or the author says AI helped) or no sign of it. Does AI-assisted work get merged as often,

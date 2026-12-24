@@ -237,7 +237,7 @@ def render(table, n_sample, today):
     lines += [
         "",
         "Lower Brier is better. The environment scores a reply with no parsable probability as Brier 1. "
-        "A positive gain means the model beat the author-history anchor it was shown. "
+        "A positive gain means the model beat the author-history anchor it was shown; its interval resamples whole projects. "
         "Every reply is kept in [`model-test/`](https://github.com/Priyanshi507/orgcast-arena/tree/main/model-test).",
     ]
     return "\n".join(lines)

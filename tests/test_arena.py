@@ -161,12 +161,16 @@ class BoardTest(unittest.TestCase):
         rows = []
         for i in range(40):
             o = i % 2 == 0
-            rows.append({"id": str(i), "entrant": "author-history", "p": 0.5, "o": o})
-            rows.append({"id": str(i), "entrant": "sharp", "p": 0.8 if o else 0.2, "o": o})
+            qid = f"o/r{i % 5}#{i}@2026-12-19"
+            rows.append({"id": qid, "entrant": "author-history", "p": 0.5, "o": o})
+            rows.append({"id": qid, "entrant": "sharp", "p": 0.8 if o else 0.2, "o": o})
         g = board.paired_gain(rows, "sharp")
         self.assertAlmostEqual(g["gain"], 0.25 - 0.04)
         self.assertLessEqual(g["lo"], g["gain"])
+        self.assertEqual(g["projects"], 5)
         self.assertIsNone(board.paired_gain(rows[:10], "sharp"))
+        cal = board.calibration(rows, "sharp")
+        self.assertEqual([(c["n"], c["merged"]) for c in cal], [(20, 0.0), (20, 1.0)])
 
 
 class LlmTest(unittest.TestCase):
