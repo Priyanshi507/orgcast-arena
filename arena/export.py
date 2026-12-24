@@ -23,7 +23,8 @@ def rows_for_round(store, asked_at, per_repo=PER_REPO_PER_DAY):
     rows = []
     for repo in config.REPOS:
         prs = store.load(repo, floor, asked_at)
-        fresh = [p for p in prs if p.created_at >= window and not p.is_bot and p.open_at(asked_at)]
+        skip = config.opted_out()
+        fresh = [p for p in prs if p.created_at >= window and not p.is_bot and p.open_at(asked_at) and p.author.lower() not in skip]
         if not fresh:
             continue
         fresh.sort(key=lambda p: hashlib.sha256(question_id(repo, p.number, asked_at).encode()).hexdigest())

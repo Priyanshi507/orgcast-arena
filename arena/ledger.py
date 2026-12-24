@@ -17,6 +17,7 @@ import random
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from .config import opted_out
 from .github import GitHubError, _gh
 from .model import iso, parse_ts
 
@@ -90,6 +91,8 @@ def record(item, signature, sealed_at):
     merged_at = parse_ts(pr.get("merged_at"))
     closed_at = parse_ts(item.get("closed_at"))
     state = "merged" if merged_at else ("closed" if closed_at else "open")
+    if user.get("login", "").lower() in opted_out():
+        return None
     return {
         "id": f"{repo}#{item['number']}",
         "repo": repo,
@@ -140,8 +143,10 @@ def sample_signature(day, signature, sealed_at, search_fn=search):
     for a, b in windows(day, signature, total, start):
         res = search_fn(f"{base} created:{iso(a)}..{iso(b)}")
         for it in res["items"]:
+            if not it.get("pull_request"):
+                raise GitHubError(f"search returned an issue for an is:pr query: {it.get('html_url')}")
             r = record(it, signature, sealed_at)
-            if confirm == "body" and not r["body_marker"]:
+            if r is None or (confirm == "body" and not r["body_marker"]):
                 continue
             seen[r["id"]] = r
         if len(seen) >= TARGET * 2:

@@ -1,0 +1,15 @@
+name: Opt out
+description: Leave your GitHub account out of future questions, Ledger samples and training data.
+title: "Opt out: "
+labels: [opt-out]
+body:
+  - type: markdown
+    attributes:
+      value: Your account will be added to optout.txt and left out of everything collected afterwards. Files sealed before then cannot change without breaking their seal.
+  - type: input
+    id: account
+    attributes:
+      label: GitHub account
+      description: Opening this issue from that account confirms the request.
+    validations:
+      required: true

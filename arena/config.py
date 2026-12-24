@@ -29,3 +29,12 @@ LOOKBACK_DAYS = 45
 STORE_DAYS = 80
 
 REPO_URL = "https://github.com/Priyanshi507/orgcast-arena"
+
+
+def opted_out():
+    """GitHub accounts that asked to be left out of new questions, samples and datasets (one per line in optout.txt)."""
+    from pathlib import Path
+    path = Path(__file__).resolve().parent.parent / "optout.txt"
+    if not path.exists():
+        return set()
+    return {line.strip().lower() for line in path.read_text().splitlines() if line.strip() and not line.startswith("#")}

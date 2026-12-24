@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 CARD = """---
-license: apache-2.0
+license: cc-by-4.0
 pretty_name: OrgCast Ledger
 tags: [software-engineering, ai-agents, pull-requests, github, forecasting]
 configs:
@@ -15,14 +15,16 @@ configs:
 
 Daily samples of public GitHub pull requests signed by coding agents (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode),
 each sealed with its scoring method before any outcome is known and timestamped on Bitcoin, then scored at 14 days
-(merged, reviewed by someone other than its author, merged by its own author) and checked for reverts 30 days after merging.
+(merged, reviewed by someone other than its author, merged by its own author) and checked for reverts and later fixes 30 days after merging.
 
 - `data/pull_requests.jsonl`: one row per sampled pull request with its outcomes so far, for `load_dataset("ZenithByte/orgcast-ledger")`. `counted` marks the rows the published figures use (at most 2 per repository and per human author, per agent and day)
 - `cohorts/<day>/`: sealed samples (`cohort.json`, `forecasts.json`, `SHA256SUMS`, `.ots`) and their outcomes
 - `retro/<day>/`: the same method run on earlier days after the fact, not sealed
 - `METHOD.md`: the method each sample was sealed with
 
-Source, code and live page: https://github.com/Priyanshi507/orgcast-arena. Author accounts appear only as a salted hash.
+Source, code and live page: https://github.com/Priyanshi507/orgcast-arena. Code is Apache-2.0; the data is CC BY 4.0, derived from public GitHub metadata.
+
+Author names are not stored: each author appears only as a salted hash, used to cap how many pull requests one person adds. Each row does name a public repository and pull request, so the author can still be found on GitHub; figures are reported per agent, never per person. To be left out of future samples, open an issue at https://github.com/Priyanshi507/orgcast-arena/issues/new?template=opt-out.yml.
 """
 
 

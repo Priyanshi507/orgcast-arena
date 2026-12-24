@@ -25,7 +25,7 @@ Studies of agent code so far are one-off snapshots, and one of them showed that 
 - Dataset mirror: [ZenithByte/orgcast-ledger](https://huggingface.co/datasets/ZenithByte/orgcast-ledger) on Hugging Face
 - Report card for your own repository: [card.html](https://priyanshi507.github.io/orgcast-arena/card.html), or every week inside GitHub with the [OrgCast report action](https://github.com/Priyanshi507/orgcast-report)
 
-It reads public data only, within GitHub's API limits, writes nothing to any other repository, keeps author accounts only as a salted hash, and reports per agent, never per person.
+It reads public data only, within GitHub's API limits, writes nothing to any other repository, stores author accounts only as a salted hash, and reports per agent, never per person. The hash hides names in the files, but each row names a public pull request, so its author can still be looked up on GitHub.
 
 ## Enter the arena
 
@@ -106,6 +106,10 @@ The GitHub CLI (`gh`) must be installed; it reads `GH_TOKEN`.
 - A title edited after the round opens is stored as it was when the round opened, but an edit made in the hours before the round opened is what entrants see.
 - Search returns each pull request's current state, so the round's "still open" check uses the state at sync time, which runs minutes before the round opens.
 - Merges done outside GitHub's merge button (a maintainer pushing the commit by hand and closing the pull request) count as not merged, as each sealed round's question says. Node.js does this with its own landing tool: in a GitHub search of pull requests opened from 1 to 20 November 2026, 212 were merged and at least 21 more were closed with a "Landed in" note and a commit instead. Resolution flags such pull requests (`landed_outside_github`) without changing their score, so the effect can be measured.
+
+## Opting out
+
+Every question and sample is public GitHub metadata, and the arena's questions name each pull request's author. Anyone who would rather not appear can [open an opt-out issue](https://github.com/Priyanshi507/orgcast-arena/issues/new?template=opt-out.yml) or ask the maintainer; their account is added to [`optout.txt`](optout.txt) and left out of every later question, Ledger sample and training-data export. Files sealed before that cannot change without breaking their seal, so they stay as they are.
 
 ## Changes and incidents
 

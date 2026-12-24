@@ -18,8 +18,10 @@ def make_questions(store, asked_at, since=None):
     """PRs opened in the 24 hours before `asked_at` (or since the last round, if later) and still open then."""
     window_start = max(asked_at - timedelta(hours=24), since) if since else asked_at - timedelta(hours=24)
     questions = []
+    skip = config.opted_out()
     for repo in config.REPOS:
-        fresh = [p for p in store.load(repo, window_start, asked_at) if not p.is_bot and p.open_at(asked_at)]
+        fresh = [p for p in store.load(repo, window_start, asked_at)
+                 if not p.is_bot and p.open_at(asked_at) and p.author.lower() not in skip]
         # A hash of the id picks the sample, so nobody (us included) chooses which PRs get asked about.
         fresh.sort(key=lambda p: _pick_key(question_id(repo, p.number, asked_at)))
         for pr in fresh[:config.QUESTIONS_PER_REPO]:
