@@ -8,10 +8,21 @@
 {"author": "Robotcell", "closed_at": "2026-12-24T13:02:28Z", "created_at": "2026-12-24T08:37:39Z", "merged_at": null, "number": 168151, "repo": "rust-lang/rust", "title": "docs: remove duplicated word in macro_expansion.rs comment"}
 {"author": "Vigintillionn", "closed_at": null, "created_at": "2026-12-24T09:52:39Z", "merged_at": null, "number": 168153, "repo": "rust-lang/rust", "title": "Report nested non-structural types in const patterns"}
 {"author": "bjorn3", "closed_at": null, "created_at": "2026-12-24T11:55:44Z", "merged_at": null, "number": 168155, "repo": "rust-lang/rust", "title": "Couple of changes to make PendingLto easier to serialize in the future"}
-{"author": "Zalathar", "closed_at": null, "created_at": "2026-12-24T12:05:25Z", "merged_at": null, "number": 168156, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "Zalathar", "closed_at": "2026-12-24T21:00:53Z", "created_at": "2026-12-24T12:05:25Z", "merged_at": null, "number": 168156, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "Mark-Simulacrum", "closed_at": null, "created_at": "2026-12-24T13:43:00Z", "merged_at": null, "number": 168158, "repo": "rust-lang/rust", "title": "Undo replace-version-placeholder in clippy"}
 {"author": "theemathas", "closed_at": null, "created_at": "2026-12-24T14:18:18Z", "merged_at": null, "number": 168159, "repo": "rust-lang/rust", "title": "A few RELEASES.md fixes"}
 {"author": "bjorn3", "closed_at": null, "created_at": "2026-12-24T15:52:39Z", "merged_at": null, "number": 168160, "repo": "rust-lang/rust", "title": "Reuse codegened modules of dependencies with incremental ThinLTO"}
 {"author": "whiplashvin", "closed_at": null, "created_at": "2026-12-24T16:00:28Z", "merged_at": null, "number": 168161, "repo": "rust-lang/rust", "title": "VecDeque, LinkedList: make clone_from match clone"}
 {"author": "flip1995", "closed_at": null, "created_at": "2026-12-24T16:19:50Z", "merged_at": null, "number": 168163, "repo": "rust-lang/rust", "title": "rust-clippy subtree update"}
 {"author": "yonghong-song", "closed_at": null, "created_at": "2026-12-24T17:16:34Z", "merged_at": null, "number": 168166, "repo": "rust-lang/rust", "title": "Link BPF targets in rustc by default"}
+{"author": "kripticni", "closed_at": "2026-12-24T17:40:01Z", "created_at": "2026-12-24T17:27:10Z", "merged_at": null, "number": 168168, "repo": "rust-lang/rust", "title": "Handle thread spawn failures gracefully"}
+{"author": "0xdeafbeef", "closed_at": null, "created_at": "2026-12-24T17:44:40Z", "merged_at": null, "number": 168169, "repo": "rust-lang/rust", "title": "rustc_borrowck: avoid map allocations for single-body functions"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-24T18:38:52Z", "merged_at": null, "number": 168170, "repo": "rust-lang/rust", "title": "[tiny] Reword label to use commas instead of \"fake\" em-dash `--`"}
+{"author": "saethlin", "closed_at": null, "created_at": "2026-12-24T18:39:00Z", "merged_at": null, "number": 168171, "repo": "rust-lang/rust", "title": "Retry configure to mitigate mingw flaking"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-24T18:40:34Z", "merged_at": null, "number": 168172, "repo": "rust-lang/rust", "title": "On E0277 involving type param, add their def span to the context window"}
+{"author": "0xdeafbeef", "closed_at": null, "created_at": "2026-12-24T19:26:15Z", "merged_at": null, "number": 168175, "repo": "rust-lang/rust", "title": "opt-dist: pass -split-eh to llvm-bolt"}
+{"author": "vini-fda", "closed_at": null, "created_at": "2026-12-24T20:33:51Z", "merged_at": null, "number": 168176, "repo": "rust-lang/rust", "title": "Enable `outline-atomics` by default on most Aarch64 Apple targets"}
+{"author": "JonathanBrouwer", "closed_at": "2026-12-24T21:43:18Z", "created_at": "2026-12-24T21:01:22Z", "merged_at": null, "number": 168177, "repo": "rust-lang/rust", "title": "Rollup of 12 pull requests"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-24T21:28:44Z", "merged_at": null, "number": 168178, "repo": "rust-lang/rust", "title": "On borrowck error, look for `&'a &'a T` in call and point it out"}
+{"author": "JonathanBrouwer", "closed_at": null, "created_at": "2026-12-24T21:43:53Z", "merged_at": null, "number": 168179, "repo": "rust-lang/rust", "title": "Rollup of 11 pull requests"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-24T22:58:45Z", "merged_at": null, "number": 168182, "repo": "rust-lang/rust", "title": "Suggest fresh mutable reborrow in more cases"}

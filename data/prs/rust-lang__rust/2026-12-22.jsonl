@@ -49,7 +49,7 @@
 {"author": "mejrs", "closed_at": null, "created_at": "2026-12-22T18:42:56Z", "merged_at": null, "number": 168073, "repo": "rust-lang/rust", "title": "Move macro_use argument checking to attribute parser"}
 {"author": "maxdexh", "closed_at": null, "created_at": "2026-12-22T19:50:00Z", "merged_at": null, "number": 168074, "repo": "rust-lang/rust", "title": "`Allocator`: Document deallocation provenance"}
 {"author": "ojeda", "closed_at": "2026-12-23T11:31:45Z", "created_at": "2026-12-22T19:59:55Z", "merged_at": "2026-12-23T11:31:44Z", "number": 168075, "repo": "rust-lang/rust", "title": "CI: rfl: move job forward to Linux v7.4"}
-{"author": "estebank", "closed_at": null, "created_at": "2026-12-22T20:25:53Z", "merged_at": null, "number": 168076, "repo": "rust-lang/rust", "title": "On binding match scrutinee, point at binding assignment"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-22T20:25:53Z", "merged_at": null, "number": 168076, "repo": "rust-lang/rust", "title": "On binding match scrutinee and binops, point at binding assignment"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-22T21:43:03Z", "created_at": "2026-12-22T21:07:29Z", "merged_at": null, "number": 168077, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "amandasystems", "closed_at": null, "created_at": "2026-12-22T21:11:24Z", "merged_at": null, "number": 168078, "repo": "rust-lang/rust", "title": "[WIP] [region inference] Handle `'p: 'e` where `'e` cannot name `'p` separately"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-23T04:51:26Z", "created_at": "2026-12-22T21:43:44Z", "merged_at": null, "number": 168080, "repo": "rust-lang/rust", "title": "Rollup of 5 pull requests"}

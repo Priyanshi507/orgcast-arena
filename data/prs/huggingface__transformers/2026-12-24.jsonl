@@ -21,3 +21,5 @@
 {"author": "qgallouedec", "closed_at": null, "created_at": "2026-12-24T15:57:56Z", "merged_at": null, "number": 52394, "repo": "huggingface/transformers", "title": "Forward torchao optimizer args only when set"}
 {"author": "dovvnloading", "closed_at": null, "created_at": "2026-12-24T16:20:19Z", "merged_at": null, "number": 52395, "repo": "huggingface/transformers", "title": "Reject non-2D attention masks under context parallelism in Trainer"}
 {"author": "B-Nr", "closed_at": null, "created_at": "2026-12-24T16:23:02Z", "merged_at": null, "number": 52396, "repo": "huggingface/transformers", "title": "Add SpatialLM"}
+{"author": "phanendra999", "closed_at": null, "created_at": "2026-12-24T20:06:43Z", "merged_at": null, "number": 52397, "repo": "huggingface/transformers", "title": "Fix NoneType error in Moshi blank user audio codes during multi-token decode"}
+{"author": "woahwhattheheck", "closed_at": null, "created_at": "2026-12-24T22:12:42Z", "merged_at": null, "number": 52399, "repo": "huggingface/transformers", "title": "455% of stock throughput rescaling a 1066x800 COCO image on the PIL backend"}

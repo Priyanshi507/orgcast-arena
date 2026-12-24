@@ -48,7 +48,7 @@
 {"author": "hod25", "closed_at": "2026-12-24T13:17:25Z", "created_at": "2026-12-24T13:01:58Z", "merged_at": "2026-12-24T13:17:25Z", "number": 199772, "repo": "home-assistant/core", "title": "Check Blink save paths in the executor"}
 {"author": "balloobbot", "closed_at": null, "created_at": "2026-12-24T13:03:34Z", "merged_at": null, "number": 199773, "repo": "home-assistant/core", "title": "Move blocking path checks and stream directory creation to the executor"}
 {"author": "agners", "closed_at": "2026-12-24T15:13:45Z", "created_at": "2026-12-24T13:27:32Z", "merged_at": "2026-12-24T15:13:45Z", "number": 199778, "repo": "home-assistant/core", "title": "Return the commissioned device from Matter commission commands"}
-{"author": "davecpearce", "closed_at": null, "created_at": "2026-12-24T13:55:03Z", "merged_at": null, "number": 199780, "repo": "home-assistant/core", "title": "Add LED switch to Insteon"}
+{"author": "davecpearce", "closed_at": "2026-12-24T22:47:58Z", "created_at": "2026-12-24T13:55:03Z", "merged_at": null, "number": 199780, "repo": "home-assistant/core", "title": "Add LED switch to Insteon"}
 {"author": "agners", "closed_at": null, "created_at": "2026-12-24T14:04:19Z", "merged_at": null, "number": 199782, "repo": "home-assistant/core", "title": "Add a Thread border router interface with OTBR as first backend"}
 {"author": "nkgilley", "closed_at": null, "created_at": "2026-12-24T14:14:02Z", "merged_at": null, "number": 199783, "repo": "home-assistant/core", "title": "Bump python-ecobee-api to 0.5.1"}
 {"author": "nkgilley", "closed_at": null, "created_at": "2026-12-24T14:14:04Z", "merged_at": null, "number": 199784, "repo": "home-assistant/core", "title": "Refactor ecobee to use DataUpdateCoordinator"}
@@ -61,3 +61,19 @@
 {"author": "IvanAlekseev", "closed_at": null, "created_at": "2026-12-24T15:19:28Z", "merged_at": null, "number": 199797, "repo": "home-assistant/core", "title": "Add repair for Supervisor app watchdog restart failures"}
 {"author": "yaroslavdudyk", "closed_at": null, "created_at": "2026-12-24T15:23:17Z", "merged_at": null, "number": 199798, "repo": "home-assistant/core", "title": "Bump pymodbus to 3.17.0"}
 {"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-24T16:08:10Z", "merged_at": null, "number": 199802, "repo": "home-assistant/core", "title": "Add MySensors gateway tests"}
+{"author": "crua9", "closed_at": null, "created_at": "2026-12-24T17:44:44Z", "merged_at": null, "number": 199803, "repo": "home-assistant/core", "title": " Increase Honeywe ll climate polling interval to 1 minute"}
+{"author": "EReaso", "closed_at": null, "created_at": "2026-12-24T17:48:01Z", "merged_at": null, "number": 199804, "repo": "home-assistant/core", "title": "Mark Google Wifi brands quality scale rule as done"}
+{"author": "Daryn-L", "closed_at": null, "created_at": "2026-12-24T18:09:19Z", "merged_at": null, "number": 199806, "repo": "home-assistant/core", "title": "Add sell price sensor to ecosmart"}
+{"author": "Daryn-L", "closed_at": null, "created_at": "2026-12-24T18:10:05Z", "merged_at": null, "number": 199807, "repo": "home-assistant/core", "title": "Add diagnostics to ecosmart"}
+{"author": "Daryn-L", "closed_at": null, "created_at": "2026-12-24T18:10:24Z", "merged_at": null, "number": 199808, "repo": "home-assistant/core", "title": "Add and remove ecosmart devices automatically"}
+{"author": "maiwi83", "closed_at": null, "created_at": "2026-12-24T18:36:45Z", "merged_at": null, "number": 199809, "repo": "home-assistant/core", "title": "Bump blinkpy to 0.26.1"}
+{"author": "austinmroczek", "closed_at": "2026-12-24T21:51:55Z", "created_at": "2026-12-24T18:51:52Z", "merged_at": "2026-12-24T21:51:55Z", "number": 199810, "repo": "home-assistant/core", "title": "Bump total-connect-client to 2026.12"}
+{"author": "Kjubikstronk", "closed_at": null, "created_at": "2026-12-24T19:57:49Z", "merged_at": null, "number": 199813, "repo": "home-assistant/core", "title": "Fix hdmi_cec devices without a physical address"}
+{"author": "thecode", "closed_at": null, "created_at": "2026-12-24T19:58:07Z", "merged_at": null, "number": 199814, "repo": "home-assistant/core", "title": "Reject NaN in number and numeric threshold selectors"}
+{"author": "thecode", "closed_at": null, "created_at": "2026-12-24T20:18:14Z", "merged_at": null, "number": 199817, "repo": "home-assistant/core", "title": "Add LED mode select for Shelly Plug PM Gen3"}
+{"author": "briandconnelly", "closed_at": null, "created_at": "2026-12-24T21:12:43Z", "merged_at": null, "number": 199819, "repo": "home-assistant/core", "title": "Set PARALLEL_UPDATES in Bond platforms"}
+{"author": "briandconnelly", "closed_at": null, "created_at": "2026-12-24T21:12:50Z", "merged_at": null, "number": 199820, "repo": "home-assistant/core", "title": "Add access token field descriptions to Bond config flow"}
+{"author": "Bre77", "closed_at": null, "created_at": "2026-12-24T21:27:04Z", "merged_at": null, "number": 199822, "repo": "home-assistant/core", "title": "Fix stuck update progress in Teslemetry"}
+{"author": "fma965", "closed_at": null, "created_at": "2026-12-24T21:27:08Z", "merged_at": null, "number": 199823, "repo": "home-assistant/core", "title": "Add active basket sensor to VeSync dual basket air fryers"}
+{"author": "benkrej", "closed_at": null, "created_at": "2026-12-24T22:30:00Z", "merged_at": null, "number": 199825, "repo": "home-assistant/core", "title": "Keep the selected unit of integration sensors after a restart"}
+{"author": "jimjaeger", "closed_at": null, "created_at": "2026-12-24T22:36:42Z", "merged_at": null, "number": 199826, "repo": "home-assistant/core", "title": "Handle API errors when deleting Google Calendar events"}

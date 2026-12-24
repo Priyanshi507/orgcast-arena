@@ -30,4 +30,4 @@
 {"author": "JimmyChen02", "closed_at": null, "created_at": "2026-12-21T20:39:00Z", "merged_at": null, "number": 20770, "repo": "ollama/ollama", "title": "mlxrunner/tokenizer: look up BPE merges by token ID pair"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T20:49:36Z", "merged_at": null, "number": 20771, "repo": "ollama/ollama", "title": "server: manage model runners in a single event loop"}
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-21T22:07:52Z", "merged_at": null, "number": 20772, "repo": "ollama/ollama", "title": "server: preserve the cloud suffix when forwarding inference requests"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T22:08:46Z", "merged_at": null, "number": 20774, "repo": "ollama/ollama", "title": "[do not merge] anthropic: report context limits on /v1/messages"}
+{"author": "jmorganca", "closed_at": "2026-12-24T22:49:11Z", "created_at": "2026-12-21T22:08:46Z", "merged_at": "2026-12-24T22:49:11Z", "number": 20774, "repo": "ollama/ollama", "title": "anthropic: report context limits on /v1/messages"}

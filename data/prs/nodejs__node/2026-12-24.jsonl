@@ -16,3 +16,6 @@
 {"author": "legendecas", "closed_at": null, "created_at": "2026-12-24T14:48:25Z", "merged_at": null, "number": 68586, "repo": "nodejs/node", "title": "[v24.x] deps: V8: cherry-pick 0a1b49ff47fd"}
 {"author": "lightning4747", "closed_at": null, "created_at": "2026-12-24T16:07:14Z", "merged_at": null, "number": 68587, "repo": "nodejs/node", "title": "stream: fix toWeb() writer.close() hang on Duplex"}
 {"author": "atlowChemi", "closed_at": null, "created_at": "2026-12-24T16:54:45Z", "merged_at": null, "number": 68588, "repo": "nodejs/node", "title": "test_runner: add test:config event"}
+{"author": "manthaaaaan", "closed_at": null, "created_at": "2026-12-24T18:15:52Z", "merged_at": null, "number": 68589, "repo": "nodejs/node", "title": "util: validate skipPrototype in isDeepStrictEqual"}
+{"author": "ryansuhartanto", "closed_at": null, "created_at": "2026-12-24T19:00:52Z", "merged_at": null, "number": 68590, "repo": "nodejs/node", "title": "module: sort clearCache entries alphabetically"}
+{"author": "Yakup-SENATES", "closed_at": null, "created_at": "2026-12-24T20:34:11Z", "merged_at": null, "number": 68591, "repo": "nodejs/node", "title": "deps: cherry-pick libuv/libuv@2cadaa4"}

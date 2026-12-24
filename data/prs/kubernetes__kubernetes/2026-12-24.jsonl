@@ -26,3 +26,5 @@
 {"author": "aashish254", "closed_at": null, "created_at": "2026-12-24T16:00:24Z", "merged_at": null, "number": 145347, "repo": "kubernetes/kubernetes", "title": "kubelet: don't mutate shared PodStatus conditions in mergePodStatus"}
 {"author": "iluv7", "closed_at": null, "created_at": "2026-12-24T16:30:46Z", "merged_at": null, "number": 145348, "repo": "kubernetes/kubernetes", "title": "api: migrate Container.ImagePullPolicy to declarative validation"}
 {"author": "ahmershahdev", "closed_at": null, "created_at": "2026-12-24T16:38:52Z", "merged_at": null, "number": 145349, "repo": "kubernetes/kubernetes", "title": "client-go: distinguish RetryWatcher cancellation from watch startup failures"}
+{"author": "YO-WHATS-UP2", "closed_at": null, "created_at": "2026-12-24T21:23:22Z", "merged_at": null, "number": 145352, "repo": "kubernetes/kubernetes", "title": "apiextensions-apiserver: fix TestApplyCRDuringCRDFinalization flake"}
+{"author": "YO-WHATS-UP2", "closed_at": null, "created_at": "2026-12-24T21:25:09Z", "merged_at": null, "number": 145353, "repo": "kubernetes/kubernetes", "title": "test/integration/servicecidr: fix TestServiceAllocNewServiceCIDR flake"}
