@@ -148,13 +148,15 @@ def write_site(rounds, out_dir, now_iso):
         from .entries import deadline
         q = rounds.questions(days[-1])
         latest = {"day": days[-1], "questions": len(q["questions"]), "deadline": deadline(q).strftime("%Y-%m-%d %H:%M UTC")}
-    pending = sum(len(rounds.questions(d)["questions"]) for d in days if rounds.resolutions(d) is None)
+    from .resolve import _void
+    void = _void(rounds)
+    pending = sum(1 for d in days if rounds.resolutions(d) is None for q in rounds.questions(d)["questions"] if q["id"] not in void)
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "leaderboard.json").write_text(json.dumps(
-        {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "entrants": table,
+        {"updated": now_iso, "rounds": len(days), "pending_questions": pending, "void_questions": len(void), "entrants": table,
          "ai_help": sides}, indent=1) + "\n")
-    (out / "index.html").write_text(render(table, len(days), pending, now_iso, sides, latest))
+    (out / "index.html").write_text(render(table, len(days), pending, now_iso, sides, latest, len(void)))
 
 
 def _gain_cell(g):
@@ -165,6 +167,13 @@ def _gain_cell(g):
 
 def _auc_cell(a):
     return "–" if a is None else f"{a:.3f}"
+
+
+def _void_note(n):
+    if not n:
+        return ""
+    return (f" {n} questions from 21 to 24 December 2026 turned out to be about issues, not pull requests, and count for nobody "
+            "(<a href=\"https://github.com/Priyanshi507/orgcast-arena#changes-and-incidents\">what happened</a>).")
 
 
 def _count(n, word):
@@ -199,7 +208,7 @@ def render_entry(latest):
             "and questions settled before the deadline are left out of your score.</p>")
 
 
-def render(table, n_rounds, pending, now_iso, sides=(), latest=None):
+def render(table, n_rounds, pending, now_iso, sides=(), latest=None, n_void=0):
     body_rows = "\n".join(
         f"<tr><td>{i}</td><td>{html.escape(t['entrant'])}</td><td>{t['questions']}</td>"
         f"<td>{t['brier']:.3f}</td><td>{t['log_loss']:.3f}</td><td>{_auc_cell(t['auc'])}</td><td>{_gain_cell(t['vs_reference'])}</td></tr>"
@@ -221,7 +230,7 @@ Each entrant's forecasts are saved in this repository before the answer exists, 
 Nothing about the answers can be in any model's training data.</p>
 <p>Also here: the <a href="ledger.html">OrgCast Ledger</a>, what happens to AI-agent pull requests across public GitHub,
 and a free <a href="card.html">report card</a> for your own repository.</p>
-<p class="muted">{_count(n_rounds, "round")} so far, {_count(pending, "question")} waiting for their answer. Updated {html.escape(now_iso)}.</p>
+<p class="muted">{_count(n_rounds, "round")} so far, {_count(pending, "question")} waiting for their answer. Updated {html.escape(now_iso)}.{_void_note(n_void)}</p>
 <table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>Log loss</th><th>AUC</th><th>Gain over author history (95% interval)</th></tr></thead>
 <tbody>
 {body_rows}
