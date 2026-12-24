@@ -1,4 +1,20 @@
-{"author": "hamzakargin", "closed_at": null, "created_at": "2026-12-23T10:19:36Z", "merged_at": null, "number": 68545, "repo": "nodejs/node", "title": "fs: glob drops matches when patterns overlap"}
-{"author": "shblue21", "closed_at": null, "created_at": "2026-12-23T17:00:18Z", "merged_at": null, "number": 68558, "repo": "nodejs/node", "title": "http2: session.destroy() hits ERR_INTERNAL_ASSERTION while a Duplex is shutting down"}
-{"author": "BourgoisMickael", "closed_at": null, "created_at": "2026-12-23T19:46:05Z", "merged_at": null, "number": 68561, "repo": "nodejs/node", "title": "v24.x: `ArrayBuffer.isView()` returns false for a DataView once optimized by TurboFan (please cherry-pick V8 0a1b49ff47fd)"}
-{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T23:28:56Z", "merged_at": null, "number": 68565, "repo": "nodejs/node", "title": "`fs.glob()`/`path.matchesGlob()` and case sensitivity"}
+{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T00:21:15Z", "merged_at": null, "number": 68541, "repo": "nodejs/node", "title": "fs: port minimatch implementation changes to native glob"}
+{"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T00:44:16Z", "merged_at": null, "number": 68542, "repo": "nodejs/node", "title": "doc: add minimatch license to derived glob implementation"}
+{"author": "Trott", "closed_at": null, "created_at": "2026-12-23T03:53:41Z", "merged_at": null, "number": 68543, "repo": "nodejs/node", "title": "test: fix typos in comment"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T04:48:25Z", "merged_at": null, "number": 68544, "repo": "nodejs/node", "title": "src: fix a obscure segfault in Utf8String"}
+{"author": "hamzakargin", "closed_at": null, "created_at": "2026-12-23T10:32:56Z", "merged_at": null, "number": 68546, "repo": "nodejs/node", "title": "fs: fix lost glob results for overlapping patterns"}
+{"author": "vansharora21", "closed_at": null, "created_at": "2026-12-23T10:58:32Z", "merged_at": null, "number": 68547, "repo": "nodejs/node", "title": "doc: fix example output in buf.write()"}
+{"author": "StefanStojanovic", "closed_at": null, "created_at": "2026-12-23T11:44:58Z", "merged_at": null, "number": 68548, "repo": "nodejs/node", "title": "build,win: fix host architecture detection"}
+{"author": "Anshikakalpana", "closed_at": null, "created_at": "2026-12-23T11:54:36Z", "merged_at": null, "number": 68549, "repo": "nodejs/node", "title": "fs: fix inverted [:print:] glob class"}
+{"author": "ronag", "closed_at": null, "created_at": "2026-12-23T12:09:55Z", "merged_at": null, "number": 68550, "repo": "nodejs/node", "title": "zlib: speed up sync calls with maxOutputLength"}
+{"author": "ronag", "closed_at": null, "created_at": "2026-12-23T12:10:18Z", "merged_at": null, "number": 68551, "repo": "nodejs/node", "title": "events: index long EventTarget listener lists"}
+{"author": "ronag", "closed_at": null, "created_at": "2026-12-23T12:41:59Z", "merged_at": null, "number": 68552, "repo": "nodejs/node", "title": "async_hooks: avoid AsyncResource for snapshots without hooks"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T14:50:05Z", "merged_at": null, "number": 68553, "repo": "nodejs/node", "title": "net: add session.updateKey() for DTLS 1.3 key updates"}
+{"author": "mustafamengutay", "closed_at": null, "created_at": "2026-12-23T15:14:47Z", "merged_at": null, "number": 68554, "repo": "nodejs/node", "title": "fs: handle directory replacement in recursive watch"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T16:08:23Z", "merged_at": null, "number": 68555, "repo": "nodejs/node", "title": "src,doc: mark more APIs stable"}
+{"author": "mbaizhakyp", "closed_at": "2026-12-23T16:55:26Z", "created_at": "2026-12-23T16:33:42Z", "merged_at": null, "number": 68556, "repo": "nodejs/node", "title": "test_runner: fix include-all coverage for ESM URLs"}
+{"author": "Ethan-Arrowood", "closed_at": null, "created_at": "2026-12-23T18:43:50Z", "merged_at": null, "number": 68559, "repo": "nodejs/node", "title": "meta: make PR stale detection more resilient"}
+{"author": "JuHyeong424", "closed_at": null, "created_at": "2026-12-23T18:52:08Z", "merged_at": null, "number": 68560, "repo": "nodejs/node", "title": "http2: fix assertion when destroying during shutdown"}
+{"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:18:30Z", "merged_at": null, "number": 68562, "repo": "nodejs/node", "title": "stream: remove abort listener in finished() cleanup"}
+{"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:26:28Z", "merged_at": null, "number": 68563, "repo": "nodejs/node", "title": "http2: clear stream timeout on destroy"}
+{"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:31:39Z", "merged_at": null, "number": 68564, "repo": "nodejs/node", "title": "fs: fix crash in heap snapshots after reading blobs"}

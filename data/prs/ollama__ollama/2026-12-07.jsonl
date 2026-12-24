@@ -12,5 +12,5 @@
 {"author": "dhiltgen", "closed_at": null, "created_at": "2026-12-07T21:02:38Z", "merged_at": null, "number": 20256, "repo": "ollama/ollama", "title": "Constrain local tool-call syntax by default"}
 {"author": "milennalim", "closed_at": "2026-12-08T04:19:41Z", "created_at": "2026-12-07T21:07:42Z", "merged_at": "2026-12-08T04:19:41Z", "number": 20257, "repo": "ollama/ollama", "title": "anthropic: keep every thinking block when converting assistant messages"}
 {"author": "fran-olivares", "closed_at": null, "created_at": "2026-12-07T23:13:30Z", "merged_at": null, "number": 20258, "repo": "ollama/ollama", "title": "README: add Olivares AI to Code Editors & Development community integrations"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-07T23:42:12Z", "merged_at": null, "number": 20259, "repo": "ollama/ollama", "title": "tests: speed up go test"}
+{"author": "jmorganca", "closed_at": "2026-12-21T22:23:43Z", "created_at": "2026-12-07T23:42:12Z", "merged_at": null, "number": 20259, "repo": "ollama/ollama", "title": "tests: speed up go test"}
 {"author": "dhiltgen", "closed_at": "2026-12-08T00:30:06Z", "created_at": "2026-12-07T23:49:49Z", "merged_at": "2026-12-08T00:30:06Z", "number": 20260, "repo": "ollama/ollama", "title": "integration: default num_predict to 8k"}

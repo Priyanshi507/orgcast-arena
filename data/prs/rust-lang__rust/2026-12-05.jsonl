@@ -27,5 +27,5 @@
 {"author": "JonathanBrouwer", "closed_at": "2026-12-05T21:10:37Z", "created_at": "2026-12-05T18:21:49Z", "merged_at": "2026-12-05T21:10:37Z", "number": 167111, "repo": "rust-lang/rust", "title": "Rollup of 7 pull requests"}
 {"author": "ravlynd", "closed_at": null, "created_at": "2026-12-05T18:22:59Z", "merged_at": null, "number": 167112, "repo": "rust-lang/rust", "title": "remove suggestion when deriving `Clone` with `dyn Fn`"}
 {"author": "GuillaumeGomez", "closed_at": "2026-12-06T03:35:52Z", "created_at": "2026-12-05T18:58:45Z", "merged_at": "2026-12-06T03:35:52Z", "number": 167113, "repo": "rust-lang/rust", "title": "rustdoc: Improve display of tuples in rendered HTML"}
-{"author": "inkreasing", "closed_at": null, "created_at": "2026-12-05T20:25:19Z", "merged_at": null, "number": 167114, "repo": "rust-lang/rust", "title": "Tiny cleanup in const block printer"}
+{"author": "inkreasing", "closed_at": "2026-12-23T14:44:10Z", "created_at": "2026-12-05T20:25:19Z", "merged_at": "2026-12-23T14:44:09Z", "number": 167114, "repo": "rust-lang/rust", "title": "Tiny cleanup in const block printer"}
 {"author": "paradoxicalguy", "closed_at": "2026-12-06T23:04:46Z", "created_at": "2026-12-05T20:27:13Z", "merged_at": "2026-12-06T23:04:46Z", "number": 167115, "repo": "rust-lang/rust", "title": "fix: respect path remapping in rustdoc source pages"}

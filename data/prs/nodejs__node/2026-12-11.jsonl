@@ -1,5 +1,5 @@
 {"author": "styfle", "closed_at": "2026-12-13T20:32:44Z", "created_at": "2026-12-11T01:13:51Z", "merged_at": "2026-12-13T20:32:44Z", "number": 68169, "repo": "nodejs/node", "title": "doc: clarify querystring performance"}
-{"author": "panva", "closed_at": null, "created_at": "2026-12-11T08:00:26Z", "merged_at": null, "number": 68171, "repo": "nodejs/node", "title": "crypto: check unknown parameters in supports()"}
+{"author": "panva", "closed_at": "2026-12-22T16:12:16Z", "created_at": "2026-12-11T08:00:26Z", "merged_at": null, "number": 68171, "repo": "nodejs/node", "title": "crypto: check unknown parameters in supports()"}
 {"author": "magurotuna", "closed_at": "2026-12-17T13:57:08Z", "created_at": "2026-12-11T08:30:07Z", "merged_at": "2026-12-17T13:57:08Z", "number": 68173, "repo": "nodejs/node", "title": "http: speed up client requests with AbortSignal"}
 {"author": "IlyasShabi", "closed_at": "2026-12-13T09:38:53Z", "created_at": "2026-12-11T09:34:30Z", "merged_at": "2026-12-13T09:38:53Z", "number": 68174, "repo": "nodejs/node", "title": "lib: fix config typo in legacy process.binding('natives')"}
 {"author": "magurotuna", "closed_at": "2026-12-20T04:46:14Z", "created_at": "2026-12-11T10:15:59Z", "merged_at": "2026-12-20T04:46:14Z", "number": 68175, "repo": "nodejs/node", "title": "src: use ScopedReadLock in BuiltinLoader"}

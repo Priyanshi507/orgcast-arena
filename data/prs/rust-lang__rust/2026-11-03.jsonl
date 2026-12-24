@@ -6,7 +6,7 @@
 {"author": "RalfJung", "closed_at": "2026-11-05T13:58:43Z", "created_at": "2026-11-03T07:12:14Z", "merged_at": "2026-11-05T13:58:43Z", "number": 165387, "repo": "rust-lang/rust", "title": "windows OpenOptionsExt examples: replace winapi by windows crate"}
 {"author": "lapla-cogito", "closed_at": "2026-11-07T06:12:18Z", "created_at": "2026-11-03T07:27:37Z", "merged_at": "2026-11-07T06:12:18Z", "number": 165388, "repo": "rust-lang/rust", "title": "Accept variadic SysV64, Win64, and Aapcs FnAbis in rustc_public"}
 {"author": "born-in-autumn", "closed_at": null, "created_at": "2026-11-03T08:52:42Z", "merged_at": null, "number": 165390, "repo": "rust-lang/rust", "title": "feat: add localdefId for unused traits"}
-{"author": "bb1yd", "closed_at": null, "created_at": "2026-11-03T09:35:47Z", "merged_at": null, "number": 165391, "repo": "rust-lang/rust", "title": "Fix ICE when using autodiff with other macros"}
+{"author": "b1yd", "closed_at": "2026-12-23T14:44:10Z", "created_at": "2026-11-03T09:35:47Z", "merged_at": "2026-12-23T14:44:10Z", "number": 165391, "repo": "rust-lang/rust", "title": "Fix ICE when using autodiff with other macros"}
 {"author": "JonathanBrouwer", "closed_at": "2026-11-03T09:58:34Z", "created_at": "2026-11-03T09:58:12Z", "merged_at": null, "number": 165392, "repo": "rust-lang/rust", "title": "Rollup of 14 pull requests"}
 {"author": "JonathanBrouwer", "closed_at": "2026-11-03T10:14:12Z", "created_at": "2026-11-03T09:58:50Z", "merged_at": null, "number": 165393, "repo": "rust-lang/rust", "title": "Rollup of 15 pull requests"}
 {"author": "JonathanBrouwer", "closed_at": "2026-11-03T11:16:02Z", "created_at": "2026-11-03T10:13:27Z", "merged_at": null, "number": 165394, "repo": "rust-lang/rust", "title": "Rollup of 14 pull requests"}

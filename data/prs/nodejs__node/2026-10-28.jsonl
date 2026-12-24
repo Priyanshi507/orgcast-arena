@@ -1,7 +1,6 @@
 {"author": "IngmarVG-IB", "closed_at": null, "created_at": "2026-10-28T02:48:54Z", "merged_at": null, "number": 67072, "repo": "nodejs/node", "title": "dns: add resolveSvcb() and resolveHttps()"}
 {"author": "emyei", "closed_at": "2026-11-17T09:18:07Z", "created_at": "2026-10-28T04:18:33Z", "merged_at": "2026-11-17T09:18:07Z", "number": 67073, "repo": "nodejs/node", "title": "http: forward-port pending-read fix (CVE-2026-105481) to lib/internal/http/agent.js"}
 {"author": "GeoffreyBooth", "closed_at": "2026-10-30T04:55:07Z", "created_at": "2026-10-28T04:42:20Z", "merged_at": null, "number": 67074, "repo": "nodejs/node", "title": "test: use registerHooks() over module.register()"}
-{"author": "Gnsmvlsln", "closed_at": null, "created_at": "2026-10-28T06:21:36Z", "merged_at": null, "number": 67075, "repo": "nodejs/node", "title": "CVE-2026-111497: process.versions.brotli still reports 1.2.0 on v24.22.1 \u2013 is this expected?"}
 {"author": "leah-1ee", "closed_at": null, "created_at": "2026-10-28T08:33:23Z", "merged_at": null, "number": 67078, "repo": "nodejs/node", "title": "typings: add report internal binding types"}
 {"author": "Javonne-liu", "closed_at": null, "created_at": "2026-10-28T09:23:10Z", "merged_at": null, "number": 67080, "repo": "nodejs/node", "title": "deps: restore LoongArch64 build fix for brotli"}
 {"author": "panva", "closed_at": "2026-11-04T09:20:54Z", "created_at": "2026-10-28T13:53:00Z", "merged_at": "2026-11-04T09:20:54Z", "number": 67082, "repo": "nodejs/node", "title": "crypto: add X509Certificate inspection getters"}

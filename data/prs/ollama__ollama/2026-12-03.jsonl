@@ -22,7 +22,7 @@
 {"author": "jnorthrup", "closed_at": null, "created_at": "2026-12-03T21:49:11Z", "merged_at": null, "number": 20139, "repo": "ollama/ollama", "title": "openai: carry the models-metadata grammar in /v1/models"}
 {"author": "jaingaurav", "closed_at": null, "created_at": "2026-12-03T22:22:20Z", "merged_at": null, "number": 20140, "repo": "ollama/ollama", "title": "llm: count both KV caches of iSWA models"}
 {"author": "james-333i", "closed_at": null, "created_at": "2026-12-03T23:15:24Z", "merged_at": null, "number": 20142, "repo": "ollama/ollama", "title": "README: add Infinity Vaults to Mobile community integrations"}
-{"author": "milennalim", "closed_at": null, "created_at": "2026-12-03T23:30:41Z", "merged_at": null, "number": 20143, "repo": "ollama/ollama", "title": "docs: document voices in show responses"}
+{"author": "milennalim", "closed_at": "2026-12-23T03:36:52Z", "created_at": "2026-12-03T23:30:41Z", "merged_at": null, "number": 20143, "repo": "ollama/ollama", "title": "docs: document voices in show responses"}
 {"author": "dhiltgen", "closed_at": "2026-12-04T00:28:58Z", "created_at": "2026-12-03T23:40:12Z", "merged_at": "2026-12-04T00:28:58Z", "number": 20144, "repo": "ollama/ollama", "title": "New model"}
 {"author": "dhiltgen", "closed_at": "2026-12-04T00:29:06Z", "created_at": "2026-12-03T23:45:26Z", "merged_at": "2026-12-04T00:29:06Z", "number": 20145, "repo": "ollama/ollama", "title": "llama.cpp: version bump b12973"}
 {"author": "anra8571", "closed_at": "2026-12-09T23:10:18Z", "created_at": "2026-12-03T23:57:09Z", "merged_at": "2026-12-09T23:10:18Z", "number": 20146, "repo": "ollama/ollama", "title": "docs: update api key explanation on web search page"}

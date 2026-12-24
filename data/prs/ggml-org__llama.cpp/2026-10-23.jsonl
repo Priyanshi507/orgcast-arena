@@ -1,4 +1,3 @@
-{"author": "zigggit", "closed_at": "2026-12-19T00:50:07Z", "created_at": "2026-10-23T00:38:02Z", "merged_at": null, "number": 31007, "repo": "ggml-org/llama.cpp", "title": "Compile bug: Compilation fails with older glibc."}
 {"author": "Titaniumtown", "closed_at": "2026-10-26T14:12:58Z", "created_at": "2026-10-23T00:58:19Z", "merged_at": "2026-10-26T14:12:58Z", "number": 31008, "repo": "ggml-org/llama.cpp", "title": "sycl: template the per-quant concat impls"}
 {"author": "sanmai", "closed_at": "2026-10-27T09:54:37Z", "created_at": "2026-10-23T00:59:55Z", "merged_at": "2026-10-27T09:54:37Z", "number": 31009, "repo": "ggml-org/llama.cpp", "title": "glm5-next : QSA without kq_mask (+ DSA)"}
 {"author": "srkreddy1238", "closed_at": null, "created_at": "2026-10-23T02:11:05Z", "merged_at": null, "number": 31011, "repo": "ggml-org/llama.cpp", "title": "llama, ggml: FP16 activations (--act-type f16)"}

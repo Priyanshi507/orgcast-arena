@@ -1,4 +1,3 @@
-{"author": "beratzenuni", "closed_at": "2026-12-23T22:16:50Z", "created_at": "2026-12-03T01:13:21Z", "merged_at": null, "number": 67980, "repo": "nodejs/node", "title": "util: styleText() fast path ignores changes to util.inspect.colors"}
 {"author": "christianaurichzm", "closed_at": "2026-12-05T04:28:26Z", "created_at": "2026-12-03T04:17:18Z", "merged_at": "2026-12-05T04:28:26Z", "number": 67982, "repo": "nodejs/node", "title": "test: deflake test-util-throttle"}
 {"author": "seungwoo505", "closed_at": "2026-12-07T05:23:33Z", "created_at": "2026-12-03T04:32:17Z", "merged_at": null, "number": 67983, "repo": "nodejs/node", "title": "querystring: fix overlapping pair separators"}
 {"author": "marcels68", "closed_at": null, "created_at": "2026-12-03T14:16:47Z", "merged_at": null, "number": 67985, "repo": "nodejs/node", "title": "build: define HAVE_INSPECTOR for the libnode target"}

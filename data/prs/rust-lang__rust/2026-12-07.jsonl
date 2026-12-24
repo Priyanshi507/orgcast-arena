@@ -1,4 +1,4 @@
-{"author": "Daniel-B-Smith", "closed_at": null, "created_at": "2026-12-07T00:09:00Z", "merged_at": null, "number": 167160, "repo": "rust-lang/rust", "title": "Re-add crate dep SVHs to the crate hash"}
+{"author": "Daniel-B-Smith", "closed_at": "2026-12-21T21:16:34Z", "created_at": "2026-12-07T00:09:00Z", "merged_at": "2026-12-21T21:16:34Z", "number": 167160, "repo": "rust-lang/rust", "title": "Re-add crate dep SVHs to the crate hash"}
 {"author": "Zalathar", "closed_at": "2026-12-07T04:58:11Z", "created_at": "2026-12-07T01:01:59Z", "merged_at": "2026-12-07T04:58:11Z", "number": 167161, "repo": "rust-lang/rust", "title": "Rollup of 5 pull requests"}
 {"author": "tgross35", "closed_at": null, "created_at": "2026-12-07T02:09:45Z", "merged_at": null, "number": 167163, "repo": "rust-lang/rust", "title": "target: Recognize the vis, vis2, and vis3 SPARC features"}
 {"author": "renovate-bot", "closed_at": "2026-12-07T18:59:37Z", "created_at": "2026-12-07T02:15:02Z", "merged_at": "2026-12-07T18:59:37Z", "number": 167164, "repo": "rust-lang/rust", "title": "Update src/doc/reference digest to 8ae7bb4"}
@@ -31,7 +31,7 @@
 {"author": "paradoxicalguy", "closed_at": "2026-12-08T18:01:44Z", "created_at": "2026-12-07T12:19:28Z", "merged_at": null, "number": 167199, "repo": "rust-lang/rust", "title": "preserve remapped sysroot paths independently of rust-src availability"}
 {"author": "bit-aloo", "closed_at": "2026-12-15T22:47:05Z", "created_at": "2026-12-07T12:34:39Z", "merged_at": "2026-12-15T22:47:05Z", "number": 167201, "repo": "rust-lang/rust", "title": "lint docs use next solver"}
 {"author": "tgross35", "closed_at": null, "created_at": "2026-12-07T12:40:24Z", "merged_at": null, "number": 167202, "repo": "rust-lang/rust", "title": "std_detect: Migrate to a pattern that allows exhaustive checking"}
-{"author": "scrabsha", "closed_at": null, "created_at": "2026-12-07T12:58:18Z", "merged_at": null, "number": 167203, "repo": "rust-lang/rust", "title": "view-types: rework field checking"}
+{"author": "scrabsha", "closed_at": "2026-12-21T21:16:34Z", "created_at": "2026-12-07T12:58:18Z", "merged_at": "2026-12-21T21:16:34Z", "number": 167203, "repo": "rust-lang/rust", "title": "view-types: rework field checking"}
 {"author": "jdonszelmann", "closed_at": "2026-12-11T13:18:09Z", "created_at": "2026-12-07T13:06:13Z", "merged_at": "2026-12-11T13:18:09Z", "number": 167204, "repo": "rust-lang/rust", "title": "Improve the precision for the fast path through bound var anonymization"}
 {"author": "renreirin", "closed_at": "2026-12-11T05:01:14Z", "created_at": "2026-12-07T13:16:36Z", "merged_at": "2026-12-11T05:01:14Z", "number": 167205, "repo": "rust-lang/rust", "title": "ci: make install-ninja.sh more robust"}
 {"author": "folkertdev", "closed_at": "2026-12-18T00:42:21Z", "created_at": "2026-12-07T13:27:37Z", "merged_at": "2026-12-18T00:42:21Z", "number": 167206, "repo": "rust-lang/rust", "title": "va_arg: code cleanup"}

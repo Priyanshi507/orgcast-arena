@@ -1,4 +1,3 @@
-{"author": "KIETZMANBC", "closed_at": null, "created_at": "2026-11-25T04:43:51Z", "merged_at": null, "number": 19891, "repo": "ollama/ollama", "title": "MLX runner: prefix-cache snapshots on qwen3.8-flash-next (qwen4_exp) are paged out but never evicted; memory grows ~0.6 GiB per distinct prompt, no tools"}
 {"author": "git-jxj", "closed_at": null, "created_at": "2026-11-25T05:23:50Z", "merged_at": null, "number": 19892, "repo": "ollama/ollama", "title": "Use a connectable host for local client requests"}
 {"author": "steven-martins", "closed_at": null, "created_at": "2026-11-25T05:52:27Z", "merged_at": null, "number": 19893, "repo": "ollama/ollama", "title": "mlxrunner: add the olala architecture"}
 {"author": "Sahil-Bablani", "closed_at": null, "created_at": "2026-11-25T07:06:18Z", "merged_at": null, "number": 19894, "repo": "ollama/ollama", "title": "server: avoid quadratic image marker construction"}

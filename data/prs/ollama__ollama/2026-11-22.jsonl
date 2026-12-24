@@ -2,7 +2,6 @@
 {"author": "teemoonai", "closed_at": null, "created_at": "2026-11-22T00:53:57Z", "merged_at": null, "number": 19831, "repo": "ollama/ollama", "title": "README: add teemoon to Mobile community integrations"}
 {"author": "AyhamJo7", "closed_at": null, "created_at": "2026-11-22T01:10:09Z", "merged_at": null, "number": 19832, "repo": "ollama/ollama", "title": "launch: respect PI_CODING_AGENT_DIR when configuring Pi"}
 {"author": "Batianxieshen1", "closed_at": null, "created_at": "2026-11-22T08:08:58Z", "merged_at": null, "number": 19835, "repo": "ollama/ollama", "title": "manifest: make the v2 host encoding reversible"}
-{"author": "Virtualnico1979", "closed_at": null, "created_at": "2026-11-22T13:59:02Z", "merged_at": null, "number": 19836, "repo": "ollama/ollama", "title": "Claude Code button still says \u201cConnect\u201d after restart, and Settings has no Claude model selector."}
 {"author": "visy-ani", "closed_at": null, "created_at": "2026-11-22T15:52:13Z", "merged_at": null, "number": 19838, "repo": "ollama/ollama", "title": "README: add Synap Core to community integrations"}
 {"author": "santoshkumarradha", "closed_at": null, "created_at": "2026-11-22T16:45:17Z", "merged_at": null, "number": 19839, "repo": "ollama/ollama", "title": "docs: add codeaf to community integrations"}
 {"author": "joexk1", "closed_at": null, "created_at": "2026-11-22T18:04:32Z", "merged_at": null, "number": 19842, "repo": "ollama/ollama", "title": "readme: add JoeBro to community integrations"}

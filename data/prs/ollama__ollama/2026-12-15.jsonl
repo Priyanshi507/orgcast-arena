@@ -7,9 +7,8 @@
 {"author": "mertkayacs", "closed_at": null, "created_at": "2026-12-15T03:15:21Z", "merged_at": null, "number": 20512, "repo": "ollama/ollama", "title": "README: add localdive to community integrations"}
 {"author": "milennalim", "closed_at": "2026-12-15T21:05:22Z", "created_at": "2026-12-15T04:01:03Z", "merged_at": "2026-12-15T21:05:22Z", "number": 20513, "repo": "ollama/ollama", "title": "openai: honor max_completion_tokens"}
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-15T04:02:26Z", "merged_at": null, "number": 20514, "repo": "ollama/ollama", "title": "openai: report output-limited responses as incomplete"}
-{"author": "milennalim", "closed_at": null, "created_at": "2026-12-15T04:03:43Z", "merged_at": null, "number": 20515, "repo": "ollama/ollama", "title": "openai: report context_length_exceeded in responses"}
+{"author": "milennalim", "closed_at": "2026-12-23T08:46:51Z", "created_at": "2026-12-15T04:03:43Z", "merged_at": null, "number": 20515, "repo": "ollama/ollama", "title": "openai: report context_length_exceeded in responses"}
 {"author": "Masterm3u", "closed_at": "2026-12-19T12:43:55Z", "created_at": "2026-12-15T04:28:26Z", "merged_at": null, "number": 20516, "repo": "ollama/ollama", "title": "Add Ollama-Turbo-RTX to Community Integrations"}
-{"author": "jmitz5", "closed_at": null, "created_at": "2026-12-15T04:33:05Z", "merged_at": null, "number": 20517, "repo": "ollama/ollama", "title": "MLX runner: DFlash2 models drop the whole prefix cache on any small rewind once the prompt passes the draft's sliding window (qwen4:35b-a3b-dflash2-nvfp4)"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:26Z", "merged_at": null, "number": 20518, "repo": "ollama/ollama", "title": "app/ui: show model file size in model picker"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:29Z", "merged_at": null, "number": 20519, "repo": "ollama/ollama", "title": "app/ui: show model name below assistant responses"}
 {"author": "Kimmmmy03", "closed_at": null, "created_at": "2026-12-15T04:33:42Z", "merged_at": null, "number": 20520, "repo": "ollama/ollama", "title": "app/ui: add search input to chat sidebar"}
@@ -28,6 +27,6 @@
 {"author": "yossufyahya2000", "closed_at": null, "created_at": "2026-12-15T15:34:07Z", "merged_at": null, "number": 20540, "repo": "ollama/ollama", "title": "README: add Halfdesk to Desktop community integrations"}
 {"author": "thesayfulla", "closed_at": "2026-12-16T11:46:43Z", "created_at": "2026-12-15T17:46:25Z", "merged_at": null, "number": 20542, "repo": "ollama/ollama", "title": "create: improve Clef inventory readability"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-15T17:50:08Z", "merged_at": null, "number": 20543, "repo": "ollama/ollama", "title": "cmd: report helpful error when Ollama connection drops"}
-{"author": "milennalim", "closed_at": null, "created_at": "2026-12-15T18:10:36Z", "merged_at": null, "number": 20544, "repo": "ollama/ollama", "title": "docs: separate the manual codex profile"}
+{"author": "milennalim", "closed_at": "2026-12-23T03:38:07Z", "created_at": "2026-12-15T18:10:36Z", "merged_at": null, "number": 20544, "repo": "ollama/ollama", "title": "docs: separate the manual codex profile"}
 {"author": "jaingaurav", "closed_at": "2026-12-15T22:55:06Z", "created_at": "2026-12-15T21:28:04Z", "merged_at": "2026-12-15T22:55:06Z", "number": 20545, "repo": "ollama/ollama", "title": "inkling2: faster short products"}
 {"author": "jaingaurav", "closed_at": "2026-12-15T23:05:52Z", "created_at": "2026-12-15T21:32:35Z", "merged_at": "2026-12-15T23:05:52Z", "number": 20546, "repo": "ollama/ollama", "title": "inkling2: split long prefill attention into 4,096-key launches"}

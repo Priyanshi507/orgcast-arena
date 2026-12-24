@@ -2,8 +2,15 @@ from .github import GitHubError, fetch_pr_detail, landed_outside_github
 from .model import iso, parse_ts
 
 
+def _void(rounds):
+    import json
+    path = rounds.root / "void.json"
+    return {q for ids in json.loads(path.read_text())["rounds"].values() for q in ids} if path.exists() else set()
+
+
 def resolve_due(rounds, now, fetch=fetch_pr_detail, log=print):
     done = []
+    void = _void(rounds)
     for day in rounds.days():
         if rounds.resolutions(day) is not None:
             continue
@@ -13,6 +20,9 @@ def resolve_due(rounds, now, fetch=fetch_pr_detail, log=print):
             continue
         out = {}
         for q in round_["questions"]:
+            if q["id"] in void:
+                out[q["id"]] = {"outcome": None, "note": "not a pull request (rounds/void.json)"}
+                continue
             try:
                 pr, detail = fetch(q["repo"], q["number"])
             except GitHubError as e:

@@ -1,0 +1,85 @@
+{
+ "repaired_at": "2026-12-24T17:02:25.118533Z",
+ "projects": {
+  "kubernetes/kubernetes": {
+   "issues_removed": 78,
+   "pull_requests_reloaded": 279
+  },
+  "vllm-project/vllm": {
+   "issues_removed": 613,
+   "pull_requests_reloaded": 2918
+  },
+  "huggingface/transformers": {
+   "issues_removed": 53,
+   "pull_requests_reloaded": 184
+  },
+  "microsoft/vscode": {
+   "issues_removed": 525,
+   "pull_requests_reloaded": 283
+  },
+  "rust-lang/rust": {
+   "issues_removed": 108,
+   "pull_requests_reloaded": 405
+  },
+  "nodejs/node": {
+   "issues_removed": 42,
+   "pull_requests_reloaded": 267
+  },
+  "home-assistant/core": {
+   "issues_removed": 467,
+   "pull_requests_reloaded": 808
+  },
+  "llvm/llvm-project": {
+   "issues_removed": 557,
+   "pull_requests_reloaded": 2309
+  },
+  "langchain-ai/langchain": {
+   "issues_removed": 38,
+   "pull_requests_reloaded": 59
+  },
+  "ollama/ollama": {
+   "issues_removed": 58,
+   "pull_requests_reloaded": 186
+  },
+  "grafana/grafana": {
+   "issues_removed": 55,
+   "pull_requests_reloaded": 324
+  },
+  "apache/airflow": {
+   "issues_removed": 83,
+   "pull_requests_reloaded": 835
+  },
+  "elastic/kibana": {
+   "issues_removed": 322,
+   "pull_requests_reloaded": 868
+  },
+  "ray-project/ray": {
+   "issues_removed": 47,
+   "pull_requests_reloaded": 290
+  },
+  "sgl-project/sglang": {
+   "issues_removed": 326,
+   "pull_requests_reloaded": 3603
+  },
+  "astral-sh/ruff": {
+   "issues_removed": 14,
+   "pull_requests_reloaded": 227
+  },
+  "microsoft/TypeScript": {
+   "issues_removed": 35,
+   "pull_requests_reloaded": 17
+  },
+  "ggml-org/llama.cpp": {
+   "issues_removed": 284,
+   "pull_requests_reloaded": 623
+  },
+  "meshery/meshery": {
+   "issues_removed": 352,
+   "pull_requests_reloaded": 500
+  },
+  "Project-HAMi/HAMi": {
+   "issues_removed": 46,
+   "pull_requests_reloaded": 92
+  }
+ }
+}

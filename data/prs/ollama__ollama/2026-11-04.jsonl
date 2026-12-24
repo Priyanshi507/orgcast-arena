@@ -3,7 +3,7 @@
 {"author": "app63", "closed_at": "2026-11-04T03:22:11Z", "created_at": "2026-11-04T03:06:03Z", "merged_at": null, "number": 19507, "repo": "ollama/ollama", "title": "feat: add support for agy (Google's antigravity cli)"}
 {"author": "app63", "closed_at": null, "created_at": "2026-11-04T03:25:45Z", "merged_at": null, "number": 19508, "repo": "ollama/ollama", "title": "launch: add support for agy (google's antigravity cli)"}
 {"author": "diyaryavuz", "closed_at": null, "created_at": "2026-11-04T04:06:17Z", "merged_at": null, "number": 19509, "repo": "ollama/ollama", "title": "app/logrotate: handle extensionless log filenames"}
-{"author": "Shanmukh-l33t", "closed_at": null, "created_at": "2026-11-04T09:18:19Z", "merged_at": null, "number": 19513, "repo": "ollama/ollama", "title": ".github/workflows: fix concurrency group so force pushes cancel PR runs"}
+{"author": "Shanmukh-l33t", "closed_at": "2026-12-24T12:54:23Z", "created_at": "2026-11-04T09:18:19Z", "merged_at": null, "number": 19513, "repo": "ollama/ollama", "title": ".github/workflows: fix concurrency group so force pushes cancel PR runs"}
 {"author": "sheephess9527", "closed_at": null, "created_at": "2026-11-04T12:17:30Z", "merged_at": null, "number": 19515, "repo": "ollama/ollama", "title": "README: add Quantized.uk (VRAM calculator) to community integrations"}
 {"author": "veroes21", "closed_at": null, "created_at": "2026-11-04T12:41:26Z", "merged_at": null, "number": 19516, "repo": "ollama/ollama", "title": "ollama/ollama: added code of conduct "}
 {"author": "maconard", "closed_at": null, "created_at": "2026-11-04T14:46:01Z", "merged_at": null, "number": 19520, "repo": "ollama/ollama", "title": "discover: use full GPU memory under WSL2 on NVIDIA RTX Spark N1X laptops"}

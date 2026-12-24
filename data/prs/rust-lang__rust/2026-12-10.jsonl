@@ -24,7 +24,7 @@
 {"author": "susitsm", "closed_at": null, "created_at": "2026-12-10T15:28:56Z", "merged_at": null, "number": 167393, "repo": "rust-lang/rust", "title": "Always remap local def ids, syntax contexts and local expansion ids"}
 {"author": "cdown", "closed_at": null, "created_at": "2026-12-10T15:33:19Z", "merged_at": null, "number": 167394, "repo": "rust-lang/rust", "title": "std: fix uninitialised read when recvfrom returns no address"}
 {"author": "Jamesbarford", "closed_at": "2026-12-18T00:42:21Z", "created_at": "2026-12-10T15:41:22Z", "merged_at": "2026-12-18T00:42:21Z", "number": 167395, "repo": "rust-lang/rust", "title": "f16b constants"}
-{"author": "RalfJung", "closed_at": null, "created_at": "2026-12-10T17:19:22Z", "merged_at": null, "number": 167397, "repo": "rust-lang/rust", "title": "JoinHandle: mention that is_finished does not account for TLS destructors"}
+{"author": "RalfJung", "closed_at": "2026-12-22T20:23:38Z", "created_at": "2026-12-10T17:19:22Z", "merged_at": "2026-12-22T20:23:38Z", "number": 167397, "repo": "rust-lang/rust", "title": "JoinHandle: mention that is_finished does not account for TLS destructors"}
 {"author": "Enselic", "closed_at": null, "created_at": "2026-12-10T17:48:05Z", "merged_at": null, "number": 167399, "repo": "rust-lang/rust", "title": "compiler: Change `report_in_external_macro: bool` to `enum InExternalMacro`"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-10T19:49:20Z", "created_at": "2026-12-10T17:55:21Z", "merged_at": null, "number": 167400, "repo": "rust-lang/rust", "title": "Rollup of 18 pull requests"}
 {"author": "aliiupeng", "closed_at": null, "created_at": "2026-12-10T18:13:50Z", "merged_at": null, "number": 167402, "repo": "rust-lang/rust", "title": "Stop offering Rust dylibs and make Vega targets cdylib-only"}
@@ -39,4 +39,3 @@
 {"author": "JonathanBrouwer", "closed_at": "2026-12-11T05:01:14Z", "created_at": "2026-12-10T23:04:42Z", "merged_at": "2026-12-11T05:01:14Z", "number": 167414, "repo": "rust-lang/rust", "title": "Rollup of 18 pull requests"}
 {"author": "wbaha", "closed_at": null, "created_at": "2026-12-10T23:08:01Z", "merged_at": null, "number": 167415, "repo": "rust-lang/rust", "title": "Clarify the mismatched_lifetime_syntaxes help message"}
 {"author": "funsafemath", "closed_at": null, "created_at": "2026-12-10T23:26:05Z", "merged_at": null, "number": 167416, "repo": "rust-lang/rust", "title": "fix misleading stdout docs"}
-{"author": "Manishearth", "closed_at": "2026-12-24T04:38:12Z", "created_at": "2026-12-10T23:35:21Z", "merged_at": null, "number": 167417, "repo": "rust-lang/rust", "title": "Regression: Unbounded *.rcgu.pre-lto.bc leak into out_dir on every incremental opt-level >= 1 build"}

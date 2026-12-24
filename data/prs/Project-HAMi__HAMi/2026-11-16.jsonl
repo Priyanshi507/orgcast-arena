@@ -1,4 +1,3 @@
-{"author": "archlitchi", "closed_at": null, "created_at": "2026-11-16T04:42:14Z", "merged_at": null, "number": 3442, "repo": "Project-HAMi/HAMi", "title": "HAMi v2.12 RoadMap"}
 {"author": "FouoF", "closed_at": "2026-11-25T04:33:20Z", "created_at": "2026-11-16T04:48:33Z", "merged_at": "2026-11-25T04:33:20Z", "number": 3443, "repo": "Project-HAMi/HAMi", "title": "feat(device plugin): support mps v3 backend"}
 {"author": "moezdil", "closed_at": "2026-11-18T07:23:16Z", "created_at": "2026-11-16T12:05:41Z", "merged_at": "2026-11-18T07:23:16Z", "number": 3446, "repo": "Project-HAMi/HAMi", "title": "docs(readme): refresh the README layout, logos, badges and architecture diagram"}
 {"author": "moezdil", "closed_at": "2026-11-17T06:08:18Z", "created_at": "2026-11-16T12:20:15Z", "merged_at": "2026-11-17T06:08:18Z", "number": 3447, "repo": "Project-HAMi/HAMi", "title": "docs(security): list v2.11.x as a supported version"}
