@@ -57,7 +57,11 @@ The page compares how often pull requests with AI help shown are merged against 
 | `always-50` | Says 50% every time. The floor. |
 | `repo-rate` | The share of the project's recent pull requests that merged in time. |
 | `author-history` | The author's own recent record in the project, pulled toward the rate of authors like them (returning or new). The bar to beat. |
-| `llm-<model>` | A language model that reads the title and author with the author-history anchor and adjusts it. Runs when the repository has an OpenRouter key and the `ARENA_MODELS` variable lists models. |
+| `llm-<model>` | A language model that reads the title and author with the author-history anchor and adjusts it, one call per project. From 25 December 2026 the free-tier models gpt-oss-120b, gpt-oss-20b and Qwen 3.8 27B (on Groq) and Gemini 3.1 Flash-Lite run every day when their keys are saved; `ARENA_MODELS` can name others. |
+
+## The never-seen benchmark
+
+Because every model's forecast is sealed before its answer exists, the rounds double as a benchmark no model can have trained on. [benchmark.html](https://priyanshi507.github.io/orgcast-arena/benchmark.html) scores every entrant month by month (Brier, AUC, and gain over author history with project-level intervals), and `data/benchmark/YYYY-MM.jsonl.gz` holds each month's answered questions in the training environment's format, so other models can be scored on them with `--taskset.data_path`. That later scoring is fair only for a model whose training data ends before the month.
 
 Baselines learn only from earlier pull requests whose outcome was settled before the round opened, each asked at the same age (12 hours) as a typical live question.
 

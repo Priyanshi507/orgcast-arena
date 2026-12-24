@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrgCast never-seen benchmark: AI models forecasting real software outcomes</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#1a1a1a}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid #ddd} .muted{color:#666;font-size:.9rem}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}th,td{border-color:#333}.muted{color:#aaa}}
+</style></head><body>
+<h1>The never-seen benchmark</h1>
+<p>Every day, free AI models forecast whether fresh pull requests in 20 large open-source projects will be merged within
+14 days. Their forecasts are saved and timestamped on Bitcoin before any answer exists, so no model can have seen an
+answer in training. Each month's questions are scored here once answered, beside the author-history and project-rate
+baselines. Lower Brier is better; AUC is the chance a merged pull request got a higher forecast than an unmerged one;
+gain intervals resample whole projects.</p>
+<p>The first month fills once the first rounds are answered, 14 days after they open (the round of 19 December 2026 is answered on 2 January 2027).</p>
+<p class="muted">Each month's answered questions, in the format of the <a href="https://github.com/Priyanshi507/orgcast-arena/tree/main/environments/software_futures">software-futures</a> environment: none yet.
+Scoring a model on them later is fair only if its training data ends before that month. Updated 2026-12-24T17:31:00Z.
+Back to the <a href="index.html">arena</a>.</p>
+</body></html>

@@ -37,7 +37,7 @@ The `skill_over_baseline` metric records, per question, how far the model's rewa
     uv run vf-validate software-futures -n 5 --runtime.type subprocess
     uv run vf-run software-futures -n 20 -r 1
 
-Options: `--taskset.split train|test|all` (default `test`) and `--taskset.show_anchor false` to hide the baseline's estimate for a harder task.
+Options: `--taskset.split train|test|all` (default `test`), `--taskset.show_anchor false` to hide the baseline's estimate for a harder task, and `--taskset.data_path FILE` to score on one month of the arena's [never-seen benchmark](https://priyanshi507.github.io/orgcast-arena/benchmark.html) (`data/benchmark/YYYY-MM.jsonl.gz` in the arena repository). A month is a fair test only for a model whose training data ends before it.
 
 The taskset ships a plain chat harness with no tools, and it is the default. Use it, or any harness without web access, because each pull request's outcome is public on GitHub and a model that can browse could look it up.
 

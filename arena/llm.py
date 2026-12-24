@@ -59,10 +59,19 @@ def parse_reply(text, numbers):
 
 
 def entrant_name(model):
-    return "llm-" + re.sub(r"[^a-z0-9.-]+", "-", model.split("/")[-1].lower()).strip("-")
+    from .modeltest import provider
+    return "llm-" + re.sub(r"[^a-z0-9.-]+", "-", provider(model)[1].split("/")[-1].lower()).strip("-")
 
 
-def forecast(round_, anchors, record, model, key, post=_post, max_calls=25, log=print):
+FREE_MODELS = "groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:qwen/qwen3.8-27b,gemini:gemini-3.1-flash-lite"
+
+
+def _post_any(model, prompt, keys):
+    from .modeltest import chat_post
+    return chat_post(model, "You are a careful forecaster. Reply with JSON only.", prompt, keys, timeout=180)[0]
+
+
+def forecast(round_, anchors, record, model, key, post=None, max_calls=25, log=print):
     """anchors: {qid: p}; record: {qid: (merged, settled)}. Returns {qid: p} for the projects that answered."""
     by_repo = {}
     for q in round_["questions"]:
@@ -80,8 +89,8 @@ def forecast(round_, anchors, record, model, key, post=_post, max_calls=25, log=
         prompt = PROMPT.format(repo=repo, resolve_at=round_["resolve_at"], items=items)
         calls += 1
         try:
-            reply = post(model, prompt, key)
-        except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as e:
+            reply = post(model, prompt, key) if post else (_post_any(model, prompt, key) if isinstance(key, dict) else _post(model, prompt, key))
+        except Exception as e:  # one project's failure, a rate limit included, must not cost the round
             log(f"{model}: {repo} failed: {str(e)[:120]}")
             time.sleep(5)
             continue
@@ -94,8 +103,11 @@ def forecast(round_, anchors, record, model, key, post=_post, max_calls=25, log=
 
 
 def configured():
-    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
-    models = [m.strip() for m in os.environ.get("ARENA_MODELS", "").split(",") if m.strip()]
+    """Keys for every provider, and the models to run: ARENA_MODELS, or the free-tier models whose key is saved."""
+    from .modeltest import keys_from, provider
+    keys = keys_from(os.environ, log=lambda m: None)
     # An unset repository variable reaches the workflow as an empty string, not as a missing one.
+    wanted = os.environ.get("ARENA_MODELS", "").strip() or FREE_MODELS
+    models = [m.strip() for m in wanted.split(",") if m.strip() and keys.get(provider(m.strip())[0])]
     max_calls = int(os.environ.get("ARENA_MAX_CALLS") or "25")
-    return key, models, max_calls
+    return keys, models, max_calls

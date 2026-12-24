@@ -232,8 +232,14 @@ class ConfiguredTest(unittest.TestCase):
     def test_empty_variables_mean_defaults(self):
         import os
         from unittest import mock
-        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "", "ARENA_MODELS": "", "ARENA_MAX_CALLS": ""}):
-            self.assertEqual(llm.configured(), ("", [], 25))
+        blank = {"OPENROUTER_API_KEY": "", "GROQ_API_KEY": "", "GEMINI_API_KEY": "", "ARENA_MODELS": "", "ARENA_MAX_CALLS": ""}
+        with mock.patch.dict(os.environ, blank):
+            keys, models, calls = llm.configured()
+            self.assertEqual((models, calls), ([], 25))
+        with mock.patch.dict(os.environ, {**blank, "GROQ_API_KEY": "gsk_x"}):
+            keys, models, calls = llm.configured()
+            self.assertEqual(models, ["groq:openai/gpt-oss-120b", "groq:openai/gpt-oss-20b", "groq:qwen/qwen3.8-27b"])
+            self.assertEqual(llm.entrant_name(models[0]), "llm-gpt-oss-120b")
 
 
 def test_auc_matches_pairwise_count_with_ties():
@@ -271,3 +277,20 @@ def test_pull_list_stops_at_the_last_sync(monkeypatch):
     monkeypatch.setattr(github, "_gh", lambda args: pages[0])
     got = github.list_updated_prs("o/r", parse_ts("2026-12-24T07:00:00Z"))
     assert [p.number for p in got] == [5, 4]
+
+
+class BenchmarkTest(unittest.TestCase):
+    def test_month_table_and_export_use_only_resolved_non_void_questions(self):
+        from arena import benchmark
+        rows = []
+        for i in range(30):
+            for e, p in (("author-history", 0.6), ("llm-x", 0.7 if i % 2 == 0 else 0.3)):
+                rows.append({"day": "2027-01-0" + str(1 + i % 3), "id": f"o/r{i % 4}#{i}@d", "repo": f"o/r{i % 4}",
+                             "entrant": e, "p": p, "o": i % 2 == 0})
+        t = benchmark.month_table(rows, "2027-01")
+        self.assertEqual((t["rounds"], t["questions"]), (3, 30))
+        self.assertEqual(t["entrants"][0]["entrant"], "llm-x")
+        self.assertIsNone(benchmark.month_table(rows, "2027-02"))
+        page = benchmark.render([t], {"2027-01": 30}, "now")
+        self.assertIn("llm-x", page)
+        self.assertIn("2027-01.jsonl.gz", page)

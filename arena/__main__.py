@@ -24,7 +24,7 @@ def open_round(store, rounds, asked_at, skip_repos=(), saved_context=None):
     for name, fc in baseline_forecasts(store, round_).items():
         rounds.write_forecasts(day, name, fc)
     key, models, max_calls = llm.configured()
-    if key and models:
+    if models:
         from datetime import timedelta
         floor = asked_at - timedelta(days=config.STORE_DAYS)
         ctx = {r: context(store.load(r, floor, asked_at), asked_at) for r in config.REPOS}
@@ -140,6 +140,11 @@ def main(argv=None):
             print(f"{t['entrant']:<16} n={t['questions']:<6} Brier {t['brier']:.4f}  log loss {t['log_loss']:.4f}  AUC {t['auc'] if t['auc'] is None else round(t['auc'], 4)}{gain}")
         return
     write_site(rounds, root / "docs", iso(now))
+    try:
+        from . import benchmark
+        benchmark.write(rounds, store, root, root / "docs", iso(now))
+    except Exception as e:  # the monthly page is extra; it must never cost a round
+        print(f"benchmark page failed: {str(e)[:200]}", file=sys.stderr)
 
 
 if __name__ == "__main__":

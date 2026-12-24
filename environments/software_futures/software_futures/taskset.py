@@ -71,9 +71,9 @@ def build_prompt(row: dict, show_anchor: bool) -> str:
     return "\n".join(lines)
 
 
-def load_rows() -> list[dict]:
-    path = resources.files("software_futures") / "data" / "questions.jsonl.gz"
-    with path.open("rb") as raw, gzip.open(raw, "rt", encoding="utf-8") as f:
+def load_rows(data_path: str = "") -> list[dict]:
+    path = resources.files("software_futures") / "data" / "questions.jsonl.gz" if not data_path else None
+    with (path.open("rb") if path else open(data_path, "rb")) as raw, gzip.open(raw, "rt", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
 
 
@@ -110,12 +110,14 @@ class SoftwareFuturesConfig(vf.TasksetConfig):
     split: Literal["train", "test", "all"] = "test"
     show_anchor: bool = True
     """Give the model the baseline's estimate. Turn off for a harder task."""
+    data_path: str = ""
+    """A month of the arena's never-seen benchmark (data/benchmark/YYYY-MM.jsonl.gz); every row is a test question."""
 
 
 class SoftwareFuturesTaskset(vf.Taskset[SoftwareFuturesTask, SoftwareFuturesConfig]):
     def load(self) -> Iterator[SoftwareFuturesTask]:
-        for row in load_rows():
-            split = split_of(row)
+        for row in load_rows(self.config.data_path):
+            split = "test" if self.config.data_path else split_of(row)
             if split is None or (self.config.split != "all" and self.config.split != split):
                 continue
             yield SoftwareFuturesTask(

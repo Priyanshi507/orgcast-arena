@@ -66,3 +66,15 @@ class ValidateTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DataPathTest(unittest.TestCase):
+    def test_a_benchmark_month_loads_as_test_questions(self):
+        import gzip, json, os, tempfile
+        row = dict(load_rows()[0])
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "2027-01.jsonl.gz")
+            with gzip.open(path, "wt") as f:
+                f.write(json.dumps(row) + "\n")
+            tasks = list(SoftwareFuturesTaskset(SoftwareFuturesConfig(split="test", data_path=path)).load())
+            self.assertEqual([t.data.id for t in tasks], [row["id"]])
