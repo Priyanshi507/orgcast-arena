@@ -13,6 +13,7 @@
 {"author": "mustafamengutay", "closed_at": null, "created_at": "2026-12-23T15:14:47Z", "merged_at": null, "number": 68554, "repo": "nodejs/node", "title": "fs: handle directory replacement in recursive watch"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T16:08:23Z", "merged_at": null, "number": 68555, "repo": "nodejs/node", "title": "src,doc: mark more APIs stable"}
 {"author": "mbaizhakyp", "closed_at": "2026-12-23T16:55:26Z", "created_at": "2026-12-23T16:33:42Z", "merged_at": null, "number": 68556, "repo": "nodejs/node", "title": "test_runner: fix include-all coverage for ESM URLs"}
+{"author": "mbaizhakyp", "closed_at": null, "created_at": "2026-12-23T16:56:58Z", "merged_at": null, "number": 68557, "repo": "nodejs/node", "title": "test_runner: fix include-all coverage for ESM URLs"}
 {"author": "Ethan-Arrowood", "closed_at": null, "created_at": "2026-12-23T18:43:50Z", "merged_at": null, "number": 68559, "repo": "nodejs/node", "title": "meta: make PR stale detection more resilient"}
 {"author": "JuHyeong424", "closed_at": null, "created_at": "2026-12-23T18:52:08Z", "merged_at": null, "number": 68560, "repo": "nodejs/node", "title": "http2: fix assertion when destroying during shutdown"}
 {"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:18:30Z", "merged_at": null, "number": 68562, "repo": "nodejs/node", "title": "stream: remove abort listener in finished() cleanup"}

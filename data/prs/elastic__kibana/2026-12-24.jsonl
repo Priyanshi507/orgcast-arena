@@ -51,6 +51,7 @@
 {"author": "MadameSheema", "closed_at": null, "created_at": "2026-12-24T12:50:41Z", "merged_at": null, "number": 312826, "repo": "elastic/kibana", "title": "[Defend Workflows][Scout] Split the Scout EDR Real Fleet ECH job into three parallel jobs"}
 {"author": "CoenWarmer", "closed_at": null, "created_at": "2026-12-24T12:55:23Z", "merged_at": null, "number": 312827, "repo": "elastic/kibana", "title": "[Connector validation] Follow credential-gated spec sources in drift detection"}
 {"author": "loglapa", "closed_at": null, "created_at": "2026-12-24T12:56:45Z", "merged_at": null, "number": 312828, "repo": "elastic/kibana", "title": "[Lens] Preserve heatmap aggregation order when saving dashboards"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-24T12:56:45Z", "merged_at": null, "number": 312829, "repo": "elastic/kibana", "title": "[Lens] Preserve partition metric references and ES|QL mosaic breakdowns on reload"}
 {"author": "loglapa", "closed_at": null, "created_at": "2026-12-24T12:56:46Z", "merged_at": null, "number": 312830, "repo": "elastic/kibana", "title": "[Lens] Validate comparison palettes and preserve reversed colors on metric charts"}
 {"author": "SoniaSanzV", "closed_at": null, "created_at": "2026-12-24T13:12:38Z", "merged_at": null, "number": 312831, "repo": "elastic/kibana", "title": "[Search boost] Address flyouts design feedback"}
 {"author": "loglapa", "closed_at": null, "created_at": "2026-12-24T13:28:39Z", "merged_at": null, "number": 312832, "repo": "elastic/kibana", "title": "[APM] Require a known Elastic agent for the mixed instrumentation warning"}
@@ -69,3 +70,4 @@
 {"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-24T15:55:05Z", "merged_at": null, "number": 312850, "repo": "elastic/kibana", "title": "Update dependency @elastic/monaco-esql to v4.51.0 (main)"}
 {"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-24T15:57:39Z", "merged_at": null, "number": 312851, "repo": "elastic/kibana", "title": "Update dependency react-dropzone to v20.2.1 (main)"}
 {"author": "diogoplima", "closed_at": null, "created_at": "2026-12-24T16:39:21Z", "merged_at": null, "number": 312852, "repo": "elastic/kibana", "title": "[Nightshift] Show decisions on proposed actions in the investigation chat"}
+{"author": "andrimal", "closed_at": null, "created_at": "2026-12-24T16:52:30Z", "merged_at": null, "number": 312853, "repo": "elastic/kibana", "title": "[Lens as code] Fix the version shown for datatable progress bars in the API docs"}

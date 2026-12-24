@@ -10,3 +10,4 @@
 {"author": "divyani-22", "closed_at": "2026-12-24T09:40:42Z", "created_at": "2026-12-24T09:19:59Z", "merged_at": null, "number": 3952, "repo": "Project-HAMi/HAMi", "title": "fix(tecorigin): check UUID before capacity in Fit"}
 {"author": "xieliii", "closed_at": "2026-12-24T10:01:51Z", "created_at": "2026-12-24T09:44:42Z", "merged_at": null, "number": 3953, "repo": "Project-HAMi/HAMi", "title": "fix(enflame): check vGCU memory quotas in MiB at admission and scheduling"}
 {"author": "ymasgit", "closed_at": "2026-12-24T16:07:24Z", "created_at": "2026-12-24T11:48:48Z", "merged_at": "2026-12-24T16:07:24Z", "number": 3955, "repo": "Project-HAMi/HAMi", "title": "fix(device): treat an empty node device annotation as an empty device list"}
+{"author": "Samar-Singla", "closed_at": null, "created_at": "2026-12-24T14:23:39Z", "merged_at": null, "number": 3956, "repo": "Project-HAMi/HAMi", "title": "fix(scheduler): count GPU reservations in superpod capacity"}
