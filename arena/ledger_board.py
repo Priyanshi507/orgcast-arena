@@ -7,7 +7,7 @@ from statistics import median
 
 from .ledger import Ledger, SIGNATURES, capped
 
-AGENTS = sorted({a for a, _, _ in SIGNATURES.values()})
+AGENTS = sorted({a for a, _, _ in SIGNATURES.values()} - {"human"})
 
 
 def wilson(k, n, z=1.96):
@@ -30,8 +30,10 @@ def rows(ledger):
         reverts = (ledger.load(day, "revert-30d.json") or {}).get("results", {})
         fixes = (ledger.load(day, "fix-30d.json") or {}).get("results", {})
         kept = []
-        for agent in sorted({r["agent"] for r in cohort["pull_requests"]}):
+        for agent in sorted({r["agent"] for r in cohort["pull_requests"]} - {"human"}):
             kept += capped([r for r in cohort["pull_requests"] if r["agent"] == agent])
+        counted = {r["id"] for r in kept}
+        kept += [r for r in cohort["pull_requests"] if r["agent"] == "human" and r.get("control_for") in counted]
         for r in kept:
             m = merges.get(r["id"])
             out.append({**r, "day": day, "merge": m, "revert": reverts.get(r["id"]), "fix": fixes.get(r["id"])})
@@ -41,7 +43,7 @@ def rows(ledger):
 def summarize(all_rows):
     agents = {}
     for agent in AGENTS + ["all agents"]:
-        rs = all_rows if agent == "all agents" else [r for r in all_rows if r["agent"] == agent]
+        rs = [r for r in all_rows if r["agent"] != "human"] if agent == "all agents" else [r for r in all_rows if r["agent"] == agent]
         scored = [r for r in rs if r["merge"] and r["merge"].get("confirmed") and r["merge"]["outcome"] != "gone"]
         merged = [r for r in scored if r["merge"]["outcome"] == "merged"]
         known_self = [r for r in merged if r["merge"].get("self_merged") is not None]
@@ -88,12 +90,37 @@ def forecast_scores(ledger):
             "brier_always_50": 0.25, "auc": None if a is None else round(a, 4)}
 
 
+def matched(all_rows):
+    """Agent pull requests against their paired human pull requests from the same repository (Ledger 0.4).
+    Only pairs where both sides are scored count, so each difference compares like with like."""
+    def ok(r):
+        return r and r["merge"] and r["merge"].get("confirmed") and r["merge"]["outcome"] != "gone"
+    by_id = {r["id"]: r for r in all_rows}
+    pairs = [(by_id[c["control_for"]], c) for c in all_rows
+             if c["agent"] == "human" and c.get("control_for") in by_id and ok(c) and ok(by_id[c["control_for"]])]
+    if not pairs:
+        return None
+    def share(side, test, keep=lambda a, h: True):
+        sel = [(a, h) for a, h in pairs if keep(a, h)]
+        return wilson(sum(test(p[side]) for p in sel), len(sel))
+    merged = lambda r: r["merge"]["outcome"] == "merged"
+    both_merged = lambda a, h: merged(a) and merged(h)
+    return {
+        "pairs": len(pairs),
+        "same_day_pairs": sum(h.get("control_window") == "same-day" for _, h in pairs),
+        "same_author_pairs": sum(bool(h.get("same_author")) for _, h in pairs),
+        "merged_14d": {"agent": share(0, merged), "human": share(1, merged)},
+        "reviewed_by_other_when_both_merged": {"agent": share(0, lambda r: r["merge"]["reviewed_by_other"], both_merged),
+                                               "human": share(1, lambda r: r["merge"]["reviewed_by_other"], both_merged)},
+    }
+
+
 def build(root):
     data = {"forecasts": forecast_scores(Ledger(root))}
     for kind in ("cohorts", "retro"):
         led = Ledger(root, kind)
         rs = rows(led)
-        data[kind] = {"days": led.days(), "pull_requests": len(rs), "agents": summarize(rs)}
+        data[kind] = {"days": led.days(), "pull_requests": len(rs), "agents": summarize(rs), "matched": matched(rs)}
     return data
 
 
@@ -103,6 +130,16 @@ def _cell(v):
     if isinstance(v, dict):
         return f"{v['pct']}%<small> ({v['lo']}–{v['hi']}, n={v['n']})</small>"
     return html.escape(str(v))
+
+
+def _matched_line(m):
+    if not m:
+        return ("From 25 December 2026 (method 0.4) each sealed agent pull request is paired with a human pull request "
+                "from the same repository, opened the same day where possible, so agents can be compared with people "
+                "working in the same place. The first paired results come due 14 days later.")
+    a, h = m["merged_14d"]["agent"], m["merged_14d"]["human"]
+    return (f"Paired with human pull requests from the same repositories ({m['pairs']} pairs, {m['same_author_pairs']} by the same author): "
+            f"agent pull requests merged within 14 days {_cell(a)}, their human pairs {_cell(h)}.")
 
 
 def _forecast_line(f):
@@ -155,6 +192,7 @@ Check your own repository with the <a href="card.html">report card</a>, or add t
 <h2>Sealed in advance</h2>
 <p>{len(live['days'])} daily samples, {live['pull_requests']} pull requests. First 14-day results come due 14 days after the first sample.</p>
 {table(live)}
+<p>{_matched_line(live.get("matched"))}</p>
 <p>{_forecast_line(data["forecasts"])}</p>
 <h2>Retrospective</h2>
 <p>Same method run on earlier days, after the fact. Not sealed in advance, so treat as a first look. {len(retro['days'])} days, {retro['pull_requests']} pull requests.</p>

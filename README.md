@@ -15,7 +15,7 @@ Because each question is about something that has not happened yet, no model can
 
 ## OrgCast Ledger: what happens to AI-agent pull requests
 
-The arena forecasts 20 projects. The Ledger watches the whole of public GitHub. Every day it takes a sample of the previous day's pull requests that carry a coding agent's signature (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode), and seals it with the hash of its scoring method before anyone knows what will happen to them. Fourteen days later each one is scored: merged or not, reviewed by someone other than its author, merged by its own author. Thirty days after each merge it is checked for a revert.
+The arena forecasts 20 projects. The Ledger watches the whole of public GitHub. Every day it takes a sample of the previous day's pull requests that carry a coding agent's signature (Claude Code, Codex, Cursor, Copilot, Devin, OpenCode), and seals it with the hash of its scoring method before anyone knows what will happen to them. Fourteen days later each one is scored: merged or not, reviewed by someone other than its author, merged by its own author. Thirty days after each merge it is checked for a revert. From 25 December 2026 (method 0.4) each sampled agent pull request is sealed with a paired human pull request from the same repository, opened the same day where possible, so agents are compared with people working in the same place rather than with GitHub as a whole.
 
 Studies of agent code so far are one-off snapshots, and one of them showed that a single measurement choice can flip the verdict. Fixing the sample and the method first, and timestamping both on Bitcoin, removes that freedom.
 

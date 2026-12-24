@@ -21,7 +21,7 @@ from .config import opted_out
 from .github import GitHubError, _gh
 from .model import iso, parse_ts
 
-METHOD_VERSION = "0.3"
+METHOD_VERSION = "0.4"
 TARGET = 30
 MAX_WINDOWS = 5
 PER_SOURCE = 2  # at most this many per repository, and per human author, for each signature and day
@@ -41,6 +41,11 @@ SIGNATURES = {
     "opencode-branch": ("opencode", "head:opencode/", "branch:opencode/"),
 }
 BODY_MARKERS = ("generated with [claude code]", "generated with claude code")
+AGENT_SIGNATURES = list(SIGNATURES)
+AGENT_BRANCH_PREFIXES = ("claude/", "codex/", "cursor/", "copilot/", "opencode/")
+# Version 0.4: each sampled agent pull request is paired with a human pull request from the same repository.
+SIGNATURES["human-control"] = ("human", "", "control")
+_NOT_AGENT = " ".join(f"-head:{p}" for p in AGENT_BRANCH_PREFIXES) + " -author:app/devin-ai-integration -author:app/copilot-swe-agent"
 
 
 def _salt():
@@ -154,6 +159,49 @@ def sample_signature(day, signature, sealed_at, search_fn=search):
     return total, _pick(list(seen.values()), TARGET)
 
 
+def _control_candidates(repo, start, end, search_fn):
+    query = f"repo:{repo} is:pr is:public created:{start}..{end} {_NOT_AGENT}"
+    items = search_fn(query)["items"]
+    out = []
+    for it in items:
+        user = it.get("user") or {}
+        body = (it.get("body") or "").lower()
+        if not it.get("pull_request") or user.get("type") == "Bot" or any(m in body for m in BODY_MARKERS):
+            continue
+        out.append(it)
+    return out
+
+
+def pair_controls(day, agent_rows, sealed_at, search_fn=search):
+    """For each sampled agent pull request, one human pull request from the same repository: opened the same
+    day if there is one, otherwise in the six days before. The pick is fixed by a hash, so nobody chooses it."""
+    start = datetime.fromisoformat(day).date()
+    week = (start - timedelta(days=6)).isoformat(), (start - timedelta(days=1)).isoformat()
+    taken, out = set(), []
+    for r in sorted(agent_rows, key=lambda r: r["id"]):
+        if r.get("author_is_bot") and r["agent"] != "devin":
+            continue
+        try:
+            for window, (a, b) in (("same-day", (day, day)), ("week-before", week)):
+                pool = [it for it in _control_candidates(r["repo"], a, b, search_fn)
+                        if f"{r['repo']}#{it['number']}" not in taken and it["number"] != r["number"]]
+                if pool:
+                    break
+        except GitHubError as e:
+            print(f"ledger control for {r['id']}: {str(e)[:160]}")
+            continue
+        if not pool:
+            continue
+        pick = min(pool, key=lambda it: hashlib.sha256(f"{r['id']}|{it['number']}".encode()).hexdigest())
+        c = record(pick, "human-control", sealed_at)
+        if c is None:
+            continue
+        c.update({"control_for": r["id"], "control_window": window, "same_author": c["author"] == r["author"]})
+        taken.add(c["id"])
+        out.append(c)
+    return out
+
+
 def method_hash(root):
     return hashlib.sha256((Path(root) / "ledger" / "METHOD.md").read_bytes()).hexdigest()
 
@@ -184,7 +232,7 @@ class Ledger:
         if self.load(day, "cohort.json") is not None:
             return False
         rows, totals = [], {}
-        for sig in SIGNATURES:
+        for sig in AGENT_SIGNATURES:
             try:
                 totals[sig], picked = sample_signature(day, sig, now, search_fn)
             except GitHubError as e:
@@ -195,6 +243,9 @@ class Ledger:
         by_id = {}
         for r in rows:
             by_id.setdefault(r["id"], r)
+        if not self.retro:
+            for r in pair_controls(day, list(by_id.values()), now, search_fn):
+                by_id.setdefault(r["id"], r)
         cohort = {
             "day": day,
             "sealed_at": iso(now),
@@ -274,7 +325,9 @@ def score_merge(r, pull, reviews):
     author = (pull.get("user") or {}).get("login", "")
     head = ((pull.get("head") or {}).get("ref") or "")
     confirm = SIGNATURES[r["signature"]][2]
-    if confirm.startswith("branch:"):
+    if confirm == "control":
+        confirmed = not head.lower().startswith(AGENT_BRANCH_PREFIXES) and not r["body_marker"] and (pull.get("user") or {}).get("type") != "Bot"
+    elif confirm.startswith("branch:"):
         confirmed = head.lower().startswith(confirm.split(":", 1)[1])
     elif confirm.startswith("author:"):
         confirmed = author.lower() == confirm.split(":", 1)[1]

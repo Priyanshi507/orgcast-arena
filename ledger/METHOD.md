@@ -1,4 +1,4 @@
-# OrgCast Ledger method, version 0.3
+# OrgCast Ledger method, version 0.4
 
 This file is hashed into every sealed daily sample. A change to it is a new version and applies only to samples sealed after the change; earlier samples are always scored by the version they were sealed with.
 
@@ -28,6 +28,10 @@ For day D (UTC), sealed after D ends:
 4. Go through the candidates in order of `sha256(owner/repo#number)`, skipping any whose repository, or whose human author, already has 2 in that signature's sample, and keep the first 30. One busy account or repository therefore cannot stand in for everyone. A pull request found by two signatures is kept once, under the first in the table.
 
 The sample, the day's totals and this file's hash are written to `ledger/cohorts/D/cohort.json`, hashed with the forecasts into `SHA256SUMS`, committed, and timestamped on Bitcoin with OpenTimestamps.
+
+## Paired human pull requests (version 0.4)
+
+From version 0.4 (sealed from 25 December 2026), each sampled agent pull request, except bot-authored ones other than Devin, is paired with one human pull request from the same public repository, sealed in the same sample under the signature `human-control` (agent `human`). Candidates come from a search of that repository for pull requests opened on day D, or, if there are none, in the six days before D, leaving out branches named `claude/`, `codex/`, `cursor/`, `copilot/` or `opencode/`, the Devin and Copilot agent accounts, bot accounts and descriptions with the Claude Code line. The pick is the candidate with the lowest `sha256(agent id|candidate number)`, and no human pull request is used twice in a day. Each pair records `control_for`, `control_window` (`same-day` or `week-before`) and whether both have the same author. Pairs are scored by the same rules as everything else; a human pull request counts as confirmed at scoring when its branch carries no agent prefix and its author is not a bot. Agent work without a signature can still be among the human pull requests, so differences are a lower bound. Paired figures compare only pairs where both sides were scored, and are reported beside the per-agent figures, never mixed into them. Samples sealed before 0.4 have no pairs.
 
 ## Forecasts sealed with each sample
 

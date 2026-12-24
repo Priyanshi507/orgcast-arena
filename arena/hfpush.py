@@ -44,7 +44,8 @@ def flat(root):
             reverts = (led.load(day, "revert-30d.json") or {}).get("results", {})
             fixes = (led.load(day, "fix-30d.json") or {}).get("results", {})
             prs = led.load(day, "cohort.json")["pull_requests"]
-            kept = {x["id"] for a in {p["agent"] for p in prs} for x in capped([p for p in prs if p["agent"] == a])}
+            kept = {x["id"] for a in {p["agent"] for p in prs} - {"human"} for x in capped([p for p in prs if p["agent"] == a])}
+            kept |= {p["id"] for p in prs if p["agent"] == "human" and p.get("control_for") in kept}
             for r in prs:
                 m, v = merges.get(r["id"]) or {}, reverts.get(r["id"]) or {}
                 row = {"day": day, "sealed_in_advance": kind == "cohorts", "id": r["id"], "repo": r["repo"],
@@ -52,7 +53,8 @@ def flat(root):
                        "created_at": r["created_at"], "author_hash": r["author"], "author_is_bot": r["author_is_bot"],
                        "author_association": r.get("author_association"), "draft": r.get("draft"),
                        "state_at_seal": r["state_at_seal"], "scored_14d": bool(m),
-                       "counted": r["id"] in kept}
+                       "counted": r["id"] in kept, "control_for": r.get("control_for"),
+                       "control_window": r.get("control_window"), "same_author": r.get("same_author")}
                 row.update({k: m.get(k) for k in FIELDS})
                 row["reverted_30d"] = v.get("reverted")
                 fx = fixes.get(r["id"]) or {}

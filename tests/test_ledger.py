@@ -168,7 +168,12 @@ class LedgerTest(unittest.TestCase):
         docs.mkdir()
         ledger_board.write(self.root, docs, "now")
         self.assertIn("OrgCast Ledger", (docs / "ledger.html").read_text())
-        self.assertEqual(json.loads((docs / "ledger.json").read_text())["cohorts"]["pull_requests"], n - 2)
+        published = json.loads((docs / "ledger.json").read_text())["cohorts"]
+        self.assertEqual(published["pull_requests"], len(ledger_board.rows(L)))
+        self.assertLess(published["pull_requests"], n)
+        self.assertNotIn("human", published["agents"])
+        self.assertIsNotNone(published["matched"])
+        self.assertGreater(published["matched"]["pairs"], 0)
 
     def test_forecasts_are_sealed_and_learn_from_past(self):
         search, _ = fake_search()
@@ -211,3 +216,18 @@ class LedgerTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ControlTest(unittest.TestCase):
+    def test_each_agent_pull_request_gets_one_human_pair_from_its_repository(self):
+        def search(query, per_page=100, page=1):
+            assert "-head:claude/" in query and "repo:o/r" in query
+            if "created:2026-12-20..2026-12-20" in query:
+                return {"items": [item(7), item(8, kind="Bot"), item(9, body="Generated with Claude Code")]}
+            return {"items": [item(3)]}
+        agents = [{"id": "o/r#1", "repo": "o/r", "number": 1, "agent": "codex", "author": "x", "author_is_bot": False},
+                  {"id": "o/r#2", "repo": "o/r", "number": 2, "agent": "codex", "author": "y", "author_is_bot": False}]
+        got = ledger.pair_controls("2026-12-20", agents, NOW, search)
+        self.assertEqual([(c["control_for"], c["number"], c["control_window"]) for c in got],
+                         [("o/r#1", 7, "same-day"), ("o/r#2", 3, "week-before")])
+        self.assertTrue(all(c["agent"] == "human" and c["signature"] == "human-control" for c in got))
