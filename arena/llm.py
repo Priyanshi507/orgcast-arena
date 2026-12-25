@@ -63,6 +63,8 @@ def entrant_name(model):
     return "llm-" + re.sub(r"[^a-z0-9.-]+", "-", provider(model)[1].split("/")[-1].lower()).strip("-")
 
 
+RETRIES = 3
+RATE_WAIT = 30
 FREE_MODELS = "groq:openai/gpt-oss-120b,groq:openai/gpt-oss-20b,groq:qwen/qwen3.8-27b,gemini:gemini-3.1-flash-lite"
 
 
@@ -88,11 +90,24 @@ def forecast(round_, anchors, record, model, key, post=None, max_calls=25, log=p
         )
         prompt = PROMPT.format(repo=repo, resolve_at=round_["resolve_at"], items=items)
         calls += 1
-        try:
-            reply = post(model, prompt, key) if post else (_post_any(model, prompt, key) if isinstance(key, dict) else _post(model, prompt, key))
-        except Exception as e:  # one project's failure, a rate limit included, must not cost the round
-            log(f"{model}: {repo} failed: {str(e)[:120]}")
-            time.sleep(5)
+        reply = None
+        for attempt in range(RETRIES + 1):
+            try:
+                reply = post(model, prompt, key) if post else (_post_any(model, prompt, key) if isinstance(key, dict) else _post(model, prompt, key))
+                break
+            except Exception as e:  # one project's failure must not cost the round
+                name = type(e).__name__
+                if name == "DailyCapReached":
+                    log(f"{model}: daily limit reached at {repo}; later projects skipped")
+                    return out
+                if name == "RateLimited" and attempt < RETRIES:
+                    # Free tiers limit tokens per minute; waiting out the minute lets the project through.
+                    time.sleep(RATE_WAIT * (attempt + 1))
+                    continue
+                log(f"{model}: {repo} failed: {str(e)[:300]}")
+                time.sleep(5)
+                break
+        if reply is None:
             continue
         got = parse_reply(reply, {q["number"] for q in qs})
         for q in qs:

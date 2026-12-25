@@ -23,9 +23,23 @@ def months(rows):
 
 
 def month_table(rows, month):
+    """Ranked on the questions every entrant answered, so a model that skipped hard projects gains nothing;
+    each entrant's coverage and score on all its own answers are shown beside it."""
     mine = [r for r in rows if r["day"].startswith(month)]
-    return {"month": month, "rounds": len({r["day"] for r in mine}), "questions": len({r["id"] for r in mine}),
-            "entrants": leaderboard(mine)} if mine else None
+    if not mine:
+        return None
+    total = {r["id"] for r in mine}
+    entrants = sorted({r["entrant"] for r in mine})
+    shared = set(total)
+    for e in entrants:
+        shared &= {r["id"] for r in mine if r["entrant"] == e}
+    table = leaderboard([r for r in mine if r["id"] in shared]) if shared else []
+    own = {t["entrant"]: t for t in leaderboard(mine)}
+    for t in table:
+        t["answered"] = own[t["entrant"]]["questions"]
+        t["brier_all_answered"] = own[t["entrant"]]["brier"]
+    return {"month": month, "rounds": len({r["day"] for r in mine}), "questions": len(total),
+            "shared_questions": len(shared), "entrants": table}
 
 
 def export_month(rounds, store, month, out_dir):
@@ -77,11 +91,12 @@ def write(rounds, store, root, docs, now_iso):
 
 def _table(t):
     body = "\n".join(
-        f"<tr><td>{i}</td><td>{html.escape(e['entrant'])}</td><td>{e['questions']}</td><td>{e['brier']:.3f}</td>"
+        f"<tr><td>{i}</td><td>{html.escape(e['entrant'])}</td><td>{e['answered']} of {t['questions']}</td><td>{e['brier']:.3f}</td>"
         f"<td>{_auc_cell(e['auc'])}</td><td>{_gain_cell(e['vs_reference'])}</td></tr>"
         for i, e in enumerate(t["entrants"], 1))
-    return (f"<h2>{html.escape(t['month'])}</h2><p class=\"muted\">{t['rounds']} rounds, {t['questions']} questions.</p>"
-            "<table><thead><tr><th>#</th><th>Entrant</th><th>Questions</th><th>Brier</th><th>AUC</th>"
+    return (f"<h2>{html.escape(t['month'])}</h2><p class=\"muted\">{t['rounds']} rounds, {t['questions']} questions. "
+            f"Ranked on the {t['shared_questions']} questions every entrant answered.</p>"
+            "<table><thead><tr><th>#</th><th>Entrant</th><th>Answered</th><th>Brier (shared)</th><th>AUC (shared)</th>"
             "<th>Gain over author history (95% interval)</th></tr></thead><tbody>\n" + body + "\n</tbody></table>")
 
 

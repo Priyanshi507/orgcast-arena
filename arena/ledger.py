@@ -21,7 +21,7 @@ from .config import opted_out
 from .github import GitHubError, _gh
 from .model import iso, parse_ts
 
-METHOD_VERSION = "0.4"
+METHOD_VERSION = "0.4.1"
 TARGET = 30
 MAX_WINDOWS = 5
 PER_SOURCE = 2  # at most this many per repository, and per human author, for each signature and day

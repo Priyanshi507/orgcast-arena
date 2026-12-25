@@ -288,9 +288,31 @@ class BenchmarkTest(unittest.TestCase):
                 rows.append({"day": "2027-01-0" + str(1 + i % 3), "id": f"o/r{i % 4}#{i}@d", "repo": f"o/r{i % 4}",
                              "entrant": e, "p": p, "o": i % 2 == 0})
         t = benchmark.month_table(rows, "2027-01")
-        self.assertEqual((t["rounds"], t["questions"]), (3, 30))
+        self.assertEqual((t["rounds"], t["questions"], t["shared_questions"]), (3, 30, 30))
         self.assertEqual(t["entrants"][0]["entrant"], "llm-x")
+        partial = [r for r in rows if not (r["entrant"] == "llm-x" and r["repo"] == "o/r0")]
+        t2 = benchmark.month_table(partial, "2027-01")
+        self.assertEqual(t2["shared_questions"], 22)
+        x = next(e for e in t2["entrants"] if e["entrant"] == "llm-x")
+        self.assertEqual((x["answered"], x["questions"]), (22, 22))
         self.assertIsNone(benchmark.month_table(rows, "2027-02"))
         page = benchmark.render([t], {"2027-01": 30}, "now")
         self.assertIn("llm-x", page)
         self.assertIn("2027-01.jsonl.gz", page)
+
+
+def test_rate_limited_projects_are_retried_not_dropped(monkeypatch):
+    import json as _json
+    from arena import llm
+    from arena.modeltest import RateLimited
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    rnd = {"resolve_at": "2027-01-02T00:00:00Z", "questions": [{"id": "a#1@d", "repo": "a", "number": 1, "title": "t", "author": "x"}]}
+    tries = []
+
+    def post(model, prompt, key):
+        tries.append(1)
+        if len(tries) < 3:
+            raise RateLimited("tokens per minute")
+        return _json.dumps({"1": 0.6})
+    assert llm.forecast(rnd, {"a#1@d": 0.5}, {"a#1@d": (1, 2)}, "groq:m", {"groq": "k"}, post=post, log=lambda m: None) == {"a#1@d": 0.6}
+    assert len(tries) == 3

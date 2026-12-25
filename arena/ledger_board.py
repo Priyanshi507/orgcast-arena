@@ -134,11 +134,13 @@ def _cell(v):
 
 def _matched_line(m):
     if not m:
-        return ("From 25 December 2026 (method 0.4) each sealed agent pull request is paired with a human pull request "
-                "from the same repository, opened the same day where possible, so agents can be compared with people "
-                "working in the same place. The first paired results come due 14 days later.")
+        return ("From the sample of 24 December 2026 (method 0.4), each sealed agent pull request is paired, where one exists, "
+                "with a human pull request from the same repository, opened the same day where possible. Many have none, "
+                "because most agent pull requests are in personal repositories where every pull request carries an agent's "
+                "signature; in the first sample 97 of 210 got a pair. The first paired results come due 14 days later.")
     a, h = m["merged_14d"]["agent"], m["merged_14d"]["human"]
-    return (f"Paired with human pull requests from the same repositories ({m['pairs']} pairs, {m['same_author_pairs']} by the same author): "
+    return (f"Paired with human pull requests from the same repositories ({m['pairs']} pairs, {m['same_author_pairs']} by the same author; "
+            f"only repositories where people also work without an agent): "
             f"agent pull requests merged within 14 days {_cell(a)}, their human pairs {_cell(h)}.")
 
 
