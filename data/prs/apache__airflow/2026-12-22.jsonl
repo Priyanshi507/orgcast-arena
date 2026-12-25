@@ -6,7 +6,7 @@
 {"author": "ferruzzi", "closed_at": "2026-12-22T01:18:31Z", "created_at": "2026-12-22T01:17:54Z", "merged_at": null, "number": 79575, "repo": "apache/airflow", "title": "Replace EMR Serverless wait loops with custom waiters"}
 {"author": "ferruzzi", "closed_at": "2026-12-22T21:03:22Z", "created_at": "2026-12-22T01:21:13Z", "merged_at": null, "number": 79576, "repo": "apache/airflow", "title": "Replace DataZone wait loops with custom waiters"}
 {"author": "ferruzzi", "closed_at": "2026-12-22T21:02:44Z", "created_at": "2026-12-22T01:24:47Z", "merged_at": null, "number": 79577, "repo": "apache/airflow", "title": "Replace EMR Serverless wait loops with custom waiters"}
-{"author": "Lee-W", "closed_at": null, "created_at": "2026-12-22T01:46:27Z", "merged_at": null, "number": 79578, "repo": "apache/airflow", "title": "Limit LLMSQLQueryOperator SQL to the tables it is given"}
+{"author": "Lee-W", "closed_at": null, "created_at": "2026-12-22T01:46:27Z", "merged_at": null, "number": 79578, "repo": "apache/airflow", "title": "Warn when LLMSQLQueryOperator SQL references undeclared tables"}
 {"author": "Subham-KRLX", "closed_at": null, "created_at": "2026-12-22T03:09:26Z", "merged_at": null, "number": 79580, "repo": "apache/airflow", "title": "Reject null values in default pool updates"}
 {"author": "prateeknitcse", "closed_at": null, "created_at": "2026-12-22T04:08:01Z", "merged_at": null, "number": 79581, "repo": "apache/airflow", "title": "Map callback /run 409 running conflict to TaskAlreadyRunningError"}
 {"author": "anujmalhotra17", "closed_at": null, "created_at": "2026-12-22T04:11:35Z", "merged_at": null, "number": 79582, "repo": "apache/airflow", "title": "Fix max_id_key for BigQuery tables that require a partition filter"}

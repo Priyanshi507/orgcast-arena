@@ -1,15 +1,15 @@
 {"author": "DennisGarvey", "closed_at": null, "created_at": "2026-12-23T00:00:04Z", "merged_at": null, "number": 199560, "repo": "home-assistant/core", "title": "Add Fleet Telemetry streaming foundation and lock support to Tessie"}
-{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-23T01:48:56Z", "merged_at": null, "number": 199563, "repo": "home-assistant/core", "title": "Update PyYAML to 6.0.5"}
-{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-23T01:49:09Z", "merged_at": null, "number": 199564, "repo": "home-assistant/core", "title": "Update tqdm to 4.70.2"}
+{"author": "renovate[bot]", "closed_at": "2026-12-25T08:33:28Z", "created_at": "2026-12-23T01:48:56Z", "merged_at": "2026-12-25T08:33:28Z", "number": 199563, "repo": "home-assistant/core", "title": "Update PyYAML to 6.0.5"}
+{"author": "renovate[bot]", "closed_at": "2026-12-25T08:33:39Z", "created_at": "2026-12-23T01:49:09Z", "merged_at": "2026-12-25T08:33:38Z", "number": 199564, "repo": "home-assistant/core", "title": "Update tqdm to 4.70.2"}
 {"author": "derekcentrico", "closed_at": null, "created_at": "2026-12-23T02:02:21Z", "merged_at": null, "number": 199565, "repo": "home-assistant/core", "title": "Raise HomeAssistantError when a HomeKit Device write fails"}
 {"author": "sdunster", "closed_at": null, "created_at": "2026-12-23T02:20:32Z", "merged_at": null, "number": 199566, "repo": "home-assistant/core", "title": "Add diagnostics to Dynalite"}
 {"author": "sdunster", "closed_at": "2026-12-23T21:44:49Z", "created_at": "2026-12-23T02:20:38Z", "merged_at": "2026-12-23T21:44:48Z", "number": 199567, "repo": "home-assistant/core", "title": "Fix the type of DynaliteBridge.waiting_devices"}
 {"author": "DennisGarvey", "closed_at": null, "created_at": "2026-12-23T03:03:22Z", "merged_at": null, "number": 199569, "repo": "home-assistant/core", "title": "Fix tesla_fleet_api logger name in tessie and tesla_fleet manifests"}
-{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-23T03:06:44Z", "merged_at": null, "number": 199570, "repo": "home-assistant/core", "title": "Update types stubs"}
+{"author": "renovate[bot]", "closed_at": "2026-12-25T08:18:28Z", "created_at": "2026-12-23T03:06:44Z", "merged_at": "2026-12-25T08:18:28Z", "number": 199570, "repo": "home-assistant/core", "title": "Update types stubs"}
 {"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-23T03:07:00Z", "merged_at": null, "number": 199571, "repo": "home-assistant/core", "title": "Update audioop-lts to 0.3.1"}
 {"author": "mdjnewman", "closed_at": null, "created_at": "2026-12-23T03:27:56Z", "merged_at": null, "number": 199572, "repo": "home-assistant/core", "title": "Support HTTPS-only gateways in Rainforest Eagle"}
 {"author": "balloob", "closed_at": null, "created_at": "2026-12-23T04:28:34Z", "merged_at": null, "number": 199575, "repo": "home-assistant/core", "title": "Record the owner of Store files"}
-{"author": "mezz64", "closed_at": null, "created_at": "2026-12-23T04:48:57Z", "merged_at": null, "number": 199576, "repo": "home-assistant/core", "title": "Bump pyHik to 0.5.2"}
+{"author": "mezz64", "closed_at": "2026-12-25T08:20:43Z", "created_at": "2026-12-23T04:48:57Z", "merged_at": "2026-12-25T08:20:43Z", "number": 199576, "repo": "home-assistant/core", "title": "Bump pyHik to 0.5.2"}
 {"author": "Bre77", "closed_at": "2026-12-23T07:18:52Z", "created_at": "2026-12-23T04:52:27Z", "merged_at": "2026-12-23T07:18:52Z", "number": 199577, "repo": "home-assistant/core", "title": "Bump tesla-fleet-api to 1.28.0"}
 {"author": "balloob", "closed_at": "2026-12-23T07:16:48Z", "created_at": "2026-12-23T05:36:27Z", "merged_at": "2026-12-23T07:16:47Z", "number": 199580, "repo": "home-assistant/core", "title": "Fix Tado config flow rate limit abort after showing progress"}
 {"author": "tomer-w", "closed_at": null, "created_at": "2026-12-23T05:37:32Z", "merged_at": null, "number": 199581, "repo": "home-assistant/core", "title": "Bump victron-mqtt to 2026.12.11"}
@@ -27,7 +27,7 @@
 {"author": "EReaso", "closed_at": null, "created_at": "2026-12-23T08:15:39Z", "merged_at": null, "number": 199594, "repo": "home-assistant/core", "title": "Add Google Wifi base entity class"}
 {"author": "Macleykun", "closed_at": null, "created_at": "2026-12-23T08:18:02Z", "merged_at": null, "number": 199595, "repo": "home-assistant/core", "title": "Add live streaming for Ring cameras to HomeKit Bridge"}
 {"author": "Bre77", "closed_at": null, "created_at": "2026-12-23T08:27:00Z", "merged_at": null, "number": 199596, "repo": "home-assistant/core", "title": "Fix Teslemetry local control repair timing and off-network guidance"}
-{"author": "RaHehl", "closed_at": null, "created_at": "2026-12-23T08:55:18Z", "merged_at": null, "number": 199597, "repo": "home-assistant/core", "title": "Fix UniFi Protect devices missing when adopted during an outage"}
+{"author": "RaHehl", "closed_at": "2026-12-25T09:01:19Z", "created_at": "2026-12-23T08:55:18Z", "merged_at": "2026-12-25T09:01:19Z", "number": 199597, "repo": "home-assistant/core", "title": "Fix UniFi Protect devices missing when adopted during an outage"}
 {"author": "timmo001", "closed_at": null, "created_at": "2026-12-23T10:01:53Z", "merged_at": null, "number": 199600, "repo": "home-assistant/core", "title": "Drop unused network connections from System Bridge data"}
 {"author": "AlCalzone", "closed_at": null, "created_at": "2026-12-23T10:28:47Z", "merged_at": null, "number": 199601, "repo": "home-assistant/core", "title": "Add wallbox switches to E3/DC"}
 {"author": "justanotherariel", "closed_at": null, "created_at": "2026-12-23T10:31:29Z", "merged_at": null, "number": 199602, "repo": "home-assistant/core", "title": "Add the core team as code owner of core tests and common strings"}
@@ -45,12 +45,12 @@
 {"author": "edenhaus", "closed_at": null, "created_at": "2026-12-23T13:12:36Z", "merged_at": null, "number": 199644, "repo": "home-assistant/core", "title": "Add WebRTC re-offer support to cameras"}
 {"author": "CatalinGB", "closed_at": null, "created_at": "2026-12-23T13:13:52Z", "merged_at": null, "number": 199645, "repo": "home-assistant/core", "title": "Fix MikroTik SSL certificate verification"}
 {"author": "CatalinGB", "closed_at": null, "created_at": "2026-12-23T13:14:18Z", "merged_at": null, "number": 199646, "repo": "home-assistant/core", "title": "Allow trusting a custom CA certificate for MikroTik"}
-{"author": "mdluhosch", "closed_at": null, "created_at": "2026-12-23T13:19:56Z", "merged_at": null, "number": 199647, "repo": "home-assistant/core", "title": "Bump theben-conexa-smgw to 0.4.7"}
+{"author": "mdluhosch", "closed_at": "2026-12-25T08:21:13Z", "created_at": "2026-12-23T13:19:56Z", "merged_at": "2026-12-25T08:21:13Z", "number": 199647, "repo": "home-assistant/core", "title": "Bump theben-conexa-smgw to 0.4.7"}
 {"author": "agners", "closed_at": "2026-12-23T15:19:50Z", "created_at": "2026-12-23T13:39:55Z", "merged_at": "2026-12-23T15:19:50Z", "number": 199648, "repo": "home-assistant/core", "title": "Bump securetar to 2026.12.1"}
 {"author": "balloob", "closed_at": null, "created_at": "2026-12-23T13:49:20Z", "merged_at": null, "number": 199649, "repo": "home-assistant/core", "title": "Restore the selected Image Collection photo on startup"}
-{"author": "kristbaum", "closed_at": null, "created_at": "2026-12-23T14:02:40Z", "merged_at": null, "number": 199651, "repo": "home-assistant/core", "title": "Bump aioubus to 0.7.0"}
+{"author": "kristbaum", "closed_at": "2026-12-25T08:23:27Z", "created_at": "2026-12-23T14:02:40Z", "merged_at": "2026-12-25T08:23:27Z", "number": 199651, "repo": "home-assistant/core", "title": "Bump aioubus to 0.7.0"}
 {"author": "gjohansson-ST", "closed_at": null, "created_at": "2026-12-23T14:19:43Z", "merged_at": null, "number": 199653, "repo": "home-assistant/core", "title": "Allow removing System Monitor resources imported from YAML"}
-{"author": "mkmer", "closed_at": null, "created_at": "2026-12-23T14:35:06Z", "merged_at": null, "number": 199655, "repo": "home-assistant/core", "title": "Bump AIOSomecomfort to 0.0.40"}
+{"author": "mkmer", "closed_at": "2026-12-25T08:23:59Z", "created_at": "2026-12-23T14:35:06Z", "merged_at": "2026-12-25T08:23:59Z", "number": 199655, "repo": "home-assistant/core", "title": "Bump AIOSomecomfort to 0.0.40"}
 {"author": "mnordseth", "closed_at": null, "created_at": "2026-12-23T15:01:15Z", "merged_at": null, "number": 199656, "repo": "home-assistant/core", "title": "Add error sensor to Touchline"}
 {"author": "mkmer", "closed_at": null, "created_at": "2026-12-23T15:01:28Z", "merged_at": null, "number": 199657, "repo": "home-assistant/core", "title": "Add retry before declaring invalid password in Honeywell."}
 {"author": "timmo001", "closed_at": null, "created_at": "2026-12-23T15:20:35Z", "merged_at": null, "number": 199658, "repo": "home-assistant/core", "title": "Fix missing Honeywell Lyric sensors when a reading is 0"}
@@ -73,7 +73,7 @@
 {"author": "luimnae", "closed_at": null, "created_at": "2026-12-23T17:53:15Z", "merged_at": null, "number": 199677, "repo": "home-assistant/core", "title": "Fix playing local media with special characters in the name"}
 {"author": "zivgin", "closed_at": null, "created_at": "2026-12-23T18:36:39Z", "merged_at": null, "number": 199681, "repo": "home-assistant/core", "title": "Skip Elvia history years before the contract started"}
 {"author": "abmantis", "closed_at": "2026-12-23T20:03:06Z", "created_at": "2026-12-23T18:44:40Z", "merged_at": "2026-12-23T20:03:06Z", "number": 199682, "repo": "home-assistant/core", "title": "Keep reconfigured values in infrared config flow test duplicates"}
-{"author": "zivgin", "closed_at": null, "created_at": "2026-12-23T18:50:27Z", "merged_at": null, "number": 199683, "repo": "home-assistant/core", "title": "Handle combined Hikvision detection targets"}
+{"author": "zivgin", "closed_at": "2026-12-25T08:01:16Z", "created_at": "2026-12-23T18:50:27Z", "merged_at": null, "number": 199683, "repo": "home-assistant/core", "title": "Handle combined Hikvision detection targets"}
 {"author": "justanotherariel", "closed_at": "2026-12-23T19:43:25Z", "created_at": "2026-12-23T19:37:37Z", "merged_at": "2026-12-23T19:43:25Z", "number": 199685, "repo": "home-assistant/core", "title": "Correct casing of code owner GitHub usernames"}
 {"author": "raman325", "closed_at": null, "created_at": "2026-12-23T20:28:52Z", "merged_at": null, "number": 199687, "repo": "home-assistant/core", "title": "Keep the reauth repair issue when a config entry reload is cancelled"}
 {"author": "Ernst79", "closed_at": null, "created_at": "2026-12-23T20:44:00Z", "merged_at": null, "number": 199689, "repo": "home-assistant/core", "title": "Bump xiaomi-ble to 1.25.1"}
@@ -84,7 +84,7 @@
 {"author": "andriijas", "closed_at": null, "created_at": "2026-12-23T21:15:12Z", "merged_at": null, "number": 199696, "repo": "home-assistant/core", "title": "Add observer diagnostic sensors to Sun"}
 {"author": "lboue", "closed_at": null, "created_at": "2026-12-23T21:15:18Z", "merged_at": null, "number": 199697, "repo": "home-assistant/core", "title": "Identify Matter devices by UniqueID instead of serial number"}
 {"author": "Miggets7", "closed_at": null, "created_at": "2026-12-23T21:17:08Z", "merged_at": null, "number": 199698, "repo": "home-assistant/core", "title": "Bump earn-e-p1 to 0.6.0"}
-{"author": "darkrain-nl", "closed_at": null, "created_at": "2026-12-23T21:19:29Z", "merged_at": null, "number": 199699, "repo": "home-assistant/core", "title": "Bump sofar-modbus to 0.35.1"}
+{"author": "darkrain-nl", "closed_at": "2026-12-25T08:24:23Z", "created_at": "2026-12-23T21:19:29Z", "merged_at": "2026-12-25T08:24:23Z", "number": 199699, "repo": "home-assistant/core", "title": "Bump sofar-modbus to 0.35.1"}
 {"author": "otuf", "closed_at": null, "created_at": "2026-12-23T21:24:06Z", "merged_at": null, "number": 199700, "repo": "home-assistant/core", "title": "Apply entity customization to restored states"}
 {"author": "Ernst79", "closed_at": null, "created_at": "2026-12-23T21:36:34Z", "merged_at": null, "number": 199701, "repo": "home-assistant/core", "title": "Add CO2 sensor to xiaomi-ble"}
 {"author": "otuf", "closed_at": null, "created_at": "2026-12-23T21:52:48Z", "merged_at": null, "number": 199702, "repo": "home-assistant/core", "title": "Reject Nintendo playtime limits that are not multiples of 15"}

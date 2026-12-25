@@ -18,7 +18,7 @@
 {"author": "kripticni", "closed_at": "2026-12-24T17:40:01Z", "created_at": "2026-12-24T17:27:10Z", "merged_at": null, "number": 168168, "repo": "rust-lang/rust", "title": "Handle thread spawn failures gracefully"}
 {"author": "0xdeafbeef", "closed_at": null, "created_at": "2026-12-24T17:44:40Z", "merged_at": null, "number": 168169, "repo": "rust-lang/rust", "title": "rustc_borrowck: avoid map allocations for single-body functions"}
 {"author": "estebank", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-24T18:38:52Z", "merged_at": "2026-12-25T00:44:15Z", "number": 168170, "repo": "rust-lang/rust", "title": "[tiny] Reword label to use commas instead of \"fake\" em-dash `--`"}
-{"author": "saethlin", "closed_at": null, "created_at": "2026-12-24T18:39:00Z", "merged_at": null, "number": 168171, "repo": "rust-lang/rust", "title": "Retry configure to mitigate mingw flaking"}
+{"author": "saethlin", "closed_at": "2026-12-25T13:00:57Z", "created_at": "2026-12-24T18:39:00Z", "merged_at": "2026-12-25T13:00:57Z", "number": 168171, "repo": "rust-lang/rust", "title": "Retry configure to mitigate mingw flaking"}
 {"author": "estebank", "closed_at": null, "created_at": "2026-12-24T18:40:34Z", "merged_at": null, "number": 168172, "repo": "rust-lang/rust", "title": "On E0277 involving type param, add their def span to the context window"}
 {"author": "0xdeafbeef", "closed_at": null, "created_at": "2026-12-24T19:26:15Z", "merged_at": null, "number": 168175, "repo": "rust-lang/rust", "title": "opt-dist: pass -split-eh to llvm-bolt"}
 {"author": "vini-fda", "closed_at": null, "created_at": "2026-12-24T20:33:51Z", "merged_at": null, "number": 168176, "repo": "rust-lang/rust", "title": "Enable `outline-atomics` by default on most Aarch64 Apple targets"}

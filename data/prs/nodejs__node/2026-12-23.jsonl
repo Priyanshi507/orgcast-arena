@@ -1,9 +1,9 @@
 {"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T00:21:15Z", "merged_at": null, "number": 68541, "repo": "nodejs/node", "title": "fs: port minimatch implementation changes to native glob"}
 {"author": "Renegade334", "closed_at": null, "created_at": "2026-12-23T00:44:16Z", "merged_at": null, "number": 68542, "repo": "nodejs/node", "title": "doc: add minimatch license to derived glob implementation"}
-{"author": "Trott", "closed_at": null, "created_at": "2026-12-23T03:53:41Z", "merged_at": null, "number": 68543, "repo": "nodejs/node", "title": "test: fix typos in comment"}
+{"author": "Trott", "closed_at": "2026-12-25T14:39:39Z", "created_at": "2026-12-23T03:53:41Z", "merged_at": "2026-12-25T14:39:39Z", "number": 68543, "repo": "nodejs/node", "title": "test: fix typos in comment"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T04:48:25Z", "merged_at": null, "number": 68544, "repo": "nodejs/node", "title": "src: fix a obscure segfault in Utf8String"}
 {"author": "hamzakargin", "closed_at": null, "created_at": "2026-12-23T10:32:56Z", "merged_at": null, "number": 68546, "repo": "nodejs/node", "title": "fs: fix lost glob results for overlapping patterns"}
-{"author": "vansharora21", "closed_at": null, "created_at": "2026-12-23T10:58:32Z", "merged_at": null, "number": 68547, "repo": "nodejs/node", "title": "doc: fix example output in buf.write()"}
+{"author": "vansharora21", "closed_at": "2026-12-25T11:13:53Z", "created_at": "2026-12-23T10:58:32Z", "merged_at": "2026-12-25T11:13:53Z", "number": 68547, "repo": "nodejs/node", "title": "doc: fix example output in buf.write()"}
 {"author": "StefanStojanovic", "closed_at": null, "created_at": "2026-12-23T11:44:58Z", "merged_at": null, "number": 68548, "repo": "nodejs/node", "title": "build,win: fix host architecture detection"}
 {"author": "Anshikakalpana", "closed_at": null, "created_at": "2026-12-23T11:54:36Z", "merged_at": null, "number": 68549, "repo": "nodejs/node", "title": "fs: fix inverted [:print:] glob class"}
 {"author": "ronag", "closed_at": null, "created_at": "2026-12-23T12:09:55Z", "merged_at": null, "number": 68550, "repo": "nodejs/node", "title": "zlib: speed up sync calls with maxOutputLength"}

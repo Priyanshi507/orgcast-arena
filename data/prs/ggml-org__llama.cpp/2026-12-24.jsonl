@@ -44,7 +44,7 @@
 {"author": "taronaeo", "closed_at": null, "created_at": "2026-12-24T10:43:35Z", "merged_at": null, "number": 35790, "repo": "ggml-org/llama.cpp", "title": "models(granite): skip residual scale = 1.0f"}
 {"author": "sohamkanhe", "closed_at": null, "created_at": "2026-12-24T10:58:53Z", "merged_at": null, "number": 35792, "repo": "ggml-org/llama.cpp", "title": "mtmd : reject non-regular files in bitmap helper"}
 {"author": "RAMZI0TO99", "closed_at": null, "created_at": "2026-12-24T11:29:54Z", "merged_at": null, "number": 35793, "repo": "ggml-org/llama.cpp", "title": "mtmd : validate resize target and preproc_image_size before allocation"}
-{"author": "huadeng408", "closed_at": null, "created_at": "2026-12-24T11:32:06Z", "merged_at": null, "number": 35794, "repo": "ggml-org/llama.cpp", "title": "opencl : use subgroups for 128-wide max pooling"}
+{"author": "huadeng408", "closed_at": "2026-12-25T15:43:20Z", "created_at": "2026-12-24T11:32:06Z", "merged_at": "2026-12-25T15:43:20Z", "number": 35794, "repo": "ggml-org/llama.cpp", "title": "opencl : use subgroups for 128-wide max pooling"}
 {"author": "shear99", "closed_at": null, "created_at": "2026-12-24T11:54:24Z", "merged_at": null, "number": 35795, "repo": "ggml-org/llama.cpp", "title": "chat : show the response_format schema to Muse Glimmer 1.5"}
 {"author": "kangtegong", "closed_at": null, "created_at": "2026-12-24T12:50:06Z", "merged_at": null, "number": 35798, "repo": "ggml-org/llama.cpp", "title": "model : scale the input of ssm_out in plamo2"}
 {"author": "Nekotekina", "closed_at": null, "created_at": "2026-12-24T13:53:34Z", "merged_at": null, "number": 35800, "repo": "ggml-org/llama.cpp", "title": "Give __F16C__ (vcvtph2ps) a second chance for f16->f32 conversions"}

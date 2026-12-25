@@ -1,1 +1,2 @@
 {"author": "woahwhattheheck", "closed_at": null, "created_at": "2026-12-25T01:03:29Z", "merged_at": null, "number": 66052, "repo": "microsoft/TypeScript", "title": "Avoid duplicate declarations in implement-all-interfaces quick fix"}
+{"author": "P-r-e-m-i-u-m", "closed_at": null, "created_at": "2026-12-25T11:24:13Z", "merged_at": null, "number": 66054, "repo": "microsoft/TypeScript", "title": "fix(scanner): detect U+2028/U+2029 line breaks in regex pre-scan (#66050)"}
