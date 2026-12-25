@@ -293,6 +293,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "canonical/snap-tempest#450": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "cartesia-ai/cartesia-mcp#140": {
    "reverted": false,
    "reverted_at": null
