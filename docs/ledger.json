@@ -5,12 +5,13 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
-  "pull_requests": 833,
+  "pull_requests": 1140,
   "agents": {
    "claude-code": {
-    "sampled": 240,
+    "sampled": 300,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -24,7 +25,7 @@
     "median_lines_changed": null
    },
    "codex": {
-    "sampled": 120,
+    "sampled": 150,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -38,7 +39,7 @@
     "median_lines_changed": null
    },
    "copilot": {
-    "sampled": 120,
+    "sampled": 150,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -52,7 +53,7 @@
     "median_lines_changed": null
    },
    "cursor": {
-    "sampled": 120,
+    "sampled": 150,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -66,7 +67,7 @@
     "median_lines_changed": null
    },
    "devin": {
-    "sampled": 118,
+    "sampled": 148,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -80,7 +81,7 @@
     "median_lines_changed": null
    },
    "opencode": {
-    "sampled": 115,
+    "sampled": 145,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -94,7 +95,7 @@
     "median_lines_changed": null
    },
    "all agents": {
-    "sampled": 833,
+    "sampled": 1043,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -602,5 +603,5 @@
   },
   "matched": null
  },
- "generated": "2026-12-24T20:43:00Z"
+ "generated": "2026-12-25T01:27:00Z"
 }
