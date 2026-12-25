@@ -1,3 +1,0 @@
-{"author": "Kevindua26", "closed_at": "2026-10-05T12:54:02Z", "created_at": "2026-10-05T12:42:39Z", "merged_at": null, "number": 3170, "repo": "Project-HAMi/HAMi", "title": "test: add TestValidateConfig()"}
-{"author": "dependabot[bot]", "closed_at": "2026-10-06T13:54:30Z", "created_at": "2026-10-05T17:33:03Z", "merged_at": "2026-10-06T13:54:30Z", "number": 3171, "repo": "Project-HAMi/HAMi", "title": "build(deps): bump nvidia/cuda from 13.4.1-base-ubuntu22.04 to 13.4.2-base-ubuntu22.04 in /docker"}
-{"author": "dependabot[bot]", "closed_at": "2026-10-06T13:54:10Z", "created_at": "2026-10-05T17:33:24Z", "merged_at": "2026-10-06T13:54:10Z", "number": 3172, "repo": "Project-HAMi/HAMi", "title": "build(deps): bump sigs.k8s.io/controller-runtime from 0.25.1 to 0.25.2"}

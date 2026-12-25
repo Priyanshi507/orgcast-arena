@@ -42,7 +42,7 @@
 {"author": "Jules-Bertholet", "closed_at": null, "created_at": "2026-12-18T21:57:27Z", "merged_at": null, "number": 167848, "repo": "rust-lang/rust", "title": "Initial support for x86_64 Cosmopolitan Libc target"}
 {"author": "maxdexh", "closed_at": "2026-12-19T15:59:32Z", "created_at": "2026-12-18T22:28:17Z", "merged_at": "2026-12-19T15:59:32Z", "number": 167850, "repo": "rust-lang/rust", "title": "fix forgotten allocator in `BTreeMap::clone`"}
 {"author": "clarfonthey", "closed_at": "2026-12-20T09:56:07Z", "created_at": "2026-12-18T22:44:16Z", "merged_at": "2026-12-20T09:56:07Z", "number": 167851, "repo": "rust-lang/rust", "title": "Stabilize once_cell_get_mut"}
-{"author": "jackh726", "closed_at": null, "created_at": "2026-12-18T22:58:17Z", "merged_at": null, "number": 167852, "repo": "rust-lang/rust", "title": "Consider parent implied bounds for opaque implied bounds (attempt 2)"}
+{"author": "jackh726", "closed_at": null, "created_at": "2026-12-18T22:58:17Z", "merged_at": null, "number": 167852, "repo": "rust-lang/rust", "title": "Consider parent outlives bounds for opaques in MIR typeck"}
 {"author": "malezjaa", "closed_at": null, "created_at": "2026-12-18T23:07:08Z", "merged_at": null, "number": 167853, "repo": "rust-lang/rust", "title": "Remove linked graph"}
 {"author": "ZuseZ4", "closed_at": null, "created_at": "2026-12-18T23:30:51Z", "merged_at": null, "number": 167855, "repo": "rust-lang/rust", "title": "try to improve vis query. "}
 {"author": "Jules-Bertholet", "closed_at": "2026-12-20T13:25:24Z", "created_at": "2026-12-18T23:57:43Z", "merged_at": "2026-12-20T13:25:23Z", "number": 167856, "repo": "rust-lang/rust", "title": "Fix integer overflow in `StableHash`"}

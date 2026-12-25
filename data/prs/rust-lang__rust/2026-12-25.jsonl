@@ -1,0 +1,6 @@
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-25T01:01:13Z", "merged_at": null, "number": 168183, "repo": "rust-lang/rust", "title": "[tiny] Suggest borrowing pattern"}
+{"author": "ZnqbuZ", "closed_at": null, "created_at": "2026-12-25T03:09:22Z", "merged_at": null, "number": 168185, "repo": "rust-lang/rust", "title": "Fix where E0373 suggests `move`"}
+{"author": "Zalathar", "closed_at": "2026-12-25T04:59:19Z", "created_at": "2026-12-25T04:31:00Z", "merged_at": null, "number": 168186, "repo": "rust-lang/rust", "title": "Rollup of 2 pull requests"}
+{"author": "Zalathar", "closed_at": "2026-12-25T06:13:04Z", "created_at": "2026-12-25T04:59:44Z", "merged_at": null, "number": 168187, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-25T06:11:06Z", "merged_at": null, "number": 168188, "repo": "rust-lang/rust", "title": "When suggesting to specify integer type in literal due to method, account for trait out of scope"}
+{"author": "jhpratt", "closed_at": null, "created_at": "2026-12-25T06:34:08Z", "merged_at": null, "number": 168189, "repo": "rust-lang/rust", "title": "Rollup of 2 pull requests"}

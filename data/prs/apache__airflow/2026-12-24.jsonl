@@ -5,7 +5,7 @@
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T02:47:52Z", "merged_at": null, "number": 79739, "repo": "apache/airflow", "title": "Allow $t in templated objects built by $import"}
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T03:05:46Z", "merged_at": null, "number": 79740, "repo": "apache/airflow", "title": "Stop agent retries from replaying commands into a new, empty sandbox"}
 {"author": "yuseok89", "closed_at": null, "created_at": "2026-12-24T03:30:56Z", "merged_at": null, "number": 79741, "repo": "apache/airflow", "title": "Fix Korean translations that change the meaning"}
-{"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T03:39:36Z", "merged_at": null, "number": 79742, "repo": "apache/airflow", "title": "Require openai>=3.72.0 in the OpenAI provider"}
+{"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T03:39:36Z", "merged_at": null, "number": 79742, "repo": "apache/airflow", "title": "Add outcome support to OpenAIAgentSessionOperator"}
 {"author": "seunggabi", "closed_at": null, "created_at": "2026-12-24T03:49:10Z", "merged_at": null, "number": 79743, "repo": "apache/airflow", "title": "Add seunggabi to the fork CI pilot"}
 {"author": "ashwinkrkumar", "closed_at": null, "created_at": "2026-12-24T03:56:52Z", "merged_at": null, "number": 79744, "repo": "apache/airflow", "title": "Fix missing OpenLineage datasets for database-qualified MySQL tables"}
 {"author": "aaron-y-chen", "closed_at": null, "created_at": "2026-12-24T04:55:50Z", "merged_at": null, "number": 79745, "repo": "apache/airflow", "title": "Fix the DMS Serverless system test losing its sample table"}
@@ -14,7 +14,7 @@
 {"author": "eason1128", "closed_at": null, "created_at": "2026-12-24T05:39:47Z", "merged_at": null, "number": 79748, "repo": "apache/airflow", "title": "Validate AssetWatcher name length when the Dag is parsed"}
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T06:11:17Z", "merged_at": null, "number": 79749, "repo": "apache/airflow", "title": "Allow Jinja and XCom inputs in LLMSchemaCompareOperator"}
 {"author": "Lee-W", "closed_at": "2026-12-24T09:03:20Z", "created_at": "2026-12-24T06:13:30Z", "merged_at": "2026-12-24T09:03:20Z", "number": 79750, "repo": "apache/airflow", "title": "Remove the empty `utils.dataquality` package from the Common AI provider"}
-{"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T06:15:03Z", "merged_at": null, "number": 79751, "repo": "apache/airflow", "title": "Document the default of two retries per SandboxToolset tool"}
+{"author": "Lee-W", "closed_at": "2026-12-25T04:04:45Z", "created_at": "2026-12-24T06:15:03Z", "merged_at": "2026-12-25T04:04:45Z", "number": 79751, "repo": "apache/airflow", "title": "Document the default of two retries per SandboxToolset tool"}
 {"author": "rxxj25", "closed_at": null, "created_at": "2026-12-24T06:24:13Z", "merged_at": null, "number": 79752, "repo": "apache/airflow", "title": "Amazon: read every page of SSM command invocations"}
 {"author": "anishgirianish", "closed_at": null, "created_at": "2026-12-24T06:27:51Z", "merged_at": null, "number": 79753, "repo": "apache/airflow", "title": "Keep a connection test running when its workload is delivered twice"}
 {"author": "eladkal", "closed_at": "2026-12-24T19:03:05Z", "created_at": "2026-12-24T06:41:23Z", "merged_at": "2026-12-24T19:03:05Z", "number": 79754, "repo": "apache/airflow", "title": "Fix pandas, async mock and event loop warnings in provider tests"}
@@ -71,4 +71,6 @@
 {"author": "ud-ai-journey", "closed_at": null, "created_at": "2026-12-24T21:45:41Z", "merged_at": null, "number": 79809, "repo": "apache/airflow", "title": "Keep # and ? in object names when parsing gs:// URLs"}
 {"author": "z00mggwp", "closed_at": null, "created_at": "2026-12-24T21:56:13Z", "merged_at": null, "number": 79810, "repo": "apache/airflow", "title": "Read string \"false\" as False in ClickHouse secure and verify extras"}
 {"author": "seunggabi", "closed_at": null, "created_at": "2026-12-24T21:59:17Z", "merged_at": null, "number": 79811, "repo": "apache/airflow", "title": "Clean up merged branches in contributor forks"}
-{"author": "reuofcode11", "closed_at": null, "created_at": "2026-12-24T23:10:33Z", "merged_at": null, "number": 79812, "repo": "apache/airflow", "title": "Fix typo in missing pyproject.toml message"}
+{"author": "reuofcode11", "closed_at": "2026-12-24T23:52:07Z", "created_at": "2026-12-24T23:10:33Z", "merged_at": "2026-12-24T23:52:07Z", "number": 79812, "repo": "apache/airflow", "title": "Fix typo in missing pyproject.toml message"}
+{"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-24T23:55:20Z", "merged_at": null, "number": 79813, "repo": "apache/airflow", "title": "[v3-4-test] Fix typo in missing pyproject.toml message (#79812)"}
+{"author": "stantheman0128", "closed_at": null, "created_at": "2026-12-24T23:58:25Z", "merged_at": null, "number": 79814, "repo": "apache/airflow", "title": "Stop the Airbyte trigger blocking the triggerer event loop"}

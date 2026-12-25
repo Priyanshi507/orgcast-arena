@@ -1,0 +1,2 @@
+{"author": "zhuima", "closed_at": null, "created_at": "2026-12-25T03:55:15Z", "merged_at": null, "number": 145354, "repo": "kubernetes/kubernetes", "title": "kubeadm: add unit tests for BootstrapToken defaulting"}
+{"author": "thejesh23", "closed_at": null, "created_at": "2026-12-25T06:07:04Z", "merged_at": null, "number": 145355, "repo": "kubernetes/kubernetes", "title": "kubectl config set-cluster: keep insecure-skip-tls-verify unless the flag is given"}

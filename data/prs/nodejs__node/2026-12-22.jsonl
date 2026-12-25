@@ -30,5 +30,5 @@
 {"author": "daniellockyer", "closed_at": "2026-12-24T22:26:31Z", "created_at": "2026-12-22T22:01:06Z", "merged_at": "2026-12-24T22:26:31Z", "number": 68535, "repo": "nodejs/node", "title": "build: enable 64-bit deflate optimizations on x64"}
 {"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-12-22T22:44:26Z", "merged_at": null, "number": 68536, "repo": "nodejs/node", "title": "tools: bump minimatch from 11.0.9 to 11.0.22 in /tools/eslint"}
 {"author": "github-actions[bot]", "closed_at": "2026-12-22T23:15:44Z", "created_at": "2026-12-22T23:12:58Z", "merged_at": null, "number": 68537, "repo": "nodejs/node", "title": "2026-12-23, Version 27.0.0-alpha.1.0.0 (Alpha)"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-22T23:29:03Z", "merged_at": null, "number": 68538, "repo": "nodejs/node", "title": "buffer: add fast rapidHash and sipHash variants"}
+{"author": "jasnell", "closed_at": "2026-12-24T23:49:20Z", "created_at": "2026-12-22T23:29:03Z", "merged_at": null, "number": 68538, "repo": "nodejs/node", "title": "buffer: add fast rapidHash and sipHash variants"}
 {"author": "github-actions[bot]", "closed_at": "2026-12-23T15:30:20Z", "created_at": "2026-12-22T23:33:53Z", "merged_at": "2026-12-23T15:30:19Z", "number": 68539, "repo": "nodejs/node", "title": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha)"}

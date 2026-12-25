@@ -1,0 +1,5 @@
+{"author": "jstar0", "closed_at": null, "created_at": "2026-12-25T00:25:33Z", "merged_at": null, "number": 20893, "repo": "ollama/ollama", "title": "server: avoid deadlocking blob upload nextURL on 307 redirects"}
+{"author": "AyushRajSinghParihar", "closed_at": null, "created_at": "2026-12-25T04:49:23Z", "merged_at": null, "number": 20894, "repo": "ollama/ollama", "title": "readline: erase the right column when backspacing over a line wrap"}
+{"author": "Manishkumarsingh41", "closed_at": null, "created_at": "2026-12-25T05:19:11Z", "merged_at": null, "number": 20895, "repo": "ollama/ollama", "title": "openai: keep fractional milliseconds in timings"}
+{"author": "Muzzy5150", "closed_at": null, "created_at": "2026-12-25T06:05:38Z", "merged_at": null, "number": 20896, "repo": "ollama/ollama", "title": "mlxrunner: prevent overflow in Qwen PLE row bounds"}
+{"author": "jaingaurav", "closed_at": null, "created_at": "2026-12-25T06:18:21Z", "merged_at": null, "number": 20897, "repo": "ollama/ollama", "title": "server: split long recordings at extended pauses"}

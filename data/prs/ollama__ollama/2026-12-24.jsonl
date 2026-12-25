@@ -22,3 +22,6 @@
 {"author": "sparr", "closed_at": null, "created_at": "2026-12-24T22:42:16Z", "merged_at": null, "number": 20887, "repo": "ollama/ollama", "title": "envconfig: read server environment variables from server.json"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-24T22:44:50Z", "merged_at": null, "number": 20888, "repo": "ollama/ollama", "title": "transfer, parsers: remove wall-clock limits from two flaky race tests"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-24T22:45:29Z", "merged_at": null, "number": 20889, "repo": "ollama/ollama", "title": "parsers: avoid rescanning whitespace after quoted Glimmer end tags"}
+{"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-24T23:28:20Z", "merged_at": null, "number": 20890, "repo": "ollama/ollama", "title": "app: allow Claude mappings when at least one model is available"}
+{"author": "ParthSareen", "closed_at": null, "created_at": "2026-12-24T23:36:30Z", "merged_at": null, "number": 20891, "repo": "ollama/ollama", "title": "feat(cli): support MCP servers in ollama run -x"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-24T23:57:45Z", "merged_at": null, "number": 20892, "repo": "ollama/ollama", "title": "agent: list directories with read, honor umask and show write diffs"}

@@ -38,7 +38,7 @@
 {"author": "joboet", "closed_at": null, "created_at": "2026-12-23T19:36:58Z", "merged_at": null, "number": 168130, "repo": "rust-lang/rust", "title": "stabilize `gethostname`"}
 {"author": "maxmalkin", "closed_at": null, "created_at": "2026-12-23T20:04:07Z", "merged_at": null, "number": 168131, "repo": "rust-lang/rust", "title": "[test]: make save-temps keep linker file on failed run"}
 {"author": "estebank", "closed_at": null, "created_at": "2026-12-23T20:34:00Z", "merged_at": null, "number": 168132, "repo": "rust-lang/rust", "title": "[tiny] Tweak message for multiple clauses satisfying bound"}
-{"author": "stlankes", "closed_at": null, "created_at": "2026-12-23T21:20:45Z", "merged_at": null, "number": 168133, "repo": "rust-lang/rust", "title": "hermit: Update hermit-abi to 0.6.0 and implement more of std::fs and std::env"}
+{"author": "stlankes", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-23T21:20:45Z", "merged_at": "2026-12-25T00:44:15Z", "number": 168133, "repo": "rust-lang/rust", "title": "hermit: Update hermit-abi to 0.6.0 and implement more of std::fs and std::env"}
 {"author": "RalfJung", "closed_at": null, "created_at": "2026-12-23T21:40:12Z", "merged_at": null, "number": 168134, "repo": "rust-lang/rust", "title": "enable quickack & keepalive tests under Miri"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-24T00:53:55Z", "created_at": "2026-12-23T21:47:53Z", "merged_at": "2026-12-24T00:53:55Z", "number": 168135, "repo": "rust-lang/rust", "title": "Rollup of 9 pull requests"}
 {"author": "cyrgani", "closed_at": null, "created_at": "2026-12-23T23:00:16Z", "merged_at": null, "number": 168137, "repo": "rust-lang/rust", "title": "replace `derive_setters` dependency with a custom derive"}

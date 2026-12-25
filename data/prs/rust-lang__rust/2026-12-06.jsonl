@@ -15,7 +15,7 @@
 {"author": "bit-aloo", "closed_at": null, "created_at": "2026-12-06T07:46:13Z", "merged_at": null, "number": 167131, "repo": "rust-lang/rust", "title": "Make rigid alias invalidation explicit when transitioning to full monomorphization"}
 {"author": "MaxMiksa", "closed_at": null, "created_at": "2026-12-06T07:58:13Z", "merged_at": null, "number": 167132, "repo": "rust-lang/rust", "title": "std::path: strip leading separator for VerbatimUNC base in Path::strip_prefix"}
 {"author": "ada4a", "closed_at": "2026-12-08T22:44:42Z", "created_at": "2026-12-06T10:16:47Z", "merged_at": "2026-12-08T22:44:42Z", "number": 167133, "repo": "rust-lang/rust", "title": "Move `Region::type_flags` into `Flags` impl"}
-{"author": "Zalathar", "closed_at": null, "created_at": "2026-12-06T10:37:27Z", "merged_at": null, "number": 167134, "repo": "rust-lang/rust", "title": "cg_llvm: Use an invariant lifetime brand for LLVM metadata nodes"}
+{"author": "Zalathar", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-06T10:37:27Z", "merged_at": "2026-12-25T00:44:15Z", "number": 167134, "repo": "rust-lang/rust", "title": "cg_llvm: Use an invariant lifetime brand for LLVM metadata nodes"}
 {"author": "scrabsha", "closed_at": "2026-12-08T22:44:42Z", "created_at": "2026-12-06T10:47:15Z", "merged_at": "2026-12-08T22:44:42Z", "number": 167135, "repo": "rust-lang/rust", "title": "view-types: implement the missing bits for `next-trait-solver`"}
 {"author": "RalfJung", "closed_at": null, "created_at": "2026-12-06T10:57:32Z", "merged_at": null, "number": 167136, "repo": "rust-lang/rust", "title": "remove volatile memcpy/memmove"}
 {"author": "beetrees", "closed_at": "2026-12-11T05:01:14Z", "created_at": "2026-12-06T11:25:18Z", "merged_at": "2026-12-11T05:01:14Z", "number": 167137, "repo": "rust-lang/rust", "title": "Add `enum Signedness` to `rustc_abi`"}
@@ -34,4 +34,4 @@
 {"author": "Kobzol", "closed_at": "2026-12-06T23:04:46Z", "created_at": "2026-12-06T18:46:38Z", "merged_at": "2026-12-06T23:04:46Z", "number": 167151, "repo": "rust-lang/rust", "title": "Rollup of 4 pull requests"}
 {"author": "ravlynd", "closed_at": null, "created_at": "2026-12-06T21:30:37Z", "merged_at": null, "number": 167155, "repo": "rust-lang/rust", "title": "suggest returning an expression for incomplete macro expansions"}
 {"author": "beetrees", "closed_at": null, "created_at": "2026-12-06T22:12:00Z", "merged_at": null, "number": 167156, "repo": "rust-lang/rust", "title": "RISC-V: Replace `e` target feature with `i`"}
-{"author": "sunshowers", "closed_at": null, "created_at": "2026-12-06T23:52:38Z", "merged_at": null, "number": 167158, "repo": "rust-lang/rust", "title": "fix unsoundness in BTreeMap mutable iteration Debug impls"}
+{"author": "sunshowers", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-06T23:52:38Z", "merged_at": "2026-12-25T00:44:15Z", "number": 167158, "repo": "rust-lang/rust", "title": "fix unsoundness in BTreeMap mutable iteration Debug impls"}

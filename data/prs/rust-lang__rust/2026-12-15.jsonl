@@ -38,7 +38,7 @@
 {"author": "amirHdev", "closed_at": null, "created_at": "2026-12-15T18:09:32Z", "merged_at": null, "number": 167645, "repo": "rust-lang/rust", "title": "deduplicate object projection choices in the next solver"}
 {"author": "hardikxk", "closed_at": null, "created_at": "2026-12-15T18:22:42Z", "merged_at": null, "number": 167646, "repo": "rust-lang/rust", "title": "Reorder matching to check for error regions before erased regions"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-15T22:47:05Z", "created_at": "2026-12-15T19:25:39Z", "merged_at": "2026-12-15T22:47:05Z", "number": 167648, "repo": "rust-lang/rust", "title": "Rollup of 19 pull requests"}
-{"author": "purahan", "closed_at": null, "created_at": "2026-12-15T19:32:18Z", "merged_at": null, "number": 167649, "repo": "rust-lang/rust", "title": "Avoid allocating in `eval_config_entry` for a single failing `all()` \u2026"}
+{"author": "purahan", "closed_at": null, "created_at": "2026-12-15T19:32:17Z", "merged_at": null, "number": 167649, "repo": "rust-lang/rust", "title": "Avoid allocating in `eval_config_entry` for a single failing `all()` \u2026"}
 {"author": "traviscross", "closed_at": null, "created_at": "2026-12-15T19:41:01Z", "merged_at": null, "number": 167650, "repo": "rust-lang/rust", "title": "Add Reference annotations for external blocks"}
 {"author": "hardikxk", "closed_at": "2026-12-17T13:56:41Z", "created_at": "2026-12-15T19:41:20Z", "merged_at": "2026-12-17T13:56:41Z", "number": 167651, "repo": "rust-lang/rust", "title": "Add regression test for higher ranked closure diagnostic"}
 {"author": "traviscross", "closed_at": null, "created_at": "2026-12-15T19:47:34Z", "merged_at": null, "number": 167653, "repo": "rust-lang/rust", "title": "Add Reference annotations for tokens"}

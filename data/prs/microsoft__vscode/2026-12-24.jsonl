@@ -31,7 +31,7 @@
 {"author": "Sembauke", "closed_at": null, "created_at": "2026-12-24T14:56:24Z", "merged_at": null, "number": 354770, "repo": "microsoft/vscode", "title": "snippets: Keep transformations when inserting nested snippets"}
 {"author": "Thorium", "closed_at": null, "created_at": "2026-12-24T15:17:57Z", "merged_at": null, "number": 354771, "repo": "microsoft/vscode", "title": "Update the standard (non-ionide) F# syntax highlighting via updating the dependency"}
 {"author": "TylerLeonhardt", "closed_at": null, "created_at": "2026-12-24T15:46:15Z", "merged_at": null, "number": 354772, "repo": "microsoft/vscode", "title": "quickinput: resize the quick input by dragging its left or right edge"}
-{"author": "dmitrivMS", "closed_at": null, "created_at": "2026-12-24T16:10:43Z", "merged_at": null, "number": 354774, "repo": "microsoft/vscode", "title": "CLI: remove the redundant futures facade"}
+{"author": "dmitrivMS", "closed_at": "2026-12-25T00:44:37Z", "created_at": "2026-12-24T16:10:43Z", "merged_at": null, "number": 354774, "repo": "microsoft/vscode", "title": "CLI: remove the redundant futures facade"}
 {"author": "MaxUaLLM", "closed_at": null, "created_at": "2026-12-24T16:17:45Z", "merged_at": null, "number": 354775, "repo": "microsoft/vscode", "title": "Show icon syntax in file names as text in Quick Open"}
 {"author": "Yoyokrazy", "closed_at": null, "created_at": "2026-12-24T16:36:11Z", "merged_at": null, "number": 354776, "repo": "microsoft/vscode", "title": "Update axios to 1.22.0"}
 {"author": "abhiramshaji-cyber", "closed_at": null, "created_at": "2026-12-24T18:06:12Z", "merged_at": null, "number": 354780, "repo": "microsoft/vscode", "title": "agentHost: keep last known Claude models per source when a refresh fails"}
@@ -46,4 +46,5 @@
 {"author": "vs-code-pr-opener[bot]", "closed_at": null, "created_at": "2026-12-24T21:20:47Z", "merged_at": null, "number": 354792, "repo": "microsoft/vscode", "title": "agentHost: bump Copilot SDK to 2.0.17-preview.7"}
 {"author": "Kjubikstronk", "closed_at": null, "created_at": "2026-12-24T21:37:45Z", "merged_at": null, "number": 354793, "repo": "microsoft/vscode", "title": "Fix HTML formatting with whitespace between script comments"}
 {"author": "im-nick-adams", "closed_at": null, "created_at": "2026-12-24T22:05:06Z", "merged_at": null, "number": 354794, "repo": "microsoft/vscode", "title": "agentHost: read idle cold Copilot chats from their journal instead of resuming"}
-{"author": "ofekzaza", "closed_at": null, "created_at": "2026-12-24T23:05:22Z", "merged_at": null, "number": 354796, "repo": "microsoft/vscode", "title": "Show icon and description of the installed extension when it is newer"}
+{"author": "ofekzaza", "closed_at": null, "created_at": "2026-12-24T23:05:22Z", "merged_at": null, "number": 354796, "repo": "microsoft/vscode", "title": "Show icon, name and description of the installed extension when it is newer"}
+{"author": "denizguney", "closed_at": null, "created_at": "2026-12-24T23:36:27Z", "merged_at": null, "number": 354799, "repo": "microsoft/vscode", "title": "test(git): add edge-case unit tests for git blame"}

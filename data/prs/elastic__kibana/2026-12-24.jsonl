@@ -78,3 +78,4 @@
 {"author": "seialkali", "closed_at": null, "created_at": "2026-12-24T21:21:05Z", "merged_at": null, "number": 312862, "repo": "elastic/kibana", "title": "[Search Onboarding] Pass telemetry prefixes from the wizard pages to their steps"}
 {"author": "simianhacker", "closed_at": null, "created_at": "2026-12-24T21:39:26Z", "merged_at": null, "number": 312863, "repo": "elastic/kibana", "title": "[SLO] Converge the SLI index rounding schedule in the global settings PUT"}
 {"author": "kibanamachine", "closed_at": null, "created_at": "2026-12-24T22:29:42Z", "merged_at": null, "number": 312865, "repo": "elastic/kibana", "title": "[Alerting v2] Scope alerts privileges row assertions to the suite's own episode"}
+{"author": "ilyannn", "closed_at": null, "created_at": "2026-12-24T23:54:08Z", "merged_at": null, "number": 312866, "repo": "elastic/kibana", "title": "[Code Owners] Give the Security Data Signals team a Team label"}

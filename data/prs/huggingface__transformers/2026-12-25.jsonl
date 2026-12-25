@@ -1,0 +1,2 @@
+{"author": "kashif", "closed_at": null, "created_at": "2026-12-25T00:18:01Z", "merged_at": null, "number": 52400, "repo": "huggingface/transformers", "title": "Add Chronos-3 model"}
+{"author": "wooseok-shin", "closed_at": null, "created_at": "2026-12-25T06:29:27Z", "merged_at": null, "number": 52402, "repo": "huggingface/transformers", "title": "[docs] Use the KV cache in the PaddleOCR-VL examples"}
