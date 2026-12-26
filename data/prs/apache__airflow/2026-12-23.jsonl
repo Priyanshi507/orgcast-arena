@@ -25,7 +25,7 @@
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-23T11:47:15Z", "merged_at": null, "number": 79672, "repo": "apache/airflow", "title": "Add retry policies to the Go SDK"}
 {"author": "ephraimbuddy", "closed_at": null, "created_at": "2026-12-23T11:49:49Z", "merged_at": null, "number": 79673, "repo": "apache/airflow", "title": "[AIP-135] Run a Dag file in an isolated local environment"}
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-23T12:11:37Z", "merged_at": null, "number": 79674, "repo": "apache/airflow", "title": "Add retry policies to the Java SDK"}
-{"author": "flipcyde101", "closed_at": null, "created_at": "2026-12-23T13:00:58Z", "merged_at": null, "number": 79678, "repo": "apache/airflow", "title": "fix(task-sdk): preserve # lines inside multiline strings in get_python_source"}
+{"author": "flipcyde101", "closed_at": null, "created_at": "2026-12-23T13:00:58Z", "merged_at": null, "number": 79678, "repo": "apache/airflow", "title": "Preserve # lines inside multiline strings in Task SDK get_python_source"}
 {"author": "jason810496", "closed_at": null, "created_at": "2026-12-23T13:26:16Z", "merged_at": null, "number": 79684, "repo": "apache/airflow", "title": "Warn when a Dag result task has do_xcom_push turned off"}
 {"author": "eitan-shalev", "closed_at": null, "created_at": "2026-12-23T13:42:21Z", "merged_at": null, "number": 79685, "repo": "apache/airflow", "title": "Log Trino query URLs while queries are running"}
 {"author": "potiuk", "closed_at": null, "created_at": "2026-12-23T13:44:57Z", "merged_at": null, "number": 79686, "repo": "apache/airflow", "title": "Quote connection values in OdbcHook connection string"}

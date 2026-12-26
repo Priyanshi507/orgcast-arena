@@ -2,7 +2,7 @@
 {"author": "Cynnamoroll", "closed_at": null, "created_at": "2026-12-21T02:53:51Z", "merged_at": null, "number": 68459, "repo": "nodejs/node", "title": "util: optimize format placeholder scanning and trailing primitives"}
 {"author": "RIYA1001", "closed_at": "2026-12-23T14:18:28Z", "created_at": "2026-12-21T06:30:38Z", "merged_at": null, "number": 68461, "repo": "nodejs/node", "title": "buffer: prevent truncation of large copy offsets"}
 {"author": "rozzilla", "closed_at": null, "created_at": "2026-12-21T09:46:22Z", "merged_at": null, "number": 68462, "repo": "nodejs/node", "title": "test_runner: send queued child events in one frame"}
-{"author": "aduh95", "closed_at": null, "created_at": "2026-12-21T10:22:13Z", "merged_at": null, "number": 68463, "repo": "nodejs/node", "title": "tools: copyedit `dep_updaters` scripts"}
+{"author": "aduh95", "closed_at": "2026-12-26T15:57:13Z", "created_at": "2026-12-21T10:22:13Z", "merged_at": "2026-12-26T15:57:12Z", "number": 68463, "repo": "nodejs/node", "title": "tools: copyedit `dep_updaters` scripts"}
 {"author": "Alt-Mizt", "closed_at": null, "created_at": "2026-12-21T10:48:53Z", "merged_at": null, "number": 68464, "repo": "nodejs/node", "title": "wasi: handle empty argument and environment lists"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-21T11:34:44Z", "merged_at": null, "number": 68465, "repo": "nodejs/node", "title": "src: return EINVAL for invalid lookupService IP"}
 {"author": "ShogunPanda", "closed_at": null, "created_at": "2026-12-21T11:38:41Z", "merged_at": null, "number": 68466, "repo": "nodejs/node", "title": "tls: detect buffered records in hasPendingRead"}

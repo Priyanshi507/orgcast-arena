@@ -12,3 +12,8 @@
 {"author": "ahmershahdev", "closed_at": null, "created_at": "2026-12-26T12:28:40Z", "merged_at": null, "number": 145390, "repo": "kubernetes/kubernetes", "title": "Kubelet: Count pod startup only when the pod reaches Running"}
 {"author": "suoyu555", "closed_at": null, "created_at": "2026-12-26T12:39:06Z", "merged_at": null, "number": 145391, "repo": "kubernetes/kubernetes", "title": "api: migrate containerPort and hostPort to declarative validation"}
 {"author": "daniellockyer", "closed_at": null, "created_at": "2026-12-26T13:34:15Z", "merged_at": null, "number": 145392, "repo": "kubernetes/kubernetes", "title": "apiserver: reuse watch encoding callbacks by event type"}
+{"author": "airgapdev", "closed_at": null, "created_at": "2026-12-26T17:23:51Z", "merged_at": null, "number": 145393, "repo": "kubernetes/kubernetes", "title": "podcertssigner: deduplicate and clean up missingServices entries"}
+{"author": "thc1006", "closed_at": null, "created_at": "2026-12-26T19:19:53Z", "merged_at": null, "number": 145394, "repo": "kubernetes/kubernetes", "title": "DRA scheduler: fail PreBind when the claim got replaced"}
+{"author": "thc1006", "closed_at": null, "created_at": "2026-12-26T19:27:57Z", "merged_at": null, "number": 145395, "repo": "kubernetes/kubernetes", "title": "DRA scheduler: fix prepare changes and shared claim in TestPlugin"}
+{"author": "muskan-creates352", "closed_at": null, "created_at": "2026-12-26T19:48:14Z", "merged_at": null, "number": 145396, "repo": "kubernetes/kubernetes", "title": "kubectl scale: validate non-negative --timeout"}
+{"author": "inj3ct3d", "closed_at": null, "created_at": "2026-12-26T21:56:54Z", "merged_at": null, "number": 145397, "repo": "kubernetes/kubernetes", "title": "Fix template link in kubectl MAINTAINERS.md"}

@@ -1,2 +1,10 @@
 {"author": "mohmad-dev", "closed_at": null, "created_at": "2026-12-26T01:58:52Z", "merged_at": null, "number": 141176, "repo": "grafana/grafana", "title": "AccessControl: Add accessible names to role picker checkboxes"}
 {"author": "harshhh28", "closed_at": null, "created_at": "2026-12-26T13:14:10Z", "merged_at": null, "number": 141178, "repo": "grafana/grafana", "title": "Transformations: Fix Transpose losing enum text"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T16:52:41Z", "merged_at": null, "number": 141179, "repo": "grafana/grafana", "title": "Time series: Allow annotation creation when tooltips are hidden"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T17:04:48Z", "merged_at": null, "number": 141180, "repo": "grafana/grafana", "title": "Transformations: Allow enum values to refresh with field data"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T18:01:08Z", "merged_at": null, "number": 141181, "repo": "grafana/grafana", "title": "Table: Keep parent rows visible when nested columns differ"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T18:49:10Z", "merged_at": null, "number": 141182, "repo": "grafana/grafana", "title": "Explore: Warn when Loki query direction and log sort order disagree"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T18:54:17Z", "merged_at": null, "number": 141183, "repo": "grafana/grafana", "title": "Geomap: Restrict marker size fields to numbers"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T19:19:34Z", "merged_at": null, "number": 141184, "repo": "grafana/grafana", "title": "Heatmap: Support dashboard variables for color scale bounds"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T19:19:35Z", "merged_at": null, "number": 141185, "repo": "grafana/grafana", "title": "Query editor: Stop scroll pinning on user input or after five seconds"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-26T19:19:35Z", "merged_at": null, "number": 141186, "repo": "grafana/grafana", "title": "Time picker: Remember absolute time ranges pasted with the keyboard"}

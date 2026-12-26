@@ -68,7 +68,7 @@
 {"author": "pankajkoti", "closed_at": null, "created_at": "2026-12-24T18:58:51Z", "merged_at": null, "number": 79805, "repo": "apache/airflow", "title": "Remove the unused Enum fallback for common.ai model choices"}
 {"author": "joseph-tomy", "closed_at": null, "created_at": "2026-12-24T19:32:09Z", "merged_at": null, "number": 79806, "repo": "apache/airflow", "title": "Show timezone offsets in DAG Run timestamps"}
 {"author": "Yu-Ting-Sun", "closed_at": null, "created_at": "2026-12-24T20:04:32Z", "merged_at": null, "number": 79807, "repo": "apache/airflow", "title": "Fix removed `days_ago` import in Neo4jSensor docs example"}
-{"author": "ud-ai-journey", "closed_at": null, "created_at": "2026-12-24T21:45:41Z", "merged_at": null, "number": 79809, "repo": "apache/airflow", "title": "Keep # and ? in object names when parsing gs:// URLs"}
+{"author": "ud-ai-journey", "closed_at": "2026-12-26T19:18:39Z", "created_at": "2026-12-24T21:45:41Z", "merged_at": "2026-12-26T19:18:39Z", "number": 79809, "repo": "apache/airflow", "title": "Keep # and ? in object names when parsing gs:// URLs"}
 {"author": "z00mggwp", "closed_at": null, "created_at": "2026-12-24T21:56:13Z", "merged_at": null, "number": 79810, "repo": "apache/airflow", "title": "Read string \"false\" as False in ClickHouse secure and verify extras"}
 {"author": "seunggabi", "closed_at": null, "created_at": "2026-12-24T21:59:17Z", "merged_at": null, "number": 79811, "repo": "apache/airflow", "title": "Clean up merged branches in contributor forks"}
 {"author": "reuofcode11", "closed_at": "2026-12-24T23:52:07Z", "created_at": "2026-12-24T23:10:33Z", "merged_at": "2026-12-24T23:52:07Z", "number": 79812, "repo": "apache/airflow", "title": "Fix typo in missing pyproject.toml message"}

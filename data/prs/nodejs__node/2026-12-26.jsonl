@@ -1,8 +1,17 @@
 {"author": "shblue21", "closed_at": null, "created_at": "2026-12-26T03:13:01Z", "merged_at": null, "number": 68600, "repo": "nodejs/node", "title": "src: avoid doubling the read buffer to check for EOF"}
 {"author": "magurotuna", "closed_at": null, "created_at": "2026-12-26T03:24:25Z", "merged_at": null, "number": 68601, "repo": "nodejs/node", "title": "events: use smaller queues for events.on()"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-26T05:52:22Z", "merged_at": null, "number": 68602, "repo": "nodejs/node", "title": "net: store BlockList rules as merged ranges"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-26T05:52:22Z", "merged_at": null, "number": 68602, "repo": "nodejs/node", "title": "net: multiple improvements to net.BlockList"}
 {"author": "Abulkosim", "closed_at": null, "created_at": "2026-12-26T10:16:43Z", "merged_at": null, "number": 68603, "repo": "nodejs/node", "title": "src: reject --watch without an entry point"}
 {"author": "KanakMalpani", "closed_at": null, "created_at": "2026-12-26T11:18:58Z", "merged_at": null, "number": 68604, "repo": "nodejs/node", "title": "doc: clarify what os.guessFileDescriptorType reports"}
 {"author": "Renakoni", "closed_at": null, "created_at": "2026-12-26T13:04:19Z", "merged_at": null, "number": 68608, "repo": "nodejs/node", "title": "tty: defer line reads after raw mode on Windows"}
 {"author": "Renakoni", "closed_at": "2026-12-26T13:08:37Z", "created_at": "2026-12-26T13:07:24Z", "merged_at": null, "number": 68609, "repo": "nodejs/node", "title": "http: reject busy sockets from createConnection"}
 {"author": "oleksiisavenkov", "closed_at": "2026-12-26T13:38:40Z", "created_at": "2026-12-26T13:16:19Z", "merged_at": null, "number": 68611, "repo": "nodejs/node", "title": "vfs: don't follow symlinks on remove and rename"}
+{"author": "UtkukaanSCK", "closed_at": null, "created_at": "2026-12-26T13:40:03Z", "merged_at": null, "number": 68612, "repo": "nodejs/node", "title": "esm: always normalize the resolved file URL"}
+{"author": "UtkukaanSCK", "closed_at": "2026-12-26T13:45:32Z", "created_at": "2026-12-26T13:42:30Z", "merged_at": null, "number": 68613, "repo": "nodejs/node", "title": "http2: do not truncate file ranges to 32 bits"}
+{"author": "UtkukaanSCK", "closed_at": "2026-12-26T13:45:40Z", "created_at": "2026-12-26T13:43:03Z", "merged_at": null, "number": 68614, "repo": "nodejs/node", "title": "assert,util: compare typed arrays by element"}
+{"author": "Dhruv-xetsef", "closed_at": null, "created_at": "2026-12-26T15:12:49Z", "merged_at": null, "number": 68615, "repo": "nodejs/node", "title": "child_process: forward killSignal in execFile"}
+{"author": "aduh95", "closed_at": null, "created_at": "2026-12-26T15:50:18Z", "merged_at": null, "number": 68616, "repo": "nodejs/node", "title": "tools: copyedit `update-undici.sh`"}
+{"author": "daniellockyer", "closed_at": null, "created_at": "2026-12-26T16:19:52Z", "merged_at": null, "number": 68617, "repo": "nodejs/node", "title": "build: enable 64-bit deflate optimizations on arm64"}
+{"author": "aduh95", "closed_at": null, "created_at": "2026-12-26T16:24:16Z", "merged_at": null, "number": 68618, "repo": "nodejs/node", "title": "tools: validate Perfetto tools shasum before downloading"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-26T19:14:06Z", "merged_at": null, "number": 68619, "repo": "nodejs/node", "title": "src,lib: improve web locks implementation"}
+{"author": "ronag", "closed_at": null, "created_at": "2026-12-26T21:47:30Z", "merged_at": null, "number": 68620, "repo": "nodejs/node", "title": "src: remove delayed platform tasks in constant time"}

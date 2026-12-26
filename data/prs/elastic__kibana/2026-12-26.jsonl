@@ -1,2 +1,6 @@
 {"author": "mohmad-dev", "closed_at": null, "created_at": "2026-12-26T01:56:07Z", "merged_at": null, "number": 312875, "repo": "elastic/kibana", "title": "[Agent Builder] Use logical text alignment"}
 {"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-26T06:28:22Z", "merged_at": null, "number": 312876, "repo": "elastic/kibana", "title": "deps(updatecli): bump all policies"}
+{"author": "AramsTomojans", "closed_at": null, "created_at": "2026-12-26T21:06:26Z", "merged_at": null, "number": 312877, "repo": "elastic/kibana", "title": "[ILM][CCR] Redirect unknown URLs to the list page instead of showing a blank page"}
+{"author": "AramsTomojans", "closed_at": null, "created_at": "2026-12-26T21:19:11Z", "merged_at": null, "number": 312878, "repo": "elastic/kibana", "title": "[Snapshot and Restore] Disable step names in the restore wizard while the current step is invalid"}
+{"author": "AramsTomojans", "closed_at": null, "created_at": "2026-12-26T21:26:29Z", "merged_at": null, "number": 312879, "repo": "elastic/kibana", "title": "[Snapshot and Restore] Show the correct breadcrumbs while privileges are being checked"}
+{"author": "arenard", "closed_at": null, "created_at": "2026-12-26T21:26:59Z", "merged_at": null, "number": 312880, "repo": "elastic/kibana", "title": "[Connectors][TheHive] Fix empty result of the TheHive create alert action"}
