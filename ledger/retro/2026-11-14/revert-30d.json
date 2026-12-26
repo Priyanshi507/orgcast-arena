@@ -1,5 +1,5 @@
 {
- "complete": false,
+ "complete": true,
  "results": {
   "57cx/aesthetics-daily#4": {
    "reverted": false,
@@ -458,6 +458,10 @@
    "reverted_at": null
   },
   "kiva-mccr/p2p-script-studio#132": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kksimp/Mac.apk#179": {
    "reverted": false,
    "reverted_at": null
   },
