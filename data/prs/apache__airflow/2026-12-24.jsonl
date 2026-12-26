@@ -23,7 +23,7 @@
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-24T07:30:41Z", "merged_at": null, "number": 79757, "repo": "apache/airflow", "title": "Catch wrong trigger start times in failure recording tests"}
 {"author": "Hyeopgeon-Lee", "closed_at": null, "created_at": "2026-12-24T07:33:45Z", "merged_at": null, "number": 79758, "repo": "apache/airflow", "title": "Respect ADBC connection autocommit in get_records"}
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-24T07:48:19Z", "merged_at": null, "number": 79759, "repo": "apache/airflow", "title": "Add Dag result tasks to the TypeScript SDK"}
-{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T07:52:26Z", "merged_at": null, "number": 79760, "repo": "apache/airflow", "title": "Render notifier fields the way BaseNotifier does in common.ai"}
+{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T07:52:26Z", "merged_at": null, "number": 79760, "repo": "apache/airflow", "title": "Render common.ai notifiers through a new SDK render_notifier"}
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T07:55:50Z", "merged_at": null, "number": 79761, "repo": "apache/airflow", "title": "Mapped task groups in YAML Dags"}
 {"author": "basantjamwal", "closed_at": null, "created_at": "2026-12-24T07:57:45Z", "merged_at": null, "number": 79762, "repo": "apache/airflow", "title": "Port run_immediately to CronDataIntervalTimetable and DeltaDataIntervalTimetable"}
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-24T08:20:00Z", "merged_at": null, "number": 79764, "repo": "apache/airflow", "title": "Add retry policies to the TypeScript SDK"}
@@ -38,7 +38,7 @@
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-24T10:37:00Z", "merged_at": null, "number": 79774, "repo": "apache/airflow", "title": "Move area-specific rules out of the root AGENTS.md"}
 {"author": "potiuk", "closed_at": "2026-12-24T15:58:35Z", "created_at": "2026-12-24T10:43:25Z", "merged_at": "2026-12-24T15:58:35Z", "number": 79775, "repo": "apache/airflow", "title": "Skip unreleased providers when extracting registry modules"}
 {"author": "Pebble32", "closed_at": null, "created_at": "2026-12-24T10:52:12Z", "merged_at": null, "number": 79776, "repo": "apache/airflow", "title": "TS SDK: Skip a task whose handler throws SkipError"}
-{"author": "Miretpl", "closed_at": null, "created_at": "2026-12-24T11:41:53Z", "merged_at": null, "number": 79777, "repo": "apache/airflow", "title": "Fix unspecified mocks within Kubernetes provider"}
+{"author": "Miretpl", "closed_at": "2026-12-26T00:08:39Z", "created_at": "2026-12-24T11:41:53Z", "merged_at": "2026-12-26T00:08:39Z", "number": 79777, "repo": "apache/airflow", "title": "Fix unspecified mocks within Kubernetes provider"}
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T13:08:44Z", "merged_at": null, "number": 79778, "repo": "apache/airflow", "title": "Test how YAML mapped tasks resolve and render arguments"}
 {"author": "Tarantula471", "closed_at": null, "created_at": "2026-12-24T13:12:03Z", "merged_at": null, "number": 79779, "repo": "apache/airflow", "title": "Keep shared asset watcher state stores in step with their assets"}
 {"author": "firasbouzazi", "closed_at": null, "created_at": "2026-12-24T13:15:31Z", "merged_at": null, "number": 79781, "repo": "apache/airflow", "title": "Fix DatabricksPartitionSensor ignoring date partition values"}

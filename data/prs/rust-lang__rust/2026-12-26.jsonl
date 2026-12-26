@@ -1,0 +1,9 @@
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-26T00:00:32Z", "merged_at": null, "number": 168221, "repo": "rust-lang/rust", "title": "Tweak \"mutable borrow\" errors to provide more suggestions and clean up labels"}
+{"author": "malezjaa", "closed_at": null, "created_at": "2026-12-26T00:35:32Z", "merged_at": null, "number": 168223, "repo": "rust-lang/rust", "title": "print correct path when looking for tpde plugin"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-26T00:43:02Z", "merged_at": null, "number": 168224, "repo": "rust-lang/rust", "title": "Provide structured suggestion for `#[macro_use]` and mention it when using `#[macro_export`] on `mod`"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-26T01:30:30Z", "merged_at": null, "number": 168225, "repo": "rust-lang/rust", "title": "Tweak wording of privacy error caused by `#[non_exhaustive]`"}
+{"author": "Zalathar", "closed_at": "2026-12-26T06:15:12Z", "created_at": "2026-12-26T01:57:37Z", "merged_at": "2026-12-26T06:15:12Z", "number": 168226, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "Zalathar", "closed_at": null, "created_at": "2026-12-26T03:14:56Z", "merged_at": null, "number": 168228, "repo": "rust-lang/rust", "title": "cg_llvm: Remove `&ConstantInt` and the `LLVMIsAConstantInt` binding"}
+{"author": "50e78", "closed_at": null, "created_at": "2026-12-26T03:51:51Z", "merged_at": null, "number": 168230, "repo": "rust-lang/rust", "title": "Test that correct error is produced when an excessively large arr is \u2026"}
+{"author": "orlp", "closed_at": null, "created_at": "2026-12-26T03:52:22Z", "merged_at": null, "number": 168231, "repo": "rust-lang/rust", "title": "Mark [T]::swap_unchecked as inline"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-26T06:03:30Z", "merged_at": null, "number": 168233, "repo": "rust-lang/rust", "title": "Tweak E0434 \"`fn` capturing outer `fn` binding\""}

@@ -1,0 +1,4 @@
+{"author": "Samar-Singla", "closed_at": null, "created_at": "2026-12-26T02:02:42Z", "merged_at": null, "number": 3993, "repo": "Project-HAMi/HAMi", "title": "fix(webhook): guard the Enflame annotations on pods HAMi places"}
+{"author": "niupe", "closed_at": null, "created_at": "2026-12-26T02:49:58Z", "merged_at": null, "number": 3995, "repo": "Project-HAMi/HAMi", "title": "Fix/numa refit positional quota"}
+{"author": "Samar-Singla", "closed_at": null, "created_at": "2026-12-26T05:03:23Z", "merged_at": null, "number": 3996, "repo": "Project-HAMi/HAMi", "title": "fix(enflame): deny vGCU slices in init containers"}
+{"author": "tanishgodbole", "closed_at": null, "created_at": "2026-12-26T05:55:56Z", "merged_at": null, "number": 3997, "repo": "Project-HAMi/HAMi", "title": "fix(remotegpu): confirm client state before deleting orphan servers"}

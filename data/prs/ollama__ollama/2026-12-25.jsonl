@@ -14,3 +14,7 @@
 {"author": "jaingaurav", "closed_at": "2026-12-25T16:38:19Z", "created_at": "2026-12-25T14:23:45Z", "merged_at": "2026-12-25T16:38:19Z", "number": 20909, "repo": "ollama/ollama", "title": "parsers: handle standalone JSON tool calls from LFM2.5"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-25T17:03:03Z", "merged_at": null, "number": 20913, "repo": "ollama/ollama", "title": "agent: allow ordinary edits in Ask and prompt before loading project skills"}
 {"author": "Boulea7", "closed_at": null, "created_at": "2026-12-25T18:50:24Z", "merged_at": null, "number": 20915, "repo": "ollama/ollama", "title": "mlxrunner: preserve pending checkpoints during soft eviction"}
+{"author": "nirravv", "closed_at": "2026-12-25T22:53:46Z", "created_at": "2026-12-25T20:24:51Z", "merged_at": "2026-12-25T22:53:46Z", "number": 20917, "repo": "ollama/ollama", "title": "app/updater: stream the update download to disk"}
+{"author": "jmorganca", "closed_at": "2026-12-25T22:46:14Z", "created_at": "2026-12-25T21:45:03Z", "merged_at": "2026-12-25T22:46:14Z", "number": 20918, "repo": "ollama/ollama", "title": "llm: account for GPU renumbering in llama-server"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-25T22:18:55Z", "merged_at": null, "number": 20919, "repo": "ollama/ollama", "title": "cmd: redesign the ollama run -x terminal"}
+{"author": "sainadh777", "closed_at": null, "created_at": "2026-12-25T22:39:51Z", "merged_at": null, "number": 20920, "repo": "ollama/ollama", "title": "envconfig: trim spaces in OLLAMA_ORIGINS and OLLAMA_REMOTES"}

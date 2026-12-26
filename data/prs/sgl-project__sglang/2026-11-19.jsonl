@@ -147,7 +147,7 @@
 {"author": "sahirema", "closed_at": "2026-11-25T10:05:37Z", "created_at": "2026-11-19T12:19:04Z", "merged_at": null, "number": 51540, "repo": "sgl-project/sglang", "title": "[Feat] [AMD] inkling2: run Inkling-2-Small on gfx942 (MI300X / MI325X)"}
 {"author": "lkhun9311", "closed_at": null, "created_at": "2026-11-19T13:05:03Z", "merged_at": null, "number": 51541, "repo": "sgl-project/sglang", "title": "[Fix] mem_cache: Do not cache window-evicted KV in pure-SWA checkpoint"}
 {"author": "vyomakesh0728", "closed_at": null, "created_at": "2026-11-19T13:19:48Z", "merged_at": null, "number": 51542, "repo": "sgl-project/sglang", "title": "[Fix] sglang-server: Keep a user pause separate from a weight update"}
-{"author": "YZY00Raiser", "closed_at": null, "created_at": "2026-11-19T13:32:40Z", "merged_at": null, "number": 51543, "repo": "sgl-project/sglang", "title": "Test ci run"}
+{"author": "YZY00Raiser", "closed_at": "2026-12-26T03:59:20Z", "created_at": "2026-11-19T13:32:40Z", "merged_at": null, "number": 51543, "repo": "sgl-project/sglang", "title": "Test ci run"}
 {"author": "LKLemon", "closed_at": null, "created_at": "2026-11-19T13:39:53Z", "merged_at": null, "number": 51544, "repo": "sgl-project/sglang", "title": "[Test] unified-memory: Add a memory-pressure e2e test"}
 {"author": "hz-wuqifan", "closed_at": null, "created_at": "2026-11-19T13:55:44Z", "merged_at": null, "number": 51545, "repo": "sgl-project/sglang", "title": "[Doc] [Ascend] qwen3-next: Document multi-turn decode scheduling"}
 {"author": "hickeyma", "closed_at": null, "created_at": "2026-11-19T14:07:08Z", "merged_at": null, "number": 51546, "repo": "sgl-project/sglang", "title": "[Fix] kv-events: Always send lora_name and medium so vLLM typed decoders can read SGLang events"}

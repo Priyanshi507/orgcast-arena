@@ -1,0 +1,4 @@
+{"author": "jstar0", "closed_at": null, "created_at": "2026-12-26T00:53:58Z", "merged_at": null, "number": 20921, "repo": "ollama/ollama", "title": "server: synchronize registryOptions.Token across concurrent transfers"}
+{"author": "MindStupp", "closed_at": null, "created_at": "2026-12-26T01:52:43Z", "merged_at": null, "number": 20922, "repo": "ollama/ollama", "title": "server: drop Inkling 2 non-terminal markers from model stop lists"}
+{"author": "ArinSrini", "closed_at": null, "created_at": "2026-12-26T05:22:45Z", "merged_at": null, "number": 20923, "repo": "ollama/ollama", "title": "server: release the runner when a streaming client disconnects"}
+{"author": "jmorganca", "closed_at": "2026-12-26T05:32:04Z", "created_at": "2026-12-26T05:31:04Z", "merged_at": "2026-12-26T05:32:04Z", "number": 20924, "repo": "ollama/ollama", "title": "launch: give the Codex restore timeout test more time"}

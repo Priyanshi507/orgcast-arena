@@ -1,0 +1,13 @@
+{"author": "moralec", "closed_at": null, "created_at": "2026-12-26T01:02:35Z", "merged_at": null, "number": 35918, "repo": "ggml-org/llama.cpp", "title": "llama : gather DFlash2 selector top-k on the lm head device"}
+{"author": "JF3Env", "closed_at": null, "created_at": "2026-12-26T01:58:28Z", "merged_at": null, "number": 35919, "repo": "ggml-org/llama.cpp", "title": "sycl : support F16 input in POOL_1D and POOL_2D"}
+{"author": "Luckycat133", "closed_at": null, "created_at": "2026-12-26T02:47:42Z", "merged_at": null, "number": 35920, "repo": "ggml-org/llama.cpp", "title": "metal : add dedicated few-row MMA kernel for Q4_K (rt == 1)"}
+{"author": "hakituo", "closed_at": null, "created_at": "2026-12-26T02:52:44Z", "merged_at": null, "number": 35921, "repo": "ggml-org/llama.cpp", "title": "ggml-cpu : respect explicit OpenMP wait policy"}
+{"author": "VorontsovIE", "closed_at": null, "created_at": "2026-12-26T03:02:46Z", "merged_at": null, "number": 35922, "repo": "ggml-org/llama.cpp", "title": "vulkan: disable coopmat on Intel Tiger Lake iGPUs"}
+{"author": "rastogiujj12", "closed_at": null, "created_at": "2026-12-26T03:08:29Z", "merged_at": null, "number": 35924, "repo": "ggml-org/llama.cpp", "title": "vulkan: submit pending transfer-queue uploads before recording comput\u2026"}
+{"author": "davidglogan", "closed_at": null, "created_at": "2026-12-26T03:21:11Z", "merged_at": null, "number": 35925, "repo": "ggml-org/llama.cpp", "title": "cuda: support mixed K/V types in FlashAttention tile kernel"}
+{"author": "hby7921", "closed_at": null, "created_at": "2026-12-26T03:24:37Z", "merged_at": null, "number": 35926, "repo": "ggml-org/llama.cpp", "title": "model : preserve the Voxtral Realtime sliding window"}
+{"author": "am17an", "closed_at": null, "created_at": "2026-12-26T03:51:00Z", "merged_at": null, "number": 35928, "repo": "ggml-org/llama.cpp", "title": "rpc : do not offer rdma_cm on addresses without an RDMA device"}
+{"author": "am17an", "closed_at": null, "created_at": "2026-12-26T03:52:10Z", "merged_at": null, "number": 35929, "repo": "ggml-org/llama.cpp", "title": "speculative : add native DFly2 drafting for HY4 Flash"}
+{"author": "jeffbolznv", "closed_at": null, "created_at": "2026-12-26T05:28:22Z", "merged_at": null, "number": 35933, "repo": "ggml-org/llama.cpp", "title": "vulkan: Optimize small N MMQ for coopmat2"}
+{"author": "MapleAllen", "closed_at": null, "created_at": "2026-12-26T05:51:09Z", "merged_at": null, "number": 35934, "repo": "ggml-org/llama.cpp", "title": "model : fix logit scaling for older MiniCPM GGUFs"}
+{"author": "0cc4m", "closed_at": null, "created_at": "2026-12-26T06:18:53Z", "merged_at": null, "number": 35935, "repo": "ggml-org/llama.cpp", "title": "vulkan: allocate host buffers per device"}

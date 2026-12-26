@@ -6,3 +6,4 @@
 {"author": "langchain-oss-model-profiles[bot]", "closed_at": null, "created_at": "2026-12-25T08:09:31Z", "merged_at": null, "number": 42645, "repo": "langchain-ai/langchain", "title": "chore(model-profiles): refresh model profile data"}
 {"author": "akashkr11668", "closed_at": "2026-12-25T12:50:36Z", "created_at": "2026-12-25T12:50:19Z", "merged_at": null, "number": 42647, "repo": "langchain-ai/langchain", "title": "Increment min_tokens from 64 to 65"}
 {"author": "raghav103", "closed_at": "2026-12-25T17:20:58Z", "created_at": "2026-12-25T17:20:25Z", "merged_at": null, "number": 42649, "repo": "langchain-ai/langchain", "title": "fix(core): keep trailing empty fields in streamed CSV lists"}
+{"author": "abd1rahmane", "closed_at": "2026-12-25T19:10:56Z", "created_at": "2026-12-25T19:10:23Z", "merged_at": null, "number": 42652, "repo": "langchain-ai/langchain", "title": "fix(core): preserve trailing empty CSV fields when streaming list parser"}

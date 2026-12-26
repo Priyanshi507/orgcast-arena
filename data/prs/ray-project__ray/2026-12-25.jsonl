@@ -4,3 +4,5 @@
 {"author": "wguo7", "closed_at": null, "created_at": "2026-12-25T14:56:44Z", "merged_at": null, "number": 69405, "repo": "ray-project/ray", "title": "[rllib] Grow the priority trees when an episode buffer runs out of nodes"}
 {"author": "tsomoore", "closed_at": null, "created_at": "2026-12-25T15:17:51Z", "merged_at": null, "number": 69406, "repo": "ray-project/ray", "title": "[RLlib] Squash deterministic actions in TorchSquashedGaussian"}
 {"author": "wguo7", "closed_at": null, "created_at": "2026-12-25T17:31:15Z", "merged_at": null, "number": 69407, "repo": "ray-project/ray", "title": "[RLlib] Save and restore the replay buffer on the new API stack"}
+{"author": "wingkitlee0", "closed_at": null, "created_at": "2026-12-25T19:18:24Z", "merged_at": null, "number": 69408, "repo": "ray-project/ray", "title": "[Data] Fix OVERWRITE dropping rows marked done in the checkpoint"}
+{"author": "axm0", "closed_at": null, "created_at": "2026-12-25T23:12:36Z", "merged_at": null, "number": 69410, "repo": "ray-project/ray", "title": "[Data] Fix disk shuffle AssertionError after an empty aggregation"}

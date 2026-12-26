@@ -1,0 +1,2 @@
+{"author": "ranjeetds", "closed_at": null, "created_at": "2026-12-26T05:23:10Z", "merged_at": null, "number": 52407, "repo": "huggingface/transformers", "title": "Fix RWKV backward with gradient checkpointing and use_cache=True"}
+{"author": "soumyacodes007", "closed_at": null, "created_at": "2026-12-26T06:08:32Z", "merged_at": null, "number": 52408, "repo": "huggingface/transformers", "title": "[GGUF] Filter `kernelize_ggml_layers` repos by `model.device.type`"}

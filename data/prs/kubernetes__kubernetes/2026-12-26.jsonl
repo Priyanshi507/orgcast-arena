@@ -1,0 +1,3 @@
+{"author": "mella7", "closed_at": null, "created_at": "2026-12-26T00:07:32Z", "merged_at": null, "number": 145373, "repo": "kubernetes/kubernetes", "title": "kubelet: restart containers after the RuntimeClass was deleted"}
+{"author": "Denny-Lin", "closed_at": null, "created_at": "2026-12-26T01:37:19Z", "merged_at": null, "number": 145374, "repo": "kubernetes/kubernetes", "title": "kubelet: hide --manifest-url-header values in flag log and /flagz"}
+{"author": "CJstate", "closed_at": null, "created_at": "2026-12-26T04:01:23Z", "merged_at": null, "number": 145378, "repo": "kubernetes/kubernetes", "title": "kubectl set env: count removals and validate before patching"}

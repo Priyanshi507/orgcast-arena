@@ -3,7 +3,7 @@
 {"author": "u769676uy4352234", "closed_at": null, "created_at": "2026-12-21T01:35:25Z", "merged_at": null, "number": 20727, "repo": "ollama/ollama", "title": "README: add OneLLM to Mobile community integrations"}
 {"author": "jmorganca", "closed_at": "2026-12-21T18:47:27Z", "created_at": "2026-12-21T01:53:05Z", "merged_at": "2026-12-21T18:47:27Z", "number": 20728, "repo": "ollama/ollama", "title": "parsers: preserve explicit Glimmer calls to undeclared tools"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T02:13:40Z", "merged_at": null, "number": 20729, "repo": "ollama/ollama", "title": "app: new design, with agent mode behind a setting"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T02:17:43Z", "merged_at": null, "number": 20730, "repo": "ollama/ollama", "title": "test: speed up Go tests in CI"}
+{"author": "jmorganca", "closed_at": "2026-12-26T00:46:10Z", "created_at": "2026-12-21T02:17:43Z", "merged_at": "2026-12-26T00:46:10Z", "number": 20730, "repo": "ollama/ollama", "title": "test: speed up Go tests in CI"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T02:28:36Z", "merged_at": null, "number": 20731, "repo": "ollama/ollama", "title": "server: truncate chat history on runner overflow"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T02:28:38Z", "merged_at": null, "number": 20732, "repo": "ollama/ollama", "title": "server: reuse resolved manifests when listing models"}
 {"author": "jmorganca", "closed_at": "2026-12-21T07:40:22Z", "created_at": "2026-12-21T02:28:40Z", "merged_at": "2026-12-21T07:40:22Z", "number": 20733, "repo": "ollama/ollama", "title": "openai: buffer streamed Responses API text and reasoning by item"}
@@ -13,7 +13,7 @@
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T04:27:56Z", "merged_at": null, "number": 20737, "repo": "ollama/ollama", "title": "tokenizer: move the package to the repo root and speed up BPE encoding"}
 {"author": "lv-xiaoke", "closed_at": null, "created_at": "2026-12-21T07:46:46Z", "merged_at": null, "number": 20739, "repo": "ollama/ollama", "title": "server: avoid spaces before punctuation across audio clips"}
 {"author": "arnavsharma93", "closed_at": null, "created_at": "2026-12-21T08:20:59Z", "merged_at": null, "number": 20741, "repo": "ollama/ollama", "title": "app: keep attachment data when renaming a chat"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-21T08:33:08Z", "merged_at": null, "number": 20742, "repo": "ollama/ollama", "title": "server, mlxrunner, cmd: remove unused code and obsolete build steps"}
+{"author": "jmorganca", "closed_at": "2026-12-25T23:42:11Z", "created_at": "2026-12-21T08:33:08Z", "merged_at": "2026-12-25T23:42:11Z", "number": 20742, "repo": "ollama/ollama", "title": "server, mlxrunner, cmd: remove unused code and obsolete build steps"}
 {"author": "ahmed-i-badawi", "closed_at": null, "created_at": "2026-12-21T10:00:35Z", "merged_at": null, "number": 20745, "repo": "ollama/ollama", "title": "api,server,cmd: warn when input exceeds context length and is truncated"}
 {"author": "zzhseu1108", "closed_at": null, "created_at": "2026-12-21T10:32:18Z", "merged_at": null, "number": 20746, "repo": "ollama/ollama", "title": "model/parsers: preserve whitespace before unclosed Qwen tool tags"}
 {"author": "Membrsltd", "closed_at": null, "created_at": "2026-12-21T10:51:52Z", "merged_at": null, "number": 20747, "repo": "ollama/ollama", "title": "docs: add Forge to Community Integrations (Desktop)"}

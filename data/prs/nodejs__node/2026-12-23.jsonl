@@ -17,5 +17,5 @@
 {"author": "Ethan-Arrowood", "closed_at": null, "created_at": "2026-12-23T18:43:49Z", "merged_at": null, "number": 68559, "repo": "nodejs/node", "title": "meta: make PR stale detection more resilient"}
 {"author": "JuHyeong424", "closed_at": null, "created_at": "2026-12-23T18:52:08Z", "merged_at": null, "number": 68560, "repo": "nodejs/node", "title": "http2: fix assertion when destroying during shutdown"}
 {"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:18:30Z", "merged_at": null, "number": 68562, "repo": "nodejs/node", "title": "stream: remove abort listener in finished() cleanup"}
-{"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:26:28Z", "merged_at": null, "number": 68563, "repo": "nodejs/node", "title": "http2: clear stream timeout on destroy"}
+{"author": "SimonSiefke", "closed_at": "2026-12-26T05:45:44Z", "created_at": "2026-12-23T21:26:28Z", "merged_at": "2026-12-26T05:45:44Z", "number": 68563, "repo": "nodejs/node", "title": "http2: clear stream timeout on destroy"}
 {"author": "SimonSiefke", "closed_at": null, "created_at": "2026-12-23T21:31:39Z", "merged_at": null, "number": 68564, "repo": "nodejs/node", "title": "fs: fix crash in heap snapshots after reading blobs"}

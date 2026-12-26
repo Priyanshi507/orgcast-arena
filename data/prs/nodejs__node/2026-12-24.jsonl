@@ -10,7 +10,7 @@
 {"author": "Robotcell", "closed_at": "2026-12-24T10:56:05Z", "created_at": "2026-12-24T08:37:03Z", "merged_at": null, "number": 68578, "repo": "nodejs/node", "title": "doc: remove duplicated word in CHANGELOG_V15.md"}
 {"author": "61465", "closed_at": "2026-12-24T14:51:35Z", "created_at": "2026-12-24T11:26:21Z", "merged_at": null, "number": 68580, "repo": "nodejs/node", "title": "buffer: fix 32-bit truncation in copy past 2^32 bytes"}
 {"author": "TurboRx", "closed_at": null, "created_at": "2026-12-24T12:32:54Z", "merged_at": null, "number": 68581, "repo": "nodejs/node", "title": "vfs: block chained and dangling symlink escapes"}
-{"author": "sameerkali", "closed_at": "2026-12-25T18:49:40Z", "created_at": "2026-12-24T13:08:53Z", "merged_at": null, "number": 68582, "repo": "nodejs/node", "title": "fix(json-schema): sample a $ref with a bare %"}
+{"author": "sameerkali", "closed_at": "2026-12-25T18:49:40Z", "created_at": "2026-12-24T13:08:53Z", "merged_at": null, "number": 68582, "repo": "nodejs/node", "title": "test_runner: omit junit message for skips without a reason"}
 {"author": "sxa", "closed_at": null, "created_at": "2026-12-24T13:30:17Z", "merged_at": null, "number": 68583, "repo": "nodejs/node", "title": "Enable trace_processor_shell build for Linux/riscv64"}
 {"author": "martenrichter", "closed_at": null, "created_at": "2026-12-24T14:43:11Z", "merged_at": null, "number": 68585, "repo": "nodejs/node", "title": "http2/quic/capsules: add w3c webtransport wrapper objects"}
 {"author": "legendecas", "closed_at": null, "created_at": "2026-12-24T14:48:25Z", "merged_at": null, "number": 68586, "repo": "nodejs/node", "title": "[v24.x] deps: V8: cherry-pick 0a1b49ff47fd"}
