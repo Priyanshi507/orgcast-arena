@@ -7,4 +7,4 @@
 {"author": "silamon", "closed_at": null, "created_at": "2026-12-25T12:29:24Z", "merged_at": null, "number": 32308, "repo": "astral-sh/ruff", "title": "[ty] Unreachable case diagnostic"}
 {"author": "tanhank", "closed_at": "2026-12-25T17:11:48Z", "created_at": "2026-12-25T15:44:45Z", "merged_at": null, "number": 32309, "repo": "astral-sh/ruff", "title": "fix(TC010, TC008): preserve comments when unquoting annotation strings"}
 {"author": "iblamedev", "closed_at": "2026-12-25T17:12:02Z", "created_at": "2026-12-25T16:54:40Z", "merged_at": null, "number": 32310, "repo": "astral-sh/ruff", "title": "[pylint] Check submodule imports in `import-private-name` (`PLC2701`)"}
-{"author": "MichaReiser", "closed_at": null, "created_at": "2026-12-25T19:12:00Z", "merged_at": null, "number": 32311, "repo": "astral-sh/ruff", "title": "Speed up whitespace and indentation handling in the Python lexer"}
+{"author": "MichaReiser", "closed_at": "2026-12-26T09:20:09Z", "created_at": "2026-12-25T19:12:00Z", "merged_at": "2026-12-26T09:20:09Z", "number": 32311, "repo": "astral-sh/ruff", "title": "Speed up whitespace and indentation handling in the Python lexer"}

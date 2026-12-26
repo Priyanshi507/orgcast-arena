@@ -1,4 +1,4 @@
-{"author": "mertkayacs", "closed_at": null, "created_at": "2026-12-01T00:07:04Z", "merged_at": null, "number": 20057, "repo": "ollama/ollama", "title": "model/parsers: keep numeric-prefix strings as strings in functiongemma"}
+{"author": "mertkayacs", "closed_at": "2026-12-26T11:00:01Z", "created_at": "2026-12-01T00:07:04Z", "merged_at": null, "number": 20057, "repo": "ollama/ollama", "title": "model/parsers: keep numeric-prefix strings as strings in functiongemma"}
 {"author": "mertkayacs", "closed_at": null, "created_at": "2026-12-01T00:07:08Z", "merged_at": null, "number": 20058, "repo": "ollama/ollama", "title": "model/parsers: emit unterminated tool call content at end of stream in qwen3vl"}
 {"author": "mertkayacs", "closed_at": null, "created_at": "2026-12-01T00:07:11Z", "merged_at": null, "number": 20059, "repo": "ollama/ollama", "title": "server: preserve system images during chat prompt truncation"}
 {"author": "AlexShen-Oguri", "closed_at": "2026-12-05T07:21:44Z", "created_at": "2026-12-01T02:20:23Z", "merged_at": null, "number": 20060, "repo": "ollama/ollama", "title": "docs: correct the manual systemd setup"}

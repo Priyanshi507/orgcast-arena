@@ -2,3 +2,9 @@
 {"author": "MindStupp", "closed_at": null, "created_at": "2026-12-26T01:52:43Z", "merged_at": null, "number": 20922, "repo": "ollama/ollama", "title": "server: drop Inkling 2 non-terminal markers from model stop lists"}
 {"author": "ArinSrini", "closed_at": null, "created_at": "2026-12-26T05:22:45Z", "merged_at": null, "number": 20923, "repo": "ollama/ollama", "title": "server: release the runner when a streaming client disconnects"}
 {"author": "jmorganca", "closed_at": "2026-12-26T05:32:04Z", "created_at": "2026-12-26T05:31:04Z", "merged_at": "2026-12-26T05:32:04Z", "number": 20924, "repo": "ollama/ollama", "title": "launch: give the Codex restore timeout test more time"}
+{"author": "yqc1", "closed_at": null, "created_at": "2026-12-26T07:28:01Z", "merged_at": null, "number": 20925, "repo": "ollama/ollama", "title": "anthropic: preserve web search order in replayed messages"}
+{"author": "KhomDev", "closed_at": null, "created_at": "2026-12-26T08:21:11Z", "merged_at": null, "number": 20926, "repo": "ollama/ollama", "title": "launch: stop on unreadable VS Code and Oh My Pi configs"}
+{"author": "kr1shhna", "closed_at": null, "created_at": "2026-12-26T10:00:33Z", "merged_at": null, "number": 20927, "repo": "ollama/ollama", "title": "llm: preserve per-slot context when unified KV is enabled"}
+{"author": "nepoffo", "closed_at": null, "created_at": "2026-12-26T10:43:22Z", "merged_at": null, "number": 20929, "repo": "ollama/ollama", "title": "cmd: reject --draft-quantize with --combine"}
+{"author": "yqc1", "closed_at": null, "created_at": "2026-12-26T10:55:29Z", "merged_at": null, "number": 20930, "repo": "ollama/ollama", "title": "openai: keep replayed tool search calls next to their results"}
+{"author": "01mashbookish", "closed_at": null, "created_at": "2026-12-26T11:22:28Z", "merged_at": null, "number": 20931, "repo": "ollama/ollama", "title": "mlxrunner: read the DFlash confidence cut before temperature"}

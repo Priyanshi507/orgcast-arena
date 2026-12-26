@@ -1,3 +1,8 @@
 {"author": "shblue21", "closed_at": null, "created_at": "2026-12-26T03:13:01Z", "merged_at": null, "number": 68600, "repo": "nodejs/node", "title": "src: avoid doubling the read buffer to check for EOF"}
 {"author": "magurotuna", "closed_at": null, "created_at": "2026-12-26T03:24:25Z", "merged_at": null, "number": 68601, "repo": "nodejs/node", "title": "events: use smaller queues for events.on()"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-26T05:52:22Z", "merged_at": null, "number": 68602, "repo": "nodejs/node", "title": "net: store BlockList rules as merged ranges"}
+{"author": "Abulkosim", "closed_at": null, "created_at": "2026-12-26T10:16:43Z", "merged_at": null, "number": 68603, "repo": "nodejs/node", "title": "src: reject --watch without an entry point"}
+{"author": "KanakMalpani", "closed_at": null, "created_at": "2026-12-26T11:18:58Z", "merged_at": null, "number": 68604, "repo": "nodejs/node", "title": "doc: clarify what os.guessFileDescriptorType reports"}
+{"author": "Renakoni", "closed_at": null, "created_at": "2026-12-26T13:04:19Z", "merged_at": null, "number": 68608, "repo": "nodejs/node", "title": "tty: defer line reads after raw mode on Windows"}
+{"author": "Renakoni", "closed_at": "2026-12-26T13:08:37Z", "created_at": "2026-12-26T13:07:24Z", "merged_at": null, "number": 68609, "repo": "nodejs/node", "title": "http: reject busy sockets from createConnection"}
+{"author": "oleksiisavenkov", "closed_at": "2026-12-26T13:38:40Z", "created_at": "2026-12-26T13:16:19Z", "merged_at": null, "number": 68611, "repo": "nodejs/node", "title": "vfs: don't follow symlinks on remove and rename"}

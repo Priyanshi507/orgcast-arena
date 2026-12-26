@@ -5,7 +5,7 @@
 {"author": "nnethercote", "closed_at": "2026-12-14T18:47:05Z", "created_at": "2026-12-14T04:53:36Z", "merged_at": "2026-12-14T18:47:05Z", "number": 167531, "repo": "rust-lang/rust", "title": "More canonicalization cleanups"}
 {"author": "notriddle", "closed_at": null, "created_at": "2026-12-14T05:35:05Z", "merged_at": null, "number": 167533, "repo": "rust-lang/rust", "title": "rustdoc: stabilize CCI doc meta"}
 {"author": "ywxt", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-14T06:19:46Z", "merged_at": "2026-12-25T00:44:15Z", "number": 167534, "repo": "rust-lang/rust", "title": "prevent dead store elimination in slice benchmarks"}
-{"author": "born-in-autumn", "closed_at": null, "created_at": "2026-12-14T07:01:05Z", "merged_at": null, "number": 167535, "repo": "rust-lang/rust", "title": "feat(abby): refactor solverRegionConstraintData"}
+{"author": "born-in-autumn", "closed_at": null, "created_at": "2026-12-14T07:01:05Z", "merged_at": null, "number": 167535, "repo": "rust-lang/rust", "title": "feat(abby): refactor `SolverRegionConstraintData`"}
 {"author": "hardikxk", "closed_at": null, "created_at": "2026-12-14T07:24:08Z", "merged_at": null, "number": 167536, "repo": "rust-lang/rust", "title": "tests: Move single tests from independent categories to `ui/abi`"}
 {"author": "jhpratt", "closed_at": "2026-12-14T08:57:11Z", "created_at": "2026-12-14T07:39:59Z", "merged_at": null, "number": 167537, "repo": "rust-lang/rust", "title": "Rollup of 4 pull requests"}
 {"author": "bit-aloo", "closed_at": "2026-12-14T21:57:26Z", "created_at": "2026-12-14T08:48:59Z", "merged_at": "2026-12-14T21:57:26Z", "number": 167538, "repo": "rust-lang/rust", "title": "gca const item where bound unchecked"}

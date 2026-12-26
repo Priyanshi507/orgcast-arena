@@ -1,0 +1,1 @@
+{"author": "P-r-e-m-i-u-m", "closed_at": null, "created_at": "2026-12-26T11:06:30Z", "merged_at": null, "number": 66060, "repo": "microsoft/TypeScript", "title": "fix(incremental): track synthetic helper imports in referenced files (#66058)"}

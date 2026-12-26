@@ -78,7 +78,7 @@
 {"author": "akash-manna-sky", "closed_at": null, "created_at": "2026-12-12T15:55:38Z", "merged_at": null, "number": 251873, "repo": "llvm/llvm-project", "title": "[X86] Fix \"Cannot emit physreg copy instruction\" for an i32 inline asm operand bound to rbp"}
 {"author": "ame-code", "closed_at": "2026-12-13T05:10:17Z", "created_at": "2026-12-12T15:59:55Z", "merged_at": null, "number": 251874, "repo": "llvm/llvm-project", "title": "[clang] Document the alias attribute"}
 {"author": "8Keep", "closed_at": null, "created_at": "2026-12-12T16:04:07Z", "merged_at": null, "number": 251875, "repo": "llvm/llvm-project", "title": "[BOLT] Fix --lite-threshold-pct crash without a matching profile"}
-{"author": "gaul", "closed_at": null, "created_at": "2026-12-12T16:14:23Z", "merged_at": null, "number": 251878, "repo": "llvm/llvm-project", "title": "[clang-format] Pass ArrayRef by value (NFC)"}
+{"author": "gaul", "closed_at": "2026-12-26T08:20:46Z", "created_at": "2026-12-12T16:14:23Z", "merged_at": "2026-12-26T08:20:46Z", "number": 251878, "repo": "llvm/llvm-project", "title": "[clang-format] Pass ArrayRef by value (NFC)"}
 {"author": "mattst88", "closed_at": null, "created_at": "2026-12-12T16:15:00Z", "merged_at": null, "number": 251879, "repo": "llvm/llvm-project", "title": "[Mips] Sign-extend i32 call arguments and returns on MIPS64"}
 {"author": "mattst88", "closed_at": null, "created_at": "2026-12-12T16:15:03Z", "merged_at": null, "number": 251880, "repo": "llvm/llvm-project", "title": "[ASan][Mips] Use the o32 shadow offset for N32"}
 {"author": "mattst88", "closed_at": null, "created_at": "2026-12-12T16:15:05Z", "merged_at": null, "number": 251881, "repo": "llvm/llvm-project", "title": "[ASan] Extend the size argument of mem intrinsic callbacks"}

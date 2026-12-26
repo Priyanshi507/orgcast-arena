@@ -1,1 +1,2 @@
 {"author": "mohmad-dev", "closed_at": null, "created_at": "2026-12-26T01:58:52Z", "merged_at": null, "number": 141176, "repo": "grafana/grafana", "title": "AccessControl: Add accessible names to role picker checkboxes"}
+{"author": "harshhh28", "closed_at": null, "created_at": "2026-12-26T13:14:10Z", "merged_at": null, "number": 141178, "repo": "grafana/grafana", "title": "Transformations: Fix Transpose losing enum text"}

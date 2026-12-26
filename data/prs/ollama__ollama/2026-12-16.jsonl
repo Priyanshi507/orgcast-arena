@@ -31,7 +31,7 @@
 {"author": "adrian-axiads", "closed_at": null, "created_at": "2026-12-16T17:55:44Z", "merged_at": null, "number": 20585, "repo": "ollama/ollama", "title": "README: add purr to community integrations"}
 {"author": "mikkksa", "closed_at": null, "created_at": "2026-12-16T18:30:24Z", "merged_at": null, "number": 20586, "repo": "ollama/ollama", "title": "README: add Hedgehog to Desktop community integrations"}
 {"author": "milennalim", "closed_at": "2026-12-16T22:30:54Z", "created_at": "2026-12-16T18:44:59Z", "merged_at": "2026-12-16T22:30:54Z", "number": 20587, "repo": "ollama/ollama", "title": "openai: resolve tool names from preceding calls"}
-{"author": "milennalim", "closed_at": null, "created_at": "2026-12-16T18:44:59Z", "merged_at": null, "number": 20588, "repo": "ollama/ollama", "title": "anthropic: use end_turn for unknown stop reasons"}
+{"author": "milennalim", "closed_at": "2026-12-26T07:36:46Z", "created_at": "2026-12-16T18:44:59Z", "merged_at": "2026-12-26T07:36:46Z", "number": 20588, "repo": "ollama/ollama", "title": "anthropic: use end_turn for unknown stop reasons"}
 {"author": "milennalim", "closed_at": null, "created_at": "2026-12-16T18:44:59Z", "merged_at": null, "number": 20589, "repo": "ollama/ollama", "title": "anthropic: separate system prompt text blocks"}
 {"author": "jaingaurav", "closed_at": "2026-12-18T17:46:57Z", "created_at": "2026-12-16T18:59:41Z", "merged_at": "2026-12-18T17:46:57Z", "number": 20590, "repo": "ollama/ollama", "title": "mlxrunner: draft the next block behind a lone verification"}
 {"author": "Nishant1247", "closed_at": null, "created_at": "2026-12-16T19:02:47Z", "merged_at": null, "number": 20591, "repo": "ollama/ollama", "title": "ci: populate shared test workflow caches on pushes to main"}
