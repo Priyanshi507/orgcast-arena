@@ -23,7 +23,7 @@
 {"author": "seanghaeli", "closed_at": "2026-11-20T16:28:29Z", "created_at": "2026-11-05T07:25:37Z", "merged_at": "2026-11-20T16:28:29Z", "number": 76527, "repo": "apache/airflow", "title": "Give each asset watcher its own log file on the triggerer"}
 {"author": "dabla", "closed_at": "2026-11-12T18:40:17Z", "created_at": "2026-11-05T07:51:19Z", "merged_at": "2026-11-12T18:40:17Z", "number": 76528, "repo": "apache/airflow", "title": "Fix SSHHookAsync deadlock on the extra and compress like SSHHook"}
 {"author": "yuseok89", "closed_at": null, "created_at": "2026-11-05T08:08:26Z", "merged_at": null, "number": 76531, "repo": "apache/airflow", "title": "Fix masked secrets moving between list items when editing"}
-{"author": "dabla", "closed_at": null, "created_at": "2026-11-05T09:20:55Z", "merged_at": null, "number": 76532, "repo": "apache/airflow", "title": "Add SAS provider"}
+{"author": "dabla", "closed_at": "2026-12-27T00:15:39Z", "created_at": "2026-11-05T09:20:55Z", "merged_at": null, "number": 76532, "repo": "apache/airflow", "title": "Add SAS provider"}
 {"author": "aoelvp94", "closed_at": null, "created_at": "2026-11-05T09:41:43Z", "merged_at": null, "number": 76533, "repo": "apache/airflow", "title": "Add max_pages and built-in pagination helpers for HttpOperator"}
 {"author": "lazerg", "closed_at": "2026-12-01T05:30:14Z", "created_at": "2026-11-05T09:56:35Z", "merged_at": null, "number": 76534, "repo": "apache/airflow", "title": "Mark task failed even when fail_fast errors in the fallback path"}
 {"author": "ashb", "closed_at": "2026-11-05T13:38:29Z", "created_at": "2026-11-05T10:50:06Z", "merged_at": "2026-11-05T13:38:29Z", "number": 76536, "repo": "apache/airflow", "title": "Move XCom filter param models into execution API datamodels"}

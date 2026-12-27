@@ -55,5 +55,14 @@
 {"author": "zxdavb", "closed_at": null, "created_at": "2026-12-26T20:33:50Z", "merged_at": null, "number": 199980, "repo": "home-assistant/core", "title": "Set PARALLEL_UPDATES in evohome's platforms"}
 {"author": "poehlert", "closed_at": null, "created_at": "2026-12-26T20:50:39Z", "merged_at": null, "number": 199981, "repo": "home-assistant/core", "title": "Prevent SMTP setup retries from retaining legacy notification services"}
 {"author": "zxdavb", "closed_at": "2026-12-26T22:04:24Z", "created_at": "2026-12-26T20:52:03Z", "merged_at": null, "number": 199982, "repo": "home-assistant/core", "title": "Make evohome's changes one at a time, and wait for each to finish"}
-{"author": "andre-richter", "closed_at": null, "created_at": "2026-12-26T21:35:51Z", "merged_at": null, "number": 199984, "repo": "home-assistant/core", "title": "Set a unique ID in the Vallox config flow"}
+{"author": "andre-richter", "closed_at": "2026-12-27T00:40:09Z", "created_at": "2026-12-26T21:35:51Z", "merged_at": null, "number": 199984, "repo": "home-assistant/core", "title": "Set a unique ID in the Vallox config flow"}
 {"author": "poehlert", "closed_at": null, "created_at": "2026-12-26T22:12:09Z", "merged_at": null, "number": 199987, "repo": "home-assistant/core", "title": "Avoid HTTP ALPN when checking certificate expiry"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-26T22:29:31Z", "merged_at": null, "number": 199989, "repo": "home-assistant/core", "title": "Bump aiovlc to 0.17.6"}
+{"author": "areazus", "closed_at": null, "created_at": "2026-12-26T22:30:01Z", "merged_at": null, "number": 199990, "repo": "home-assistant/core", "title": "Bump govee-ble to 1.5.2"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-26T22:35:09Z", "merged_at": null, "number": 199991, "repo": "home-assistant/core", "title": "Bump aiohomeconnect to 0.45.4"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-26T22:40:38Z", "merged_at": null, "number": 199993, "repo": "home-assistant/core", "title": "Log a lasting command error only once in vlc_telnet"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-26T23:01:02Z", "merged_at": null, "number": 199995, "repo": "home-assistant/core", "title": "Add task limit repair issues to Remember The Milk"}
+{"author": "darkrain-nl", "closed_at": null, "created_at": "2026-12-26T23:04:32Z", "merged_at": null, "number": 199996, "repo": "home-assistant/core", "title": "Bump sofar-modbus to 0.35.2"}
+{"author": "mback2k", "closed_at": null, "created_at": "2026-12-26T23:17:08Z", "merged_at": null, "number": 199999, "repo": "home-assistant/core", "title": "Bump pywmspro to 0.5.0"}
+{"author": "timmo001", "closed_at": null, "created_at": "2026-12-26T23:35:37Z", "merged_at": null, "number": 200001, "repo": "home-assistant/core", "title": "Bump aiolyric to 2.5.0"}
+{"author": "MichaelMKKelly", "closed_at": null, "created_at": "2026-12-26T23:35:41Z", "merged_at": null, "number": 200002, "repo": "home-assistant/core", "title": "Move London Air locations to config entry options"}

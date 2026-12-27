@@ -1,6 +1,6 @@
 {"author": "draplater", "closed_at": null, "created_at": "2026-10-09T03:02:37Z", "merged_at": null, "number": 18888, "repo": "ollama/ollama", "title": "app: skip macOS startup from Trash"}
 {"author": "jaykrishna316", "closed_at": null, "created_at": "2026-10-09T04:37:20Z", "merged_at": null, "number": 18889, "repo": "ollama/ollama", "title": "feat: Add/update AGENTS.md for AI agent guidance"}
-{"author": "michaelswissa", "closed_at": null, "created_at": "2026-10-09T05:17:10Z", "merged_at": null, "number": 18891, "repo": "ollama/ollama", "title": "openai: preserve retained reasoning when replaying compaction"}
+{"author": "michaelswissa", "closed_at": null, "created_at": "2026-10-09T05:17:10Z", "merged_at": null, "number": 18891, "repo": "ollama/ollama", "title": "openai: skip empty message for thinking-only compaction items"}
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-09T06:52:31Z", "merged_at": null, "number": 18892, "repo": "ollama/ollama", "title": "docs: fix typo an to and in troubleshooting guide"}
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-09T06:53:45Z", "merged_at": null, "number": 18893, "repo": "ollama/ollama", "title": "docs: fix PowerShell casing in troubleshooting guide"}
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-09T06:55:03Z", "merged_at": null, "number": 18894, "repo": "ollama/ollama", "title": "docs: use https for Onyx site link"}

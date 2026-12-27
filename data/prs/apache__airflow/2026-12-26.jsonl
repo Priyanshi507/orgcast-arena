@@ -50,3 +50,5 @@
 {"author": "Hexay", "closed_at": null, "created_at": "2026-12-26T21:06:49Z", "merged_at": null, "number": 79936, "repo": "apache/airflow", "title": "Send retry=true when resending statements to the Snowflake SQL API"}
 {"author": "ibondarenko1", "closed_at": null, "created_at": "2026-12-26T21:57:11Z", "merged_at": null, "number": 79937, "repo": "apache/airflow", "title": "Send a Content Security Policy with the Airflow UI"}
 {"author": "Hexay", "closed_at": null, "created_at": "2026-12-26T22:03:22Z", "merged_at": null, "number": 79938, "repo": "apache/airflow", "title": "Fix duplicate Gemini batch jobs after a triggerer restart"}
+{"author": "Hexay", "closed_at": null, "created_at": "2026-12-26T22:52:22Z", "merged_at": null, "number": 79939, "repo": "apache/airflow", "title": "Stop reading metadata for every file when syncing a GCS Dag bundle"}
+{"author": "aaron-y-chen", "closed_at": null, "created_at": "2026-12-26T23:34:49Z", "merged_at": null, "number": 79940, "repo": "apache/airflow", "title": "Fix AppFlow operators failing on flows with a schedule trigger"}

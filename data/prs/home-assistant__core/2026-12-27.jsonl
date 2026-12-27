@@ -1,0 +1,9 @@
+{"author": "balloob", "closed_at": null, "created_at": "2026-12-27T00:14:02Z", "merged_at": null, "number": 200004, "repo": "home-assistant/core", "title": "Keep tool arguments unchanged in Google Gemini"}
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-27T00:43:02Z", "merged_at": null, "number": 200005, "repo": "home-assistant/core", "title": "Update astroid to 4.4.2"}
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-27T00:43:36Z", "merged_at": null, "number": 200006, "repo": "home-assistant/core", "title": "Update awalsh128/cache-apt-pkgs-action action to v2.1.0"}
+{"author": "marcelveldt", "closed_at": null, "created_at": "2026-12-27T01:28:41Z", "merged_at": null, "number": 200008, "repo": "home-assistant/core", "title": "Let integrations hand over their MCP server to the MCP integration"}
+{"author": "gadenton", "closed_at": null, "created_at": "2026-12-27T03:20:37Z", "merged_at": null, "number": 200010, "repo": "home-assistant/core", "title": "Add AI task evaluation support to Google Gemini"}
+{"author": "Bre77", "closed_at": null, "created_at": "2026-12-27T04:33:58Z", "merged_at": null, "number": 200012, "repo": "home-assistant/core", "title": "Take trip order names in the Teslemetry navigation action"}
+{"author": "mosandlt", "closed_at": null, "created_at": "2026-12-27T04:56:14Z", "merged_at": null, "number": 200013, "repo": "home-assistant/core", "title": "Set the Bosch Smart Camera quality scale to silver"}
+{"author": "lboue", "closed_at": null, "created_at": "2026-12-27T05:46:00Z", "merged_at": null, "number": 200014, "repo": "home-assistant/core", "title": "Add Matter auxiliary load required state sensor"}
+{"author": "zishuQ", "closed_at": null, "created_at": "2026-12-27T06:01:29Z", "merged_at": null, "number": 200015, "repo": "home-assistant/core", "title": "Fix play/pause for DLNA renderers that advertise one action at a time"}

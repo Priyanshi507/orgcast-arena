@@ -1,4 +1,4 @@
-{"author": "tkran2", "closed_at": null, "created_at": "2026-10-19T02:41:18Z", "merged_at": null, "number": 19123, "repo": "ollama/ollama", "title": "mlxrunner/tokenizer: decode added tokens verbatim"}
+{"author": "tkran2", "closed_at": "2026-12-27T05:49:11Z", "created_at": "2026-10-19T02:41:18Z", "merged_at": null, "number": 19123, "repo": "ollama/ollama", "title": "mlxrunner/tokenizer: decode added tokens verbatim"}
 {"author": "jchristn", "closed_at": null, "created_at": "2026-10-19T03:03:33Z", "merged_at": null, "number": 19125, "repo": "ollama/ollama", "title": "cmd/launch: add mux coding agent integration"}
 {"author": "lakshya-dhariwal", "closed_at": null, "created_at": "2026-10-19T03:33:29Z", "merged_at": null, "number": 19130, "repo": "ollama/ollama", "title": "create, mlxrunner: fall back to model_type for MLX architecture detection"}
 {"author": "javulticat", "closed_at": null, "created_at": "2026-10-19T03:36:52Z", "merged_at": null, "number": 19131, "repo": "ollama/ollama", "title": "mlx: run the fused linear-attention kernels for float16 on Metal"}

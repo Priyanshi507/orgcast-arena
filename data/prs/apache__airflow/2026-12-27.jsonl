@@ -1,0 +1,5 @@
+{"author": "AlejandroMorgante", "closed_at": null, "created_at": "2026-12-27T00:39:05Z", "merged_at": null, "number": 79941, "repo": "apache/airflow", "title": "Add GlueCatalogCreateTableOptimizerOperator"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2026-12-27T03:59:56Z", "merged_at": null, "number": 79942, "repo": "apache/airflow", "title": "Speed up Dag-scoped API listings by authorizing only the path Dag"}
+{"author": "Sandeep0745", "closed_at": null, "created_at": "2026-12-27T04:03:31Z", "merged_at": null, "number": 79943, "repo": "apache/airflow", "title": "Report correct bounds for negative values in SQL column checks"}
+{"author": "SameerAnsari23", "closed_at": null, "created_at": "2026-12-27T06:21:45Z", "merged_at": null, "number": 79944, "repo": "apache/airflow", "title": "Fix broken links in Breeze and release management guides"}
+{"author": "Aayush-Raj-01", "closed_at": null, "created_at": "2026-12-27T06:22:11Z", "merged_at": null, "number": 79945, "repo": "apache/airflow", "title": "Fix airflow config update --fix to write multi-line values readably"}

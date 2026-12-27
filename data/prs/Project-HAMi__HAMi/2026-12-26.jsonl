@@ -28,3 +28,4 @@
 {"author": "ymasgit", "closed_at": "2026-12-26T21:06:32Z", "created_at": "2026-12-26T21:04:18Z", "merged_at": null, "number": 4029, "repo": "Project-HAMi/HAMi", "title": "feat(metrics): report memory held by GPU reservations"}
 {"author": "ymasgit", "closed_at": "2026-12-26T21:10:20Z", "created_at": "2026-12-26T21:09:12Z", "merged_at": null, "number": 4030, "repo": "Project-HAMi/HAMi", "title": "feat(metrics): report memory held by GPU reservations"}
 {"author": "ymasgit", "closed_at": "2026-12-26T21:21:33Z", "created_at": "2026-12-26T21:12:28Z", "merged_at": null, "number": 4031, "repo": "Project-HAMi/HAMi", "title": "feat(metrics): report memory held by GPU reservations"}
+{"author": "G1en-114", "closed_at": null, "created_at": "2026-12-26T23:39:39Z", "merged_at": null, "number": 4032, "repo": "Project-HAMi/HAMi", "title": "fix(device-plugin): skip node status patches when NVIDIA GPU capacity is unchanged"}
