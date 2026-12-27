@@ -27,4 +27,4 @@
 {"author": "npm-cli-bot", "closed_at": "2026-11-20T14:31:32Z", "created_at": "2026-11-19T22:12:58Z", "merged_at": null, "number": 67628, "repo": "nodejs/node", "title": "[v26.x] deps: upgrade npm to 11.21.3"}
 {"author": "npm-cli-bot", "closed_at": "2026-11-20T10:56:15Z", "created_at": "2026-11-19T22:12:59Z", "merged_at": null, "number": 67629, "repo": "nodejs/node", "title": "[v24.x] deps: upgrade npm to 11.21.3"}
 {"author": "npm-cli-bot", "closed_at": null, "created_at": "2026-11-19T22:13:15Z", "merged_at": null, "number": 67630, "repo": "nodejs/node", "title": "[v22.x] deps: upgrade npm to 10.9.11"}
-{"author": "Renegade334", "closed_at": null, "created_at": "2026-11-19T22:13:27Z", "merged_at": null, "number": 67631, "repo": "nodejs/node", "title": "[v24.x] deps: backport regexp case folding and supplementary code point updates"}
+{"author": "Renegade334", "closed_at": "2026-12-27T15:39:48Z", "created_at": "2026-11-19T22:13:27Z", "merged_at": null, "number": 67631, "repo": "nodejs/node", "title": "[v24.x] deps: backport regexp case folding and supplementary code point updates"}
