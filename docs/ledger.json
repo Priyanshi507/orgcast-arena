@@ -7,12 +7,13 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
-  "pull_requests": 1446,
+  "pull_requests": 1750,
   "agents": {
    "claude-code": {
-    "sampled": 360,
+    "sampled": 420,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -26,7 +27,7 @@
     "median_lines_changed": null
    },
    "codex": {
-    "sampled": 180,
+    "sampled": 210,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -40,7 +41,7 @@
     "median_lines_changed": null
    },
    "copilot": {
-    "sampled": 180,
+    "sampled": 210,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -54,7 +55,7 @@
     "median_lines_changed": null
    },
    "cursor": {
-    "sampled": 180,
+    "sampled": 210,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -68,7 +69,7 @@
     "median_lines_changed": null
    },
    "devin": {
-    "sampled": 178,
+    "sampled": 208,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -82,7 +83,7 @@
     "median_lines_changed": null
    },
    "opencode": {
-    "sampled": 175,
+    "sampled": 205,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -96,7 +97,7 @@
     "median_lines_changed": null
    },
    "all agents": {
-    "sampled": 1253,
+    "sampled": 1463,
     "scored": 0,
     "merged_14d": null,
     "closed_unmerged_14d": null,
@@ -246,24 +247,24 @@
     },
     "reverted_30d": {
      "k": 1,
-     "n": 177,
+     "n": 178,
      "pct": 0.6,
      "lo": 0.1,
      "hi": 3.1
     },
     "fixed_30d": {
      "k": 6,
-     "n": 174,
+     "n": 175,
      "pct": 3.4,
      "lo": 1.6,
      "hi": 7.3
     },
     "revised_30d": {
-     "k": 71,
-     "n": 174,
-     "pct": 40.8,
-     "lo": 33.8,
-     "hi": 48.2
+     "k": 72,
+     "n": 175,
+     "pct": 41.1,
+     "lo": 34.1,
+     "hi": 48.5
     },
     "median_lines_changed": 221
    },
@@ -580,29 +581,29 @@
     },
     "reverted_30d": {
      "k": 2,
-     "n": 1199,
+     "n": 1200,
      "pct": 0.2,
      "lo": 0.0,
      "hi": 0.6
     },
     "fixed_30d": {
      "k": 38,
-     "n": 1187,
+     "n": 1188,
      "pct": 3.2,
      "lo": 2.3,
      "hi": 4.4
     },
     "revised_30d": {
-     "k": 540,
-     "n": 1187,
+     "k": 541,
+     "n": 1188,
      "pct": 45.5,
      "lo": 42.7,
-     "hi": 48.3
+     "hi": 48.4
     },
     "median_lines_changed": 209
    }
   },
   "matched": null
  },
- "generated": "2026-12-26T19:29:00Z"
+ "generated": "2026-12-27T00:56:00Z"
 }
