@@ -1,6 +1,6 @@
 {"author": "kaxil", "closed_at": null, "created_at": "2026-12-24T00:07:24Z", "merged_at": null, "number": 79735, "repo": "apache/airflow", "title": "Allow anthropic 2.x in the Common AI provider"}
 {"author": "gal-a", "closed_at": null, "created_at": "2026-12-24T01:00:41Z", "merged_at": null, "number": 79736, "repo": "apache/airflow", "title": "Fix SingularityOperator never pulling the image with force_pull=True"}
-{"author": "potiuk", "closed_at": null, "created_at": "2026-12-24T01:35:46Z", "merged_at": null, "number": 79737, "repo": "apache/airflow", "title": "Run docs and registry uploads to S3 on RunsOn"}
+{"author": "potiuk", "closed_at": "2026-12-27T13:04:44Z", "created_at": "2026-12-24T01:35:46Z", "merged_at": "2026-12-27T13:04:44Z", "number": 79737, "repo": "apache/airflow", "title": "Run docs and registry uploads to S3 on RunsOn"}
 {"author": "kaxil", "closed_at": null, "created_at": "2026-12-24T01:49:45Z", "merged_at": null, "number": 79738, "repo": "apache/airflow", "title": "Add `MCPToolOperator` to the Common AI feature map"}
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-24T02:47:52Z", "merged_at": null, "number": 79739, "repo": "apache/airflow", "title": "Allow $t in templated objects built by $import"}
 {"author": "Lee-W", "closed_at": null, "created_at": "2026-12-24T03:05:46Z", "merged_at": null, "number": 79740, "repo": "apache/airflow", "title": "Stop agent retries from replaying commands into a new, empty sandbox"}
@@ -31,7 +31,7 @@
 {"author": "eladkal", "closed_at": "2026-12-24T11:45:24Z", "created_at": "2026-12-24T09:08:53Z", "merged_at": "2026-12-24T11:45:24Z", "number": 79766, "repo": "apache/airflow", "title": "Add specs to mocks in microsoft provider(s) tests"}
 {"author": "AlessioMasala7", "closed_at": null, "created_at": "2026-12-24T09:27:36Z", "merged_at": null, "number": 79767, "repo": "apache/airflow", "title": "Keep format=password masking from created_dag_version on unversioned bundles"}
 {"author": "uranusjr", "closed_at": "2026-12-24T17:37:07Z", "created_at": "2026-12-24T09:29:29Z", "merged_at": "2026-12-24T17:37:07Z", "number": 79768, "repo": "apache/airflow", "title": "Fix flaky Common AI script output truncation test"}
-{"author": "potiuk", "closed_at": null, "created_at": "2026-12-24T09:49:10Z", "merged_at": null, "number": 79770, "repo": "apache/airflow", "title": "Stop Breeze parallel progress monitor before exiting"}
+{"author": "potiuk", "closed_at": "2026-12-27T13:53:17Z", "created_at": "2026-12-24T09:49:10Z", "merged_at": "2026-12-27T13:53:17Z", "number": 79770, "repo": "apache/airflow", "title": "Stop Breeze parallel progress monitor before exiting"}
 {"author": "potiuk", "closed_at": "2026-12-24T22:10:59Z", "created_at": "2026-12-24T10:13:50Z", "merged_at": "2026-12-24T22:10:59Z", "number": 79771, "repo": "apache/airflow", "title": "Update providers metadata 2026-12-24"}
 {"author": "github-actions[bot]", "closed_at": "2026-12-25T10:47:39Z", "created_at": "2026-12-24T10:26:31Z", "merged_at": "2026-12-25T10:47:39Z", "number": 79772, "repo": "apache/airflow", "title": "[v3-4-test] Fix 3.4 upgrade stalling on the asset queue migration (#79502)"}
 {"author": "Arbaaz123676", "closed_at": null, "created_at": "2026-12-24T10:36:49Z", "merged_at": null, "number": 79773, "repo": "apache/airflow", "title": "Fix subprocess exit delay when selector is empty"}

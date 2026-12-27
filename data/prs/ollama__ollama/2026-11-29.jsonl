@@ -1,7 +1,7 @@
 {"author": "Dev-next-gen", "closed_at": null, "created_at": "2026-11-29T00:27:43Z", "merged_at": null, "number": 19993, "repo": "ollama/ollama", "title": "cmd: keep the newline after text on the /set system \"\"\" line"}
 {"author": "karthiksenv", "closed_at": null, "created_at": "2026-11-29T05:15:53Z", "merged_at": null, "number": 19998, "repo": "ollama/ollama", "title": "server: retire unresponsive HTTP/2 registry connections"}
 {"author": "mxshooter", "closed_at": null, "created_at": "2026-11-29T07:00:59Z", "merged_at": null, "number": 19999, "repo": "ollama/ollama", "title": "docs: document the remaining served routes in the OpenAPI spec"}
-{"author": "m3lonxd", "closed_at": null, "created_at": "2026-11-29T09:29:10Z", "merged_at": null, "number": 20000, "repo": "ollama/ollama", "title": "server, llm: ensure eval_duration is present when eval_count is non-zero"}
+{"author": "omerdeb", "closed_at": null, "created_at": "2026-11-29T09:29:10Z", "merged_at": null, "number": 20000, "repo": "ollama/ollama", "title": "server, llm: ensure eval_duration is present when eval_count is non-zero"}
 {"author": "ParthSareen", "closed_at": null, "created_at": "2026-11-29T09:48:20Z", "merged_at": null, "number": 20001, "repo": "ollama/ollama", "title": "mlx: reuse top-k ordering for top-p sampling"}
 {"author": "bit0620", "closed_at": null, "created_at": "2026-11-29T10:00:59Z", "merged_at": null, "number": 20002, "repo": "ollama/ollama", "title": "llm: keep plain-text preserved tags from being parsed as special tokens"}
 {"author": "dcaayushd", "closed_at": "2026-11-29T16:34:08Z", "created_at": "2026-11-29T15:45:10Z", "merged_at": null, "number": 20008, "repo": "ollama/ollama", "title": "parser: preserve triple quotes in Modelfile round trips"}

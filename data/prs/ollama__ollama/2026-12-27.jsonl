@@ -7,3 +7,9 @@
 {"author": "jmorganca", "closed_at": "2026-12-27T06:06:43Z", "created_at": "2026-12-27T05:10:49Z", "merged_at": "2026-12-27T06:06:43Z", "number": 20953, "repo": "ollama/ollama", "title": "model: add Nemotron Cascade 3 support"}
 {"author": "Jehad123-lab", "closed_at": null, "created_at": "2026-12-27T05:16:44Z", "merged_at": null, "number": 20954, "repo": "ollama/ollama", "title": "internal/modelref: reject source suffixes without a model"}
 {"author": "naveenraj-17", "closed_at": null, "created_at": "2026-12-27T06:20:44Z", "merged_at": null, "number": 20955, "repo": "ollama/ollama", "title": "README: add SynapseOrch to community integrations"}
+{"author": "maralski", "closed_at": null, "created_at": "2026-12-27T06:49:47Z", "merged_at": null, "number": 20956, "repo": "ollama/ollama", "title": "openai: resolve tool names for Responses function outputs"}
+{"author": "jmorganca", "closed_at": "2026-12-27T07:23:50Z", "created_at": "2026-12-27T07:18:42Z", "merged_at": "2026-12-27T07:23:50Z", "number": 20958, "repo": "ollama/ollama", "title": "cmd: list every step in ollama run -x"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-27T07:44:23Z", "merged_at": null, "number": 20959, "repo": "ollama/ollama", "title": "cmd: show context use and make answers less crowded in ollama run -x"}
+{"author": "trufae", "closed_at": null, "created_at": "2026-12-27T08:33:30Z", "merged_at": null, "number": 20960, "repo": "ollama/ollama", "title": "api: support per-request thinking token budgets"}
+{"author": "adityajai119", "closed_at": null, "created_at": "2026-12-27T10:47:04Z", "merged_at": null, "number": 20963, "repo": "ollama/ollama", "title": "fix(parsers): decode escape sequences in LFM2 tool call arguments"}
+{"author": "HikariDavid", "closed_at": null, "created_at": "2026-12-27T13:08:37Z", "merged_at": null, "number": 20964, "repo": "ollama/ollama", "title": "model/parsers: preserve Gemma 4 tool markup when no tools are declared"}

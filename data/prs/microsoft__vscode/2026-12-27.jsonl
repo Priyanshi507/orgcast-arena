@@ -4,3 +4,7 @@
 {"author": "jruales", "closed_at": null, "created_at": "2026-12-27T05:46:05Z", "merged_at": null, "number": 354943, "repo": "microsoft/vscode", "title": "Bump Copilot SDK to 2.0.17-preview.2"}
 {"author": "KapoorCommits", "closed_at": null, "created_at": "2026-12-27T06:08:33Z", "merged_at": null, "number": 354944, "repo": "microsoft/vscode", "title": "Parse CSS named colors and transparent without ASCII case sensitivity"}
 {"author": "KapoorCommits", "closed_at": null, "created_at": "2026-12-27T06:08:39Z", "merged_at": null, "number": 354945, "repo": "microsoft/vscode", "title": "Avoid negative relative times for near-future dates when disallowNow is set"}
+{"author": "nektro", "closed_at": null, "created_at": "2026-12-27T08:44:46Z", "merged_at": null, "number": 354948, "repo": "microsoft/vscode", "title": "Fix markdown escaping in build-champ-triage skill"}
+{"author": "nektro", "closed_at": null, "created_at": "2026-12-27T08:46:14Z", "merged_at": null, "number": 354949, "repo": "microsoft/vscode", "title": "Fix markdown escaping in setup-environment skill"}
+{"author": "aryan880", "closed_at": null, "created_at": "2026-12-27T11:20:08Z", "merged_at": null, "number": 354954, "repo": "microsoft/vscode", "title": "Align merge conflict command labels with inline editor actions"}
+{"author": "f-schnabel", "closed_at": null, "created_at": "2026-12-27T11:58:51Z", "merged_at": null, "number": 354957, "repo": "microsoft/vscode", "title": "SCM: update the active resource context keys once per added repository"}

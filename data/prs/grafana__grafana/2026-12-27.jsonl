@@ -1,0 +1,6 @@
+{"author": "PedroHenrique0713", "closed_at": null, "created_at": "2026-12-27T07:05:02Z", "merged_at": null, "number": 141188, "repo": "grafana/grafana", "title": "Calculations: Count every increase in Delta after the value drops"}
+{"author": "prashi23", "closed_at": null, "created_at": "2026-12-27T07:53:01Z", "merged_at": null, "number": 141189, "repo": "grafana/grafana", "title": "docs: clarify Prometheus authentication options in Grafana 13"}
+{"author": "prashi23", "closed_at": null, "created_at": "2026-12-27T08:17:57Z", "merged_at": null, "number": 141190, "repo": "grafana/grafana", "title": "Preserve trace IDs in dashboard load errors"}
+{"author": "MinhazCodes-R", "closed_at": null, "created_at": "2026-12-27T10:31:35Z", "merged_at": null, "number": 141191, "repo": "grafana/grafana", "title": "Transformations: Match every field with a global regular expression"}
+{"author": "MinhazCodes-R", "closed_at": null, "created_at": "2026-12-27T10:31:38Z", "merged_at": null, "number": 141192, "repo": "grafana/grafana", "title": "Transformations: Skip NaN in median, percentile and standard deviation"}
+{"author": "MinhazCodes-R", "closed_at": null, "created_at": "2026-12-27T10:31:40Z", "merged_at": null, "number": 141193, "repo": "grafana/grafana", "title": "Transformations: Extract named groups when the Extract fields regex has the g flag"}

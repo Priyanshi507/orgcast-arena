@@ -1,0 +1,4 @@
+{"author": "shahargl", "closed_at": null, "created_at": "2026-12-27T07:58:09Z", "merged_at": null, "number": 312883, "repo": "elastic/kibana", "title": "[Task Manager] Respect newer non-task-run invalidation marker grace period"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-27T08:50:11Z", "merged_at": null, "number": 312884, "repo": "elastic/kibana", "title": "[Evals] Fix EDOT trace duration and waterfall offsets for numeric timestamps"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-27T09:07:20Z", "merged_at": null, "number": 312885, "repo": "elastic/kibana", "title": "[Inspector] Show skipped shards in cluster details"}
+{"author": "patrykkopycinski", "closed_at": null, "created_at": "2026-12-27T12:20:59Z", "merged_at": null, "number": 312886, "repo": "elastic/kibana", "title": "[AlertZero] Report below-floor false positives as inconclusive in the triage summary"}

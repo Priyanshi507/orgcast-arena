@@ -1,0 +1,4 @@
+{"author": "biswal-prem-5677", "closed_at": "2026-12-27T07:46:39Z", "created_at": "2026-12-27T07:46:01Z", "merged_at": null, "number": 42668, "repo": "langchain-ai/langchain", "title": "fix: support Arabic, Chinese and Japanese in BM25 tool search"}
+{"author": "langchain-oss-model-profiles[bot]", "closed_at": "2026-12-27T08:31:12Z", "created_at": "2026-12-27T08:09:13Z", "merged_at": "2026-12-27T08:31:12Z", "number": 42669, "repo": "langchain-ai/langchain", "title": "chore(model-profiles): refresh model profile data"}
+{"author": "mdrxy", "closed_at": null, "created_at": "2026-12-27T09:36:18Z", "merged_at": null, "number": 42670, "repo": "langchain-ai/langchain", "title": "feat(core): expose a cache token rollup"}
+{"author": "abd1rahmane", "closed_at": "2026-12-27T12:09:36Z", "created_at": "2026-12-27T12:09:02Z", "merged_at": null, "number": 42671, "repo": "langchain-ai/langchain", "title": "fix(text-splitters): exclude inline code spans from markdown fences"}
