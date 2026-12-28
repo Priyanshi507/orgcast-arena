@@ -1,2 +1,21 @@
 {"author": "earenbaz80", "closed_at": "2026-12-28T05:22:53Z", "created_at": "2026-12-28T05:05:02Z", "merged_at": null, "number": 68653, "repo": "nodejs/node", "title": "deps: update libuv to 1.53.0"}
 {"author": "gengjiawen", "closed_at": null, "created_at": "2026-12-28T06:36:43Z", "merged_at": null, "number": 68654, "repo": "nodejs/node", "title": "doc: clarify built-in API signatures"}
+{"author": "atlowChemi", "closed_at": null, "created_at": "2026-12-28T08:58:03Z", "merged_at": null, "number": 68655, "repo": "nodejs/node", "title": "test_runner: skip logs of filtered out suites"}
+{"author": "gengjiawen", "closed_at": null, "created_at": "2026-12-28T09:38:09Z", "merged_at": null, "number": 68656, "repo": "nodejs/node", "title": "module: provide built-in TypeScript declarations"}
+{"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-28T10:48:26Z", "merged_at": null, "number": 68657, "repo": "nodejs/node", "title": "2027-01-05, Version 24.24.1 'Krypton' (LTS)"}
+{"author": "Puppo", "closed_at": null, "created_at": "2026-12-28T15:41:48Z", "merged_at": null, "number": 68658, "repo": "nodejs/node", "title": "doc: clarify http.Agent timeout and keep-alive hint"}
+{"author": "ClementValot", "closed_at": null, "created_at": "2026-12-28T15:48:43Z", "merged_at": null, "number": 68659, "repo": "nodejs/node", "title": "test_runner: create reporter-destination folder"}
+{"author": "sneycampos", "closed_at": null, "created_at": "2026-12-28T16:05:22Z", "merged_at": null, "number": 68660, "repo": "nodejs/node", "title": "vm: avoid relinking linked SourceTextModule deps"}
+{"author": "SamyBaouche", "closed_at": null, "created_at": "2026-12-28T16:40:25Z", "merged_at": null, "number": 68661, "repo": "nodejs/node", "title": "tls: honor blockList in tls.connect and https.Agent"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-28T17:09:09Z", "merged_at": null, "number": 68662, "repo": "nodejs/node", "title": "test: check SEA segment alignment on Linux arm64"}
+{"author": "Leshabeats", "closed_at": null, "created_at": "2026-12-28T17:42:25Z", "merged_at": null, "number": 68663, "repo": "nodejs/node", "title": "watch: ignore unrelated changes next to env files"}
+{"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T17:43:36Z", "merged_at": null, "number": 68664, "repo": "nodejs/node", "title": "http: restore agent timeout on socket reuse and handover"}
+{"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T18:30:03Z", "merged_at": null, "number": 68665, "repo": "nodejs/node", "title": "http: frame non-empty DELETE request bodies"}
+{"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T18:46:19Z", "merged_at": null, "number": 68666, "repo": "nodejs/node", "title": "http: do not emit keep-alive when closing response"}
+{"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T18:58:25Z", "merged_at": null, "number": 68667, "repo": "nodejs/node", "title": "zlib: enforce maxOutputLength on streaming transforms"}
+{"author": "ychuhai", "closed_at": null, "created_at": "2026-12-28T19:04:46Z", "merged_at": null, "number": 68668, "repo": "nodejs/node", "title": "stream: speed up stream/iter push() and duplex() creation"}
+{"author": "aduh95", "closed_at": null, "created_at": "2026-12-28T19:19:49Z", "merged_at": null, "number": 68669, "repo": "nodejs/node", "title": "test: prefer `tmpdir.resolve()` over `path.join(tmpdir.path, ...)`"}
+{"author": "efekrskl", "closed_at": null, "created_at": "2026-12-28T20:51:33Z", "merged_at": null, "number": 68670, "repo": "nodejs/node", "title": "quic: report stateless resets as a distinct error"}
+{"author": "ronag", "closed_at": null, "created_at": "2026-12-28T21:02:45Z", "merged_at": null, "number": 68671, "repo": "nodejs/node", "title": "worker: take queued messages from a port in batches"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-28T21:49:12Z", "merged_at": null, "number": 68672, "repo": "nodejs/node", "title": "lib: unflag node:bench and move to release candidate"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-28T22:48:16Z", "merged_at": null, "number": 68673, "repo": "nodejs/node", "title": "doc: replace read/write with parse/serialize for json5"}

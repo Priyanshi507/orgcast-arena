@@ -6,7 +6,7 @@
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:07Z", "merged_at": null, "number": 68627, "repo": "nodejs/node", "title": "deps: update nghttp3 to 1.20.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:14Z", "merged_at": null, "number": 68628, "repo": "nodejs/node", "title": "deps: update ngtcp2 to 1.27.0"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:32:19Z", "merged_at": null, "number": 68629, "repo": "nodejs/node", "title": "sqlite: add handle scopes to user function callbacks"}
-{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:33:06Z", "merged_at": null, "number": 68630, "repo": "nodejs/node", "title": "tools: update nixpkgs-unstable to ec2c7280665e330f8ad7d546560ce74"}
+{"author": "nodejs-github-bot", "closed_at": "2026-12-28T16:51:18Z", "created_at": "2026-12-27T00:33:06Z", "merged_at": "2026-12-28T16:51:18Z", "number": 68630, "repo": "nodejs/node", "title": "tools: update nixpkgs-unstable to ec2c7280665e330f8ad7d546560ce74"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:33:31Z", "merged_at": null, "number": 68631, "repo": "nodejs/node", "title": "sqlite: use a handle scope per row in all()"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:39:18Z", "merged_at": null, "number": 68632, "repo": "nodejs/node", "title": "deps: patch V8 to 15.9.128.74"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:45:51Z", "merged_at": null, "number": 68633, "repo": "nodejs/node", "title": "http: reuse the agent key of pooled sockets"}

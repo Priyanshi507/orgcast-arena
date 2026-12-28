@@ -1,4 +1,4 @@
-{"author": "VimalN2005", "closed_at": null, "created_at": "2026-11-05T02:40:25Z", "merged_at": null, "number": 22845, "repo": "meshery/meshery", "title": "fix(server): guard against nil state machine and data races in handlers (#20817)"}
+{"author": "VimalN2005", "closed_at": null, "created_at": "2026-11-05T02:40:25Z", "merged_at": null, "number": 22845, "repo": "meshery/meshery", "title": "fix(server): lazily initialize tracker map in Add and add nil-tracker DeleteContext test"}
 {"author": "krishbuilds01", "closed_at": "2026-11-05T04:47:50Z", "created_at": "2026-11-05T04:38:36Z", "merged_at": null, "number": 22846, "repo": "meshery/meshery", "title": "[UI] Forward options through initiateQuery"}
 {"author": "krishbuilds01", "closed_at": "2026-11-06T05:33:21Z", "created_at": "2026-11-05T04:52:57Z", "merged_at": "2026-11-06T05:33:21Z", "number": 22847, "repo": "meshery/meshery", "title": "[UI] Forward options through initiateQuery"}
 {"author": "abhinav-phi", "closed_at": "2026-11-11T22:50:50Z", "created_at": "2026-11-05T05:43:31Z", "merged_at": null, "number": 22848, "repo": "meshery/meshery", "title": "[Docs] Fix Everytime typo in build and release guide"}

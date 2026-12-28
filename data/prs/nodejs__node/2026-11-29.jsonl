@@ -13,7 +13,7 @@
 {"author": "IMRANDIL", "closed_at": null, "created_at": "2026-11-29T15:33:13Z", "merged_at": null, "number": 67870, "repo": "nodejs/node", "title": "doc: document fs.ReadStream.start and end"}
 {"author": "ychuhai", "closed_at": "2026-12-10T19:54:02Z", "created_at": "2026-11-29T18:23:38Z", "merged_at": "2026-12-10T19:54:01Z", "number": 67872, "repo": "nodejs/node", "title": "stream: fix Writable.toWeb() dropping chunks on writableNeedDrain"}
 {"author": "mertcanaltin", "closed_at": "2026-12-27T10:08:54Z", "created_at": "2026-11-29T18:55:43Z", "merged_at": "2026-12-27T10:08:54Z", "number": 67873, "repo": "nodejs/node", "title": "lib: use on-heap Uint8Array in TextEncoder.encode up to 64 bytes"}
-{"author": "aduh95", "closed_at": null, "created_at": "2026-11-29T19:44:27Z", "merged_at": null, "number": 67874, "repo": "nodejs/node", "title": "src,lib: add experimental `node:formats/toml` module"}
+{"author": "aduh95", "closed_at": "2026-12-28T16:46:30Z", "created_at": "2026-11-29T19:44:27Z", "merged_at": "2026-12-28T16:46:30Z", "number": 67874, "repo": "nodejs/node", "title": "src,lib: add experimental `node:formats/toml` module"}
 {"author": "jasnell", "closed_at": "2026-12-16T15:19:13Z", "created_at": "2026-11-29T22:07:42Z", "merged_at": null, "number": 67875, "repo": "nodejs/node", "title": "stream: stream/iter cleanups"}
 {"author": "sebdanielsson", "closed_at": null, "created_at": "2026-11-29T22:10:33Z", "merged_at": null, "number": 67876, "repo": "nodejs/node", "title": "[v24.x] module: fix sync hook resolution with async hooks"}
 {"author": "sebdanielsson", "closed_at": null, "created_at": "2026-11-29T22:10:43Z", "merged_at": null, "number": 67877, "repo": "nodejs/node", "title": "[v26.x] module: fix sync hook resolution with async hooks"}

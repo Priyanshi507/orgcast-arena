@@ -32,7 +32,7 @@
 {"author": "tniessen", "closed_at": "2026-12-23T18:36:35Z", "created_at": "2026-12-21T18:28:46Z", "merged_at": "2026-12-23T18:36:35Z", "number": 68490, "repo": "nodejs/node", "title": "crypto: reject hashes without size in sign"}
 {"author": "legendecas", "closed_at": "2026-12-23T19:24:34Z", "created_at": "2026-12-21T19:20:17Z", "merged_at": "2026-12-23T19:24:33Z", "number": 68491, "repo": "nodejs/node", "title": "doc: explicitly document node:formats input policy"}
 {"author": "Uziniii", "closed_at": null, "created_at": "2026-12-21T20:01:20Z", "merged_at": null, "number": 68492, "repo": "nodejs/node", "title": "benchmark: add --memory option to compare.js"}
-{"author": "berniemackie97", "closed_at": null, "created_at": "2026-12-21T20:34:02Z", "merged_at": null, "number": 68493, "repo": "nodejs/node", "title": "cli: quote and escape config file node options"}
+{"author": "berniemackie97", "closed_at": "2026-12-28T20:41:26Z", "created_at": "2026-12-21T20:34:02Z", "merged_at": "2026-12-28T20:41:26Z", "number": 68493, "repo": "nodejs/node", "title": "cli: quote and escape config file node options"}
 {"author": "mcollina", "closed_at": null, "created_at": "2026-12-21T20:46:08Z", "merged_at": null, "number": 68494, "repo": "nodejs/node", "title": "test_runner: resolve test files against cwd in run()"}
 {"author": "Uziniii", "closed_at": null, "created_at": "2026-12-21T21:22:12Z", "merged_at": null, "number": 68495, "repo": "nodejs/node", "title": "stream: lazily allocate buffer and pipes"}
 {"author": "berniemackie97", "closed_at": null, "created_at": "2026-12-21T23:30:38Z", "merged_at": null, "number": 68496, "repo": "nodejs/node", "title": "http: validate Host header values on incoming requests"}
