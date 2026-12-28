@@ -1,0 +1,2 @@
+{"author": "earenbaz80", "closed_at": "2026-12-28T05:22:53Z", "created_at": "2026-12-28T05:05:02Z", "merged_at": null, "number": 68653, "repo": "nodejs/node", "title": "deps: update libuv to 1.53.0"}
+{"author": "gengjiawen", "closed_at": null, "created_at": "2026-12-28T06:36:43Z", "merged_at": null, "number": 68654, "repo": "nodejs/node", "title": "doc: clarify built-in API signatures"}

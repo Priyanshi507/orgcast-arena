@@ -1,0 +1,8 @@
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-28T00:03:38Z", "merged_at": null, "number": 200115, "repo": "home-assistant/core", "title": "Update pylint to 4.2.1"}
+{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-28T00:03:53Z", "merged_at": null, "number": 200116, "repo": "home-assistant/core", "title": "Update types stubs"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-28T00:10:03Z", "merged_at": null, "number": 200117, "repo": "home-assistant/core", "title": "Use new discovery schemas for writeable Z-Wave configuration parameters"}
+{"author": "MartinHjelmare", "closed_at": null, "created_at": "2026-12-28T00:39:58Z", "merged_at": null, "number": 200118, "repo": "home-assistant/core", "title": "Set media content id in vlc_telnet"}
+{"author": "Nezhinskiy", "closed_at": null, "created_at": "2026-12-28T00:43:56Z", "merged_at": null, "number": 200119, "repo": "home-assistant/core", "title": "Fix mold indicator attributes at exactly 0.0 degrees"}
+{"author": "Djelibeybi", "closed_at": null, "created_at": "2026-12-28T00:56:41Z", "merged_at": null, "number": 200120, "repo": "home-assistant/core", "title": "Keep LIFX firmware effects running when only the brightness changes"}
+{"author": "LautaroGelman", "closed_at": null, "created_at": "2026-12-28T01:28:29Z", "merged_at": null, "number": 200121, "repo": "home-assistant/core", "title": "Fix Netatmo reload after a failed first event fetch"}
+{"author": "RayHu0", "closed_at": null, "created_at": "2026-12-28T05:36:56Z", "merged_at": null, "number": 200123, "repo": "home-assistant/core", "title": "Add a charge/discharge select for Tuya EV chargers"}

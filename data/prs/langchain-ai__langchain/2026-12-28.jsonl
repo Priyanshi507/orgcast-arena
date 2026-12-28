@@ -1,0 +1,3 @@
+{"author": "kevin9327", "closed_at": "2026-12-28T04:42:29Z", "created_at": "2026-12-28T04:41:52Z", "merged_at": null, "number": 42683, "repo": "langchain-ai/langchain", "title": "fix(langchain): return invalid glob patterns instead of raising"}
+{"author": "kevin9327", "closed_at": "2026-12-28T04:42:29Z", "created_at": "2026-12-28T04:41:54Z", "merged_at": null, "number": 42684, "repo": "langchain-ai/langchain", "title": "fix(qdrant): accept numpy arrays in similarity_search_by_vector"}
+{"author": "aniketkrs", "closed_at": "2026-12-28T05:37:53Z", "created_at": "2026-12-28T05:37:20Z", "merged_at": null, "number": 42685, "repo": "langchain-ai/langchain", "title": "fix(classic): apply filter to TimeWeightedVectorStoreRetriever memory stream"}

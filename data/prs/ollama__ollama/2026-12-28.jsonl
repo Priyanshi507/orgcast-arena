@@ -1,0 +1,9 @@
+{"author": "plantpalboy", "closed_at": null, "created_at": "2026-12-28T01:33:14Z", "merged_at": null, "number": 20984, "repo": "ollama/ollama", "title": "model/renderers: omit the date line when the system message states it"}
+{"author": "asa3311", "closed_at": "2026-12-28T02:10:51Z", "created_at": "2026-12-28T01:35:50Z", "merged_at": "2026-12-28T02:10:51Z", "number": 20985, "repo": "ollama/ollama", "title": "agent/tools: keep UTF-8 characters intact in live shell output"}
+{"author": "plantpalboy", "closed_at": null, "created_at": "2026-12-28T01:40:06Z", "merged_at": null, "number": 20986, "repo": "ollama/ollama", "title": "types/model: encode ThinkValue by value as a boolean or string"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-28T01:43:48Z", "merged_at": null, "number": 20987, "repo": "ollama/ollama", "title": "cmd: draw ollama run -x with our own renderer"}
+{"author": "ByteTrooper", "closed_at": null, "created_at": "2026-12-28T01:50:34Z", "merged_at": null, "number": 20988, "repo": "ollama/ollama", "title": "auth: add tests for the key, nonce and signing helpers"}
+{"author": "SiddDevZ", "closed_at": null, "created_at": "2026-12-28T04:00:24Z", "merged_at": null, "number": 20990, "repo": "ollama/ollama", "title": "README: add dusk bot to community integrations"}
+{"author": "Alok345", "closed_at": null, "created_at": "2026-12-28T05:08:41Z", "merged_at": null, "number": 20991, "repo": "ollama/ollama", "title": "fix: avoid sidebar animation on initial render"}
+{"author": "jimmyallinai", "closed_at": null, "created_at": "2026-12-28T05:29:08Z", "merged_at": null, "number": 20992, "repo": "ollama/ollama", "title": "harmony: accept empty tool-call arguments"}
+{"author": "angry-kratos", "closed_at": null, "created_at": "2026-12-28T06:10:00Z", "merged_at": null, "number": 20993, "repo": "ollama/ollama", "title": "llm: send llama-server what the client wrote, without fields that Ollama made up"}

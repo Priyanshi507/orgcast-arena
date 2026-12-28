@@ -1,0 +1,5 @@
+{"author": "AlienBTw", "closed_at": null, "created_at": "2026-12-28T00:00:26Z", "merged_at": null, "number": 32326, "repo": "astral-sh/ruff", "title": "Avoid TC008 false positives on conditional and sibling-branch bindings"}
+{"author": "anish-agr", "closed_at": null, "created_at": "2026-12-28T06:36:57Z", "merged_at": null, "number": 32328, "repo": "astral-sh/ruff", "title": "[flake8-quotes] Insert space before Q003 fix after empty string"}
+{"author": "Burry071", "closed_at": null, "created_at": "2026-12-28T06:48:44Z", "merged_at": null, "number": 32329, "repo": "astral-sh/ruff", "title": "[`refurb`] Support bytes literals in `slice-to-remove-prefix-or-suffix` (`FURB188`)"}
+{"author": "amascolo", "closed_at": null, "created_at": "2026-12-28T06:59:22Z", "merged_at": null, "number": 32330, "repo": "astral-sh/ruff", "title": "Fix glob syntax links in `flake8-pytest-style` and `isort` settings"}
+{"author": "amascolo", "closed_at": null, "created_at": "2026-12-28T06:59:25Z", "merged_at": null, "number": 32331, "repo": "astral-sh/ruff", "title": "[`flake8-type-checking`] Fix inconsistent `exempt-modules` defaults"}

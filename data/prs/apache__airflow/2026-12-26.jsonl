@@ -2,7 +2,7 @@
 {"author": "PedroHenrique0713", "closed_at": null, "created_at": "2026-12-26T03:30:29Z", "merged_at": null, "number": 79884, "repo": "apache/airflow", "title": "Find IMAP attachments in mails without a multipart body"}
 {"author": "sgoel2be24-cyber", "closed_at": null, "created_at": "2026-12-26T04:00:15Z", "merged_at": null, "number": 79885, "repo": "apache/airflow", "title": "Fix deferrable Unified Studio notebook task ignoring aws_conn_id"}
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-26T05:40:09Z", "merged_at": null, "number": 79886, "repo": "apache/airflow", "title": "Fix stale multi-select values in the Trigger form"}
-{"author": "Andrushika", "closed_at": null, "created_at": "2026-12-26T05:41:37Z", "merged_at": null, "number": 79887, "repo": "apache/airflow", "title": "Keep bulk Dag counts and confirmations in sync across searches"}
+{"author": "Andrushika", "closed_at": null, "created_at": "2026-12-26T05:41:37Z", "merged_at": null, "number": 79887, "repo": "apache/airflow", "title": "Prevent bulk actions from skipping Dags selected on other pages"}
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-26T05:49:09Z", "merged_at": null, "number": 79888, "repo": "apache/airflow", "title": "Fix Task Instances stopping auto-refresh while the Dag run is active"}
 {"author": "Andrushika", "closed_at": null, "created_at": "2026-12-26T06:05:35Z", "merged_at": null, "number": 79890, "repo": "apache/airflow", "title": "Prevent log refreshes from jumping back to the selected line"}
 {"author": "manishlalwani0410", "closed_at": null, "created_at": "2026-12-26T06:23:03Z", "merged_at": null, "number": 79891, "repo": "apache/airflow", "title": "Fix Snowflake provider docstrings that do not match operator signatures"}
@@ -26,7 +26,7 @@
 {"author": "Arihantjain04", "closed_at": null, "created_at": "2026-12-26T14:18:50Z", "merged_at": null, "number": 79910, "repo": "apache/airflow", "title": "Fix Breeze picking a dead Docker context when using Colima"}
 {"author": "zain2983", "closed_at": null, "created_at": "2026-12-26T14:26:45Z", "merged_at": null, "number": 79911, "repo": "apache/airflow", "title": "Fix wrong object names in SFTPToGCSOperator"}
 {"author": "eladkal", "closed_at": "2026-12-26T16:59:48Z", "created_at": "2026-12-26T14:33:57Z", "merged_at": "2026-12-26T16:59:48Z", "number": 79912, "repo": "apache/airflow", "title": "Add specs to mocks in common, snowflake and other provider tests"}
-{"author": "Miretpl", "closed_at": null, "created_at": "2026-12-26T14:37:45Z", "merged_at": null, "number": 79913, "repo": "apache/airflow", "title": "Retry transient Kubernetes schema download failures"}
+{"author": "Miretpl", "closed_at": "2026-12-27T23:36:45Z", "created_at": "2026-12-26T14:37:45Z", "merged_at": "2026-12-27T23:36:45Z", "number": 79913, "repo": "apache/airflow", "title": "Retry transient Kubernetes schema download failures"}
 {"author": "namanjain24-sudo", "closed_at": null, "created_at": "2026-12-26T14:41:50Z", "merged_at": null, "number": 79914, "repo": "apache/airflow", "title": "Skip executor validation when a worker parses a Dag"}
 {"author": "Refael1023", "closed_at": null, "created_at": "2026-12-26T14:55:28Z", "merged_at": null, "number": 79915, "repo": "apache/airflow", "title": "Fix two INTHEWILD.md links with a doubled https:// scheme"}
 {"author": "engchina", "closed_at": null, "created_at": "2026-12-26T15:11:49Z", "merged_at": null, "number": 79916, "repo": "apache/airflow", "title": "Evaluate the priority weight once per new task instance"}

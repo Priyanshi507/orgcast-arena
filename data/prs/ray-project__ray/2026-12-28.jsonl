@@ -1,0 +1,4 @@
+{"author": "XiaoyuanWang111", "closed_at": null, "created_at": "2026-12-28T04:00:11Z", "merged_at": null, "number": 69453, "repo": "ray-project/ray", "title": "[Data] Read every piece of a split CSV file with the types of its first block"}
+{"author": "rayo5o", "closed_at": null, "created_at": "2026-12-28T05:22:21Z", "merged_at": null, "number": 69454, "repo": "ray-project/ray", "title": "[Data] Delta DataSource V2: prune files by partition values in one pass"}
+{"author": "SCY121", "closed_at": null, "created_at": "2026-12-28T05:35:22Z", "merged_at": null, "number": 69455, "repo": "ray-project/ray", "title": "[Data] Bound speculative fragment scans for pushed-down limits in FileReader"}
+{"author": "yihua", "closed_at": null, "created_at": "2026-12-28T06:33:43Z", "merged_at": null, "number": 69456, "repo": "ray-project/ray", "title": "[Data] Merge log files when reading Hudi Merge-on-Read tables"}

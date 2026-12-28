@@ -1,0 +1,2 @@
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-12-28T00:52:51Z", "merged_at": null, "number": 66077, "repo": "microsoft/TypeScript", "title": "Bump the github-actions group across 1 directory with 7 updates"}
+{"author": "Mauricio-Leyva", "closed_at": null, "created_at": "2026-12-28T04:51:07Z", "merged_at": null, "number": 66078, "repo": "microsoft/TypeScript", "title": "Clarify the source of noEmit in diagnostic TS6310"}

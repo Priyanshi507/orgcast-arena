@@ -2,7 +2,7 @@
 {"author": "arcticloud", "closed_at": null, "created_at": "2026-12-27T02:09:20Z", "merged_at": null, "number": 20948, "repo": "ollama/ollama", "title": "README: add Heffy to community integrations"}
 {"author": "jmorganca", "closed_at": "2026-12-27T04:02:19Z", "created_at": "2026-12-27T03:20:05Z", "merged_at": "2026-12-27T04:02:19Z", "number": 20949, "repo": "ollama/ollama", "title": "server: add /metrics"}
 {"author": "EvanProgramming", "closed_at": null, "created_at": "2026-12-27T03:44:42Z", "merged_at": null, "number": 20950, "repo": "ollama/ollama", "title": "docs: correct the default context window size and VRAM thresholds"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-27T04:16:04Z", "merged_at": null, "number": 20951, "repo": "ollama/ollama", "title": "server: keep credentials and home folders out of the log"}
+{"author": "jmorganca", "closed_at": "2026-12-28T03:43:51Z", "created_at": "2026-12-27T04:16:04Z", "merged_at": "2026-12-28T03:43:51Z", "number": 20951, "repo": "ollama/ollama", "title": "server: keep potentially sensitive urls and home folders out of the server log"}
 {"author": "boonyongyang", "closed_at": null, "created_at": "2026-12-27T04:39:42Z", "merged_at": null, "number": 20952, "repo": "ollama/ollama", "title": "model/parsers: stream laguna thinking as it arrives"}
 {"author": "jmorganca", "closed_at": "2026-12-27T06:06:43Z", "created_at": "2026-12-27T05:10:49Z", "merged_at": "2026-12-27T06:06:43Z", "number": 20953, "repo": "ollama/ollama", "title": "model: add Nemotron Cascade 3 support"}
 {"author": "Jehad123-lab", "closed_at": null, "created_at": "2026-12-27T05:16:44Z", "merged_at": null, "number": 20954, "repo": "ollama/ollama", "title": "internal/modelref: reject source suffixes without a model"}

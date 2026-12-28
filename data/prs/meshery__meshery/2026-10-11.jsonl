@@ -1,4 +1,4 @@
-{"author": "Yagnik-Trivedi", "closed_at": null, "created_at": "2026-10-11T03:44:56Z", "merged_at": null, "number": 22305, "repo": "meshery/meshery", "title": "[UI] Recover real-time SSE streams after the browser closes them"}
+{"author": "Yagnik-Trivedi", "closed_at": null, "created_at": "2026-10-11T03:44:56Z", "merged_at": null, "number": 22305, "repo": "meshery/meshery", "title": "fix(ui): recover real-time SSE streams after the browser closes them"}
 {"author": "tanav29", "closed_at": "2026-11-12T19:21:41Z", "created_at": "2026-10-11T09:44:11Z", "merged_at": "2026-11-12T19:21:41Z", "number": 22308, "repo": "meshery/meshery", "title": "[mesheryctl] Added Port Fallback To Unused Port"}
 {"author": "Prateekyadav011", "closed_at": null, "created_at": "2026-10-11T10:28:39Z", "merged_at": null, "number": 22309, "repo": "meshery/meshery", "title": "[Catalog] Add Design Critique Template"}
 {"author": "schizophrenicmaniac", "closed_at": "2026-10-19T10:33:59Z", "created_at": "2026-10-11T12:00:15Z", "merged_at": null, "number": 22310, "repo": "meshery/meshery", "title": "[UI] Type ArrayFieldTemplate props instead of untyped registry"}

@@ -10,3 +10,6 @@
 {"author": "arenard", "closed_at": null, "created_at": "2026-12-27T16:50:54Z", "merged_at": null, "number": 312898, "repo": "elastic/kibana", "title": "[Connectors] Add EasyVista Service Manager connector"}
 {"author": "arenard", "closed_at": null, "created_at": "2026-12-27T16:57:12Z", "merged_at": null, "number": 312899, "repo": "elastic/kibana", "title": "[Connectors] Add Stormshield Network Security (SNS) connector"}
 {"author": "arenard", "closed_at": null, "created_at": "2026-12-27T16:57:49Z", "merged_at": null, "number": 312900, "repo": "elastic/kibana", "title": "[Connectors] Add Stormshield Management Center (SMC) connector"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-27T23:06:12Z", "merged_at": null, "number": 312901, "repo": "elastic/kibana", "title": "[ResponseOps] Disable sorting by rule ID in the episodes table"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-27T23:07:32Z", "merged_at": null, "number": 312902, "repo": "elastic/kibana", "title": "[Observability] Make custom threshold group filters editable in Discover"}
+{"author": "loglapa", "closed_at": null, "created_at": "2026-12-27T23:17:34Z", "merged_at": null, "number": 312903, "repo": "elastic/kibana", "title": "[Observability] Match API-format Lens panels in related dashboards"}
