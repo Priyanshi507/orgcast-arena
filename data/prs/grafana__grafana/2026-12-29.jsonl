@@ -1,0 +1,6 @@
+{"author": "grafana-pr-automation[bot]", "closed_at": null, "created_at": "2026-12-29T00:15:48Z", "merged_at": null, "number": 141277, "repo": "grafana/grafana", "title": "I18n: Download translations from Crowdin"}
+{"author": "jabercrombia", "closed_at": null, "created_at": "2026-12-29T01:26:09Z", "merged_at": null, "number": 141278, "repo": "grafana/grafana", "title": "Heatmap: Fix stretched or missing cells with sparse data"}
+{"author": "moruku36", "closed_at": null, "created_at": "2026-12-29T02:25:15Z", "merged_at": null, "number": 141279, "repo": "grafana/grafana", "title": "Data: Deprecate the unregistered PaletteSaturated color mode"}
+{"author": "Archiit19", "closed_at": null, "created_at": "2026-12-29T04:39:51Z", "merged_at": null, "number": 141281, "repo": "grafana/grafana", "title": "CSV: quote cells that contain a carriage return"}
+{"author": "Athish2002", "closed_at": null, "created_at": "2026-12-29T06:32:57Z", "merged_at": null, "number": 141282, "repo": "grafana/grafana", "title": "Docs: Fix swapped Admin API anchors in database encryption guide"}
+{"author": "Athish2002", "closed_at": null, "created_at": "2026-12-29T07:09:32Z", "merged_at": null, "number": 141283, "repo": "grafana/grafana", "title": "Docs: Fix broken configure-grafana anchors in admin API and org user docs"}

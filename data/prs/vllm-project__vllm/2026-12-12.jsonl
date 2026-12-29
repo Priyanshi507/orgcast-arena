@@ -140,4 +140,4 @@
 {"author": "Arsh624", "closed_at": null, "created_at": "2026-12-12T23:12:56Z", "merged_at": null, "number": 73927, "repo": "vllm-project/vllm", "title": "[Bugfix][Multimodal] Size the GLM-4.1V image budget from the largest grid"}
 {"author": "JWriter20", "closed_at": null, "created_at": "2026-12-12T23:18:00Z", "merged_at": null, "number": 73928, "repo": "vllm-project/vllm", "title": "[Perf][LoRA] Optional one-kernel shrink+expand for small eager batches"}
 {"author": "lucamotz", "closed_at": "2026-12-14T07:51:04Z", "created_at": "2026-12-12T23:28:07Z", "merged_at": "2026-12-14T07:51:04Z", "number": 73930, "repo": "vllm-project/vllm", "title": "[Bugfix] Apply the RoPE scaling factor in proportional RoPE"}
-{"author": "robertgshaw2-redhat", "closed_at": null, "created_at": "2026-12-12T23:46:59Z", "merged_at": null, "number": 73931, "repo": "vllm-project/vllm", "title": "[Bugfix][DP] Drain all DP ranks on shutdown and fail on lost peers"}
+{"author": "robertgshaw2-redhat", "closed_at": null, "created_at": "2026-12-12T23:46:59Z", "merged_at": null, "number": 73931, "repo": "vllm-project/vllm", "title": "[Bugfix][DP] Drain all DP ranks when one node shuts down"}

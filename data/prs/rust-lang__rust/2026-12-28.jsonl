@@ -6,7 +6,7 @@
 {"author": "paradoxicalguy", "closed_at": null, "created_at": "2026-12-28T07:27:16Z", "merged_at": null, "number": 168295, "repo": "rust-lang/rust", "title": "disambiguate synthetic linker object paths across parallel rustc invocations"}
 {"author": "Zalathar", "closed_at": "2026-12-28T14:10:55Z", "created_at": "2026-12-28T08:59:31Z", "merged_at": "2026-12-28T14:10:55Z", "number": 168297, "repo": "rust-lang/rust", "title": "Rollup of 5 pull requests"}
 {"author": "Tess4552", "closed_at": null, "created_at": "2026-12-28T11:13:18Z", "merged_at": null, "number": 168299, "repo": "rust-lang/rust", "title": "Add note about static glibc version in `nofile-limit.rs`"}
-{"author": "N1ark", "closed_at": null, "created_at": "2026-12-28T13:54:15Z", "merged_at": null, "number": 168302, "repo": "rust-lang/rust", "title": "Add `repr(transparent)`s to some `sys` types"}
+{"author": "N1ark", "closed_at": "2026-12-29T03:34:16Z", "created_at": "2026-12-28T13:54:15Z", "merged_at": "2026-12-29T03:34:16Z", "number": 168302, "repo": "rust-lang/rust", "title": "Add `repr(transparent)`s to some `sys` types"}
 {"author": "ravlynd", "closed_at": null, "created_at": "2026-12-28T14:11:50Z", "merged_at": null, "number": 168303, "repo": "rust-lang/rust", "title": "suggest removing borrow when returning a reference to a parameter"}
 {"author": "bit-aloo", "closed_at": "2026-12-28T14:23:25Z", "created_at": "2026-12-28T14:22:45Z", "merged_at": null, "number": 168304, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "bit-aloo", "closed_at": "2026-12-28T20:28:25Z", "created_at": "2026-12-28T14:22:56Z", "merged_at": "2026-12-28T20:28:25Z", "number": 168305, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
@@ -20,6 +20,6 @@
 {"author": "danhalpe", "closed_at": null, "created_at": "2026-12-28T19:37:23Z", "merged_at": null, "number": 168314, "repo": "rust-lang/rust", "title": "aarch64: Map sve2-* features to LLVM sve-* features"}
 {"author": "RalfJung", "closed_at": null, "created_at": "2026-12-28T20:20:16Z", "merged_at": null, "number": 168315, "repo": "rust-lang/rust", "title": "fix and test const stablity checking around traits"}
 {"author": "asquared31415", "closed_at": null, "created_at": "2026-12-28T20:54:59Z", "merged_at": null, "number": 168317, "repo": "rust-lang/rust", "title": "Create `WrappingRange::full_from_primitive` to fix some `bool is 0..=255`"}
-{"author": "saethlin", "closed_at": null, "created_at": "2026-12-28T21:18:48Z", "merged_at": null, "number": 168319, "repo": "rust-lang/rust", "title": "Fix clear-error-blank-output and same pattern in jobserver-error"}
+{"author": "saethlin", "closed_at": "2026-12-29T03:34:16Z", "created_at": "2026-12-28T21:18:48Z", "merged_at": "2026-12-29T03:34:16Z", "number": 168319, "repo": "rust-lang/rust", "title": "Fix clear-error-blank-output and same pattern in jobserver-error"}
 {"author": "saethlin", "closed_at": null, "created_at": "2026-12-28T22:02:18Z", "merged_at": null, "number": 168320, "repo": "rust-lang/rust", "title": "Ignore dont-lower-depth-for-witness-and-rigid-opaque.rs in parallel frontend"}
-{"author": "Zalathar", "closed_at": null, "created_at": "2026-12-28T22:50:08Z", "merged_at": null, "number": 168321, "repo": "rust-lang/rust", "title": "Rollup of 5 pull requests"}
+{"author": "Zalathar", "closed_at": "2026-12-29T03:34:16Z", "created_at": "2026-12-28T22:50:08Z", "merged_at": "2026-12-29T03:34:16Z", "number": 168321, "repo": "rust-lang/rust", "title": "Rollup of 5 pull requests"}

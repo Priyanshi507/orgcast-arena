@@ -9,3 +9,6 @@
 {"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T21:23:08Z", "merged_at": null, "number": 66097, "repo": "microsoft/TypeScript", "title": "Restore type ids in `generateTrace` limit events"}
 {"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T21:23:13Z", "merged_at": null, "number": 66098, "repo": "microsoft/TypeScript", "title": "Remove stale types files when starting a trace"}
 {"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T21:23:18Z", "merged_at": null, "number": 66099, "repo": "microsoft/TypeScript", "title": "Fix `depth` always being 0 in `checkTypeRelatedTo_DepthLimit`"}
+{"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T23:09:22Z", "merged_at": null, "number": 66103, "repo": "microsoft/TypeScript", "title": "Fix missing TS2590 when the subtype reduction estimate is rounded down"}
+{"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T23:09:27Z", "merged_at": null, "number": 66104, "repo": "microsoft/TypeScript", "title": "Don't trace the tracer itself"}
+{"author": "dimitropoulos", "closed_at": null, "created_at": "2026-12-28T23:22:04Z", "merged_at": null, "number": 66105, "repo": "microsoft/TypeScript", "title": "Support `--generateTrace` with `tsc -b`"}

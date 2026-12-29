@@ -1,0 +1,7 @@
+{"author": "bragee7", "closed_at": null, "created_at": "2026-12-29T04:59:24Z", "merged_at": null, "number": 145488, "repo": "kubernetes/kubernetes", "title": "kubectl set env: apply --prefix to removed variables"}
+{"author": "vipulvc08", "closed_at": null, "created_at": "2026-12-29T05:06:43Z", "merged_at": null, "number": 145489, "repo": "kubernetes/kubernetes", "title": "client-go: Check Pod permissions in the out-of-cluster example"}
+{"author": "vipulvc08", "closed_at": null, "created_at": "2026-12-29T05:06:56Z", "merged_at": null, "number": 145490, "repo": "kubernetes/kubernetes", "title": "client-go: Explain why the fake client test waits for the watch"}
+{"author": "vipulvc08", "closed_at": null, "created_at": "2026-12-29T05:07:01Z", "merged_at": null, "number": 145491, "repo": "kubernetes/kubernetes", "title": "client-go: Show how to verify a leader change using the Lease"}
+{"author": "vipulvc08", "closed_at": null, "created_at": "2026-12-29T05:07:15Z", "merged_at": null, "number": 145492, "repo": "kubernetes/kubernetes", "title": "client-go: Explain how to observe the workqueue example"}
+{"author": "vipulvc08", "closed_at": null, "created_at": "2026-12-29T05:07:21Z", "merged_at": null, "number": 145493, "repo": "kubernetes/kubernetes", "title": "client-go: Fix Deployment inspection and cleanup in the example"}
+{"author": "thnky", "closed_at": null, "created_at": "2026-12-29T05:37:39Z", "merged_at": null, "number": 145494, "repo": "kubernetes/kubernetes", "title": "kubectl: adopt the flags/options pattern for rollout restart"}

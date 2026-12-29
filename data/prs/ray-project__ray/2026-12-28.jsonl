@@ -30,3 +30,4 @@
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2026-12-28T22:12:54Z", "merged_at": null, "number": 69490, "repo": "ray-project/ray", "title": "[Data] Support equi-joins in ray.data.sql"}
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2026-12-28T22:12:57Z", "merged_at": null, "number": 69491, "repo": "ray-project/ray", "title": "[Data] Support WITH, subqueries in FROM and UNION in ray.data.sql"}
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2026-12-28T22:14:01Z", "merged_at": null, "number": 69493, "repo": "ray-project/ray", "title": "[Data] Read Kafka through DataSource V2"}
+{"author": "rueian", "closed_at": null, "created_at": "2026-12-28T23:29:39Z", "merged_at": null, "number": 69494, "repo": "ray-project/ray", "title": "[core][serve] Run the replica's event loop with a main task"}
