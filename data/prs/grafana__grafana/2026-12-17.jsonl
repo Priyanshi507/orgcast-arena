@@ -87,4 +87,4 @@
 {"author": "timlevett", "closed_at": null, "created_at": "2026-12-17T22:20:54Z", "merged_at": null, "number": 140866, "repo": "grafana/grafana", "title": "Profile menu: Add Copy support ID action"}
 {"author": "nicwestvold", "closed_at": null, "created_at": "2026-12-17T22:34:11Z", "merged_at": null, "number": 140867, "repo": "grafana/grafana", "title": "Dashboards: Resolve unambiguous datasource __inputs when converting exports to v1"}
 {"author": "fastfrwrd", "closed_at": null, "created_at": "2026-12-17T23:23:15Z", "merged_at": null, "number": 140870, "repo": "grafana/grafana", "title": "Plugins: Preview the Grafana 14 RangeSlider for plugins"}
-{"author": "fastfrwrd", "closed_at": null, "created_at": "2026-12-17T23:27:03Z", "merged_at": null, "number": 140871, "repo": "grafana/grafana", "title": "feat(ui): track usage of exports scheduled for removal in Grafana 14"}
+{"author": "fastfrwrd", "closed_at": "2026-12-29T19:46:02Z", "created_at": "2026-12-17T23:27:03Z", "merged_at": "2026-12-29T19:46:02Z", "number": 140871, "repo": "grafana/grafana", "title": "feat(ui): track usage of exports scheduled for removal in Grafana 14"}

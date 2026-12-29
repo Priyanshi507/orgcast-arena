@@ -1,4 +1,4 @@
-{"author": "amittell", "closed_at": null, "created_at": "2026-10-15T01:09:27Z", "merged_at": null, "number": 30559, "repo": "ggml-org/llama.cpp", "title": "cuda: extend IQ4_NL GET_ROWS support and fix paired row iteration"}
+{"author": "amittell", "closed_at": null, "created_at": "2026-10-15T01:09:27Z", "merged_at": null, "number": 30559, "repo": "ggml-org/llama.cpp", "title": "cuda: extend IQ4_NL GET_ROWS support"}
 {"author": "yzhou51", "closed_at": "2026-10-15T02:14:39Z", "created_at": "2026-10-15T01:41:10Z", "merged_at": null, "number": 30560, "repo": "ggml-org/llama.cpp", "title": "ggml-openvino: Optimize GDN output pre-scale for the NPU"}
 {"author": "yzhou51", "closed_at": "2026-10-15T02:15:18Z", "created_at": "2026-10-15T02:11:40Z", "merged_at": null, "number": 30561, "repo": "ggml-org/llama.cpp", "title": "ggml-openvino: Fixes a latent cache-key collision in the OpenVINO CPU/GPU dynamic execution path"}
 {"author": "Ninja3047", "closed_at": "2026-10-15T09:00:58Z", "created_at": "2026-10-15T03:55:17Z", "merged_at": "2026-10-15T09:00:58Z", "number": 30562, "repo": "ggml-org/llama.cpp", "title": "jinja : improve context copy constructor performance"}

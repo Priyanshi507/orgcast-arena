@@ -1,7 +1,7 @@
 {"author": "nodejs-github-bot", "closed_at": "2026-12-29T00:39:19Z", "created_at": "2026-12-27T00:16:36Z", "merged_at": "2026-12-29T00:39:19Z", "number": 68622, "repo": "nodejs/node", "title": "test: update WPT for urlpattern to f60adfc8b4"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:31:54Z", "merged_at": null, "number": 68623, "repo": "nodejs/node", "title": "deps: update merve to 1.2.4"}
 {"author": "nodejs-github-bot", "closed_at": "2026-12-27T12:24:38Z", "created_at": "2026-12-27T00:31:55Z", "merged_at": null, "number": 68624, "repo": "nodejs/node", "title": "deps: update igname to cf1b3f9"}
-{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:31:59Z", "merged_at": null, "number": 68625, "repo": "nodejs/node", "title": "deps: update simdjson to 5.6.0"}
+{"author": "nodejs-github-bot", "closed_at": "2026-12-29T17:37:29Z", "created_at": "2026-12-27T00:31:59Z", "merged_at": "2026-12-29T17:37:29Z", "number": 68625, "repo": "nodejs/node", "title": "deps: update simdjson to 5.6.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:00Z", "merged_at": null, "number": 68626, "repo": "nodejs/node", "title": "deps: update nghttp2 to 1.72.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:07Z", "merged_at": null, "number": 68627, "repo": "nodejs/node", "title": "deps: update nghttp3 to 1.20.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:14Z", "merged_at": null, "number": 68628, "repo": "nodejs/node", "title": "deps: update ngtcp2 to 1.27.0"}
@@ -12,13 +12,13 @@
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:45:51Z", "merged_at": null, "number": 68633, "repo": "nodejs/node", "title": "http: reuse the agent key of pooled sockets"}
 {"author": "anonrig", "closed_at": null, "created_at": "2026-12-27T00:58:49Z", "merged_at": null, "number": 68634, "repo": "nodejs/node", "title": "stream: optimize webstreams enqueue, read, and pipe hot paths"}
 {"author": "anonrig", "closed_at": null, "created_at": "2026-12-27T01:12:53Z", "merged_at": null, "number": 68635, "repo": "nodejs/node", "title": "url: optimize URL constructor and URL.parse hot paths"}
-{"author": "anonrig", "closed_at": null, "created_at": "2026-12-27T01:22:28Z", "merged_at": null, "number": 68636, "repo": "nodejs/node", "title": "src,lib: optimize TextEncoder and TextDecoder hot paths"}
+{"author": "anonrig", "closed_at": "2026-12-29T14:46:08Z", "created_at": "2026-12-27T01:22:28Z", "merged_at": "2026-12-29T14:46:08Z", "number": 68636, "repo": "nodejs/node", "title": "src,lib: optimize TextEncoder and TextDecoder hot paths"}
 {"author": "wan9chi", "closed_at": null, "created_at": "2026-12-27T03:53:55Z", "merged_at": null, "number": 68637, "repo": "nodejs/node", "title": "fs: skip Windows existsSync stat for non-link paths"}
 {"author": "EliteGamer007", "closed_at": null, "created_at": "2026-12-27T06:42:53Z", "merged_at": null, "number": 68639, "repo": "nodejs/node", "title": "fs: fix retry delays in rmSync"}
-{"author": "magurotuna", "closed_at": null, "created_at": "2026-12-27T09:35:22Z", "merged_at": null, "number": 68641, "repo": "nodejs/node", "title": "stream: reuse async generator functions in drop and take"}
-{"author": "inoway46", "closed_at": null, "created_at": "2026-12-27T09:53:30Z", "merged_at": null, "number": 68642, "repo": "nodejs/node", "title": "deps: backport <functional> include fix from LIEF"}
-{"author": "inoway46", "closed_at": null, "created_at": "2026-12-27T12:09:04Z", "merged_at": null, "number": 68644, "repo": "nodejs/node", "title": "http2: avoid destroying sessions on stream-level protocol errors"}
-{"author": "aduh95", "closed_at": null, "created_at": "2026-12-27T12:23:42Z", "merged_at": null, "number": 68645, "repo": "nodejs/node", "title": "tools: use upstream releases of igname"}
+{"author": "magurotuna", "closed_at": "2026-12-29T09:48:46Z", "created_at": "2026-12-27T09:35:22Z", "merged_at": "2026-12-29T09:48:46Z", "number": 68641, "repo": "nodejs/node", "title": "stream: reuse async generator functions in drop and take"}
+{"author": "inoway46", "closed_at": "2026-12-29T10:08:10Z", "created_at": "2026-12-27T09:53:30Z", "merged_at": "2026-12-29T10:08:10Z", "number": 68642, "repo": "nodejs/node", "title": "deps: backport <functional> include fix from LIEF"}
+{"author": "inoway46", "closed_at": "2026-12-29T12:19:40Z", "created_at": "2026-12-27T12:09:04Z", "merged_at": "2026-12-29T12:19:40Z", "number": 68644, "repo": "nodejs/node", "title": "http2: avoid destroying sessions on stream-level protocol errors"}
+{"author": "aduh95", "closed_at": "2026-12-29T13:55:32Z", "created_at": "2026-12-27T12:23:42Z", "merged_at": "2026-12-29T13:55:32Z", "number": 68645, "repo": "nodejs/node", "title": "tools: use upstream releases of igname"}
 {"author": "luanmuniz", "closed_at": null, "created_at": "2026-12-27T13:51:48Z", "merged_at": null, "number": 68646, "repo": "nodejs/node", "title": "benchmark: fix BlockList subnet hit inputs"}
 {"author": "Arsen302", "closed_at": null, "created_at": "2026-12-27T18:36:13Z", "merged_at": null, "number": 68648, "repo": "nodejs/node", "title": "events: resume emitter when on() iterator returns"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-27T19:21:41Z", "merged_at": null, "number": 68649, "repo": "nodejs/node", "title": "http: reduce memory used by HTTP parsers"}

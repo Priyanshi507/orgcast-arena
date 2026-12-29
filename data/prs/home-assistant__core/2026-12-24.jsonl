@@ -1,5 +1,5 @@
 {"author": "nayfield", "closed_at": null, "created_at": "2026-12-24T00:13:14Z", "merged_at": null, "number": 199712, "repo": "home-assistant/core", "title": "Bump pyControl4 to 2.2.0"}
-{"author": "sdunster", "closed_at": null, "created_at": "2026-12-24T00:33:07Z", "merged_at": null, "number": 199713, "repo": "home-assistant/core", "title": "Bump dynalite-devices to 0.1.56"}
+{"author": "sdunster", "closed_at": "2026-12-29T11:45:51Z", "created_at": "2026-12-24T00:33:07Z", "merged_at": "2026-12-29T11:45:51Z", "number": 199713, "repo": "home-assistant/core", "title": "Bump dynalite-devices to 0.1.56"}
 {"author": "abmantis", "closed_at": "2026-12-24T00:38:08Z", "created_at": "2026-12-24T00:34:13Z", "merged_at": "2026-12-24T00:38:08Z", "number": 199714, "repo": "home-assistant/core", "title": "Hide the visible quality scale reviewer footer"}
 {"author": "renovate[bot]", "closed_at": "2026-12-27T19:34:38Z", "created_at": "2026-12-24T00:37:48Z", "merged_at": "2026-12-27T19:34:38Z", "number": 199715, "repo": "home-assistant/core", "title": "Update home-assistant-frontend to 20261223.0"}
 {"author": "MonsterWest", "closed_at": null, "created_at": "2026-12-24T00:39:42Z", "merged_at": null, "number": 199716, "repo": "home-assistant/core", "title": "Add filter life sensor to Rabbit Air"}
@@ -18,7 +18,7 @@
 {"author": "lackas", "closed_at": "2026-12-25T19:18:45Z", "created_at": "2026-12-24T07:45:31Z", "merged_at": "2026-12-25T19:18:45Z", "number": 199734, "repo": "home-assistant/core", "title": "Add grid and total production sensors for ViCare fuel cells"}
 {"author": "Vaskivskyi", "closed_at": "2026-12-25T20:33:05Z", "created_at": "2026-12-24T08:15:43Z", "merged_at": "2026-12-25T20:33:05Z", "number": 199737, "repo": "home-assistant/core", "title": "Bump asusrouter to 2.0.3"}
 {"author": "fmunkes", "closed_at": "2026-12-24T09:51:39Z", "created_at": "2026-12-24T08:37:41Z", "merged_at": "2026-12-24T09:51:39Z", "number": 199739, "repo": "home-assistant/core", "title": "Bump music-assistant-client to 1.12.0"}
-{"author": "shinecodes-lala", "closed_at": null, "created_at": "2026-12-24T08:47:32Z", "merged_at": null, "number": 199740, "repo": "home-assistant/core", "title": "Add Zendure number platform"}
+{"author": "shinecodes-lala", "closed_at": "2026-12-29T11:51:35Z", "created_at": "2026-12-24T08:47:32Z", "merged_at": "2026-12-29T11:51:35Z", "number": 199740, "repo": "home-assistant/core", "title": "Add Zendure number platform"}
 {"author": "fmunkes", "closed_at": null, "created_at": "2026-12-24T08:47:34Z", "merged_at": null, "number": 199741, "repo": "home-assistant/core", "title": "Add add_to_playlist action to Music Assistant"}
 {"author": "fmunkes", "closed_at": "2026-12-24T09:52:52Z", "created_at": "2026-12-24T08:47:45Z", "merged_at": "2026-12-24T09:52:52Z", "number": 199742, "repo": "home-assistant/core", "title": "Add speaker pattern and Surround AI entities to Music Assistant"}
 {"author": "thecode", "closed_at": "2026-12-24T09:23:08Z", "created_at": "2026-12-24T09:07:12Z", "merged_at": "2026-12-24T09:23:08Z", "number": 199744, "repo": "home-assistant/core", "title": "Bump aioshelly to 14.9.0"}
@@ -36,9 +36,9 @@
 {"author": "DaanVervacke", "closed_at": "2026-12-24T13:14:32Z", "created_at": "2026-12-24T11:41:57Z", "merged_at": "2026-12-24T13:14:32Z", "number": 199758, "repo": "home-assistant/core", "title": "Bump aioengiebelgium to 0.18.3"}
 {"author": "Bre77", "closed_at": "2026-12-25T09:39:16Z", "created_at": "2026-12-24T12:26:00Z", "merged_at": "2026-12-25T09:39:16Z", "number": 199760, "repo": "home-assistant/core", "title": "Show negative Powerwall gateway load in Teslemetry"}
 {"author": "Petro31", "closed_at": null, "created_at": "2026-12-24T12:28:15Z", "merged_at": null, "number": 199761, "repo": "home-assistant/core", "title": "Allow this in entity variables of trigger based template entities"}
-{"author": "balloob", "closed_at": null, "created_at": "2026-12-24T12:41:19Z", "merged_at": null, "number": 199763, "repo": "home-assistant/core", "title": "Allow LLM to edit automations"}
-{"author": "balloob", "closed_at": null, "created_at": "2026-12-24T12:41:42Z", "merged_at": null, "number": 199764, "repo": "home-assistant/core", "title": "Allow LLM to edit scripts"}
-{"author": "balloob", "closed_at": null, "created_at": "2026-12-24T12:42:06Z", "merged_at": null, "number": 199765, "repo": "home-assistant/core", "title": "Allow LLM to edit scenes"}
+{"author": "balloob", "closed_at": "2026-12-29T13:05:56Z", "created_at": "2026-12-24T12:41:19Z", "merged_at": "2026-12-29T13:05:56Z", "number": 199763, "repo": "home-assistant/core", "title": "Allow LLM to edit automations"}
+{"author": "balloob", "closed_at": "2026-12-29T13:11:43Z", "created_at": "2026-12-24T12:41:42Z", "merged_at": "2026-12-29T13:11:43Z", "number": 199764, "repo": "home-assistant/core", "title": "Allow LLM to edit scripts"}
+{"author": "balloob", "closed_at": "2026-12-29T13:46:42Z", "created_at": "2026-12-24T12:42:06Z", "merged_at": "2026-12-29T13:46:42Z", "number": 199765, "repo": "home-assistant/core", "title": "Allow LLM to edit scenes"}
 {"author": "fishloa", "closed_at": null, "created_at": "2026-12-24T12:49:29Z", "merged_at": null, "number": 199766, "repo": "home-assistant/core", "title": "Move the Lyngdorf media player to the lyngdorf 3.0 names"}
 {"author": "fishloa", "closed_at": null, "created_at": "2026-12-24T12:49:33Z", "merged_at": null, "number": 199767, "repo": "home-assistant/core", "title": "Move the Lyngdorf select to the lyngdorf 3.0 names"}
 {"author": "fishloa", "closed_at": null, "created_at": "2026-12-24T12:49:38Z", "merged_at": null, "number": 199768, "repo": "home-assistant/core", "title": "Move the Lyngdorf sensor to the lyngdorf 3.0 names"}
@@ -49,7 +49,7 @@
 {"author": "balloobbot", "closed_at": null, "created_at": "2026-12-24T13:03:34Z", "merged_at": null, "number": 199773, "repo": "home-assistant/core", "title": "Move blocking path checks and stream directory creation to the executor"}
 {"author": "agners", "closed_at": "2026-12-24T15:13:45Z", "created_at": "2026-12-24T13:27:32Z", "merged_at": "2026-12-24T15:13:45Z", "number": 199778, "repo": "home-assistant/core", "title": "Return the commissioned device from Matter commission commands"}
 {"author": "davecpearce", "closed_at": null, "created_at": "2026-12-24T13:55:03Z", "merged_at": null, "number": 199780, "repo": "home-assistant/core", "title": "Add LED switch to Insteon"}
-{"author": "agners", "closed_at": null, "created_at": "2026-12-24T14:04:19Z", "merged_at": null, "number": 199782, "repo": "home-assistant/core", "title": "Add a Thread border router interface with OTBR as first backend"}
+{"author": "agners", "closed_at": "2026-12-29T14:28:52Z", "created_at": "2026-12-24T14:04:19Z", "merged_at": "2026-12-29T14:28:51Z", "number": 199782, "repo": "home-assistant/core", "title": "Add a Thread border router interface with OTBR as first backend"}
 {"author": "nkgilley", "closed_at": "2026-12-25T08:29:19Z", "created_at": "2026-12-24T14:14:02Z", "merged_at": "2026-12-25T08:29:19Z", "number": 199783, "repo": "home-assistant/core", "title": "Bump python-ecobee-api to 0.5.1"}
 {"author": "nkgilley", "closed_at": null, "created_at": "2026-12-24T14:14:04Z", "merged_at": null, "number": 199784, "repo": "home-assistant/core", "title": "Refactor ecobee to use DataUpdateCoordinator"}
 {"author": "nkgilley", "closed_at": null, "created_at": "2026-12-24T14:14:07Z", "merged_at": null, "number": 199785, "repo": "home-assistant/core", "title": "Add Bronze quality scale for ecobee"}

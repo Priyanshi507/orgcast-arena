@@ -5,7 +5,7 @@
 {"author": "hkleungai", "closed_at": "2026-12-22T05:31:10Z", "created_at": "2026-12-22T04:48:40Z", "merged_at": null, "number": 68507, "repo": "nodejs/node", "title": "child_process: remove redundant stream guards"}
 {"author": "JuHyeong424", "closed_at": "2026-12-24T22:27:04Z", "created_at": "2026-12-22T06:16:17Z", "merged_at": "2026-12-24T22:27:04Z", "number": 68508, "repo": "nodejs/node", "title": "test_runner: fix restore of symbol-keyed method mocks"}
 {"author": "daniellockyer", "closed_at": null, "created_at": "2026-12-22T07:29:29Z", "merged_at": null, "number": 68509, "repo": "nodejs/node", "title": "console: avoid allocating a once wrapper on every write"}
-{"author": "mcollina", "closed_at": null, "created_at": "2026-12-22T08:26:14Z", "merged_at": null, "number": 68510, "repo": "nodejs/node", "title": "test_runner: add hooks and test() to SuiteContext"}
+{"author": "mcollina", "closed_at": "2026-12-29T08:36:17Z", "created_at": "2026-12-22T08:26:14Z", "merged_at": "2026-12-29T08:36:17Z", "number": 68510, "repo": "nodejs/node", "title": "test_runner: add hooks and test() to SuiteContext"}
 {"author": "seungwoo505", "closed_at": null, "created_at": "2026-12-22T08:35:51Z", "merged_at": null, "number": 68511, "repo": "nodejs/node", "title": "fs: fall back to writev for single writes"}
 {"author": "F4IRcode", "closed_at": null, "created_at": "2026-12-22T11:20:09Z", "merged_at": null, "number": 68512, "repo": "nodejs/node", "title": "fs: keep misaligned globstars in separate alternatives"}
 {"author": "lazerg", "closed_at": "2026-12-22T13:42:17Z", "created_at": "2026-12-22T11:31:29Z", "merged_at": null, "number": 68513, "repo": "nodejs/node", "title": "http: check pending data only on reused sockets"}

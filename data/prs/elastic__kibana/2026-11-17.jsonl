@@ -177,4 +177,4 @@
 {"author": "seialkali", "closed_at": null, "created_at": "2026-11-17T22:54:33Z", "merged_at": null, "number": 306008, "repo": "elastic/kibana", "title": "[Dashboards] Add vector projection panel with WebGPU-accelerated UMAP"}
 {"author": "tylersmalley", "closed_at": "2026-11-23T21:42:40Z", "created_at": "2026-11-17T23:14:15Z", "merged_at": null, "number": 306009, "repo": "elastic/kibana", "title": "[ci] Add /river resolve-conflicts pull request command"}
 {"author": "MichelLosier", "closed_at": "2026-11-18T19:50:35Z", "created_at": "2026-11-17T23:29:11Z", "merged_at": "2026-11-18T19:50:35Z", "number": 306010, "repo": "elastic/kibana", "title": "[Streams] Show destination auth failure stats"}
-{"author": "qn895", "closed_at": null, "created_at": "2026-11-17T23:31:17Z", "merged_at": null, "number": 306011, "repo": "elastic/kibana", "title": "[Inference] Enhance chat completion options with maxTokens support"}
+{"author": "qn895", "closed_at": null, "created_at": "2026-11-17T23:31:17Z", "merged_at": null, "number": 306011, "repo": "elastic/kibana", "title": "[Inference] Fix chat completion options not having maxTokens support"}
