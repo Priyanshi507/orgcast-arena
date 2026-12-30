@@ -6,7 +6,7 @@
 {"author": "Gitcoder12", "closed_at": null, "created_at": "2026-10-17T11:42:30Z", "merged_at": null, "number": 19081, "repo": "ollama/ollama", "title": "Fix(api): preserve int64 precision for large JSON numbers"}
 {"author": "donk8r", "closed_at": null, "created_at": "2026-10-17T11:53:02Z", "merged_at": null, "number": 19082, "repo": "ollama/ollama", "title": "README: add Octomind to community integrations"}
 {"author": "AlmarionAI", "closed_at": null, "created_at": "2026-10-17T13:11:14Z", "merged_at": null, "number": 19083, "repo": "ollama/ollama", "title": "README: add CoWork OS to desktop community integrations"}
-{"author": "Bhumika-1432006", "closed_at": null, "created_at": "2026-10-17T16:11:43Z", "merged_at": null, "number": 19087, "repo": "ollama/ollama", "title": "app/ui: render sidebar open on load without animation"}
+{"author": "Bhumika-1432006", "closed_at": "2026-12-30T01:22:52Z", "created_at": "2026-10-17T16:11:43Z", "merged_at": null, "number": 19087, "repo": "ollama/ollama", "title": "app/ui: render sidebar open on load without animation"}
 {"author": "Bhumika-1432006", "closed_at": null, "created_at": "2026-10-17T16:24:44Z", "merged_at": null, "number": 19088, "repo": "ollama/ollama", "title": "parser: support single-quoted strings in Modelfiles"}
 {"author": "lakshya-dhariwal", "closed_at": null, "created_at": "2026-10-17T19:39:03Z", "merged_at": null, "number": 19091, "repo": "ollama/ollama", "title": "server: require embedding capability for embed endpoints"}
 {"author": "ChengAoShen", "closed_at": null, "created_at": "2026-10-17T22:25:00Z", "merged_at": null, "number": 19092, "repo": "ollama/ollama", "title": "README: add Textus to Productivity & Apps"}

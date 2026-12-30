@@ -1,0 +1,3 @@
+{"author": "hxaxd", "closed_at": null, "created_at": "2026-12-30T05:42:26Z", "merged_at": null, "number": 68713, "repo": "nodejs/node", "title": "doc: clarify writable.end callback errors"}
+{"author": "Iamgs05", "closed_at": null, "created_at": "2026-12-30T05:51:24Z", "merged_at": null, "number": 68714, "repo": "nodejs/node", "title": "doc: document error argument of writable.end() callback"}
+{"author": "kevin9327", "closed_at": null, "created_at": "2026-12-30T06:09:16Z", "merged_at": null, "number": 68715, "repo": "nodejs/node", "title": "vfs: normalize FileHandle read/write arguments"}

@@ -14,4 +14,4 @@
 {"author": "asder8215", "closed_at": null, "created_at": "2026-12-27T18:15:38Z", "merged_at": null, "number": 168283, "repo": "rust-lang/rust", "title": "Always construct an absolute path for uefi's `readdir`"}
 {"author": "hardikxk", "closed_at": null, "created_at": "2026-12-27T18:48:24Z", "merged_at": null, "number": 168284, "repo": "rust-lang/rust", "title": "Regression test for unhelpful suggestion due to type error"}
 {"author": "hardikxk", "closed_at": null, "created_at": "2026-12-27T19:54:04Z", "merged_at": null, "number": 168285, "repo": "rust-lang/rust", "title": "Regression test for crash on invalid bounds due to recursion"}
-{"author": "estebank", "closed_at": null, "created_at": "2026-12-27T20:27:56Z", "merged_at": null, "number": 168286, "repo": "rust-lang/rust", "title": "Trigger `overflowing_literal` in more cases"}
+{"author": "estebank", "closed_at": null, "created_at": "2026-12-27T20:27:56Z", "merged_at": null, "number": 168286, "repo": "rust-lang/rust", "title": "Trigger `overflowing_literal` in more cases and introduce `overflowing_consts` and `overflowing_discriminants`"}

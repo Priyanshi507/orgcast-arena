@@ -6,7 +6,7 @@
 {"author": "yarenty", "closed_at": null, "created_at": "2026-10-25T15:44:15Z", "merged_at": null, "number": 19283, "repo": "ollama/ollama", "title": "README: add Kowalski to community integrations"}
 {"author": "yuyongyan29-dev", "closed_at": "2026-11-09T02:02:55Z", "created_at": "2026-10-25T16:40:40Z", "merged_at": null, "number": 19284, "repo": "ollama/ollama", "title": "server: don't evict CPU-only runners on discrete GPUs"}
 {"author": "jrwren", "closed_at": null, "created_at": "2026-10-25T17:50:27Z", "merged_at": null, "number": 19285, "repo": "ollama/ollama", "title": "feat: add auto-restart after update download preference"}
-{"author": "Indrajeet2277", "closed_at": null, "created_at": "2026-10-25T18:06:37Z", "merged_at": null, "number": 19286, "repo": "ollama/ollama", "title": "fix: prevent sidebar animation on initial load"}
+{"author": "Indrajeet2277", "closed_at": "2026-12-30T01:23:10Z", "created_at": "2026-10-25T18:06:37Z", "merged_at": null, "number": 19286, "repo": "ollama/ollama", "title": "fix: prevent sidebar animation on initial load"}
 {"author": "vielleicht-dani", "closed_at": null, "created_at": "2026-10-25T19:09:42Z", "merged_at": null, "number": 19287, "repo": "ollama/ollama", "title": "readme: add Bidoli LLM Hardware-Rechner to community integrations"}
 {"author": "Frank-Schruefer", "closed_at": null, "created_at": "2026-10-25T19:25:49Z", "merged_at": null, "number": 19288, "repo": "ollama/ollama", "title": "pull: add --limit-rate and --limit-streams"}
 {"author": "dhiltgen", "closed_at": "2026-10-26T04:25:58Z", "created_at": "2026-10-25T23:43:35Z", "merged_at": "2026-10-26T04:25:58Z", "number": 19291, "repo": "ollama/ollama", "title": "MLX, MLX-C: version bump - prompt speed up for gemma/flint/laguna"}

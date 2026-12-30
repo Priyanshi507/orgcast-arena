@@ -1,5 +1,5 @@
 {"author": "forking-google-bazel-bot[bot]", "closed_at": "2026-10-21T03:46:21Z", "created_at": "2026-10-21T00:19:17Z", "merged_at": "2026-10-21T03:46:21Z", "number": 234033, "repo": "llvm/llvm-project", "title": "[Bazel] Fixes deae563"}
-{"author": "harrisonGPU", "closed_at": null, "created_at": "2026-10-21T00:21:16Z", "merged_at": null, "number": 234034, "repo": "llvm/llvm-project", "title": "[AMDGPU] Add tests for LDS counter atomics. NFC"}
+{"author": "harrisonGPU", "closed_at": "2026-12-30T00:42:54Z", "created_at": "2026-10-21T00:21:16Z", "merged_at": "2026-12-30T00:42:54Z", "number": 234034, "repo": "llvm/llvm-project", "title": "[AMDGPU] Add tests for LDS counter atomics. NFC"}
 {"author": "harrisonGPU", "closed_at": null, "created_at": "2026-10-21T00:21:26Z", "merged_at": null, "number": 234035, "repo": "llvm/llvm-project", "title": "[AMDGPU] Select ds_append and ds_consume for LDS counter atomics"}
 {"author": "jroelofs", "closed_at": null, "created_at": "2026-10-21T00:25:46Z", "merged_at": null, "number": 234037, "repo": "llvm/llvm-project", "title": "[GVN] Propagate select equalities"}
 {"author": "ZERICO2005", "closed_at": "2026-10-22T02:35:19Z", "created_at": "2026-10-21T00:28:32Z", "merged_at": "2026-10-22T02:35:19Z", "number": 234038, "repo": "llvm/llvm-project", "title": "[KnownFPClass] Use a dedicated routine for handling fmuladd/G_FMAD"}

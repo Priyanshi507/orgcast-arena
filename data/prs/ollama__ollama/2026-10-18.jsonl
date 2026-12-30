@@ -1,7 +1,7 @@
 {"author": "jinchuntan", "closed_at": null, "created_at": "2026-10-18T00:50:57Z", "merged_at": null, "number": 19096, "repo": "ollama/ollama", "title": "Handle servers that ignore download ranges"}
 {"author": "jinchuntan", "closed_at": null, "created_at": "2026-10-18T01:01:49Z", "merged_at": null, "number": 19097, "repo": "ollama/ollama", "title": "Avoid reusing runners after cancelled startup"}
 {"author": "hoyyeva", "closed_at": "2026-10-22T22:23:42Z", "created_at": "2026-10-18T01:23:20Z", "merged_at": "2026-10-22T22:23:42Z", "number": 19098, "repo": "ollama/ollama", "title": "anthropic: reuse resolved thinking for web search"}
-{"author": "OvOhao", "closed_at": null, "created_at": "2026-10-18T05:13:01Z", "merged_at": null, "number": 19100, "repo": "ollama/ollama", "title": "app: free previous context menu labels in setContextMenuItems"}
+{"author": "OvOhao", "closed_at": "2026-12-30T01:21:21Z", "created_at": "2026-10-18T05:13:01Z", "merged_at": null, "number": 19100, "repo": "ollama/ollama", "title": "app: free previous context menu labels in setContextMenuItems"}
 {"author": "Pooria82", "closed_at": null, "created_at": "2026-10-18T05:13:58Z", "merged_at": null, "number": 19101, "repo": "ollama/ollama", "title": "README: add ParsRAG to community integrations"}
 {"author": "mertkayacs", "closed_at": null, "created_at": "2026-10-18T07:45:04Z", "merged_at": null, "number": 19104, "repo": "ollama/ollama", "title": "model/parsers: trim whitespace after </think> in olmo3-think"}
 {"author": "mertkayacs", "closed_at": "2026-12-07T21:41:59Z", "created_at": "2026-10-18T07:46:17Z", "merged_at": "2026-12-07T21:41:59Z", "number": 19106, "repo": "ollama/ollama", "title": "openai: keep one created_at across Responses stream events"}

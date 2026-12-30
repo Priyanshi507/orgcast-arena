@@ -26,4 +26,9 @@
 {"author": "inoway46", "closed_at": null, "created_at": "2026-12-29T15:40:52Z", "merged_at": null, "number": 68702, "repo": "nodejs/node", "title": "meta: include confirmed bugs in the stale workflow"}
 {"author": "legendecas", "closed_at": null, "created_at": "2026-12-29T16:46:23Z", "merged_at": null, "number": 68703, "repo": "nodejs/node", "title": "inspector: add asyncDelivery option to Session"}
 {"author": "magurotuna", "closed_at": null, "created_at": "2026-12-29T17:12:00Z", "merged_at": null, "number": 68704, "repo": "nodejs/node", "title": "events: avoid retaining on() iterators in minor GC"}
-{"author": "vejeta", "closed_at": null, "created_at": "2026-12-29T18:32:51Z", "merged_at": null, "number": 68706, "repo": "nodejs/node", "title": "deps: V8: backport 6c093feb492d"}
+{"author": "vejeta", "closed_at": null, "created_at": "2026-12-29T18:32:51Z", "merged_at": null, "number": 68706, "repo": "nodejs/node", "title": "[v24.x] deps: V8: backport 6c093feb492d"}
+{"author": "mustafamengutay", "closed_at": null, "created_at": "2026-12-29T20:26:46Z", "merged_at": null, "number": 68707, "repo": "nodejs/node", "title": "stream: initialize mutable event state on instances"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-29T20:53:34Z", "merged_at": null, "number": 68708, "repo": "nodejs/node", "title": "util: add util/random common distributions"}
+{"author": "github-actions[bot]", "closed_at": "2026-12-29T21:52:37Z", "created_at": "2026-12-29T21:52:07Z", "merged_at": null, "number": 68710, "repo": "nodejs/node", "title": "2026-12-30, Version 27.0.0-alpha.1.0.0 (Alpha)"}
+{"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-29T21:56:31Z", "merged_at": null, "number": 68711, "repo": "nodejs/node", "title": "2026-12-30, Version 27.0.0-alpha.0.6.0 (Alpha)"}
+{"author": "muhammedogz", "closed_at": null, "created_at": "2026-12-29T22:28:28Z", "merged_at": null, "number": 68712, "repo": "nodejs/node", "title": "[v24.x backport] http: emit 'drain' after flushing coalesced chunks"}

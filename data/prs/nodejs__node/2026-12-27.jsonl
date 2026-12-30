@@ -2,7 +2,7 @@
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:31:54Z", "merged_at": null, "number": 68623, "repo": "nodejs/node", "title": "deps: update merve to 1.2.4"}
 {"author": "nodejs-github-bot", "closed_at": "2026-12-27T12:24:38Z", "created_at": "2026-12-27T00:31:55Z", "merged_at": null, "number": 68624, "repo": "nodejs/node", "title": "deps: update igname to cf1b3f9"}
 {"author": "nodejs-github-bot", "closed_at": "2026-12-29T17:37:29Z", "created_at": "2026-12-27T00:31:59Z", "merged_at": "2026-12-29T17:37:29Z", "number": 68625, "repo": "nodejs/node", "title": "deps: update simdjson to 5.6.0"}
-{"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:00Z", "merged_at": null, "number": 68626, "repo": "nodejs/node", "title": "deps: update nghttp2 to 1.72.0"}
+{"author": "nodejs-github-bot", "closed_at": "2026-12-29T21:01:26Z", "created_at": "2026-12-27T00:32:00Z", "merged_at": "2026-12-29T21:01:26Z", "number": 68626, "repo": "nodejs/node", "title": "deps: update nghttp2 to 1.72.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:07Z", "merged_at": null, "number": 68627, "repo": "nodejs/node", "title": "deps: update nghttp3 to 1.20.0"}
 {"author": "nodejs-github-bot", "closed_at": null, "created_at": "2026-12-27T00:32:14Z", "merged_at": null, "number": 68628, "repo": "nodejs/node", "title": "deps: update ngtcp2 to 1.27.0"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:32:19Z", "merged_at": null, "number": 68629, "repo": "nodejs/node", "title": "sqlite: add handle scopes to user function callbacks"}

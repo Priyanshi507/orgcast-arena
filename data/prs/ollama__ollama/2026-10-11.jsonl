@@ -8,7 +8,7 @@
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-11T10:10:36Z", "merged_at": null, "number": 18934, "repo": "ollama/ollama", "title": "docs: fix article in n8n image alt"}
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-11T10:13:29Z", "merged_at": null, "number": 18935, "repo": "ollama/ollama", "title": "docs: fix proper-noun casing in modelfile example"}
 {"author": "deepshekhardas", "closed_at": null, "created_at": "2026-10-11T10:15:03Z", "merged_at": null, "number": 18936, "repo": "ollama/ollama", "title": "docs: hyphenate compound adjective in development guide"}
-{"author": "ShlokShah2007", "closed_at": null, "created_at": "2026-10-11T10:32:20Z", "merged_at": null, "number": 18937, "repo": "ollama/ollama", "title": "app/ui: prevent sidebar animation on initial load"}
+{"author": "ShlokShah2007", "closed_at": "2026-12-30T01:22:48Z", "created_at": "2026-10-11T10:32:20Z", "merged_at": null, "number": 18937, "repo": "ollama/ollama", "title": "app/ui: prevent sidebar animation on initial load"}
 {"author": "YauhenBichel", "closed_at": "2026-11-22T16:37:20Z", "created_at": "2026-10-11T14:47:55Z", "merged_at": null, "number": 18939, "repo": "ollama/ollama", "title": "Add OLLAMA_PARALLEL_HYBRID so a hybrid model can run several slots"}
 {"author": "skosovsky", "closed_at": null, "created_at": "2026-10-11T15:44:34Z", "merged_at": null, "number": 18941, "repo": "ollama/ollama", "title": "api: preserve numeric precision in tool call arguments"}
 {"author": "bharathvemula", "closed_at": null, "created_at": "2026-10-11T18:38:50Z", "merged_at": null, "number": 18945, "repo": "ollama/ollama", "title": "model/renderers: preserve schema keyword parameter names"}

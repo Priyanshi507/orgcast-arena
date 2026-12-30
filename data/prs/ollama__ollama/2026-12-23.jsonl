@@ -1,6 +1,6 @@
 {"author": "RylanSchaeffer", "closed_at": null, "created_at": "2026-12-23T00:21:53Z", "merged_at": null, "number": 20821, "repo": "ollama/ollama", "title": "docs: add literature references for min_p"}
 {"author": "dhulipalla599", "closed_at": null, "created_at": "2026-12-23T00:29:31Z", "merged_at": null, "number": 20822, "repo": "ollama/ollama", "title": "model/renderers: render pattern in gemma4 tool declarations"}
-{"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-23T00:36:22Z", "merged_at": null, "number": 20823, "repo": "ollama/ollama", "title": "app/ui: extract text from attached .docx files"}
+{"author": "orlandoascanio", "closed_at": "2026-12-30T01:20:30Z", "created_at": "2026-12-23T00:36:22Z", "merged_at": null, "number": 20823, "repo": "ollama/ollama", "title": "app/ui: extract text from attached .docx files"}
 {"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-23T00:39:14Z", "merged_at": null, "number": 20824, "repo": "ollama/ollama", "title": "cmd/launch: hide console windows for Windows helper commands"}
 {"author": "orlandoascanio", "closed_at": null, "created_at": "2026-12-23T00:54:19Z", "merged_at": null, "number": 20825, "repo": "ollama/ollama", "title": "app/cmd/app: mark Claude Desktop integration used when first connection fails"}
 {"author": "pdevine", "closed_at": null, "created_at": "2026-12-23T01:20:32Z", "merged_at": null, "number": 20826, "repo": "ollama/ollama", "title": "Fix glimmer tool calls"}

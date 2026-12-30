@@ -1,4 +1,4 @@
-{"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-16T02:19:59Z", "merged_at": null, "number": 311501, "repo": "elastic/kibana", "title": "Update dependency tar to v8.1.8 (main)"}
+{"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-16T02:19:59Z", "merged_at": null, "number": 311501, "repo": "elastic/kibana", "title": "Update dependency tar to v8.1.9 (main)"}
 {"author": "clintandrewhall", "closed_at": null, "created_at": "2026-12-16T02:48:13Z", "merged_at": null, "number": 311502, "repo": "elastic/kibana", "title": "[Nightshift] Show an investigation's impact chart as a native Slack chart"}
 {"author": "kelvtanv", "closed_at": null, "created_at": "2026-12-16T03:51:29Z", "merged_at": null, "number": 311504, "repo": "elastic/kibana", "title": "[Security Solution] [POC] Replace Security Dashboards with native Kibana Dashboards"}
 {"author": "achyutjhunjhunwala", "closed_at": "2026-12-17T09:43:57Z", "created_at": "2026-12-16T04:25:10Z", "merged_at": "2026-12-17T09:43:57Z", "number": 311505, "repo": "elastic/kibana", "title": "[Nightshift][Detection] Resolve the service of an ES query alert from its rule"}

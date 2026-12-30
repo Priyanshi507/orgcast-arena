@@ -9,7 +9,7 @@
 {"author": "fiks9", "closed_at": null, "created_at": "2026-12-28T11:53:50Z", "merged_at": null, "number": 145457, "repo": "kubernetes/kubernetes", "title": "kube-aggregator: scope OpenAPI v3 discovery to the registered group version"}
 {"author": "shubhamprateek", "closed_at": null, "created_at": "2026-12-28T13:12:32Z", "merged_at": null, "number": 145459, "repo": "kubernetes/kubernetes", "title": "Add SELinux recursive relabeling coverage for ConfigMap volumes"}
 {"author": "sau1812", "closed_at": "2026-12-28T15:09:11Z", "created_at": "2026-12-28T13:38:10Z", "merged_at": null, "number": 145460, "repo": "kubernetes/kubernetes", "title": "kubectl version: reject extra args with --client"}
-{"author": "yashsahni78", "closed_at": null, "created_at": "2026-12-28T15:24:23Z", "merged_at": null, "number": 145461, "repo": "kubernetes/kubernetes", "title": "Update check_cli_conventions.go"}
+{"author": "yashsahni78", "closed_at": "2026-12-29T22:58:43Z", "created_at": "2026-12-28T15:24:23Z", "merged_at": null, "number": 145461, "repo": "kubernetes/kubernetes", "title": "Update check_cli_conventions.go"}
 {"author": "lv-xiaoke", "closed_at": null, "created_at": "2026-12-28T15:56:42Z", "merged_at": null, "number": 145462, "repo": "kubernetes/kubernetes", "title": "Discard logs when restoring feature gate versions in test cleanup"}
 {"author": "lv-xiaoke", "closed_at": null, "created_at": "2026-12-28T15:57:36Z", "merged_at": null, "number": 145463, "repo": "kubernetes/kubernetes", "title": "Add alpha declarative minimum validation for PodSpec minDomains"}
 {"author": "lv-xiaoke", "closed_at": null, "created_at": "2026-12-28T15:58:05Z", "merged_at": null, "number": 145464, "repo": "kubernetes/kubernetes", "title": "Use a deprecated CRD in TestAPIServerMetrics"}

@@ -1,5 +1,5 @@
 {"author": "antonioduran", "closed_at": "2026-11-03T02:58:39Z", "created_at": "2026-10-30T03:59:58Z", "merged_at": null, "number": 67129, "repo": "nodejs/node", "title": "test: enable WPT fetch idlharness"}
-{"author": "mcollina", "closed_at": null, "created_at": "2026-10-30T05:57:23Z", "merged_at": null, "number": 67131, "repo": "nodejs/node", "title": "src: use per-type tags for cppgc wrappers"}
+{"author": "mcollina", "closed_at": "2026-12-30T04:18:15Z", "created_at": "2026-10-30T05:57:23Z", "merged_at": "2026-12-30T04:18:15Z", "number": 67131, "repo": "nodejs/node", "title": "src: use per-type tags for cppgc wrappers"}
 {"author": "helmipradita", "closed_at": "2026-11-23T09:58:24Z", "created_at": "2026-10-30T06:38:21Z", "merged_at": null, "number": 67132, "repo": "nodejs/node", "title": "dotenv: strip leading UTF-8 BOM in parseEnv and --env-file"}
 {"author": "ronag", "closed_at": "2026-10-30T08:46:11Z", "created_at": "2026-10-30T07:22:15Z", "merged_at": null, "number": 67134, "repo": "nodejs/node", "title": "buffer: avoid fast API calls when computing UTF-8 byte length"}
 {"author": "ronag", "closed_at": "2026-11-01T09:22:55Z", "created_at": "2026-10-30T08:16:38Z", "merged_at": "2026-11-01T09:22:55Z", "number": 67136, "repo": "nodejs/node", "title": "buffer: limit UTF-8 fast calls to safe one-byte strings"}

@@ -12,7 +12,7 @@
 {"author": "luciusacarr", "closed_at": null, "created_at": "2026-10-22T05:03:13Z", "merged_at": null, "number": 19209, "repo": "ollama/ollama", "title": "launch: use connectable host for remaining integrations"}
 {"author": "spokodev", "closed_at": null, "created_at": "2026-10-22T06:50:06Z", "merged_at": null, "number": 19210, "repo": "ollama/ollama", "title": "cmd/internal/fileutil: write through symlinked config files"}
 {"author": "Michael-Duck", "closed_at": null, "created_at": "2026-10-22T07:02:46Z", "merged_at": null, "number": 19211, "repo": "ollama/ollama", "title": "server: report the OLLAMA_CONTEXT_LENGTH cap in the model list"}
-{"author": "freedomwarriorx86", "closed_at": null, "created_at": "2026-10-22T09:54:58Z", "merged_at": null, "number": 19212, "repo": "ollama/ollama", "title": "fix: disable sidebar transition on initial mount to prevent animation\u2026"}
+{"author": "freedomwarriorx86", "closed_at": "2026-12-30T01:23:01Z", "created_at": "2026-10-22T09:54:58Z", "merged_at": null, "number": 19212, "repo": "ollama/ollama", "title": "fix: disable sidebar transition on initial mount to prevent animation\u2026"}
 {"author": "Topogamer0", "closed_at": null, "created_at": "2026-10-22T11:03:42Z", "merged_at": null, "number": 19213, "repo": "ollama/ollama", "title": "Add Ollama-C for C to the README.md"}
 {"author": "cgaeking", "closed_at": null, "created_at": "2026-10-22T11:45:44Z", "merged_at": null, "number": 19214, "repo": "ollama/ollama", "title": "Add RootMind to the list of RAG tools"}
 {"author": "secheverrianogal-beep", "closed_at": "2026-11-26T18:39:17Z", "created_at": "2026-10-22T14:31:36Z", "merged_at": null, "number": 19215, "repo": "ollama/ollama", "title": "fix: preserve split llama-server log lines"}
@@ -21,7 +21,7 @@
 {"author": "hoyyeva", "closed_at": "2026-10-22T18:53:54Z", "created_at": "2026-10-22T16:48:35Z", "merged_at": null, "number": 19219, "repo": "ollama/ollama", "title": "openai: preserve and map thinking during cloud web search"}
 {"author": "pdevine", "closed_at": "2026-10-22T18:15:34Z", "created_at": "2026-10-22T17:56:31Z", "merged_at": "2026-10-22T18:15:34Z", "number": 19220, "repo": "ollama/ollama", "title": "build: update jsonparser to v1.1.2"}
 {"author": "hoyyeva", "closed_at": null, "created_at": "2026-10-22T18:20:48Z", "merged_at": null, "number": 19221, "repo": "ollama/ollama", "title": "app: fall back to local models for Claude connections"}
-{"author": "ABDULMUNAFZ", "closed_at": null, "created_at": "2026-10-22T18:35:50Z", "merged_at": null, "number": 19222, "repo": "ollama/ollama", "title": "app/ui: render sidebar immediately before user toggles"}
+{"author": "ABDULMUNAFZ", "closed_at": "2026-12-30T01:23:05Z", "created_at": "2026-10-22T18:35:50Z", "merged_at": null, "number": 19222, "repo": "ollama/ollama", "title": "app/ui: render sidebar immediately before user toggles"}
 {"author": "jberg5", "closed_at": "2026-10-22T22:41:36Z", "created_at": "2026-10-22T18:36:14Z", "merged_at": "2026-10-22T22:41:36Z", "number": 19223, "repo": "ollama/ollama", "title": "Make sure all launchers know about cloud model metadata"}
 {"author": "ABDULMUNAFZ", "closed_at": null, "created_at": "2026-10-22T19:43:55Z", "merged_at": null, "number": 19224, "repo": "ollama/ollama", "title": "cmd: handle apostrophes in shell-quoted image paths"}
 {"author": "hoyyeva", "closed_at": "2026-10-22T22:37:58Z", "created_at": "2026-10-22T20:06:10Z", "merged_at": "2026-10-22T22:37:58Z", "number": 19225, "repo": "ollama/ollama", "title": "openai: preserve failures in Responses streams"}

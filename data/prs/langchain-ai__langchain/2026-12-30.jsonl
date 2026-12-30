@@ -1,0 +1,3 @@
+{"author": "hntrl", "closed_at": null, "created_at": "2026-12-30T00:06:54Z", "merged_at": null, "number": 42718, "repo": "langchain-ai/langchain", "title": "feat(anthropic): add opt-in structured output method selection"}
+{"author": "kun654", "closed_at": "2026-12-30T01:14:57Z", "created_at": "2026-12-30T01:14:19Z", "merged_at": null, "number": 42720, "repo": "langchain-ai/langchain", "title": "fix(anthropic): drop unsigned thinking blocks in chat history"}
+{"author": "sakshamzip2-sys", "closed_at": "2026-12-30T02:40:46Z", "created_at": "2026-12-30T02:40:06Z", "merged_at": null, "number": 42721, "repo": "langchain-ai/langchain", "title": "fix(openai): classify unprocessable requests as invalid models"}

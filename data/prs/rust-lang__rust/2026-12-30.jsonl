@@ -1,0 +1,5 @@
+{"author": "ssbr", "closed_at": null, "created_at": "2026-12-30T00:27:18Z", "merged_at": null, "number": 168375, "repo": "rust-lang/rust", "title": "Don't generate unwinding code paths for dropping `!needs_drop` values."}
+{"author": "obi1kenobi", "closed_at": null, "created_at": "2026-12-30T01:10:22Z", "merged_at": null, "number": 168376, "repo": "rust-lang/rust", "title": "[rustdoc-json] Add missing stable ABIs, remove quotes from Abi::Other."}
+{"author": "Jules-Bertholet", "closed_at": null, "created_at": "2026-12-30T01:24:43Z", "merged_at": null, "number": 168377, "repo": "rust-lang/rust", "title": "Mark `DynMetadata` as `repr(transparent)`"}
+{"author": "im-mohammad-hosseini", "closed_at": null, "created_at": "2026-12-30T02:41:26Z", "merged_at": null, "number": 168379, "repo": "rust-lang/rust", "title": "reject ReBound regions in MatchAgainstHigherRankedOutlives::bind"}
+{"author": "cezarbbb", "closed_at": null, "created_at": "2026-12-30T07:05:55Z", "merged_at": null, "number": 168382, "repo": "rust-lang/rust", "title": "Use `nounwind` metadata for cross-crate calls"}
