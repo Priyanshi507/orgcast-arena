@@ -5,7 +5,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "Alejoss/Sophia.AI#274": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "AlterLelek/Dungeon#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "AndrewStrong615/LaunchPad#64": {
    "reverted": false,
    "reverted_at": null
   },
@@ -17,7 +25,55 @@
    "reverted": false,
    "reverted_at": null
   },
+  "Cherit007/Projects#72": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Civ13/Civ13#8089": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Connicpu/variant-sudoku#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DjordjeNovcic/ludnica#29": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Dylan-Rosenmerkel/DM_target_mats#231": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Ercaner1988/rea#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "FrozenVisions/stratosfear-site#5": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "GhostTG/HearthWrite#206": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Hos100345/Hos100345.github.io#534": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "ItayLichtenstein/wine-cellar#250": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "JeremyKuhne/Retrocore#369": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Kai-Hacks-AI/KAAL#3414": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "KytranKatarn/OmniRoute#26": {
    "reverted": false,
    "reverted_at": null
   },
@@ -33,7 +89,31 @@
    "reverted": false,
    "reverted_at": null
   },
+  "MysticalHeat/opencode-notify#34": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "MysticalHeat/opencode-notify#35": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Navneethsnehal/insurance-claims-agents#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Perchemop/rubric-desktop#275": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "RATDevs/Rocket-Analysis-Tool#27": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Raaakete/Birkly#1060": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Raaakete/Birkly#1063": {
    "reverted": false,
    "reverted_at": null
   },
@@ -41,7 +121,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "RossTools/PersonalDevTeam#764": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SEVT-Logistics-Private-Limited/My-AI-Engineering-Journey#53": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "SamBagetAI/tinyfab#27": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "SkipLabs/skip#1867": {
    "reverted": false,
    "reverted_at": null
   },
@@ -53,7 +145,23 @@
    "reverted": false,
    "reverted_at": null
   },
+  "The-Web3-Family/client-theweb3family-web#26": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "VolkovIlia/deadlion-studio#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "WarMelon-Bot/Source#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Zaevian/aplus-academy#34": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "acm-rep/2027#16": {
    "reverted": false,
    "reverted_at": null
   },
@@ -61,7 +169,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "alissoncruz/atende-ai-assistente#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "aniskhan-trantor/javapoc1.8#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "brandonrdug/holonics#1302": {
    "reverted": false,
    "reverted_at": null
   },
@@ -69,7 +185,43 @@
    "reverted": false,
    "reverted_at": null
   },
+  "carmochest/thuragirlv2#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "darelphilipo/Preflight#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "darelphilipo/Preflight#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "darelphilipo/Preflight#16": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "darelphilipo/Preflight#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "davidlislc/StockTickers#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "discoverymosti/silent-stories#47": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "drusitehq/drusite#58": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ducthang-vu/tinker#349": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "edar-dev/powercoach-studio#272": {
    "reverted": false,
    "reverted_at": null
   },
@@ -77,7 +229,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "frapplive/Frapp#6377": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ftes/playwright_ex#445": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "github/gh-aw#82329": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "graalsystems/tranibor#2420": {
    "reverted": false,
    "reverted_at": null
   },
@@ -85,7 +249,23 @@
    "reverted": false,
    "reverted_at": null
   },
+  "hatty-le/Eggsy-CX#29": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "hellomothy/protein-immunofluorescence-automation#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#282": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#285": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#287": {
    "reverted": false,
    "reverted_at": null
   },
@@ -93,7 +273,71 @@
    "reverted": false,
    "reverted_at": null
   },
+  "jochenkunkel/pulselibre#832": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jsoriano1045/-Marathon-RaceAcademia.com#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kirinhcl/diagri#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kunalsharma-ai/MADP#112": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "late-1/ohtuvarasto#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lertivaint/lertivaint#1444": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "letsrevel/revel-frontend#1349": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lordsynergy/news-blog#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mhxy13867806343/game-ffs-main#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mhxy13867806343/game-ffs-main#41": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mhxy13867806343/game-ffs-main#42": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "naari3/mkgp2-pc#64": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "neilsh/stunt-reel#1445": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "nobodyallegedly/MOR#524": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "ofri-peretz/interlace#349": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "oterrasan/ovalorcapital#990": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "prijacash/simple-developer-portfolio-website#3": {
    "reverted": false,
    "reverted_at": null
   },
@@ -101,11 +345,51 @@
    "reverted": false,
    "reverted_at": null
   },
+  "robel-mulugeta/personal-website#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "rubisvika123-png/ai-victoriarubis#48": {
    "reverted": false,
    "reverted_at": null
   },
+  "rwrife/mumblefix#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rwrife/mumblefix#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rwrife/postpocket#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "sfambach/wp_tax_log_sales#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "silvatek/semdiff#133": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "unknown-user404/steam-app#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vladimino/iptv-watchlist#1194": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "willhayward-364/WPFC_orderform_2026#26": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "woehrl01/aws-auth-jwt#46": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "workshops-de/DvdShack_sample_solution#90": {
    "reverted": false,
    "reverted_at": null
   },
