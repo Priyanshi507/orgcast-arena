@@ -1,3 +1,16 @@
 {"author": "hxaxd", "closed_at": null, "created_at": "2026-12-30T05:42:26Z", "merged_at": null, "number": 68713, "repo": "nodejs/node", "title": "doc: clarify writable.end callback errors"}
 {"author": "Iamgs05", "closed_at": null, "created_at": "2026-12-30T05:51:24Z", "merged_at": null, "number": 68714, "repo": "nodejs/node", "title": "doc: document error argument of writable.end() callback"}
 {"author": "kevin9327", "closed_at": null, "created_at": "2026-12-30T06:09:16Z", "merged_at": null, "number": 68715, "repo": "nodejs/node", "title": "vfs: normalize FileHandle read/write arguments"}
+{"author": "sravani1510", "closed_at": null, "created_at": "2026-12-30T07:25:35Z", "merged_at": null, "number": 68718, "repo": "nodejs/node", "title": "test: skip os setpriority test on IBM i"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-30T08:17:56Z", "merged_at": null, "number": 68719, "repo": "nodejs/node", "title": "meta: automatically label bug reports by subsystem"}
+{"author": "inoway46", "closed_at": null, "created_at": "2026-12-30T08:29:12Z", "merged_at": null, "number": 68720, "repo": "nodejs/node", "title": "meta: fix Windows labeling for flaky test issues"}
+{"author": "adityareddy-dev", "closed_at": null, "created_at": "2026-12-30T09:13:28Z", "merged_at": null, "number": 68722, "repo": "nodejs/node", "title": "lib: initialize lazy stdio streams in root AsyncContextFrame"}
+{"author": "VladislavKrasnov", "closed_at": null, "created_at": "2026-12-30T10:09:19Z", "merged_at": null, "number": 68723, "repo": "nodejs/node", "title": "buffer: index multipart Blob slices by block"}
+{"author": "VladislavKrasnov", "closed_at": null, "created_at": "2026-12-30T10:09:49Z", "merged_at": null, "number": 68724, "repo": "nodejs/node", "title": "fs: retry short vector writes without copying data"}
+{"author": "JerrysShan", "closed_at": null, "created_at": "2026-12-30T13:27:50Z", "merged_at": null, "number": 68725, "repo": "nodejs/node", "title": "doc: clarify Windows rooted paths in path.isAbsolute()"}
+{"author": "aduh95", "closed_at": null, "created_at": "2026-12-30T15:36:54Z", "merged_at": null, "number": 68726, "repo": "nodejs/node", "title": "tools: improve debug output for `get_trace_processor`"}
+{"author": "aduh95", "closed_at": "2026-12-30T17:07:45Z", "created_at": "2026-12-30T15:42:40Z", "merged_at": null, "number": 68727, "repo": "nodejs/node", "title": "doc: fix lint failure"}
+{"author": "anonrig", "closed_at": "2026-12-30T18:57:18Z", "created_at": "2026-12-30T16:37:55Z", "merged_at": null, "number": 68728, "repo": "nodejs/node", "title": "src: use StringValueView in GetOrParseBaseUrl"}
+{"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-30T16:48:54Z", "merged_at": null, "number": 68729, "repo": "nodejs/node", "title": "2027-01-05, Version 27.0.0-alpha.1.0.0 (Alpha)"}
+{"author": "GrinZero", "closed_at": null, "created_at": "2026-12-30T17:01:00Z", "merged_at": null, "number": 68730, "repo": "nodejs/node", "title": "inspector: keep request entry after getResponseBody"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-30T17:47:59Z", "merged_at": null, "number": 68731, "repo": "nodejs/node", "title": "net: add dtls timeout and mtu options, adjust retransmissions"}

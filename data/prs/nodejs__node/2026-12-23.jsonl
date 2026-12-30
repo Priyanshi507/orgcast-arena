@@ -9,7 +9,7 @@
 {"author": "ronag", "closed_at": "2026-12-28T17:37:37Z", "created_at": "2026-12-23T12:09:55Z", "merged_at": "2026-12-28T17:37:37Z", "number": 68550, "repo": "nodejs/node", "title": "zlib: speed up sync calls with maxOutputLength"}
 {"author": "ronag", "closed_at": null, "created_at": "2026-12-23T12:10:18Z", "merged_at": null, "number": 68551, "repo": "nodejs/node", "title": "events: index long EventTarget listener lists"}
 {"author": "ronag", "closed_at": "2026-12-28T21:37:25Z", "created_at": "2026-12-23T12:41:59Z", "merged_at": "2026-12-28T21:37:25Z", "number": 68552, "repo": "nodejs/node", "title": "async_hooks: avoid AsyncResource for snapshots without hooks"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-23T14:50:05Z", "merged_at": null, "number": 68553, "repo": "nodejs/node", "title": "net: add session.updateKey() for DTLS 1.3 key updates"}
+{"author": "jasnell", "closed_at": "2026-12-30T14:57:17Z", "created_at": "2026-12-23T14:50:05Z", "merged_at": null, "number": 68553, "repo": "nodejs/node", "title": "net: add session.updateKey() for DTLS 1.3 key updates"}
 {"author": "mustafamengutay", "closed_at": null, "created_at": "2026-12-23T15:14:47Z", "merged_at": null, "number": 68554, "repo": "nodejs/node", "title": "fs: handle directory replacement in recursive watch"}
 {"author": "jasnell", "closed_at": "2026-12-27T20:02:22Z", "created_at": "2026-12-23T16:08:23Z", "merged_at": null, "number": 68555, "repo": "nodejs/node", "title": "src,doc: mark more APIs stable"}
 {"author": "mbaizhakyp", "closed_at": "2026-12-23T16:55:26Z", "created_at": "2026-12-23T16:33:42Z", "merged_at": null, "number": 68556, "repo": "nodejs/node", "title": "test_runner: fix include-all coverage for ESM URLs"}

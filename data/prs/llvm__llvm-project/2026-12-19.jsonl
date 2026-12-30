@@ -1,7 +1,7 @@
 {"author": "mchoo7", "closed_at": null, "created_at": "2026-12-19T00:00:18Z", "merged_at": null, "number": 254351, "repo": "llvm/llvm-project", "title": "[lldb][elf-core] Store memory regions in a sorted vector"}
 {"author": "silee2", "closed_at": null, "created_at": "2026-12-19T00:10:31Z", "merged_at": null, "number": 254352, "repo": "llvm/llvm-project", "title": "[MLIR][XeGPU] Redistribute scale A in registers"}
 {"author": "mchoo7", "closed_at": "2026-12-19T03:00:44Z", "created_at": "2026-12-19T00:19:25Z", "merged_at": "2026-12-19T03:00:44Z", "number": 254353, "repo": "llvm/llvm-project", "title": "[lldb][FreeBSDKernel] Use early returns in CreateInstance (NFC)"}
-{"author": "ellishg", "closed_at": null, "created_at": "2026-12-19T00:36:55Z", "merged_at": null, "number": 254356, "repo": "llvm/llvm-project", "title": "[LLD][MachO] Gen test body assembly at commit time"}
+{"author": "ellishg", "closed_at": "2026-12-30T16:40:13Z", "created_at": "2026-12-19T00:36:55Z", "merged_at": "2026-12-30T16:40:13Z", "number": 254356, "repo": "llvm/llvm-project", "title": "[LLD][MachO] Gen test body assembly at commit time"}
 {"author": "choikwa", "closed_at": null, "created_at": "2026-12-19T01:03:16Z", "merged_at": null, "number": 254362, "repo": "llvm/llvm-project", "title": "[AMDGPU] Establish return address liveness in frame lowering"}
 {"author": "nigham", "closed_at": null, "created_at": "2026-12-19T01:07:26Z", "merged_at": null, "number": 254363, "repo": "llvm/llvm-project", "title": "[docs][dwp] Add llvm-dwp command guide"}
 {"author": "DanBlackwell", "closed_at": null, "created_at": "2026-12-19T01:07:28Z", "merged_at": null, "number": 254364, "repo": "llvm/llvm-project", "title": "[Darwin][TSan] Add dispatch_activate interceptor"}

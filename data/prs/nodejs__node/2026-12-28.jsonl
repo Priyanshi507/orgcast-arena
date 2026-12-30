@@ -14,7 +14,7 @@
 {"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T18:46:19Z", "merged_at": null, "number": 68666, "repo": "nodejs/node", "title": "http: do not emit keep-alive when closing response"}
 {"author": "RomainLanz", "closed_at": null, "created_at": "2026-12-28T18:58:25Z", "merged_at": null, "number": 68667, "repo": "nodejs/node", "title": "zlib: enforce maxOutputLength on streaming transforms"}
 {"author": "ychuhai", "closed_at": null, "created_at": "2026-12-28T19:04:46Z", "merged_at": null, "number": 68668, "repo": "nodejs/node", "title": "stream: speed up stream/iter push() and duplex() creation"}
-{"author": "aduh95", "closed_at": null, "created_at": "2026-12-28T19:19:49Z", "merged_at": null, "number": 68669, "repo": "nodejs/node", "title": "test: prefer `tmpdir.resolve()` over `path.join(tmpdir.path, ...)`"}
+{"author": "aduh95", "closed_at": "2026-12-30T19:25:06Z", "created_at": "2026-12-28T19:19:49Z", "merged_at": "2026-12-30T19:25:05Z", "number": 68669, "repo": "nodejs/node", "title": "test: prefer `tmpdir.resolve()` over `path.join(tmpdir.path, ...)`"}
 {"author": "efekrskl", "closed_at": null, "created_at": "2026-12-28T20:51:33Z", "merged_at": null, "number": 68670, "repo": "nodejs/node", "title": "quic: report stateless resets as a distinct error"}
 {"author": "ronag", "closed_at": null, "created_at": "2026-12-28T21:02:45Z", "merged_at": null, "number": 68671, "repo": "nodejs/node", "title": "worker: take queued messages from a port in batches"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-28T21:49:12Z", "merged_at": null, "number": 68672, "repo": "nodejs/node", "title": "lib: unflag node:bench and move to release candidate"}

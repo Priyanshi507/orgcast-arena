@@ -8,7 +8,7 @@
 {"author": "jmorganca", "closed_at": "2026-12-29T05:45:40Z", "created_at": "2026-12-29T05:37:05Z", "merged_at": "2026-12-29T05:45:40Z", "number": 21032, "repo": "ollama/ollama", "title": "mlxrunner: remove the five-second deadline from the checkpoint compaction test"}
 {"author": "zenhayashi", "closed_at": null, "created_at": "2026-12-29T05:51:11Z", "merged_at": null, "number": 21033, "repo": "ollama/ollama", "title": "README: add Private Planner to community integrations"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-29T06:39:25Z", "merged_at": null, "number": 21034, "repo": "ollama/ollama", "title": "app: recover from stale server PIDs, SQLite locks and interrupted macOS updates"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-29T06:50:01Z", "merged_at": null, "number": 21035, "repo": "ollama/ollama", "title": "app: add a Start at login setting for macOS and Windows"}
+{"author": "jmorganca", "closed_at": "2026-12-30T20:14:29Z", "created_at": "2026-12-29T06:50:01Z", "merged_at": "2026-12-30T20:14:29Z", "number": 21035, "repo": "ollama/ollama", "title": "app: add a Start at login setting for macOS and Windows"}
 {"author": "Shekhar-Khairnar", "closed_at": null, "created_at": "2026-12-29T06:51:35Z", "merged_at": null, "number": 21036, "repo": "ollama/ollama", "title": "README: add PaperScriptor to community integrations"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-29T07:12:13Z", "merged_at": null, "number": 21037, "repo": "ollama/ollama", "title": "app: isolate server retries, wait for model storage and handle startup updates"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-29T07:21:29Z", "merged_at": null, "number": 21038, "repo": "ollama/ollama", "title": "llm: automatically cache MoE experts on GPUs with limited memory"}
@@ -30,7 +30,7 @@
 {"author": "TR2335", "closed_at": null, "created_at": "2026-12-29T18:34:44Z", "merged_at": null, "number": 21059, "repo": "ollama/ollama", "title": "server: reload runner when the draft model changes"}
 {"author": "TR2335", "closed_at": null, "created_at": "2026-12-29T18:52:36Z", "merged_at": null, "number": 21060, "repo": "ollama/ollama", "title": "api: reject out-of-range numeric option values"}
 {"author": "TR2335", "closed_at": null, "created_at": "2026-12-29T19:06:37Z", "merged_at": null, "number": 21061, "repo": "ollama/ollama", "title": "server: do not downgrade registry authentication to http"}
-{"author": "akdkara", "closed_at": null, "created_at": "2026-12-29T19:09:58Z", "merged_at": null, "number": 21062, "repo": "ollama/ollama", "title": "app/ui: lay out right-to-left messages right-to-left"}
+{"author": "akdkara", "closed_at": "2026-12-30T11:59:38Z", "created_at": "2026-12-29T19:09:58Z", "merged_at": null, "number": 21062, "repo": "ollama/ollama", "title": "app/ui: lay out right-to-left messages right-to-left"}
 {"author": "ykakade", "closed_at": null, "created_at": "2026-12-29T19:43:37Z", "merged_at": null, "number": 21063, "repo": "ollama/ollama", "title": "scripts: verify Linux bundles before installing them"}
 {"author": "smart-tinker", "closed_at": null, "created_at": "2026-12-29T20:15:30Z", "merged_at": null, "number": 21064, "repo": "ollama/ollama", "title": "docs: explain thinking controls in the CLI"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-29T21:30:18Z", "merged_at": null, "number": 21066, "repo": "ollama/ollama", "title": "docs: update desktop app setup and integrations"}

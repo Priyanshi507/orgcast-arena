@@ -11,7 +11,7 @@
 {"author": "nodejs-github-bot", "closed_at": "2026-12-29T01:07:16Z", "created_at": "2026-12-27T00:39:18Z", "merged_at": "2026-12-29T01:07:16Z", "number": 68632, "repo": "nodejs/node", "title": "deps: patch V8 to 15.9.128.74"}
 {"author": "gurgunday", "closed_at": null, "created_at": "2026-12-27T00:45:51Z", "merged_at": null, "number": 68633, "repo": "nodejs/node", "title": "http: reuse the agent key of pooled sockets"}
 {"author": "anonrig", "closed_at": null, "created_at": "2026-12-27T00:58:49Z", "merged_at": null, "number": 68634, "repo": "nodejs/node", "title": "stream: optimize webstreams enqueue, read, and pipe hot paths"}
-{"author": "anonrig", "closed_at": null, "created_at": "2026-12-27T01:12:53Z", "merged_at": null, "number": 68635, "repo": "nodejs/node", "title": "url: optimize URL constructor and URL.parse hot paths"}
+{"author": "anonrig", "closed_at": "2026-12-30T16:03:55Z", "created_at": "2026-12-27T01:12:53Z", "merged_at": null, "number": 68635, "repo": "nodejs/node", "title": "url: optimize URL constructor and URL.parse hot paths"}
 {"author": "anonrig", "closed_at": "2026-12-29T14:46:08Z", "created_at": "2026-12-27T01:22:28Z", "merged_at": "2026-12-29T14:46:08Z", "number": 68636, "repo": "nodejs/node", "title": "src,lib: optimize TextEncoder and TextDecoder hot paths"}
 {"author": "wan9chi", "closed_at": null, "created_at": "2026-12-27T03:53:55Z", "merged_at": null, "number": 68637, "repo": "nodejs/node", "title": "fs: skip Windows existsSync stat for non-link paths"}
 {"author": "EliteGamer007", "closed_at": null, "created_at": "2026-12-27T06:42:53Z", "merged_at": null, "number": 68639, "repo": "nodejs/node", "title": "fs: fix retry delays in rmSync"}
@@ -23,4 +23,4 @@
 {"author": "Arsen302", "closed_at": null, "created_at": "2026-12-27T18:36:13Z", "merged_at": null, "number": 68648, "repo": "nodejs/node", "title": "events: resume emitter when on() iterator returns"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-27T19:21:41Z", "merged_at": null, "number": 68649, "repo": "nodejs/node", "title": "http: reduce memory used by HTTP parsers"}
 {"author": "rohan-bhau", "closed_at": null, "created_at": "2026-12-27T20:38:22Z", "merged_at": null, "number": 68651, "repo": "nodejs/node", "title": "src,lib: disallow cloning derived file-backed Blobs"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-27T23:18:21Z", "merged_at": null, "number": 68652, "repo": "nodejs/node", "title": "http: handle reads from a paused server socket"}
+{"author": "jasnell", "closed_at": "2026-12-30T15:40:13Z", "created_at": "2026-12-27T23:18:21Z", "merged_at": null, "number": 68652, "repo": "nodejs/node", "title": "http: handle reads from a paused server socket"}

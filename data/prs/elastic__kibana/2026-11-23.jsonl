@@ -158,7 +158,7 @@
 {"author": "jbudz", "closed_at": null, "created_at": "2026-11-23T20:40:18Z", "merged_at": null, "number": 307091, "repo": "elastic/kibana", "title": "Replace mock-fs in core tests"}
 {"author": "pgayvallet", "closed_at": "2026-11-27T13:58:29Z", "created_at": "2026-11-23T20:47:59Z", "merged_at": "2026-11-27T13:58:29Z", "number": 307092, "repo": "elastic/kibana", "title": "[Agent Builder] Add a `space-user` availability cache mode"}
 {"author": "jbudz", "closed_at": null, "created_at": "2026-11-23T20:53:41Z", "merged_at": null, "number": 307093, "repo": "elastic/kibana", "title": "[reporting] Replace mock-fs in browser download tests"}
-{"author": "jcger", "closed_at": "2026-11-24T11:55:25Z", "created_at": "2026-11-23T20:54:16Z", "merged_at": "2026-11-24T11:55:25Z", "number": 307094, "repo": "elastic/kibana", "title": "[Alerting v2] Keep App Header sticky on production pages"}
+{"author": "jcger", "closed_at": "2026-11-24T11:55:25Z", "created_at": "2026-11-23T20:54:15Z", "merged_at": "2026-11-24T11:55:25Z", "number": 307094, "repo": "elastic/kibana", "title": "[Alerting v2] Keep App Header sticky on production pages"}
 {"author": "jbudz", "closed_at": null, "created_at": "2026-11-23T20:56:04Z", "merged_at": null, "number": 307095, "repo": "elastic/kibana", "title": "[kbn-es] Replace mock-fs in docker tests"}
 {"author": "jbudz", "closed_at": null, "created_at": "2026-11-23T20:58:17Z", "merged_at": null, "number": 307096, "repo": "elastic/kibana", "title": "Remove mock-fs"}
 {"author": "nchaulet", "closed_at": "2026-11-26T03:11:06Z", "created_at": "2026-11-23T21:20:05Z", "merged_at": "2026-11-26T03:11:06Z", "number": 307097, "repo": "elastic/kibana", "title": "[Nightshift] Explain why a Slack channel is not readable"}

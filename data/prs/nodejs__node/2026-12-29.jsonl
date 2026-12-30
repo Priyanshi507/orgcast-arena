@@ -30,5 +30,5 @@
 {"author": "mustafamengutay", "closed_at": null, "created_at": "2026-12-29T20:26:46Z", "merged_at": null, "number": 68707, "repo": "nodejs/node", "title": "stream: initialize mutable event state on instances"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-29T20:53:34Z", "merged_at": null, "number": 68708, "repo": "nodejs/node", "title": "util: add util/random common distributions"}
 {"author": "github-actions[bot]", "closed_at": "2026-12-29T21:52:37Z", "created_at": "2026-12-29T21:52:07Z", "merged_at": null, "number": 68710, "repo": "nodejs/node", "title": "2026-12-30, Version 27.0.0-alpha.1.0.0 (Alpha)"}
-{"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-29T21:56:31Z", "merged_at": null, "number": 68711, "repo": "nodejs/node", "title": "2026-12-30, Version 27.0.0-alpha.0.6.0 (Alpha)"}
+{"author": "github-actions[bot]", "closed_at": "2026-12-30T13:56:34Z", "created_at": "2026-12-29T21:56:31Z", "merged_at": "2026-12-30T13:56:34Z", "number": 68711, "repo": "nodejs/node", "title": "2026-12-30, Version 27.0.0-alpha.0.6.0 (Alpha)"}
 {"author": "muhammedogz", "closed_at": null, "created_at": "2026-12-29T22:28:28Z", "merged_at": null, "number": 68712, "repo": "nodejs/node", "title": "[v24.x backport] http: emit 'drain' after flushing coalesced chunks"}

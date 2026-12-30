@@ -21,5 +21,5 @@
 {"author": "marco-ippolito", "closed_at": "2026-12-09T19:37:15Z", "created_at": "2026-12-09T17:29:09Z", "merged_at": "2026-12-09T19:37:15Z", "number": 68133, "repo": "nodejs/node", "title": "doc: update release key for Marco Ippolito"}
 {"author": "aduh95", "closed_at": "2026-12-14T13:37:31Z", "created_at": "2026-12-09T19:18:58Z", "merged_at": "2026-12-14T13:37:31Z", "number": 68136, "repo": "nodejs/node", "title": "build: add `scp_with_retry` in upload targets"}
 {"author": "marcopiraccini", "closed_at": null, "created_at": "2026-12-09T20:18:06Z", "merged_at": null, "number": 68137, "repo": "nodejs/node", "title": "lib: add stringify() to node:formats/yaml"}
-{"author": "marcopiraccini", "closed_at": null, "created_at": "2026-12-09T20:32:47Z", "merged_at": null, "number": 68138, "repo": "nodejs/node", "title": "meta: add `yaml` subsystem\n  label"}
+{"author": "marcopiraccini", "closed_at": null, "created_at": "2026-12-09T20:32:47Z", "merged_at": null, "number": 68138, "repo": "nodejs/node", "title": "meta: add `formats` subsystem label"}
 {"author": "mcollina", "closed_at": null, "created_at": "2026-12-09T20:44:43Z", "merged_at": null, "number": 68139, "repo": "nodejs/node", "title": "http: add experimental batched server option"}
