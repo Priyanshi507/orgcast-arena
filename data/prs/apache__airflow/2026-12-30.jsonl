@@ -16,7 +16,7 @@
 {"author": "iskhakovzak", "closed_at": null, "created_at": "2026-12-30T07:35:57Z", "merged_at": null, "number": 80188, "repo": "apache/airflow", "title": "Fix SMTP emails with non-ASCII sender or recipient names"}
 {"author": "gittopthe1", "closed_at": null, "created_at": "2026-12-30T07:48:30Z", "merged_at": null, "number": 80190, "repo": "apache/airflow", "title": "Validate not_found_mode in ImapHook attachment methods"}
 {"author": "parthkhxndelwal", "closed_at": null, "created_at": "2026-12-30T07:54:59Z", "merged_at": null, "number": 80191, "repo": "apache/airflow", "title": "Add connection-derived secrets to KubernetesPodOperator"}
-{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-30T08:57:53Z", "merged_at": null, "number": 80192, "repo": "apache/airflow", "title": "Add ADR for $import in all YAML Dag arguments"}
+{"author": "uranusjr", "closed_at": "2026-12-31T14:45:18Z", "created_at": "2026-12-30T08:57:53Z", "merged_at": "2026-12-31T14:45:18Z", "number": 80192, "repo": "apache/airflow", "title": "Add ADR for $import in all YAML Dag arguments"}
 {"author": "ashu051", "closed_at": null, "created_at": "2026-12-30T09:06:43Z", "merged_at": null, "number": 80193, "repo": "apache/airflow", "title": "Run callbacks of async iterations off the event loop"}
 {"author": "pierrejeambrun", "closed_at": "2026-12-30T16:18:37Z", "created_at": "2026-12-30T10:51:49Z", "merged_at": "2026-12-30T16:18:37Z", "number": 80194, "repo": "apache/airflow", "title": "[v3-4-test] Exclude runs without a logical or partition date from the calendar"}
 {"author": "pierrejeambrun", "closed_at": "2026-12-30T20:22:59Z", "created_at": "2026-12-30T10:51:52Z", "merged_at": "2026-12-30T20:22:59Z", "number": 80195, "repo": "apache/airflow", "title": "[v3-4-test] Match the switcher search toggle's corner to its input box"}
@@ -30,7 +30,7 @@
 {"author": "ska2704", "closed_at": null, "created_at": "2026-12-30T13:13:31Z", "merged_at": null, "number": 80203, "repo": "apache/airflow", "title": "Check literal dynamic imports in shared libraries"}
 {"author": "pierrejeambrun", "closed_at": null, "created_at": "2026-12-30T14:02:50Z", "merged_at": null, "number": 80204, "repo": "apache/airflow", "title": "Add Lang SDK ADRs for passing a switch's chosen case output"}
 {"author": "pierrejeambrun", "closed_at": null, "created_at": "2026-12-30T14:06:31Z", "merged_at": null, "number": 80205, "repo": "apache/airflow", "title": "Render mermaid diagrams in a sandboxed frame"}
-{"author": "pierrejeambrun", "closed_at": null, "created_at": "2026-12-30T14:08:24Z", "merged_at": null, "number": 80206, "repo": "apache/airflow", "title": "Add Go and Java ADRs for passing a switch's chosen case output"}
+{"author": "pierrejeambrun", "closed_at": null, "created_at": "2026-12-30T14:08:24Z", "merged_at": null, "number": 80206, "repo": "apache/airflow", "title": "Add a Java ADR for passing a switch's chosen case output"}
 {"author": "vaishnavg121", "closed_at": null, "created_at": "2026-12-30T14:19:58Z", "merged_at": null, "number": 80207, "repo": "apache/airflow", "title": "Continue setup_breeze when uv is on PATH after pip installs it"}
 {"author": "xinlaoda", "closed_at": null, "created_at": "2026-12-30T15:33:33Z", "merged_at": null, "number": 80208, "repo": "apache/airflow", "title": "Identify Airflow requests in the Azure Batch user agent"}
 {"author": "hussein-awala", "closed_at": "2026-12-30T16:15:49Z", "created_at": "2026-12-30T16:10:02Z", "merged_at": "2026-12-30T16:15:49Z", "number": 80209, "repo": "apache/airflow", "title": "Add the S3ToRedshiftOperator lineage fix to Amazon 9.44.0"}
@@ -41,7 +41,7 @@
 {"author": "kacpermuda", "closed_at": null, "created_at": "2026-12-30T17:27:25Z", "merged_at": null, "number": 80214, "repo": "apache/airflow", "title": "Include every asset a task updates in its OpenLineage events"}
 {"author": "aashish254", "closed_at": null, "created_at": "2026-12-30T17:53:22Z", "merged_at": null, "number": 80215, "repo": "apache/airflow", "title": "Add --xcoms option to airflow tasks test"}
 {"author": "cigdemsehitoglu", "closed_at": null, "created_at": "2026-12-30T18:19:13Z", "merged_at": null, "number": 80217, "repo": "apache/airflow", "title": "docs: document custom logging config with remote logging"}
-{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-30T18:22:24Z", "merged_at": null, "number": 80218, "repo": "apache/airflow", "title": "Normalize the URI in Asset.ref() the same way Asset does"}
+{"author": "uranusjr", "closed_at": "2026-12-31T13:42:12Z", "created_at": "2026-12-30T18:22:24Z", "merged_at": "2026-12-31T13:42:12Z", "number": 80218, "repo": "apache/airflow", "title": "Normalize the URI in Asset.ref() the same way Asset does"}
 {"author": "ADIBAINS", "closed_at": null, "created_at": "2026-12-30T18:23:41Z", "merged_at": null, "number": 80219, "repo": "apache/airflow", "title": "Apply XCom map transforms to each item in a slice"}
 {"author": "cigdemsehitoglu", "closed_at": null, "created_at": "2026-12-30T18:28:23Z", "merged_at": null, "number": 80220, "repo": "apache/airflow", "title": "Add deferrable mode to SparkKubernetesSensor"}
 {"author": "cigdemsehitoglu", "closed_at": null, "created_at": "2026-12-30T18:29:00Z", "merged_at": null, "number": 80221, "repo": "apache/airflow", "title": "fix(sqlite): hide unused connection form fields"}
@@ -55,6 +55,6 @@
 {"author": "Aman-kumar-git12", "closed_at": null, "created_at": "2026-12-30T22:15:16Z", "merged_at": null, "number": 80231, "repo": "apache/airflow", "title": "Fix Amazon provider docstrings that name the wrong parameters"}
 {"author": "potiuk", "closed_at": null, "created_at": "2026-12-30T22:19:09Z", "merged_at": null, "number": 80232, "repo": "apache/airflow", "title": "Verify the server certificate by default in WebHDFSHook"}
 {"author": "potiuk", "closed_at": null, "created_at": "2026-12-30T22:20:45Z", "merged_at": null, "number": 80233, "repo": "apache/airflow", "title": "Verify the server certificate by default in the OpenSearch provider"}
-{"author": "anishgirianish", "closed_at": null, "created_at": "2026-12-30T23:06:07Z", "merged_at": null, "number": 80234, "repo": "apache/airflow", "title": "Let async connection tests use a saved connection's credentials"}
+{"author": "anishgirianish", "closed_at": "2026-12-31T19:25:34Z", "created_at": "2026-12-30T23:06:07Z", "merged_at": "2026-12-31T19:25:34Z", "number": 80234, "repo": "apache/airflow", "title": "Let async connection tests use a saved connection's credentials"}
 {"author": "Bassem-Akrout", "closed_at": null, "created_at": "2026-12-30T23:19:38Z", "merged_at": null, "number": 80235, "repo": "apache/airflow", "title": "Speed up scheduling of large Dags without setup tasks"}
 {"author": "anshpratapsinghtomar02", "closed_at": "2026-12-31T02:20:06Z", "created_at": "2026-12-30T23:44:04Z", "merged_at": null, "number": 80236, "repo": "apache/airflow", "title": "Remove `airflow.utils` import from SFTP provider"}

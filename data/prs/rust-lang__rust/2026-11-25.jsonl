@@ -30,7 +30,7 @@
 {"author": "JonathanBrouwer", "closed_at": "2026-11-25T23:53:12Z", "created_at": "2026-11-25T17:14:16Z", "merged_at": "2026-11-25T23:53:12Z", "number": 166567, "repo": "rust-lang/rust", "title": "Rollup of 9 pull requests"}
 {"author": "abs0luty", "closed_at": "2026-11-30T04:57:44Z", "created_at": "2026-11-25T19:21:03Z", "merged_at": null, "number": 166569, "repo": "rust-lang/rust", "title": "typeck: keep a call's where-clauses from deciding its generic arguments"}
 {"author": "adpthegreat", "closed_at": null, "created_at": "2026-11-25T19:27:45Z", "merged_at": null, "number": 166570, "repo": "rust-lang/rust", "title": "Add GenericArgs::as_closure and DefId::is_closure_like to rustc_public"}
-{"author": "folkertdev", "closed_at": null, "created_at": "2026-11-25T20:38:38Z", "merged_at": null, "number": 166571, "repo": "rust-lang/rust", "title": "fix `core::ffi::*` types for UEFI targets"}
+{"author": "folkertdev", "closed_at": "2026-12-31T14:25:52Z", "created_at": "2026-11-25T20:38:38Z", "merged_at": "2026-12-31T14:25:52Z", "number": 166571, "repo": "rust-lang/rust", "title": "fix `core::ffi::*` types for UEFI targets"}
 {"author": "def-", "closed_at": null, "created_at": "2026-11-25T20:41:32Z", "merged_at": null, "number": 166572, "repo": "rust-lang/rust", "title": "Mark `RawVec::grow_one` as `#[cold]`"}
 {"author": "Kolgrim33", "closed_at": null, "created_at": "2026-11-25T20:43:14Z", "merged_at": null, "number": 166573, "repo": "rust-lang/rust", "title": "bootstrap: don't symlink rustc-src into stage0 sysroot"}
 {"author": "RalfJung", "closed_at": "2026-12-07T02:06:56Z", "created_at": "2026-11-25T21:08:41Z", "merged_at": "2026-12-07T02:06:56Z", "number": 166574, "repo": "rust-lang/rust", "title": "bump libffi and cc"}

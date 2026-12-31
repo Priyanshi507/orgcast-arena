@@ -1,5 +1,5 @@
 {"author": "clubby789", "closed_at": "2026-12-14T18:47:06Z", "created_at": "2026-12-10T00:45:40Z", "merged_at": "2026-12-14T18:47:06Z", "number": 167365, "repo": "rust-lang/rust", "title": "renovate: Run `tidy --bless` after dependency bumps"}
-{"author": "the8472", "closed_at": null, "created_at": "2026-12-10T00:51:00Z", "merged_at": null, "number": 167366, "repo": "rust-lang/rust", "title": "fix unsound TrustedLen/size_hint impl in flatten"}
+{"author": "the8472", "closed_at": "2026-12-31T17:52:07Z", "created_at": "2026-12-10T00:51:00Z", "merged_at": "2026-12-31T17:52:07Z", "number": 167366, "repo": "rust-lang/rust", "title": "fix unsound TrustedLen/size_hint impl in flatten"}
 {"author": "jhpratt", "closed_at": "2026-12-10T06:31:34Z", "created_at": "2026-12-10T02:24:09Z", "merged_at": "2026-12-10T06:31:34Z", "number": 167368, "repo": "rust-lang/rust", "title": "Rollup of 4 pull requests"}
 {"author": "nnethercote", "closed_at": null, "created_at": "2026-12-10T03:53:48Z", "merged_at": null, "number": 167369, "repo": "rust-lang/rust", "title": "Don't emit obviously true `assume`s in LLVM IR"}
 {"author": "Walnut356", "closed_at": "2026-12-12T23:22:51Z", "created_at": "2026-12-10T05:04:50Z", "merged_at": "2026-12-12T23:22:51Z", "number": 167370, "repo": "rust-lang/rust", "title": "[Debugger Tester] Deduplicate LLDB and GDB check logic"}

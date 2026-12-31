@@ -67,7 +67,7 @@
 {"author": "hussein-awala", "closed_at": null, "created_at": "2026-12-21T14:09:44Z", "merged_at": null, "number": 79534, "repo": "apache/airflow", "title": "Restore the previous alarm handler after a timed prompt"}
 {"author": "hussein-awala", "closed_at": null, "created_at": "2026-12-21T14:11:27Z", "merged_at": null, "number": 79535, "repo": "apache/airflow", "title": "Keep Breeze diagnostics working after a macOS psutil error"}
 {"author": "hussein-awala", "closed_at": null, "created_at": "2026-12-21T14:16:42Z", "merged_at": null, "number": 79536, "repo": "apache/airflow", "title": "Make backfill CLI tests independent of the local username"}
-{"author": "Yanislava", "closed_at": null, "created_at": "2026-12-21T14:53:53Z", "merged_at": null, "number": 79537, "repo": "apache/airflow", "title": "Add a Vertica dialect that reads columns from v_catalog"}
+{"author": "Yanislava", "closed_at": "2026-12-31T12:48:00Z", "created_at": "2026-12-21T14:53:53Z", "merged_at": "2026-12-31T12:48:00Z", "number": 79537, "repo": "apache/airflow", "title": "Add a Vertica dialect that reads columns from v_catalog"}
 {"author": "PushyanthKumarMukkala", "closed_at": null, "created_at": "2026-12-21T15:09:47Z", "merged_at": null, "number": 79538, "repo": "apache/airflow", "title": "Allow trigger cleanup while shared stream producers close"}
 {"author": "ephraimbuddy", "closed_at": null, "created_at": "2026-12-21T15:57:10Z", "merged_at": null, "number": 79539, "repo": "apache/airflow", "title": "Link callbacks to their Dag run"}
 {"author": "ephraimbuddy", "closed_at": null, "created_at": "2026-12-21T15:57:39Z", "merged_at": null, "number": 79540, "repo": "apache/airflow", "title": "Detect lost workers of running executor callbacks"}

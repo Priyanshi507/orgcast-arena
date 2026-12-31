@@ -3,7 +3,7 @@
 {"author": "jmorganca", "closed_at": "2026-12-30T21:22:10Z", "created_at": "2026-12-30T00:48:49Z", "merged_at": "2026-12-30T21:22:09Z", "number": 21082, "repo": "ollama/ollama", "title": "build: consolidate open source licenses on macOS, Windows, and Linux"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-30T00:53:38Z", "merged_at": null, "number": 21083, "repo": "ollama/ollama", "title": "llama: compress Windows ROCm 7.1 kernels"}
 {"author": "jmorganca", "closed_at": null, "created_at": "2026-12-30T00:59:28Z", "merged_at": null, "number": 21084, "repo": "ollama/ollama", "title": "Load the selected ROCm runtime before GGML on Windows"}
-{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-30T01:10:05Z", "merged_at": null, "number": 21085, "repo": "ollama/ollama", "title": "agent: require 20B parameters for local Auto review by default"}
+{"author": "jmorganca", "closed_at": "2026-12-31T19:34:18Z", "created_at": "2026-12-30T01:10:05Z", "merged_at": "2026-12-31T19:34:18Z", "number": 21085, "repo": "ollama/ollama", "title": "agent: require 20B parameters for local Auto review by default"}
 {"author": "cutcutjust", "closed_at": null, "created_at": "2026-12-30T01:30:21Z", "merged_at": null, "number": 21086, "repo": "ollama/ollama", "title": "server: repair empty blob uploads"}
 {"author": "pegasusdesignsystem", "closed_at": null, "created_at": "2026-12-30T01:30:56Z", "merged_at": null, "number": 21087, "repo": "ollama/ollama", "title": "README: add Ultracook to community integrations"}
 {"author": "cutcutjust", "closed_at": null, "created_at": "2026-12-30T01:58:05Z", "merged_at": null, "number": 21088, "repo": "ollama/ollama", "title": "server: keep scheduler internal channels live with an empty queue"}
@@ -36,7 +36,7 @@
 {"author": "sergioestebance", "closed_at": null, "created_at": "2026-12-30T14:38:08Z", "merged_at": null, "number": 21118, "repo": "ollama/ollama", "title": "README: add LangWatch to community integrations"}
 {"author": "ShuoRaa", "closed_at": null, "created_at": "2026-12-30T15:08:28Z", "merged_at": null, "number": 21119, "repo": "ollama/ollama", "title": "llm: allow keeping the vision projector on CPU per model"}
 {"author": "mintlify[bot]", "closed_at": null, "created_at": "2026-12-30T15:09:21Z", "merged_at": null, "number": 21120, "repo": "ollama/ollama", "title": "docs: fix broken links"}
-{"author": "ClaireIsShi", "closed_at": null, "created_at": "2026-12-30T15:23:10Z", "merged_at": null, "number": 21121, "repo": "ollama/ollama", "title": "app/ui: accept folder-wide edit approvals in file tools"}
+{"author": "ClaireIsShi", "closed_at": "2026-12-31T19:54:35Z", "created_at": "2026-12-30T15:23:10Z", "merged_at": "2026-12-31T19:54:35Z", "number": 21121, "repo": "ollama/ollama", "title": "app/ui: accept folder-wide edit approvals in file tools"}
 {"author": "dongju-sonjari", "closed_at": null, "created_at": "2026-12-30T17:03:33Z", "merged_at": null, "number": 21123, "repo": "ollama/ollama", "title": "README: add Sonjari to community integrations"}
 {"author": "shotsan", "closed_at": null, "created_at": "2026-12-30T17:09:20Z", "merged_at": null, "number": 21124, "repo": "ollama/ollama", "title": "server: drop incomplete tool calls at token limit on OpenAI endpoints"}
 {"author": "ykakade", "closed_at": null, "created_at": "2026-12-30T17:23:37Z", "merged_at": null, "number": 21125, "repo": "ollama/ollama", "title": "app/ui: let users hide local model suggestions"}

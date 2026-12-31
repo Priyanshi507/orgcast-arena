@@ -2,7 +2,7 @@
 {"author": "Amineharrabi", "closed_at": null, "created_at": "2026-11-20T03:42:39Z", "merged_at": null, "number": 19786, "repo": "ollama/ollama", "title": "server: serve the API on its own handler instead of http.DefaultServeMux"}
 {"author": "prawalpokharel", "closed_at": null, "created_at": "2026-11-20T05:22:15Z", "merged_at": null, "number": 19788, "repo": "ollama/ollama", "title": "docs: mention idle GPU power in the keep_alive FAQ"}
 {"author": "nimbarkparam", "closed_at": null, "created_at": "2026-11-20T08:03:39Z", "merged_at": null, "number": 19790, "repo": "ollama/ollama", "title": "README: add Voxmelt to community integrations"}
-{"author": "suntp", "closed_at": null, "created_at": "2026-11-20T14:11:51Z", "merged_at": null, "number": 19791, "repo": "ollama/ollama", "title": "api: report incomplete chat and generation streams"}
+{"author": "suntp", "closed_at": "2026-12-31T13:56:18Z", "created_at": "2026-11-20T14:11:51Z", "merged_at": null, "number": 19791, "repo": "ollama/ollama", "title": "api: report incomplete chat and generation streams"}
 {"author": "jacobecox", "closed_at": null, "created_at": "2026-11-20T15:44:23Z", "merged_at": null, "number": 19793, "repo": "ollama/ollama", "title": "README: add Control Plane to Cloud deployment"}
 {"author": "goingforstudying-ctrl", "closed_at": null, "created_at": "2026-11-20T15:58:31Z", "merged_at": null, "number": 19794, "repo": "ollama/ollama", "title": "server: stop concurrent requests from resurrecting expiring runners"}
 {"author": "DrSkyle", "closed_at": null, "created_at": "2026-11-20T16:31:06Z", "merged_at": null, "number": 19795, "repo": "ollama/ollama", "title": "fix(openai): emit SSE error frame and [DONE] on mid-stream errors"}
