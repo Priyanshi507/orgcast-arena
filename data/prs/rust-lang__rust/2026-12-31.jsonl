@@ -1,0 +1,5 @@
+{"author": "luizParreira", "closed_at": null, "created_at": "2026-12-31T00:10:36Z", "merged_at": null, "number": 168410, "repo": "rust-lang/rust", "title": "fix: async methods with `#[inline(never)]` compile only in its definition crate"}
+{"author": "gautam899", "closed_at": null, "created_at": "2026-12-31T04:17:50Z", "merged_at": null, "number": 168412, "repo": "rust-lang/rust", "title": "[std] Ignore O_NOFOLLOW for VxWorks"}
+{"author": "Zalathar", "closed_at": null, "created_at": "2026-12-31T04:26:52Z", "merged_at": null, "number": 168413, "repo": "rust-lang/rust", "title": "Rollup of 7 pull requests"}
+{"author": "CoderArpan", "closed_at": null, "created_at": "2026-12-31T06:57:54Z", "merged_at": null, "number": 168415, "repo": "rust-lang/rust", "title": "Fix unsoundness in VecDeque::IntoIter::try_fold and try_rfold"}
+{"author": "akhilamalakota", "closed_at": null, "created_at": "2026-12-31T07:07:50Z", "merged_at": null, "number": 168416, "repo": "rust-lang/rust", "title": "docs: fix panic condition docs for RangeInclusive slice indexing"}

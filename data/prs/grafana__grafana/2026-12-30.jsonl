@@ -71,3 +71,6 @@
 {"author": "macabu", "closed_at": "2026-12-30T20:13:22Z", "created_at": "2026-12-30T19:25:18Z", "merged_at": "2026-12-30T20:13:22Z", "number": 141415, "repo": "grafana/grafana", "title": "Search: Stabilize the HNSW candidate depth test"}
 {"author": "JagguDada01", "closed_at": null, "created_at": "2026-12-30T19:48:33Z", "merged_at": null, "number": 141416, "repo": "grafana/grafana", "title": "Chore: Remove gf-form from VariableInput"}
 {"author": "macabu", "closed_at": null, "created_at": "2026-12-30T19:59:34Z", "merged_at": null, "number": 141417, "repo": "grafana/grafana", "title": "Tests: Speed up API integration tests"}
+{"author": "rodrigopk", "closed_at": null, "created_at": "2026-12-30T20:35:10Z", "merged_at": null, "number": 141418, "repo": "grafana/grafana", "title": "Alerting: Use one helper for the sync's staged copy"}
+{"author": "renovate-sh-app[bot]", "closed_at": "2026-12-30T21:20:36Z", "created_at": "2026-12-30T20:36:38Z", "merged_at": "2026-12-30T21:20:36Z", "number": 141419, "repo": "grafana/grafana", "title": "fix(security/high/): update dependency node-forge to v1.5.0 [security]"}
+{"author": "macabu", "closed_at": null, "created_at": "2026-12-30T22:15:37Z", "merged_at": null, "number": 141420, "repo": "grafana/grafana", "title": "CI: Run SQL integration packages concurrently with isolated databases"}

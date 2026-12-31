@@ -16,7 +16,7 @@
 {"author": "Lee-W", "closed_at": "2026-12-29T06:06:02Z", "created_at": "2026-12-29T03:45:27Z", "merged_at": "2026-12-29T06:06:02Z", "number": 80111, "repo": "apache/airflow", "title": "Fix the TypeScript SDK Dag result serialization test"}
 {"author": "Lee-W", "closed_at": "2026-12-30T13:44:52Z", "created_at": "2026-12-29T03:54:23Z", "merged_at": "2026-12-30T13:44:52Z", "number": 80112, "repo": "apache/airflow", "title": "Document which Anthropic provider features are stable"}
 {"author": "Lee-W", "closed_at": "2026-12-30T07:54:45Z", "created_at": "2026-12-29T03:55:29Z", "merged_at": "2026-12-30T07:54:45Z", "number": 80113, "repo": "apache/airflow", "title": "Keep the batch running when a deferred AnthropicBatchSensor is killed"}
-{"author": "Jenak26", "closed_at": null, "created_at": "2026-12-29T04:26:58Z", "merged_at": null, "number": 80115, "repo": "apache/airflow", "title": "Fix Google provider docstrings that name parameters the operators don't take"}
+{"author": "Jenak26", "closed_at": "2026-12-30T23:00:08Z", "created_at": "2026-12-29T04:26:58Z", "merged_at": "2026-12-30T23:00:08Z", "number": 80115, "repo": "apache/airflow", "title": "Fix Google provider docstrings that name parameters the operators don't take"}
 {"author": "YanpengQi7", "closed_at": null, "created_at": "2026-12-29T04:38:40Z", "merged_at": null, "number": 80116, "repo": "apache/airflow", "title": "Add timeout connection extra to FTPHook and FTPSHook"}
 {"author": "sjyangkevin", "closed_at": null, "created_at": "2026-12-29T04:39:42Z", "merged_at": null, "number": 80117, "repo": "apache/airflow", "title": "Keep values from upstream tasks as they are in expand_kwargs"}
 {"author": "pateash", "closed_at": null, "created_at": "2026-12-29T05:26:40Z", "merged_at": null, "number": 80118, "repo": "apache/airflow", "title": "[WIP]: Add Tailwind city reports example"}
@@ -70,4 +70,4 @@
 {"author": "reuofcode11", "closed_at": null, "created_at": "2026-12-29T22:43:34Z", "merged_at": null, "number": 80169, "repo": "apache/airflow", "title": "Fix join running after a branch that did not choose it"}
 {"author": "zain2983", "closed_at": null, "created_at": "2026-12-29T22:45:20Z", "merged_at": null, "number": 80170, "repo": "apache/airflow", "title": "Fix AzureFileShareToGCSOperator reading wrong directory"}
 {"author": "devshashwat", "closed_at": null, "created_at": "2026-12-29T23:11:16Z", "merged_at": null, "number": 80171, "repo": "apache/airflow", "title": "Keep fetching GenericTransfer pages after in-place filtering"}
-{"author": "potiuk", "closed_at": null, "created_at": "2026-12-29T23:17:30Z", "merged_at": null, "number": 80172, "repo": "apache/airflow", "title": "Fix flaky S3KeyUpdateTrigger tests on slow CI runners"}
+{"author": "potiuk", "closed_at": "2026-12-30T20:36:03Z", "created_at": "2026-12-29T23:17:30Z", "merged_at": "2026-12-30T20:36:03Z", "number": 80172, "repo": "apache/airflow", "title": "Fix flaky S3KeyUpdateTrigger tests on slow CI runners"}

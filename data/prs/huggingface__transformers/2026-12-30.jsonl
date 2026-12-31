@@ -12,3 +12,6 @@
 {"author": "asonnino", "closed_at": null, "created_at": "2026-12-30T16:03:57Z", "merged_at": null, "number": 52513, "repo": "huggingface/transformers", "title": "Do not resume from a checkpoint whose re-save was interrupted"}
 {"author": "SunMarc", "closed_at": null, "created_at": "2026-12-30T16:59:53Z", "merged_at": null, "number": 52515, "repo": "huggingface/transformers", "title": "Use selected experts for MoE auxiliary-loss counts"}
 {"author": "SebTardif", "closed_at": null, "created_at": "2026-12-30T18:27:32Z", "merged_at": null, "number": 52516, "repo": "huggingface/transformers", "title": "Abort in-flight serve model loads on shutdown"}
+{"author": "RahmatullohToirov", "closed_at": null, "created_at": "2026-12-30T21:50:21Z", "merged_at": null, "number": 52517, "repo": "huggingface/transformers", "title": "Count only shifted GPT-2 targets when normalizing Trainer loss"}
+{"author": "AnirudhFtw", "closed_at": null, "created_at": "2026-12-30T22:14:41Z", "merged_at": null, "number": 52520, "repo": "huggingface/transformers", "title": "Fix AIMv2 text attention: the text tower is causal again with sdpa"}
+{"author": "Xananthium", "closed_at": null, "created_at": "2026-12-30T22:34:59Z", "merged_at": null, "number": 52521, "repo": "huggingface/transformers", "title": "Reduce temporary memory in PP-DocLayoutV3 mask postprocessing"}

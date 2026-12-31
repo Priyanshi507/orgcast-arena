@@ -21,6 +21,6 @@
 {"author": "aduh95", "closed_at": "2026-12-29T13:55:32Z", "created_at": "2026-12-27T12:23:42Z", "merged_at": "2026-12-29T13:55:32Z", "number": 68645, "repo": "nodejs/node", "title": "tools: use upstream releases of igname"}
 {"author": "luanmuniz", "closed_at": null, "created_at": "2026-12-27T13:51:48Z", "merged_at": null, "number": 68646, "repo": "nodejs/node", "title": "benchmark: fix BlockList subnet hit inputs"}
 {"author": "Arsen302", "closed_at": null, "created_at": "2026-12-27T18:36:13Z", "merged_at": null, "number": 68648, "repo": "nodejs/node", "title": "events: resume emitter when on() iterator returns"}
-{"author": "jasnell", "closed_at": null, "created_at": "2026-12-27T19:21:41Z", "merged_at": null, "number": 68649, "repo": "nodejs/node", "title": "http: reduce memory used by HTTP parsers"}
+{"author": "jasnell", "closed_at": "2026-12-30T22:51:22Z", "created_at": "2026-12-27T19:21:41Z", "merged_at": null, "number": 68649, "repo": "nodejs/node", "title": "http: reduce memory used by HTTP parsers"}
 {"author": "rohan-bhau", "closed_at": null, "created_at": "2026-12-27T20:38:22Z", "merged_at": null, "number": 68651, "repo": "nodejs/node", "title": "src,lib: disallow cloning derived file-backed Blobs"}
 {"author": "jasnell", "closed_at": "2026-12-30T15:40:13Z", "created_at": "2026-12-27T23:18:21Z", "merged_at": null, "number": 68652, "repo": "nodejs/node", "title": "http: handle reads from a paused server socket"}

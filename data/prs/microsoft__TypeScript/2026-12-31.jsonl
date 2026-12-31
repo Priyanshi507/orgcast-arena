@@ -1,0 +1,1 @@
+{"author": "Unknown420-alt", "closed_at": null, "created_at": "2026-12-31T00:40:58Z", "merged_at": null, "number": 66126, "repo": "microsoft/TypeScript", "title": "fix(declarations): don't panic on expando assignment shadowed by UMD global"}

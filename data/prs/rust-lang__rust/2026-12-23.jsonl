@@ -41,5 +41,5 @@
 {"author": "stlankes", "closed_at": "2026-12-25T00:44:15Z", "created_at": "2026-12-23T21:20:45Z", "merged_at": "2026-12-25T00:44:15Z", "number": 168133, "repo": "rust-lang/rust", "title": "hermit: Update hermit-abi to 0.6.0 and implement more of std::fs and std::env"}
 {"author": "RalfJung", "closed_at": null, "created_at": "2026-12-23T21:40:12Z", "merged_at": null, "number": 168134, "repo": "rust-lang/rust", "title": "enable quickack & keepalive tests under Miri"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-24T00:53:55Z", "created_at": "2026-12-23T21:47:53Z", "merged_at": "2026-12-24T00:53:55Z", "number": 168135, "repo": "rust-lang/rust", "title": "Rollup of 9 pull requests"}
-{"author": "cyrgani", "closed_at": null, "created_at": "2026-12-23T23:00:16Z", "merged_at": null, "number": 168137, "repo": "rust-lang/rust", "title": "replace `derive_setters` dependency with a custom derive"}
+{"author": "cyrgani", "closed_at": null, "created_at": "2026-12-23T23:00:16Z", "merged_at": null, "number": 168137, "repo": "rust-lang/rust", "title": "remove the `derive_setters` dependency"}
 {"author": "dhanush0x96c", "closed_at": "2026-12-25T09:30:17Z", "created_at": "2026-12-23T23:51:09Z", "merged_at": "2026-12-25T09:30:17Z", "number": 168138, "repo": "rust-lang/rust", "title": "rustdoc: Preserve full URL in bare_urls bracket suggestion"}

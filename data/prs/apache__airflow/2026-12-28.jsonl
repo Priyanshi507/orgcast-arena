@@ -14,7 +14,7 @@
 {"author": "amoghrajesh", "closed_at": "2026-12-28T10:51:58Z", "created_at": "2026-12-28T06:10:21Z", "merged_at": "2026-12-28T10:51:58Z", "number": 80007, "repo": "apache/airflow", "title": "Fix flaky CloudWatch per-stream flush tests"}
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-28T06:24:48Z", "merged_at": null, "number": 80008, "repo": "apache/airflow", "title": "Add YAML Dag ADR for assets and asset schedules"}
 {"author": "botriki", "closed_at": "2026-12-29T18:09:15Z", "created_at": "2026-12-28T06:54:18Z", "merged_at": "2026-12-29T18:09:15Z", "number": 80009, "repo": "apache/airflow", "title": "Refresh Vault token before it expires instead of after a 403"}
-{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-28T06:57:49Z", "merged_at": null, "number": 80010, "repo": "apache/airflow", "title": "Allow module:attr import paths in YAML Dags"}
+{"author": "uranusjr", "closed_at": "2026-12-31T00:10:41Z", "created_at": "2026-12-28T06:57:49Z", "merged_at": "2026-12-31T00:10:41Z", "number": 80010, "repo": "apache/airflow", "title": "Allow module:attr import paths in YAML Dags"}
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-28T06:58:52Z", "merged_at": null, "number": 80011, "repo": "apache/airflow", "title": "Add Dag result Dags to the Lang SDK conformance checks"}
 {"author": "anya-xcode", "closed_at": null, "created_at": "2026-12-28T07:02:12Z", "merged_at": null, "number": 80012, "repo": "apache/airflow", "title": "Close failed connection attempts in SSHHook"}
 {"author": "dcaayushd", "closed_at": null, "created_at": "2026-12-28T07:18:00Z", "merged_at": null, "number": 80013, "repo": "apache/airflow", "title": "Validate TaskFlow LLM prompts after Jinja rendering"}
@@ -49,7 +49,7 @@
 {"author": "pavansai1997", "closed_at": "2026-12-28T14:31:33Z", "created_at": "2026-12-28T10:38:00Z", "merged_at": null, "number": 80044, "repo": "apache/airflow", "title": "Fix Dataform docs links to sensor and operator classes"}
 {"author": "safaehar", "closed_at": null, "created_at": "2026-12-28T10:46:44Z", "merged_at": null, "number": 80045, "repo": "apache/airflow", "title": "Fix write_dag comparing deadlines against the wrong Dag version"}
 {"author": "kacpermuda", "closed_at": "2026-12-30T15:27:08Z", "created_at": "2026-12-28T11:01:31Z", "merged_at": "2026-12-30T15:27:08Z", "number": 80046, "repo": "apache/airflow", "title": "Omit invalid S3 input from S3ToRedshiftOperator lineage"}
-{"author": "pavansai1997", "closed_at": null, "created_at": "2026-12-28T11:13:01Z", "merged_at": null, "number": 80047, "repo": "apache/airflow", "title": "Fix deferred HttpOperator pagination failing on the second page"}
+{"author": "pavansai1997", "closed_at": "2026-12-30T20:38:37Z", "created_at": "2026-12-28T11:13:01Z", "merged_at": null, "number": 80047, "repo": "apache/airflow", "title": "Fix deferred HttpOperator pagination failing on the second page"}
 {"author": "safaehar", "closed_at": null, "created_at": "2026-12-28T11:23:15Z", "merged_at": null, "number": 80048, "repo": "apache/airflow", "title": "Fix db clean deleting the latest Dag version"}
 {"author": "choo121600", "closed_at": null, "created_at": "2026-12-28T11:43:21Z", "merged_at": null, "number": 80049, "repo": "apache/airflow", "title": "Standardize Korean UI terms in the translation guide"}
 {"author": "karthikeyapolakonda", "closed_at": null, "created_at": "2026-12-28T11:46:56Z", "merged_at": null, "number": 80050, "repo": "apache/airflow", "title": "Retry scheduled DagRun creation after database errors"}

@@ -22,7 +22,7 @@
 {"author": "kangtegong", "closed_at": null, "created_at": "2026-12-24T05:58:06Z", "merged_at": null, "number": 35761, "repo": "ggml-org/llama.cpp", "title": "scripts : add missing llama-bench parameters to compare-llama-bench.py"}
 {"author": "wanghqc", "closed_at": null, "created_at": "2026-12-24T06:03:45Z", "merged_at": null, "number": 35762, "repo": "ggml-org/llama.cpp", "title": "opencl: q4_K cooperative-matrix GEMM in 64-wide K steps on Adreno 850"}
 {"author": "huadeng408", "closed_at": "2026-12-24T20:38:05Z", "created_at": "2026-12-24T06:23:19Z", "merged_at": "2026-12-24T20:38:05Z", "number": 35763, "repo": "ggml-org/llama.cpp", "title": "opencl : add F32 POOL_2D support"}
-{"author": "zzjianhui", "closed_at": null, "created_at": "2026-12-24T06:39:27Z", "merged_at": null, "number": 35766, "repo": "ggml-org/llama.cpp", "title": "model : fix GPU layer counts in offload logs"}
+{"author": "zzjianhui", "closed_at": "2026-12-31T05:42:57Z", "created_at": "2026-12-24T06:39:27Z", "merged_at": null, "number": 35766, "repo": "ggml-org/llama.cpp", "title": "model : fix GPU layer counts in offload logs"}
 {"author": "Lin-Fusion", "closed_at": "2026-12-24T08:11:42Z", "created_at": "2026-12-24T06:57:16Z", "merged_at": null, "number": 35767, "repo": "ggml-org/llama.cpp", "title": "CUDA : accumulate FlashAttention VKQ tile sums in FP32"}
 {"author": "Sumdiboii", "closed_at": null, "created_at": "2026-12-24T07:52:02Z", "merged_at": null, "number": 35768, "repo": "ggml-org/llama.cpp", "title": "scripts : fix parent search in compare-llama-bench.py"}
 {"author": "Annieren", "closed_at": null, "created_at": "2026-12-24T07:55:28Z", "merged_at": null, "number": 35769, "repo": "ggml-org/llama.cpp", "title": "HIP: improve long-context decode with conditional KV cache row paddin\u2026"}
@@ -70,5 +70,5 @@
 {"author": "ameyatanikella", "closed_at": null, "created_at": "2026-12-24T22:02:27Z", "merged_at": null, "number": 35826, "repo": "ggml-org/llama.cpp", "title": "metal: add iq4_nl support for LIGHTNING_INDEXER"}
 {"author": "plantpalboy", "closed_at": null, "created_at": "2026-12-24T22:09:02Z", "merged_at": null, "number": 35827, "repo": "ggml-org/llama.cpp", "title": "memory-recurrent : fix seq_rm with seq_id < 0"}
 {"author": "KassaSana", "closed_at": null, "created_at": "2026-12-24T22:31:08Z", "merged_at": null, "number": 35828, "repo": "ggml-org/llama.cpp", "title": "vulkan : support non-contiguous F32 inputs for SUM"}
-{"author": "mctylr-gh", "closed_at": null, "created_at": "2026-12-24T23:36:34Z", "merged_at": null, "number": 35830, "repo": "ggml-org/llama.cpp", "title": "[SYCL] : remove pragmas used to suppress compiler warnings"}
+{"author": "mctylr-gh", "closed_at": "2026-12-31T02:32:07Z", "created_at": "2026-12-24T23:36:34Z", "merged_at": "2026-12-31T02:32:07Z", "number": 35830, "repo": "ggml-org/llama.cpp", "title": "sycl: remove pragmas used to suppress compiler warnings"}
 {"author": "frogscooper", "closed_at": "2026-12-28T09:27:37Z", "created_at": "2026-12-24T23:59:11Z", "merged_at": "2026-12-28T09:27:37Z", "number": 35831, "repo": "ggml-org/llama.cpp", "title": "jinja : parse float filter strings like jinja2"}

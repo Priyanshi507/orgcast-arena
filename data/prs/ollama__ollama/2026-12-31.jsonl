@@ -1,0 +1,6 @@
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-31T00:09:38Z", "merged_at": null, "number": 21139, "repo": "ollama/ollama", "title": "cmd: fix /save when the parent model is missing locally"}
+{"author": "kmm405sa-cyber", "closed_at": null, "created_at": "2026-12-31T01:03:31Z", "merged_at": null, "number": 21140, "repo": "ollama/ollama", "title": "middleware: stream thinking and tool_use deltas in web search responses"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-31T01:25:41Z", "merged_at": null, "number": 21141, "repo": "ollama/ollama", "title": "agent: honor approvals for relative paths and clarify file errors"}
+{"author": "jmorganca", "closed_at": null, "created_at": "2026-12-31T01:30:49Z", "merged_at": null, "number": 21142, "repo": "ollama/ollama", "title": "app: show progress during manual Windows updates"}
+{"author": "t-chamb", "closed_at": null, "created_at": "2026-12-31T02:19:27Z", "merged_at": null, "number": 21143, "repo": "ollama/ollama", "title": "server: allow Anthropic SDK headers in CORS preflight"}
+{"author": "vaibhavpandeyvpz", "closed_at": null, "created_at": "2026-12-31T05:30:38Z", "merged_at": null, "number": 21148, "repo": "ollama/ollama", "title": "docs: add Hooman to community integrations"}

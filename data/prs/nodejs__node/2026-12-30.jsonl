@@ -14,3 +14,6 @@
 {"author": "github-actions[bot]", "closed_at": null, "created_at": "2026-12-30T16:48:54Z", "merged_at": null, "number": 68729, "repo": "nodejs/node", "title": "2027-01-05, Version 27.0.0-alpha.1.0.0 (Alpha)"}
 {"author": "GrinZero", "closed_at": null, "created_at": "2026-12-30T17:01:00Z", "merged_at": null, "number": 68730, "repo": "nodejs/node", "title": "inspector: keep request entry after getResponseBody"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-30T17:47:59Z", "merged_at": null, "number": 68731, "repo": "nodejs/node", "title": "net: add dtls timeout and mtu options, adjust retransmissions"}
+{"author": "jasnell", "closed_at": null, "created_at": "2026-12-30T21:02:17Z", "merged_at": null, "number": 68734, "repo": "nodejs/node", "title": "doc: clarify that BlockList is not automatically transfered"}
+{"author": "Zelys-DFKH", "closed_at": null, "created_at": "2026-12-30T23:13:44Z", "merged_at": null, "number": 68735, "repo": "nodejs/node", "title": "dns: fix resolveTlsa() result holes for mixed answers"}
+{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-12-30T23:26:46Z", "merged_at": null, "number": 68736, "repo": "nodejs/node", "title": "tools: bump minimatch from 11.0.22 to 11.0.31 in /tools/eslint"}

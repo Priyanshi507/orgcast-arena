@@ -1,0 +1,1 @@
+{"author": "kaixuanliu", "closed_at": null, "created_at": "2026-12-31T01:47:32Z", "merged_at": null, "number": 52522, "repo": "huggingface/transformers", "title": "Respect `@require_kernels` in integration tests"}
