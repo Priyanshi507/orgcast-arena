@@ -225,6 +225,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "abOOd-Hj-DeV/therapy-dashboard#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "acm-rep/2027#16": {
    "reverted": false,
    "reverted_at": null
@@ -266,6 +270,10 @@
    "reverted_at": null
   },
   "baigojahanzaib/servo#236": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "braintrustdata/lingua#653": {
    "reverted": false,
    "reverted_at": null
   },
@@ -478,6 +486,10 @@
    "reverted_at": null
   },
   "mhxy13867806343/game-ffs-main#42": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "microsoft/typespec#12684": {
    "reverted": false,
    "reverted_at": null
   },

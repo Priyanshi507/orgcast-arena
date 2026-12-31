@@ -5,6 +5,22 @@
    "reverted": false,
    "reverted_at": null
   },
+  "AUTO-MAS-Project/AUTO-MAS#2320": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Achi1984/meridian#1835": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BB5566/word_cards#81": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Baiel044/dokument-oborot-trk#15": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Caismis/rustX#627": {
    "reverted": false,
    "reverted_at": null
@@ -25,11 +41,27 @@
    "reverted": false,
    "reverted_at": null
   },
+  "Donkey-Development-Kit/donkey-development-kit#1906": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "EduardoBotticelli/boletim-automacao#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "EmilioPQ/Jeep-Grand-Cherokee-VIC-modernized#1": {
    "reverted": false,
    "reverted_at": null
   },
+  "FluxWP/FluxWP#571": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "GC-WORK11/govinda-journey#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Infomaniak/ios-SwissTransfer#447": {
    "reverted": false,
    "reverted_at": null
   },
@@ -45,7 +77,35 @@
    "reverted": false,
    "reverted_at": null
   },
+  "LewisIsWorking/creature-template-applier#41": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Lindenson/automind#202": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LucasLG92/vela-tv#78": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Mespital/ApuDa#342": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "MonsterXia/scrcpy-plus#150": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "MysticalHeat/opencode-notify#39": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "MysticalHeat/opencode-notify#41": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Nexus2415/ai-command-post#174": {
    "reverted": false,
    "reverted_at": null
   },
@@ -53,7 +113,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "OCLR-dev/OCLR-website#1852": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "PatzzZ6655/oro-services#133": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Pavelya/Gnome-Grove#17": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "RahulSunnyCS/ai-trading-agent#478": {
    "reverted": false,
    "reverted_at": null
   },
@@ -61,7 +133,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "SHoar/portfolio#37": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "SunsetzF2023/Gantt#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Temicodes2/chess-thingy-idk#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "TheShield2594/fetch#1197": {
    "reverted": false,
    "reverted_at": null
   },
@@ -73,7 +157,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "TimBoenig/Schach-Analyse#158": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Trillion-X/trillion-workshop#407": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Tyrrrz/FFmpegBin#37": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "VMF-HIBIKI/HibikiPhysics#95": {
    "reverted": false,
    "reverted_at": null
   },
@@ -85,6 +181,18 @@
    "reverted": false,
    "reverted_at": null
   },
+  "Zensor-lab/vdog#14": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "alesminelli-hue/Garonio#70": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "alexcoderie/rust-software-factory#17": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "amaldini/maldalang#2": {
    "reverted": false,
    "reverted_at": null
@@ -93,7 +201,31 @@
    "reverted": false,
    "reverted_at": null
   },
+  "andrew001s/SandyFront#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "andrewdack/codertype#5": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "antennashopru-web/argeda-tv#62": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#640": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#643": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ascensuslab/ascensuslab#91": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "babcoccl/trader#79": {
    "reverted": false,
    "reverted_at": null
   },
@@ -117,6 +249,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "bremenapp/bremen#737": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "buster14a/buster#3854": {
    "reverted": false,
    "reverted_at": null
@@ -129,11 +265,59 @@
    "reverted": false,
    "reverted_at": null
   },
+  "carpenike/k8s-gitops#6092": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "cfmarr/trailosaurus#12": {
    "reverted": false,
    "reverted_at": null
   },
+  "cognitap/radiant-docs#345": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "cyberuni/cyberlegion#313": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "darelphilipo/Preflight#20": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "eparedes96/StockPredictor#53": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "evargas963/Ed-s-Console-App#1602": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "flywp/compose-templates#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "flywp/compose-templates#8": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "flywp/compose-templates#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "github/gh-aw#82939": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#296": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hussain4real/Farmwell#115": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hussain4real/contribution-tracker#343": {
    "reverted": false,
    "reverted_at": null
   },
@@ -146,6 +330,18 @@
    "reverted_at": null
   },
   "jerryyyu/shengji#2120": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jgill248/daily-digest#160": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jojeringnax/airwallex-laravel#148": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "khbadri16/transit-web#18": {
    "reverted": false,
    "reverted_at": null
   },
@@ -165,7 +361,47 @@
    "reverted": false,
    "reverted_at": null
   },
+  "lapirus1008/box-game#33": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lauriaho-innofactor/skills-expand-your-team-with-copilot#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "ldebortoli/spider-comic-tracker#15": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lexicone42/grindlog#214": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lgriffin/Hadur_Robot#1169": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lucalista/shinestacker#131": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lukeshearer6-rgb/Embr#57": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lyvora-sounds/management-tool-v2#193": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "manaflow-ai/cmux#71881": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "microlinkhq/www#2471": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "milan-2025/pantora-templates#54": {
    "reverted": false,
    "reverted_at": null
   },
@@ -185,11 +421,75 @@
    "reverted": false,
    "reverted_at": null
   },
+  "npbtrac/nphp#31": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "open-goat/pequalnp-proofs#125255": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "openmake/openmake_llm#2144": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "oracle-devrel/oracle-ai-developer-hub#458": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "paulomtts/unlit#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "podhmo/minigo#1468": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "podhmo/minigo#1469": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "podhmo/minigo#1470": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "realtoranilaggarwal-hash/godesi#611": {
    "reverted": false,
    "reverted_at": null
   },
+  "rish106-hub/CoverSaath#373": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "rithymeth/royal-khmer-wedding#30": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rmallorybpc/job-watch#220": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rorosaga/cicada#1050": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "s2spii/Compta-transfert#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "schoggertraube-rev/galvanik-kreile-app#456": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "serotonie/nanobot#35": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "stewartdavidp-ship-it/quotle-info#1259": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "swissspidy/sandburg#200": {
    "reverted": false,
    "reverted_at": null
   },
@@ -201,11 +501,27 @@
    "reverted": false,
    "reverted_at": null
   },
+  "tjanssens/Lexica#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "tomjwright/analytics-platform#44": {
    "reverted": false,
    "reverted_at": null
   },
+  "var-flotsam/dread-decomp#787": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vibejedi/Naga-Industries#31": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "vitalityfamilychiropractic/vitalityfamilychiropractic.com#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "vtsyryuk/FrameworkExtensions#4": {
    "reverted": false,
    "reverted_at": null
   },
@@ -218,6 +534,10 @@
    "reverted_at": null
   },
   "yuyongyan29-dev/beaverloop#37": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yyamasak02/harness-improvement-app#260": {
    "reverted": false,
    "reverted_at": null
   },

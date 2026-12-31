@@ -610,6 +610,17 @@
    "lines_tracked": 5799,
    "revised": true
   },
+  "abOOd-Hj-DeV/therapy-dashboard#24": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 107,
+   "revised": true
+  },
   "acm-rep/2027#16": {
    "commits_checked": 8,
    "fix_lines_matched": null,
@@ -733,6 +744,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 36,
+   "revised": true
+  },
+  "braintrustdata/lingua#653": {
+   "commits_checked": 8,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 138,
    "revised": true
   },
   "brandonrdug/holonics#1302": {
@@ -1316,6 +1338,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 1,
+   "revised": false
+  },
+  "microsoft/typespec#12684": {
+   "commits_checked": 3,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 272,
    "revised": false
   },
   "mythiipanda/dime#1360": {
