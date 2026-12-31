@@ -5,6 +5,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "AceVik/baylee#485": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Alejoss/Sophia.AI#274": {
    "reverted": false,
    "reverted_at": null
@@ -21,6 +25,18 @@
    "reverted": false,
    "reverted_at": null
   },
+  "B1gM8c/openai-base-proxy#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "BerriAI/litellm#55288": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Carti404/DevTap#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "CesarVelascoAriza/appreact#3": {
    "reverted": false,
    "reverted_at": null
@@ -33,7 +49,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "ClubBoss/sharky-standalone-direction#996": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Connicpu/variant-sudoku#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DebugSwift/DebugSwift#473": {
    "reverted": false,
    "reverted_at": null
   },
@@ -65,11 +89,27 @@
    "reverted": false,
    "reverted_at": null
   },
+  "JacobiusMakes/parlay-api-python#17": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "JeremyKuhne/Retrocore#369": {
    "reverted": false,
    "reverted_at": null
   },
+  "JohnnyZPiggy/cuMOT#44": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Josepavese/nido#376": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Kai-Hacks-AI/KAAL#3414": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Knihalani/Eden#632": {
    "reverted": false,
    "reverted_at": null
   },
@@ -101,7 +141,23 @@
    "reverted": false,
    "reverted_at": null
   },
+  "NocarDvanSiegfried/dreivee_cool_apps#23": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Oteryn/Oteryn-Platform#2069": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/cadence#220": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "Perchemop/rubric-desktop#275": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/rubric-desktop#276": {
    "reverted": false,
    "reverted_at": null
   },
@@ -133,6 +189,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "SceneWorks/SceneWorks#3562": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "SkipLabs/skip#1867": {
    "reverted": false,
    "reverted_at": null
@@ -161,7 +221,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "Zensor-lab/vdog#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "acm-rep/2027#16": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ai-pipestream/turboembed#2944": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "akagi-dev/rohi-sdk#108": {
    "reverted": false,
    "reverted_at": null
   },
@@ -177,7 +249,31 @@
    "reverted": false,
    "reverted_at": null
   },
+  "ansqhd5774-Choi/zgmini-pc-control#4994": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "azizsiberu/taktbot#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#233": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#234": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#236": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "brandonrdug/holonics#1302": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "cTux/emberfall#437": {
    "reverted": false,
    "reverted_at": null
   },
@@ -186,6 +282,18 @@
    "reverted_at": null
   },
   "carmochest/thuragirlv2#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "collection-of-things/emc2#302": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "corten-run/corten#2482": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "craigholland/lighthouse#64": {
    "reverted": false,
    "reverted_at": null
   },
@@ -229,7 +337,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "endiny/zzt2-enhanced#42": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "findastra/astras-pet-os#478": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "frapplive/Frapp#6377": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "ftes/fluffy#437": {
    "reverted": false,
    "reverted_at": null
   },
@@ -249,7 +369,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "hanwaywoolf/vinterest#99": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "hatty-le/Eggsy-CX#29": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hellofrequencylab/flowweb#426": {
    "reverted": false,
    "reverted_at": null
   },
@@ -269,6 +397,14 @@
    "reverted": false,
    "reverted_at": null
   },
+  "hmsket/kif-damari#288": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jessfraz/ha-utilities#40": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "jo32/tvbox-silicon#3249": {
    "reverted": false,
    "reverted_at": null
@@ -277,11 +413,27 @@
    "reverted": false,
    "reverted_at": null
   },
+  "joshlacal/Petrel#116": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "jsoriano1045/-Marathon-RaceAcademia.com#1": {
    "reverted": false,
    "reverted_at": null
   },
+  "kelihi/eulard#64": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "keycardai/gha-keycard-auth#52": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "kirinhcl/diagri#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "knietoagomez-blip/autoapply#157": {
    "reverted": false,
    "reverted_at": null
   },
@@ -293,11 +445,23 @@
    "reverted": false,
    "reverted_at": null
   },
+  "leobattiste/fivonine#57": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "lertivaint/lertivaint#1444": {
    "reverted": false,
    "reverted_at": null
   },
   "letsrevel/revel-frontend#1349": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lgsreal/around-the-world-in-80-jugs#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "loadwise-dev/loadwise#627": {
    "reverted": false,
    "reverted_at": null
   },
@@ -317,11 +481,35 @@
    "reverted": false,
    "reverted_at": null
   },
+  "mythiipanda/dime#1360": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1362": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1366": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1368": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1369": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "naari3/mkgp2-pc#64": {
    "reverted": false,
    "reverted_at": null
   },
   "neilsh/stunt-reel#1445": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "nkfly/inbound-booking-bot#5": {
    "reverted": false,
    "reverted_at": null
   },
@@ -337,6 +525,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "pi-rust/rpi-extension#230": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "prijacash/simple-developer-portfolio-website#3": {
    "reverted": false,
    "reverted_at": null
@@ -345,7 +537,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "rauterfrank-ui/Peak_Trade#7479": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "robel-mulugeta/personal-website#38": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "robot-head/vesper#4326": {
    "reverted": false,
    "reverted_at": null
   },
@@ -369,11 +569,35 @@
    "reverted": false,
    "reverted_at": null
   },
+  "sifufinds/Sifufinds_Bets#51": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "silvatek/semdiff#133": {
    "reverted": false,
    "reverted_at": null
   },
+  "tiagomiele/videonet-kubernetes-infra#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tiagomiele/videonet-processor-service#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tiagomiele/videonet-processor-service#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tokensflow/tunara#290": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "unknown-user404/steam-app#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "veermshah/HackTX#1": {
    "reverted": false,
    "reverted_at": null
   },
@@ -394,6 +618,14 @@
    "reverted_at": null
   },
   "yashdagar/sahayak#82": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yicao-elina/MigrationBench#46": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "your-space-ai/your-space#173": {
    "reverted": false,
    "reverted_at": null
   }
