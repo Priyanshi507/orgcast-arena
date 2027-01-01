@@ -17,7 +17,7 @@
 {"author": "realatharv", "closed_at": null, "created_at": "2026-12-27T14:38:04Z", "merged_at": null, "number": 20967, "repo": "ollama/ollama", "title": "model/parsers: buffer streamed DeepSeek V4.1 tool call blocks"}
 {"author": "realatharv", "closed_at": null, "created_at": "2026-12-27T14:38:13Z", "merged_at": null, "number": 20968, "repo": "ollama/ollama", "title": "cmd: require a boundary before extracted file paths"}
 {"author": "realatharv", "closed_at": null, "created_at": "2026-12-27T14:38:22Z", "merged_at": null, "number": 20969, "repo": "ollama/ollama", "title": "model/parsers: match multiline FunctionGemma tool arguments"}
-{"author": "Raysance", "closed_at": null, "created_at": "2026-12-27T14:41:07Z", "merged_at": null, "number": 20970, "repo": "ollama/ollama", "title": "server: preserve numeric tool arguments from local model parsers"}
+{"author": "Raysance", "closed_at": "2026-12-31T23:06:28Z", "created_at": "2026-12-27T14:41:07Z", "merged_at": null, "number": 20970, "repo": "ollama/ollama", "title": "server: preserve numeric tool arguments from local model parsers"}
 {"author": "realatharv", "closed_at": null, "created_at": "2026-12-27T14:45:28Z", "merged_at": null, "number": 20971, "repo": "ollama/ollama", "title": "server: allow Private Network Access preflight for allowed origins"}
 {"author": "Parad0x-Labs", "closed_at": null, "created_at": "2026-12-27T14:51:56Z", "merged_at": null, "number": 20972, "repo": "ollama/ollama", "title": "README: add VOOL Goblin to community integrations"}
 {"author": "realatharv", "closed_at": null, "created_at": "2026-12-27T14:56:53Z", "merged_at": null, "number": 20973, "repo": "ollama/ollama", "title": "cmd: preserve model system prompt when saving from a parent model"}

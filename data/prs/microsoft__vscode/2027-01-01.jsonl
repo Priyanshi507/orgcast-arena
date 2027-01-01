@@ -1,0 +1,7 @@
+{"author": "WissiW", "closed_at": null, "created_at": "2027-01-01T00:04:39Z", "merged_at": null, "number": 355253, "repo": "microsoft/vscode", "title": "chat: debounce and cancel customization banner file discovery (#352908)"}
+{"author": "vs-code-pr-opener[bot]", "closed_at": null, "created_at": "2027-01-01T00:16:44Z", "merged_at": null, "number": 355255, "repo": "microsoft/vscode", "title": "agentHost: bump Copilot SDK to 2.0.17-preview.22"}
+{"author": "eyed-helmi", "closed_at": null, "created_at": "2027-01-01T01:04:57Z", "merged_at": null, "number": 355257, "repo": "microsoft/vscode", "title": "explorer: ignore refresh while the tree has no input yet"}
+{"author": "TylerLeonhardt", "closed_at": null, "created_at": "2027-01-01T01:15:17Z", "merged_at": null, "number": 355259, "repo": "microsoft/vscode", "title": "agentHost: ignore MCP resource metadata that names another resource"}
+{"author": "dmitrivMS", "closed_at": null, "created_at": "2027-01-01T01:37:49Z", "merged_at": null, "number": 355260, "repo": "microsoft/vscode", "title": "menubar: use lightweight actions for custom menu commands"}
+{"author": "dmitrivMS", "closed_at": null, "created_at": "2027-01-01T01:38:20Z", "merged_at": null, "number": 355261, "repo": "microsoft/vscode", "title": "menubar: limit scheduled refreshes to affected custom menus"}
+{"author": "vs-code-pr-opener[bot]", "closed_at": null, "created_at": "2027-01-01T02:17:39Z", "merged_at": null, "number": 355263, "repo": "microsoft/vscode", "title": "agentHost: bump Copilot SDK to 2.0.17-preview.23"}

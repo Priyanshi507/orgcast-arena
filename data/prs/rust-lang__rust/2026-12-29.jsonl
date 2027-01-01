@@ -10,7 +10,7 @@
 {"author": "estebank", "closed_at": "2026-12-29T18:05:32Z", "created_at": "2026-12-29T04:56:20Z", "merged_at": "2026-12-29T18:05:32Z", "number": 168334, "repo": "rust-lang/rust", "title": "[tiny] Make inclusive range suggestions verbose"}
 {"author": "im-mohammad-hosseini", "closed_at": null, "created_at": "2026-12-29T05:25:24Z", "merged_at": null, "number": 168335, "repo": "rust-lang/rust", "title": "add check for whether sup_region contains sub_region's placeholders in eval_outlives"}
 {"author": "Zalathar", "closed_at": "2026-12-29T10:41:46Z", "created_at": "2026-12-29T06:41:37Z", "merged_at": "2026-12-29T10:41:46Z", "number": 168336, "repo": "rust-lang/rust", "title": "Rollup of 7 pull requests"}
-{"author": "bit-aloo", "closed_at": null, "created_at": "2026-12-29T07:58:24Z", "merged_at": null, "number": 168339, "repo": "rust-lang/rust", "title": "Typing env consolidation in transform"}
+{"author": "bit-aloo", "closed_at": "2027-01-01T00:59:42Z", "created_at": "2026-12-29T07:58:24Z", "merged_at": "2027-01-01T00:59:42Z", "number": 168339, "repo": "rust-lang/rust", "title": "Typing env consolidation in transform"}
 {"author": "bit-aloo", "closed_at": null, "created_at": "2026-12-29T10:52:07Z", "merged_at": null, "number": 168340, "repo": "rust-lang/rust", "title": "Pin gce ui tests to old solver"}
 {"author": "scrabsha", "closed_at": null, "created_at": "2026-12-29T11:21:35Z", "merged_at": null, "number": 168341, "repo": "rust-lang/rust", "title": "view-types: don't fail MIR validation in field assignment"}
 {"author": "maxdexh", "closed_at": "2026-12-29T18:05:32Z", "created_at": "2026-12-29T12:40:28Z", "merged_at": "2026-12-29T18:05:32Z", "number": 168345, "repo": "rust-lang/rust", "title": "Revert recent change to if/else-if/else diagnostics"}

@@ -18,7 +18,7 @@
 {"author": "gittopthe1", "closed_at": null, "created_at": "2026-12-31T06:22:23Z", "merged_at": null, "number": 80256, "repo": "apache/airflow", "title": "Validate cleanup and remote_os in SSHRemoteJobOperator"}
 {"author": "ProPlays2312", "closed_at": null, "created_at": "2026-12-31T06:37:46Z", "merged_at": null, "number": 80257, "repo": "apache/airflow", "title": "fix(task-sdk): remove total=False from Context TypedDict"}
 {"author": "Dev-iL", "closed_at": "2026-12-31T19:29:30Z", "created_at": "2026-12-31T07:07:02Z", "merged_at": "2026-12-31T19:29:30Z", "number": 80258, "repo": "apache/airflow", "title": "Keep pytest arguments out of later Breeze provider runs"}
-{"author": "Dev-iL", "closed_at": null, "created_at": "2026-12-31T07:16:23Z", "merged_at": null, "number": 80259, "repo": "apache/airflow", "title": "Split full non-DB provider tests across two public runners"}
+{"author": "Dev-iL", "closed_at": "2027-01-01T01:30:49Z", "created_at": "2026-12-31T07:16:23Z", "merged_at": "2027-01-01T01:30:49Z", "number": 80259, "repo": "apache/airflow", "title": "Split full non-DB provider tests across two public runners"}
 {"author": "Aman-kumar-git12", "closed_at": null, "created_at": "2026-12-31T07:47:46Z", "merged_at": null, "number": 80260, "repo": "apache/airflow", "title": "Make deferrable Dataflow and Storage Transfer sensors honor timeout"}
 {"author": "jason810496", "closed_at": null, "created_at": "2026-12-31T08:56:29Z", "merged_at": null, "number": 80261, "repo": "apache/airflow", "title": "Reject pre_execute and post_execute hooks on stub tasks"}
 {"author": "andrastoth1980", "closed_at": null, "created_at": "2026-12-31T09:36:18Z", "merged_at": null, "number": 80263, "repo": "apache/airflow", "title": "Make LocalFilesystemBackend honour team_name in multi-team mode"}
@@ -44,7 +44,7 @@
 {"author": "krishnapanale", "closed_at": null, "created_at": "2026-12-31T13:59:23Z", "merged_at": null, "number": 80285, "repo": "apache/airflow", "title": "Show the next retry time for failing triggers"}
 {"author": "pierrejeambrun", "closed_at": null, "created_at": "2026-12-31T14:08:13Z", "merged_at": null, "number": 80286, "repo": "apache/airflow", "title": "Stop requiring routes to declare an explicitly raised 500"}
 {"author": "uranusjr", "closed_at": null, "created_at": "2026-12-31T14:21:48Z", "merged_at": null, "number": 80287, "repo": "apache/airflow", "title": "Model the two YAML $expand forms as objects"}
-{"author": "uranusjr", "closed_at": null, "created_at": "2026-12-31T16:47:32Z", "merged_at": null, "number": 80289, "repo": "apache/airflow", "title": "Link merged ADRs from YAML Dag ADRs"}
+{"author": "uranusjr", "closed_at": "2026-12-31T23:44:34Z", "created_at": "2026-12-31T16:47:32Z", "merged_at": "2026-12-31T23:44:34Z", "number": 80289, "repo": "apache/airflow", "title": "Link merged ADRs from YAML Dag ADRs"}
 {"author": "jscheffl", "closed_at": null, "created_at": "2026-12-31T16:50:45Z", "merged_at": null, "number": 80290, "repo": "apache/airflow", "title": "2nd attempt to integrate TY for airflow monorepo - bisect the root cause"}
 {"author": "jedcunningham", "closed_at": null, "created_at": "2026-12-31T17:03:25Z", "merged_at": null, "number": 80291, "repo": "apache/airflow", "title": "Simplify camelCase acronym splitting in secrets masker"}
 {"author": "mahmoudgml", "closed_at": null, "created_at": "2026-12-31T17:35:16Z", "merged_at": null, "number": 80292, "repo": "apache/airflow", "title": "Fix broken sensor class references in Databricks provider docs"}
@@ -55,3 +55,11 @@
 {"author": "priy-anshugupta", "closed_at": null, "created_at": "2026-12-31T18:38:53Z", "merged_at": null, "number": 80297, "repo": "apache/airflow", "title": "Keep Unicode characters intact in variable previews"}
 {"author": "andrastoth1980", "closed_at": null, "created_at": "2026-12-31T18:45:48Z", "merged_at": null, "number": 80298, "repo": "apache/airflow", "title": "Fix cross-team variable overwrites in the execution API"}
 {"author": "sameerpandey17", "closed_at": null, "created_at": "2026-12-31T19:22:23Z", "merged_at": null, "number": 80299, "repo": "apache/airflow", "title": "Document the removal of include_examples from DagBag in Airflow 3.3"}
+{"author": "codename-harsh", "closed_at": null, "created_at": "2026-12-31T20:54:35Z", "merged_at": null, "number": 80300, "repo": "apache/airflow", "title": "Show ExternalTaskMarker links in the Dag dependency graph"}
+{"author": "JulianWaksmann", "closed_at": null, "created_at": "2026-12-31T21:02:39Z", "merged_at": null, "number": 80301, "repo": "apache/airflow", "title": "Preserve request_kwargs across deferrable HttpSensor pokes"}
+{"author": "AdityaaaTiwari", "closed_at": null, "created_at": "2026-12-31T21:41:03Z", "merged_at": null, "number": 80303, "repo": "apache/airflow", "title": "Use Task SDK Dag import in external task examples"}
+{"author": "elenoreduan", "closed_at": null, "created_at": "2026-12-31T22:02:35Z", "merged_at": null, "number": 80304, "repo": "apache/airflow", "title": "Fix max_retry_delay=timedelta(0) being ignored in retry deadline"}
+{"author": "Kaashviw3spaces", "closed_at": null, "created_at": "2026-12-31T22:17:30Z", "merged_at": null, "number": 80305, "repo": "apache/airflow", "title": "Fix pool description rendering in PoolBarCard"}
+{"author": "camilomendoza-dev", "closed_at": null, "created_at": "2026-12-31T22:33:31Z", "merged_at": null, "number": 80306, "repo": "apache/airflow", "title": "Keep the Pinot password out of the process list"}
+{"author": "GabrielHenriqueCA", "closed_at": null, "created_at": "2026-12-31T22:43:36Z", "merged_at": null, "number": 80307, "repo": "apache/airflow", "title": "Fix DatabricksSqlHook reusing a closed connection"}
+{"author": "saitarrun", "closed_at": null, "created_at": "2026-12-31T23:55:37Z", "merged_at": null, "number": 80308, "repo": "apache/airflow", "title": "Resolve TimeSensor target time when the wait starts, not at parse time"}

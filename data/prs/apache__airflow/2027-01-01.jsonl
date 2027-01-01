@@ -1,0 +1,6 @@
+{"author": "amoghrajesh", "closed_at": "2027-01-01T06:03:47Z", "created_at": "2027-01-01T03:18:32Z", "merged_at": "2027-01-01T06:03:47Z", "number": 80309, "repo": "apache/airflow", "title": "Update the copyright year in NOTICE files to 2027"}
+{"author": "krish007code", "closed_at": null, "created_at": "2027-01-01T03:43:41Z", "merged_at": null, "number": 80310, "repo": "apache/airflow", "title": "Fix connections import corrupting JSON values in .env files"}
+{"author": "sunlishuo25", "closed_at": null, "created_at": "2027-01-01T04:37:54Z", "merged_at": null, "number": 80311, "repo": "apache/airflow", "title": "Keep JSON and YAML valid when airflowctl has no next execution"}
+{"author": "ChickenBenny", "closed_at": null, "created_at": "2027-01-01T05:10:15Z", "merged_at": null, "number": 80312, "repo": "apache/airflow", "title": "Rewrite the Kubernetes executor example to the review checklist"}
+{"author": "utkarshsahay2008-cloud", "closed_at": null, "created_at": "2027-01-01T06:36:40Z", "merged_at": null, "number": 80313, "repo": "apache/airflow", "title": "Fix Kafka message queue example DAG topic list"}
+{"author": "Andrushika", "closed_at": null, "created_at": "2027-01-01T07:20:22Z", "merged_at": null, "number": 80314, "repo": "apache/airflow", "title": "Speed up the tasks list test with representative Dags"}

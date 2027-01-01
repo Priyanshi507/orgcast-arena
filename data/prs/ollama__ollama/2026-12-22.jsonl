@@ -17,7 +17,7 @@
 {"author": "lianxiaozhi", "closed_at": null, "created_at": "2026-12-22T12:09:36Z", "merged_at": null, "number": 20798, "repo": "ollama/ollama", "title": "server: reject negative dimensions in embedding requests"}
 {"author": "abdoropa505-maker", "closed_at": null, "created_at": "2026-12-22T12:27:04Z", "merged_at": null, "number": 20799, "repo": "ollama/ollama", "title": "openai: report timings rates from the measured durations"}
 {"author": "juliosuas", "closed_at": null, "created_at": "2026-12-22T12:36:00Z", "merged_at": null, "number": 20800, "repo": "ollama/ollama", "title": "server: reject negative embedding dimensions"}
-{"author": "po-et", "closed_at": null, "created_at": "2026-12-22T13:17:18Z", "merged_at": null, "number": 20801, "repo": "ollama/ollama", "title": "model/parsers: preserve large integer tool arguments in DeepSeek V4.1"}
+{"author": "po-et", "closed_at": "2026-12-31T23:06:28Z", "created_at": "2026-12-22T13:17:18Z", "merged_at": null, "number": 20801, "repo": "ollama/ollama", "title": "model/parsers: preserve large integer tool arguments in DeepSeek V4.1"}
 {"author": "yunusakcicek", "closed_at": null, "created_at": "2026-12-22T13:49:24Z", "merged_at": null, "number": 20802, "repo": "ollama/ollama", "title": "docs: add Zotty to community integrations"}
 {"author": "bujishx", "closed_at": null, "created_at": "2026-12-22T14:23:45Z", "merged_at": null, "number": 20803, "repo": "ollama/ollama", "title": "openai: keep tool calls paired when replaying compacted reasoning"}
 {"author": "Roshan-w", "closed_at": "2026-12-30T01:19:45Z", "created_at": "2026-12-22T15:05:05Z", "merged_at": null, "number": 20804, "repo": "ollama/ollama", "title": "app/ui: keep attachments that share a file name when editing a message"}

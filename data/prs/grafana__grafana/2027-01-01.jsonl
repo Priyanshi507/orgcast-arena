@@ -1,0 +1,1 @@
+{"author": "nakanoh", "closed_at": null, "created_at": "2027-01-01T01:38:44Z", "merged_at": null, "number": 141458, "repo": "grafana/grafana", "title": "util: fix GetRandomString infinite loop for 256-byte alphabet"}

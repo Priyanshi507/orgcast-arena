@@ -1,5 +1,5 @@
 {"author": "renovate[bot]", "closed_at": "2026-12-31T12:27:33Z", "created_at": "2026-12-31T00:09:08Z", "merged_at": "2026-12-31T12:27:33Z", "number": 200786, "repo": "home-assistant/core", "title": "Update httpx2 to 2.18.2"}
-{"author": "renovate[bot]", "closed_at": null, "created_at": "2026-12-31T00:09:22Z", "merged_at": null, "number": 200787, "repo": "home-assistant/core", "title": "Update types stubs"}
+{"author": "renovate[bot]", "closed_at": "2027-01-01T01:29:37Z", "created_at": "2026-12-31T00:09:22Z", "merged_at": "2027-01-01T01:29:37Z", "number": 200787, "repo": "home-assistant/core", "title": "Update types stubs"}
 {"author": "mimnix", "closed_at": null, "created_at": "2026-12-31T00:12:27Z", "merged_at": null, "number": 200788, "repo": "home-assistant/core", "title": "Refresh Motion Sensor brightness from the status API"}
 {"author": "yuxincs", "closed_at": null, "created_at": "2026-12-31T01:05:20Z", "merged_at": null, "number": 200789, "repo": "home-assistant/core", "title": "Add HDMI signal and 5 V binary sensors to LG webOS TV"}
 {"author": "renovate[bot]", "closed_at": "2026-12-31T12:30:17Z", "created_at": "2026-12-31T01:17:43Z", "merged_at": "2026-12-31T12:30:17Z", "number": 200790, "repo": "home-assistant/core", "title": "Update codecov/codecov-action action to v7.2.0"}
@@ -62,9 +62,14 @@
 {"author": "Jump-333", "closed_at": null, "created_at": "2026-12-31T17:13:39Z", "merged_at": null, "number": 200869, "repo": "home-assistant/core", "title": "Give a name to every Wake on LAN entity"}
 {"author": "rikroe", "closed_at": null, "created_at": "2026-12-31T17:19:05Z", "merged_at": null, "number": 200870, "repo": "home-assistant/core", "title": "Add generate data AI Task for OVHcloud AI Endpoints "}
 {"author": "Yaraill", "closed_at": null, "created_at": "2026-12-31T17:57:29Z", "merged_at": null, "number": 200872, "repo": "home-assistant/core", "title": "Add turn_on and turn_off feature flags to fujitsu_infrared climate"}
-{"author": "elmurato", "closed_at": null, "created_at": "2026-12-31T18:07:52Z", "merged_at": null, "number": 200873, "repo": "home-assistant/core", "title": "Bump mcstatus to 15.0.2"}
-{"author": "timlaing", "closed_at": null, "created_at": "2026-12-31T18:53:05Z", "merged_at": null, "number": 200874, "repo": "home-assistant/core", "title": "Bump pyicloud to 2026.12.7"}
+{"author": "elmurato", "closed_at": "2027-01-01T01:28:38Z", "created_at": "2026-12-31T18:07:52Z", "merged_at": "2027-01-01T01:28:38Z", "number": 200873, "repo": "home-assistant/core", "title": "Bump mcstatus to 15.0.2"}
+{"author": "timlaing", "closed_at": "2027-01-01T01:27:20Z", "created_at": "2026-12-31T18:53:05Z", "merged_at": "2027-01-01T01:27:20Z", "number": 200874, "repo": "home-assistant/core", "title": "Bump pyicloud to 2026.12.7"}
 {"author": "IliaMalkin", "closed_at": null, "created_at": "2026-12-31T19:00:12Z", "merged_at": null, "number": 200875, "repo": "home-assistant/core", "title": "Keep custom title when reconfiguring a LiteLLM subentry"}
 {"author": "CoMPaTech", "closed_at": null, "created_at": "2026-12-31T19:07:41Z", "merged_at": null, "number": 200876, "repo": "home-assistant/core", "title": "Bump aioproxmox to 0.4.0"}
 {"author": "mjcumming", "closed_at": null, "created_at": "2026-12-31T19:10:04Z", "merged_at": null, "number": 200877, "repo": "home-assistant/core", "title": "Add microwave entities to the Whirlpool integration"}
 {"author": "lboue", "closed_at": null, "created_at": "2026-12-31T19:56:46Z", "merged_at": null, "number": 200878, "repo": "home-assistant/core", "title": "Add current area sensor to Matter vacuums"}
+{"author": "lboue", "closed_at": null, "created_at": "2026-12-31T20:20:26Z", "merged_at": null, "number": 200879, "repo": "home-assistant/core", "title": "Give the Matter battery charge level binary sensor its own name"}
+{"author": "Solmath", "closed_at": null, "created_at": "2026-12-31T21:31:44Z", "merged_at": null, "number": 200881, "repo": "home-assistant/core", "title": "Bump aiostreammagic to 2.14.0"}
+{"author": "cdnninja", "closed_at": null, "created_at": "2026-12-31T21:33:06Z", "merged_at": null, "number": 200882, "repo": "home-assistant/core", "title": "Bump here-routing to 1.2.1 and here-transit to 1.2.2"}
+{"author": "vwidor", "closed_at": null, "created_at": "2026-12-31T22:45:59Z", "merged_at": null, "number": 200884, "repo": "home-assistant/core", "title": "Fix FYTA updates failing after adding a plant without a sensor"}
+{"author": "mideyy7", "closed_at": null, "created_at": "2026-12-31T22:54:12Z", "merged_at": null, "number": 200885, "repo": "home-assistant/core", "title": "Do not count requests without credentials towards the IP ban"}

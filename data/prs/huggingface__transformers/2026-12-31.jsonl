@@ -6,3 +6,4 @@
 {"author": "SunMarc", "closed_at": null, "created_at": "2026-12-31T16:19:57Z", "merged_at": null, "number": 52528, "repo": "huggingface/transformers", "title": "Fix loss scaling for encoder-decoder models with gradient accumulation"}
 {"author": "SunMarc", "closed_at": null, "created_at": "2026-12-31T16:53:55Z", "merged_at": null, "number": 52530, "repo": "huggingface/transformers", "title": "Fix loss scaling for masked language models with gradient accumulation"}
 {"author": "ilyas-mallah", "closed_at": null, "created_at": "2026-12-31T17:27:06Z", "merged_at": null, "number": 52531, "repo": "huggingface/transformers", "title": "Speed up Llama and Gemma 4 tokenizer loading by deferring unused imports"}
+{"author": "stas00", "closed_at": null, "created_at": "2026-12-31T21:15:23Z", "merged_at": null, "number": 52532, "repo": "huggingface/transformers", "title": "Fix execute_subprocess_async on Python 3.14 and make its timeout work"}

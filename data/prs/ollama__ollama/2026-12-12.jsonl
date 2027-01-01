@@ -24,7 +24,7 @@
 {"author": "iaintsurya", "closed_at": null, "created_at": "2026-12-12T19:07:21Z", "merged_at": null, "number": 20427, "repo": "ollama/ollama", "title": "fix(discover): keep GPU index for zero-memory pseudo-devices"}
 {"author": "iaintsurya", "closed_at": null, "created_at": "2026-12-12T19:17:28Z", "merged_at": null, "number": 20428, "repo": "ollama/ollama", "title": "fix(llm): preserve split llama-server log lines"}
 {"author": "sancijun", "closed_at": null, "created_at": "2026-12-12T19:22:33Z", "merged_at": null, "number": 20429, "repo": "ollama/ollama", "title": "README: add RenamerX to productivity integrations"}
-{"author": "hyofeng", "closed_at": null, "created_at": "2026-12-12T19:45:54Z", "merged_at": null, "number": 20430, "repo": "ollama/ollama", "title": "api: preserve numeric precision in tool schema fields"}
+{"author": "hyofeng", "closed_at": "2026-12-31T23:06:28Z", "created_at": "2026-12-12T19:45:54Z", "merged_at": null, "number": 20430, "repo": "ollama/ollama", "title": "api: preserve numeric precision in tool schema fields"}
 {"author": "stickno", "closed_at": null, "created_at": "2026-12-12T20:15:59Z", "merged_at": null, "number": 20432, "repo": "ollama/ollama", "title": "docs(readme): add shell syntax highlighting and fix punctuation spacing"}
 {"author": "medvedevden1s", "closed_at": null, "created_at": "2026-12-12T20:35:09Z", "merged_at": null, "number": 20433, "repo": "ollama/ollama", "title": "docs: add Whisper by Remskill to Productivity & Apps"}
 {"author": "furkanerday", "closed_at": null, "created_at": "2026-12-12T21:44:59Z", "merged_at": null, "number": 20434, "repo": "ollama/ollama", "title": "README: add LogBrew to Observability & Monitoring"}
