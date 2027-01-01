@@ -1,11 +1,12 @@
 [project]
 name = "software-futures"
-version = "0.2.0"
+version = "0.2.1"
 description = "software-futures — forecast whether real open-source pull requests get merged; the future is the label (single-turn, Brier reward)."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
-dependencies = ["verifiers>=0.5.1"]
+# renderers 0.5.0 (31 Dec 2026) dropped a name that verifiers 0.5.1 and 0.5.2 still import.
+dependencies = ["verifiers>=0.5.1", "renderers>=0.4,<0.5"]
 
 [build-system]
 requires = ["hatchling"]

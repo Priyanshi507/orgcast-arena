@@ -43,6 +43,7 @@ The taskset ships a plain chat harness with no tools, and it is the default. Use
 
 ## Changes
 
+- 0.2.1: pins `renderers` below 0.5. Its 0.5.0 release on 31 December 2026 removed a name that `verifiers` 0.5.1 and 0.5.2 import, so installing the environment failed. Tasks and data are the same as 0.2.0.
 - 0.2.0: training questions answered inside the test period are left out; Node.js pull requests landed outside GitHub's merge button count as merged. The test split's questions are unchanged.
 
 ## Model results
