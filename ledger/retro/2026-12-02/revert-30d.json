@@ -1,0 +1,209 @@
+{
+ "complete": false,
+ "results": {
+  "21stware/bowel#392": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "COG-GTM/aws-mainframe-modernization-carddemo#282": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DevOops-Team/Monitoring#376": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "IndrikBoreale/bookforge#52": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Jebel-Quant/rhiza-task#241": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LeonYoah/stx#230": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "LivTech-Alora/stargatesdd#21": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/rubric-desktop#279": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/rubric-desktop#280": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/rubric-desktop#283": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Personed/Praxis#758": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "RuoHan-Chen/payments#36": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Studio-Terza/meta-dev#766": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "a-hagi613/overture-desktop#64": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "adames/professor-devin#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "adames/professor-devin#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arii/boomtick#1551": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arpitpatel25/ReadAnyDoc#83": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arugula-salad/arugula#3207": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "avinashgaurav/manti#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#447": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#449": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#450": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "boxp/arch#15991": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bpcall-proton/ProCont#292": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "claudiopi/thermi#82": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "decocms/chat-ios#24": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "dgenerationx321/kdsah-hq#31": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "glayned/investrolog#87": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "himanshu748/patchwork-daily#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hmsket/kif-damari#308": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hugofaria25500/LeadsFinder#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "immazhark/amaana-platform#1294": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jsonresume/mcp#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kodmial/continuum#504": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "malisanjay475/jms_enterprise#2324": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mocruha/clothesline-weather-watch#36": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mocruha/coffee-monitor-live#30": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mocruha/kanban-tui#21": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mocruha/kanban-tui#22": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mqucifer/print-shop#454": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1599": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mythiipanda/dime#1605": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "openza/tasks#178": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "people-post/pp-cpp-amp#58": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "romeososa13-beep/RCM-SAP-CUOP#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "romeososa13-beep/RCM-SAP-CUOP#3": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "sageox/ox#2112": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "shadehq-dev/shade-site#42": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xiongnemo/anima#83": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "xiongnemo/anima#84": {
+   "reverted": false,
+   "reverted_at": null
+  }
+ }
+}

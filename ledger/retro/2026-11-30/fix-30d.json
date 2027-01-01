@@ -1219,6 +1219,17 @@
    "lines_tracked": 77,
    "revised": false
   },
+  "kserve/kserve#6725": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 5,
+   "revised": false
+  },
   "kunalsharma-ai/MADP#112": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -1460,6 +1471,10 @@
    "fixed_at": null,
    "lines_tracked": 12,
    "revised": true
+  },
+  "opentoolsorg/shiba#454": {
+   "error": "gone",
+   "fixed": null
   },
   "oterrasan/ovalorcapital#990": {
    "commits_checked": 13,

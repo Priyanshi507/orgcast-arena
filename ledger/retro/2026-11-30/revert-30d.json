@@ -445,6 +445,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "kserve/kserve#6725": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "kunalsharma-ai/MADP#112": {
    "reverted": false,
    "reverted_at": null
