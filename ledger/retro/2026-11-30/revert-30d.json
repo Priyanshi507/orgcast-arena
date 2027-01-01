@@ -297,6 +297,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "comet-ml/opik#9885": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "corten-run/corten#2482": {
    "reverted": false,
    "reverted_at": null
@@ -574,6 +578,10 @@
    "reverted_at": null
   },
   "rwrife/mumblefix#19": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "rwrife/mumblefix#20": {
    "reverted": false,
    "reverted_at": null
   },

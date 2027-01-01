@@ -12,6 +12,39 @@
    "lines_tracked": 24,
    "revised": false
   },
+  "Andhiki/g-13#254": {
+   "commits_checked": 7,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 2,
+   "revised": false
+  },
+  "CF-LLC/SpocksShop#93": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1803,
+   "revised": false
+  },
+  "CGandGameEngineLearner/goldbach-proofs#7473": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 23,
+   "revised": false
+  },
   "COG-GTM/aws-mainframe-modernization-carddemo#282": {
    "commits_checked": 0,
    "fix_lines_matched": null,
@@ -22,6 +55,61 @@
    "fixed_at": null,
    "lines_tracked": 36,
    "revised": false
+  },
+  "COG-GTM/aws-mainframe-modernization-carddemo#289": {
+   "commits_checked": 7,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 2251,
+   "revised": false
+  },
+  "CarpDeus/OccupancyTracker#28": {
+   "commits_checked": 11,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 91,
+   "revised": true
+  },
+  "Damien829/aipaygen#45": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 139,
+   "revised": true
+  },
+  "DealMachine/dealmachine-cli#86": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 0,
+   "revised": false
+  },
+  "Desenvolvimento-Web-III/Clinica_TaisRomagnoli#96": {
+   "commits_checked": 8,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 55,
+   "revised": true
   },
   "DevOops-Team/Monitoring#376": {
    "commits_checked": 4,
@@ -34,6 +122,61 @@
    "lines_tracked": 2,
    "revised": false
   },
+  "Drakosfire/DungeonMindBuddy#5532": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 13,
+   "revised": false
+  },
+  "DubbingBase/DubbingBase#505": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 241,
+   "revised": true
+  },
+  "FadedMods/faded-mod-installer-cloud#211": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 22,
+   "revised": false
+  },
+  "FelixJI/vibeocr-next#380": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 2290,
+   "revised": true
+  },
+  "Ian684/software-evolution-lab#2": {
+   "commits_checked": 7,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1036,
+   "revised": true
+  },
   "IndrikBoreale/bookforge#52": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -45,6 +188,14 @@
    "lines_tracked": 434,
    "revised": false
   },
+  "Jake-Robins-Studios/provenencia#1102": {
+   "error": "gone",
+   "fixed": null
+  },
+  "Jcabr3ra1/Avisens-Project#402": {
+   "error": "gone",
+   "fixed": null
+  },
   "Jebel-Quant/rhiza-task#241": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -54,6 +205,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 39,
+   "revised": true
+  },
+  "Kiirraaaa/Tel-souh#57": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 220,
    "revised": true
   },
   "LeonYoah/stx#230": {
@@ -76,6 +238,61 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 77,
+   "revised": true
+  },
+  "MEMELAND-ERC/MEMELAND-ERC.github.io#94": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 0,
+   "revised": false
+  },
+  "NickRabit/stremio-offline#955": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 6166,
+   "revised": false
+  },
+  "Nyaapet/tsz-rust#523": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 126,
+   "revised": false
+  },
+  "ORT1N/legal-case#15": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 419,
+   "revised": false
+  },
+  "PalmettoAI/palmetto-forms#1": {
+   "commits_checked": 3,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 11,
    "revised": true
   },
   "Perchemop/rubric-desktop#279": {
@@ -122,6 +339,17 @@
    "lines_tracked": 24,
    "revised": true
   },
+  "PlayerBC/elio-website#26": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 329,
+   "revised": false
+  },
   "RuoHan-Chen/payments#36": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -132,6 +360,61 @@
    "fixed_at": null,
    "lines_tracked": 604,
    "revised": false
+  },
+  "RushRoomValcyra/rushroom-compliance-portal#26": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 600,
+   "revised": false
+  },
+  "RyanEiri/vhs-gui#40": {
+   "commits_checked": 5,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 8,
+   "revised": true
+  },
+  "SHM-white/xtyf-manager#99": {
+   "commits_checked": 7,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 12,
+   "revised": false
+  },
+  "ShubhamShank9484/Coding-with-Shankking94#1": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 20,
+   "revised": false
+  },
+  "Spitfire09/AmphiroB1#2": {
+   "commits_checked": 8,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 135,
+   "revised": true
   },
   "Studio-Terza/meta-dev#766": {
    "commits_checked": 15,
@@ -144,6 +427,50 @@
    "lines_tracked": 173,
    "revised": true
   },
+  "TheBoardofProjectStewardship/-The-Board-of-Project-Stewardship#290": {
+   "commits_checked": 9,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 8,
+   "revised": false
+  },
+  "Waker12/concord-fleet#23": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 144,
+   "revised": false
+  },
+  "WillHirsch/yizkr#1027": {
+   "commits_checked": 6,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 704,
+   "revised": true
+  },
+  "Zwaliebaba/Outpost.Frontier#409": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 5,
+   "revised": false
+  },
   "a-hagi613/overture-desktop#64": {
    "commits_checked": 13,
    "fix_lines_matched": null,
@@ -153,6 +480,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 581,
+   "revised": true
+  },
+  "aagam6/vardhman-creative-studio#85": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 5,
    "revised": true
   },
   "adames/professor-devin#2": {
@@ -176,6 +514,94 @@
    "fixed_at": null,
    "lines_tracked": 259,
    "revised": true
+  },
+  "aditano/tesla-m3y-ui#20": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 155,
+   "revised": true
+  },
+  "afriassa-jpg/socialtam#5": {
+   "commits_checked": 5,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 558,
+   "revised": true
+  },
+  "agentydragon/ducktape#21561": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 3,
+   "revised": true
+  },
+  "ancompstuff/MyTradeReview#10": {
+   "commits_checked": 7,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 16,
+   "revised": true
+  },
+  "ancompstuff/MyTradeReview#11": {
+   "commits_checked": 6,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 76,
+   "revised": true
+  },
+  "ancompstuff/MyTradeReview#9": {
+   "commits_checked": 8,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 47,
+   "revised": true
+  },
+  "andresgmg/World-GeoJSON#42": {
+   "commits_checked": 11,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 357,
+   "revised": false
+  },
+  "anon569/LibreCreatures#12": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 232,
+   "revised": false
   },
   "arii/boomtick#1551": {
    "commits_checked": 3,
@@ -254,6 +680,39 @@
    "lines_tracked": 18,
    "revised": false
   },
+  "barriecooper/computational-representation-theory#93": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 92,
+   "revised": true
+  },
+  "bordenet/bordenet#14": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 4,
+   "revised": false
+  },
+  "bordenet/superpowers-plus#1445": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 78,
+   "revised": false
+  },
   "boxp/arch#15991": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -276,6 +735,39 @@
    "lines_tracked": 112,
    "revised": false
   },
+  "byh-playground/rally-frontier#496": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 943,
+   "revised": true
+  },
+  "chalkbadger/stay-safe#357": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 57,
+   "revised": false
+  },
+  "chazz8990/work-order-checklist#66": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 54,
+   "revised": false
+  },
   "claudiopi/thermi#82": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -286,6 +778,61 @@
    "fixed_at": null,
    "lines_tracked": 171,
    "revised": true
+  },
+  "collection-of-things/cadence#57": {
+   "commits_checked": 6,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 264,
+   "revised": false
+  },
+  "commoncurriculum/ch#15": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 293,
+   "revised": true
+  },
+  "davins56/Anima-Protocol#807": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 35,
+   "revised": false
+  },
+  "davins56/Anima-Protocol#808": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 4,
+   "revised": false
+  },
+  "davins56/Anima-Protocol#810": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 0,
+   "revised": false
   },
   "decocms/chat-ios#24": {
    "commits_checked": 15,
@@ -309,6 +856,83 @@
    "lines_tracked": 680,
    "revised": true
   },
+  "dimasmars7-alt/tarusov-planner#13": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 10,
+   "revised": false
+  },
+  "djensenius/dotfiles#531": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1362,
+   "revised": true
+  },
+  "e2b-dev/E2B#2204": {
+   "commits_checked": 5,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 35,
+   "revised": true
+  },
+  "edredcook/globalwastetrade#132": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 35,
+   "revised": true
+  },
+  "faizbenbenyapol/web-dayflow#21": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1090,
+   "revised": false
+  },
+  "fuCking-Life/fuCking-Life.github.io#60": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 31,
+   "revised": false
+  },
+  "gantaki/SMASH#54": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 82,
+   "revised": false
+  },
   "glayned/investrolog#87": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -318,6 +942,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 128,
+   "revised": false
+  },
+  "hczhu/stock-research#807": {
+   "commits_checked": 5,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1,
    "revised": false
   },
   "himanshu748/patchwork-daily#12": {
@@ -342,6 +977,39 @@
    "lines_tracked": 108,
    "revised": true
   },
+  "hmsket/kif-damari#313": {
+   "commits_checked": 6,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 56,
+   "revised": true
+  },
+  "hmsket/kif-damari#314": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 61,
+   "revised": true
+  },
+  "holt230/misty-rain-video#34": {
+   "commits_checked": 9,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 110,
+   "revised": false
+  },
   "hugofaria25500/LeadsFinder#3": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -352,6 +1020,10 @@
    "fixed_at": null,
    "lines_tracked": 239,
    "revised": true
+  },
+  "hyperlattice/hyperlattice#32": {
+   "error": "gone",
+   "fixed": null
   },
   "immazhark/amaana-platform#1294": {
    "commits_checked": 0,
@@ -364,6 +1036,28 @@
    "lines_tracked": 6,
    "revised": false
   },
+  "integrarobot/whyhumanoid#449": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 35,
+   "revised": false
+  },
+  "jfabros93/maison-calla-theme#25": {
+   "commits_checked": 2,
+   "fix_lines_matched": 14,
+   "fix_names_pr": false,
+   "fix_sha": "d995d7794ced5b6b5e864bb365b4413fd05935e3",
+   "fix_title": "Cart drawer single checkout + downtime chip fixes (#26)",
+   "fixed": true,
+   "fixed_at": "2026-12-02T19:04:57Z",
+   "lines_tracked": 208,
+   "revised": true
+  },
   "jsonresume/mcp#9": {
    "commits_checked": 0,
    "fix_lines_matched": null,
@@ -374,6 +1068,50 @@
    "fixed_at": null,
    "lines_tracked": 12,
    "revised": false
+  },
+  "kevinmcaleer/Snakie#1546": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1534,
+   "revised": true
+  },
+  "kfind-project/kfind#1380": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 588,
+   "revised": false
+  },
+  "kiff/tafs#2605": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 9,
+   "revised": false
+  },
+  "kimito-link/tsuioku-no-kirameki.com#816": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 193,
+   "revised": true
   },
   "kodmial/continuum#504": {
    "commits_checked": 0,
@@ -395,6 +1133,72 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 52,
+   "revised": false
+  },
+  "mattiasmiranda11-coder/simulador-biot-savart#6": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 2278,
+   "revised": false
+  },
+  "maycorolbuche/mdawiki#146": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 119,
+   "revised": true
+  },
+  "mcagriaksoy/Serial-Communication-GUI-Program#17": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 12,
+   "revised": true
+  },
+  "mdmanurung/ViralScan-reproducibility#53": {
+   "commits_checked": 11,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 87,
+   "revised": false
+  },
+  "mellor-sports-club/mellor-umbrella-site#5": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 16,
+   "revised": false
+  },
+  "microsoft/jericho#94": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1,
    "revised": false
   },
   "mocruha/clothesline-weather-watch#36": {
@@ -441,6 +1245,17 @@
    "lines_tracked": 108,
    "revised": false
   },
+  "mocruha/kanban-tui#26": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 573,
+   "revised": false
+  },
   "mqucifer/print-shop#454": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -451,6 +1266,17 @@
    "fixed_at": null,
    "lines_tracked": 124,
    "revised": false
+  },
+  "munkyboi/getprio#569": {
+   "commits_checked": 5,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 197,
+   "revised": true
   },
   "mythiipanda/dime#1599": {
    "commits_checked": 15,
@@ -474,6 +1300,17 @@
    "lines_tracked": 91,
    "revised": true
   },
+  "oecher-meeples/portal#951": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 3501,
+   "revised": false
+  },
   "openza/tasks#178": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -494,6 +1331,105 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 22,
+   "revised": true
+  },
+  "programmablehq/PROGRAMMABLE#1475": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 2,
+   "revised": false
+  },
+  "qaml-ai/run#1393": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 235,
+   "revised": false
+  },
+  "qaml-ai/run#1394": {
+   "commits_checked": 10,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 17,
+   "revised": false
+  },
+  "quemao18/moto-sag#30": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 115,
+   "revised": false
+  },
+  "rmccann-hub/cyanrip#157": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1261,
+   "revised": false
+  },
+  "rockystudios/HBU2#290": {
+   "commits_checked": 5,
+   "fix_lines_matched": 2,
+   "fix_names_pr": false,
+   "fix_sha": "eedd1a14fd6ebcfa38f55f37974bc5c624a6eb89",
+   "fix_title": "Bitplanes 2: fix tanks never firing due to fractional fire timer (#293)",
+   "fixed": true,
+   "fixed_at": "2026-12-02T14:44:05Z",
+   "lines_tracked": 103,
+   "revised": true
+  },
+  "rockystudios/HBU2#291": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 27,
+   "revised": true
+  },
+  "rockystudios/HBU2#292": {
+   "commits_checked": 3,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 31,
+   "revised": true
+  },
+  "rolker/agent_workspace#642": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1697,
    "revised": true
   },
   "romeososa13-beep/RCM-SAP-CUOP#2": {
@@ -518,6 +1454,39 @@
    "lines_tracked": 39,
    "revised": false
   },
+  "sabinMas/tandem-relay#10": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 22,
+   "revised": false
+  },
+  "sabinMas/tandem-relay#7": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 103,
+   "revised": false
+  },
+  "sabinMas/tandem-relay#9": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 131,
+   "revised": true
+  },
   "sageox/ox#2112": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -538,6 +1507,120 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 32,
+   "revised": false
+  },
+  "shalini47ch/DesignHub#4": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 326,
+   "revised": false
+  },
+  "skytuhua-org/Gen-V1#3193": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 843,
+   "revised": true
+  },
+  "someonee12345678-hue/Opencode-#10": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 357,
+   "revised": false
+  },
+  "someonee12345678-hue/Opencode-#13": {
+   "commits_checked": 1,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 610,
+   "revised": false
+  },
+  "someonee12345678-hue/Opencode-#18": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 88,
+   "revised": false
+  },
+  "someonee12345678-hue/Opencode-#8": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 765,
+   "revised": true
+  },
+  "someonee12345678-hue/Opencode-#9": {
+   "commits_checked": 2,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 618,
+   "revised": true
+  },
+  "tinodo/meternaut#119": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 89,
+   "revised": false
+  },
+  "tranhuunguyenhuy-hue/dongphugia-web#637": {
+   "error": "gone",
+   "fixed": null
+  },
+  "vznjs/vx#5977": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 30,
+   "revised": false
+  },
+  "wallago/nix-config#89": {
+   "commits_checked": 0,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 23,
    "revised": false
   },
   "xiongnemo/anima#83": {
@@ -561,6 +1644,14 @@
    "fixed_at": null,
    "lines_tracked": 535,
    "revised": true
+  },
+  "yesidbadillo820-ship-it/motor-glosas-hus#1384": {
+   "error": "gone",
+   "fixed": null
+  },
+  "yesidbadillo820-ship-it/motor-glosas-hus#1392": {
+   "error": "gone",
+   "fixed": null
   },
   "yibinzhenna/murim-idle-roblox#61": {
    "commits_checked": 15,

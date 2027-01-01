@@ -727,6 +727,17 @@
    "lines_tracked": 525,
    "revised": true
   },
+  "brolydas/brolydas-portfolio#12": {
+   "commits_checked": 4,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 1643,
+   "revised": true
+  },
   "buster14a/buster#3854": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -748,6 +759,28 @@
    "fixed_at": null,
    "lines_tracked": 3,
    "revised": false
+  },
+  "caiotheodoro/assay#2": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 4200,
+   "revised": true
+  },
+  "caiotheodoro/cyclegraph#7": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 4609,
+   "revised": true
   },
   "canonnam/competitors#65": {
    "commits_checked": 15,
@@ -1297,6 +1330,17 @@
    "lines_tracked": 198,
    "revised": false
   },
+  "regianeftrindade-hash/recruta-industria-web#104": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 347,
+   "revised": true
+  },
   "rish106-hub/CoverSaath#373": {
    "commits_checked": 15,
    "fix_lines_matched": null,
@@ -1530,6 +1574,17 @@
    "fixed": false,
    "fixed_at": null,
    "lines_tracked": 2,
+   "revised": false
+  },
+  "x2db736ac85h/Finuance#158": {
+   "commits_checked": 15,
+   "fix_lines_matched": null,
+   "fix_names_pr": null,
+   "fix_sha": null,
+   "fix_title": null,
+   "fixed": false,
+   "fixed_at": null,
+   "lines_tracked": 109,
    "revised": false
   },
   "yesidbadillo820-ship-it/motor-glosas-hus#1355": {
