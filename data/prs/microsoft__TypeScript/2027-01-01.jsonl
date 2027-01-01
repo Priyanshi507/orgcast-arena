@@ -3,3 +3,5 @@
 {"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-01T06:03:05Z", "merged_at": null, "number": 66145, "repo": "microsoft/TypeScript", "title": "fix(checker): emit quoted enum members as property accesses in computed names"}
 {"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-01T06:09:30Z", "merged_at": null, "number": 66146, "repo": "microsoft/TypeScript", "title": "fix(ast): don't panic on a symbol name that is a single quote"}
 {"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-01T06:13:47Z", "merged_at": null, "number": 66147, "repo": "microsoft/TypeScript", "title": "fix(autoimport): don't panic when completions are requested for an unprepared file"}
+{"author": "mrfentmen", "closed_at": null, "created_at": "2027-01-01T11:09:34Z", "merged_at": null, "number": 66150, "repo": "microsoft/TypeScript", "title": "Preserve NUL in non-file URI bases when decoding dynamic path segments"}
+{"author": "mrfentmen", "closed_at": null, "created_at": "2027-01-01T11:27:13Z", "merged_at": null, "number": 66151, "repo": "microsoft/TypeScript", "title": "Generate a valid identifier for URL module specifiers"}

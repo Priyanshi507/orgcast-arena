@@ -21,8 +21,8 @@
 {"author": "RealThanhNguyxn", "closed_at": null, "created_at": "2026-12-12T16:31:43Z", "merged_at": null, "number": 20421, "repo": "ollama/ollama", "title": "cmd: match running model prefixes case-insensitively"}
 {"author": "RealThanhNguyxn", "closed_at": null, "created_at": "2026-12-12T16:31:56Z", "merged_at": null, "number": 20422, "repo": "ollama/ollama", "title": "cmd: reject negative embedding dimensions"}
 {"author": "xixi-box", "closed_at": null, "created_at": "2026-12-12T17:55:12Z", "merged_at": null, "number": 20426, "repo": "ollama/ollama", "title": "mlxrunner: judge sampled DFlash2 draft cuts on untempered confidence"}
-{"author": "iaintsurya", "closed_at": null, "created_at": "2026-12-12T19:07:21Z", "merged_at": null, "number": 20427, "repo": "ollama/ollama", "title": "fix(discover): keep GPU index for zero-memory pseudo-devices"}
-{"author": "iaintsurya", "closed_at": null, "created_at": "2026-12-12T19:17:28Z", "merged_at": null, "number": 20428, "repo": "ollama/ollama", "title": "fix(llm): preserve split llama-server log lines"}
+{"author": "iaintsurya", "closed_at": "2027-01-01T09:08:20Z", "created_at": "2026-12-12T19:07:21Z", "merged_at": null, "number": 20427, "repo": "ollama/ollama", "title": "fix(discover): keep GPU index for zero-memory pseudo-devices"}
+{"author": "iaintsurya", "closed_at": "2027-01-01T09:08:16Z", "created_at": "2026-12-12T19:17:28Z", "merged_at": null, "number": 20428, "repo": "ollama/ollama", "title": "fix(llm): preserve split llama-server log lines"}
 {"author": "sancijun", "closed_at": null, "created_at": "2026-12-12T19:22:33Z", "merged_at": null, "number": 20429, "repo": "ollama/ollama", "title": "README: add RenamerX to productivity integrations"}
 {"author": "hyofeng", "closed_at": "2026-12-31T23:06:28Z", "created_at": "2026-12-12T19:45:54Z", "merged_at": null, "number": 20430, "repo": "ollama/ollama", "title": "api: preserve numeric precision in tool schema fields"}
 {"author": "stickno", "closed_at": null, "created_at": "2026-12-12T20:15:59Z", "merged_at": null, "number": 20432, "repo": "ollama/ollama", "title": "docs(readme): add shell syntax highlighting and fix punctuation spacing"}

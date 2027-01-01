@@ -22,7 +22,7 @@
 {"author": "itsfuad", "closed_at": "2027-01-01T00:59:42Z", "created_at": "2026-12-31T14:24:04Z", "merged_at": "2027-01-01T00:59:42Z", "number": 168434, "repo": "rust-lang/rust", "title": "Fix macro generic suggestion"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-31T17:52:07Z", "created_at": "2026-12-31T14:44:57Z", "merged_at": "2026-12-31T17:52:07Z", "number": 168435, "repo": "rust-lang/rust", "title": "Rollup of 4 pull requests"}
 {"author": "itsfuad", "closed_at": null, "created_at": "2026-12-31T15:37:29Z", "merged_at": null, "number": 168436, "repo": "rust-lang/rust", "title": "Add regression test for shadowed trait import suggestion"}
-{"author": "ChrisDenton", "closed_at": null, "created_at": "2026-12-31T16:47:46Z", "merged_at": null, "number": 168438, "repo": "rust-lang/rust", "title": "Windows: quote Unicode chars in bat arguments"}
+{"author": "ChrisDenton", "closed_at": "2027-01-01T17:03:02Z", "created_at": "2026-12-31T16:47:46Z", "merged_at": "2027-01-01T17:03:02Z", "number": 168438, "repo": "rust-lang/rust", "title": "Windows: quote Unicode chars in bat arguments"}
 {"author": "JonathanBrouwer", "closed_at": "2026-12-31T21:29:22Z", "created_at": "2026-12-31T17:09:22Z", "merged_at": "2026-12-31T21:29:22Z", "number": 168439, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "JonathanBrouwer", "closed_at": "2027-01-01T00:59:43Z", "created_at": "2026-12-31T19:56:45Z", "merged_at": "2027-01-01T00:59:43Z", "number": 168444, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
 {"author": "euclio", "closed_at": null, "created_at": "2026-12-31T19:57:05Z", "merged_at": null, "number": 168445, "repo": "rust-lang/rust", "title": "exclude defaults on synthesized negative trait impls"}

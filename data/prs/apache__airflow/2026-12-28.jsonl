@@ -19,7 +19,7 @@
 {"author": "anya-xcode", "closed_at": null, "created_at": "2026-12-28T07:02:12Z", "merged_at": null, "number": 80012, "repo": "apache/airflow", "title": "Close failed connection attempts in SSHHook"}
 {"author": "dcaayushd", "closed_at": null, "created_at": "2026-12-28T07:18:00Z", "merged_at": null, "number": 80013, "repo": "apache/airflow", "title": "Validate TaskFlow LLM prompts after Jinja rendering"}
 {"author": "dcaayushd", "closed_at": null, "created_at": "2026-12-28T07:24:57Z", "merged_at": null, "number": 80014, "repo": "apache/airflow", "title": "Strip markdown fences from reviewer-edited SQL on approval"}
-{"author": "jason810496", "closed_at": null, "created_at": "2026-12-28T07:32:13Z", "merged_at": null, "number": 80015, "repo": "apache/airflow", "title": "Check setup and teardown tasks of Lang SDK Dags in the Dag processor"}
+{"author": "jason810496", "closed_at": "2027-01-01T09:44:57Z", "created_at": "2026-12-28T07:32:13Z", "merged_at": "2027-01-01T09:44:56Z", "number": 80015, "repo": "apache/airflow", "title": "Check setup and teardown tasks of Lang SDK Dags in the Dag processor"}
 {"author": "PawanSikawat", "closed_at": null, "created_at": "2026-12-28T07:35:51Z", "merged_at": null, "number": 80016, "repo": "apache/airflow", "title": "Check retry policies on more kinds of Lang SDK tasks"}
 {"author": "Jisukumarmishra", "closed_at": null, "created_at": "2026-12-28T07:44:44Z", "merged_at": null, "number": 80017, "repo": "apache/airflow", "title": "Defer task log formatting until copy or download"}
 {"author": "Keerthi-k6", "closed_at": null, "created_at": "2026-12-28T07:56:09Z", "merged_at": null, "number": 80020, "repo": "apache/airflow", "title": "Fix SnowflakeHook silently rolling back writes when AUTOCOMMIT is off"}

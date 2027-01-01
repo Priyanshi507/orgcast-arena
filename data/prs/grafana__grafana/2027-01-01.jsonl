@@ -1,1 +1,6 @@
 {"author": "nakanoh", "closed_at": null, "created_at": "2027-01-01T01:38:44Z", "merged_at": null, "number": 141458, "repo": "grafana/grafana", "title": "util: fix GetRandomString infinite loop for 256-byte alphabet"}
+{"author": "LeonxLJX", "closed_at": null, "created_at": "2027-01-01T15:01:57Z", "merged_at": null, "number": 141461, "repo": "grafana/grafana", "title": "fix: harden Zip Slip path traversal protection in plugin extraction (re-submission of #137893)"}
+{"author": "RealAdhi", "closed_at": null, "created_at": "2027-01-01T16:00:48Z", "merged_at": null, "number": 141463, "repo": "grafana/grafana", "title": "Transformations: Fix Transpose crash when a query returns no rows"}
+{"author": "mia03ther", "closed_at": null, "created_at": "2027-01-01T16:12:42Z", "merged_at": null, "number": 141464, "repo": "grafana/grafana", "title": "Transformations: Honour the Histogram bucket count option"}
+{"author": "kyupark", "closed_at": null, "created_at": "2027-01-01T16:15:40Z", "merged_at": null, "number": 141465, "repo": "grafana/grafana", "title": "Alerting: offer Loki data sources when importing rules from a Prometheus YAML file"}
+{"author": "jabercrombia", "closed_at": null, "created_at": "2027-01-01T17:18:06Z", "merged_at": null, "number": 141466, "repo": "grafana/grafana", "title": "Table: Improve target size of header controls and stacked data links"}
