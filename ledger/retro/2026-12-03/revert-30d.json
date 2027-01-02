@@ -1,0 +1,205 @@
+{
+ "complete": false,
+ "results": {
+  "Agoragentic/agoragentic-integrations#619": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Aries-Serpent/_codex_#5887": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Caismis/rustX#638": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "CrimsonCecil/PixelHoops#311": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "DevTuskers/Vibhaga-QGen-Plugin#124": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Geurtsy/com.geurts.gameforge.audio#13": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Perchemop/cadence#222": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "STS-SEDCO/sedco-sts#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "StructifyAI/crm#123": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "WxboySuper/Graphical-Forecast-Creator#2002": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "Yumekiraboshi/HKIA-Save-Editor#774": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arii/boomtick#1558": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#662": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "arwox-labs/tools#663": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baigojahanzaib/servo#697": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "baum1337ine/ki-pflichtschulung#18": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bolojs/bolo#233": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "buster14a/buster#4086": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "crabbuild/cellar#289": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "csps319/Advent-of-code-2026#1": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "danindiana/malyutka#21": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "diegogarciaroa07-cyber/telegram-tiktok-bot#4": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "edsonphx/brent-47-48-schemes#151": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "garnet-labs/garnet-replay#151": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "getagni/agni#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "github/gh-aw-mcpg#17836": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "hocheunglai-oss/ecosystem-public#65": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "illusion-tech/laneflow#1688": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "jmateusq/trabalho-otimizacao#16": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kuu-lab/swifty-kotlin#16428": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "lzwml/personal-site-frontend#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mubashirwaqar/agent-site#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mwingter/Guia-CCXP2026#10": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mwingter/Guia-CCXP2026#11": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "sambusinessdirectory-ops/edmundeducation.github.io#324": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "skytuhua-org/Gen-V1#3345": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#54": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#56": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#57": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#59": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#61": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "someonee12345678-hue/Opencode-#66": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "sorry211311482-ui/inkleaf#12": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "techmuns/Glow-Central-Research#1635": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tomelet-org/homebrew-tap#7": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "tw93/Mole#2221": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yevhenx33/vliw-benchmark#2": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yum-sy/basketball-dynasty#25": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yuqiuqi/guoapp#6": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "zxGreenxz/whiteboard-ihomecrm#569": {
+   "reverted": false,
+   "reverted_at": null
+  }
+ }
+}

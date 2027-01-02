@@ -9,6 +9,10 @@
    "reverted": false,
    "reverted_at": null
   },
+  "AnkioTomas/moon#188": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "CF-LLC/SpocksShop#93": {
    "reverted": false,
    "reverted_at": null
@@ -22,6 +26,10 @@
    "reverted_at": null
   },
   "COG-GTM/aws-mainframe-modernization-carddemo#289": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "CSC392-CSC492-Building-AI-ML-systems/Skill-Metaskill-An-Evolutionary-Ecosystem-for-Agent-Capabilities#102": {
    "reverted": false,
    "reverted_at": null
   },
@@ -125,7 +133,15 @@
    "reverted": false,
    "reverted_at": null
   },
+  "PipeKnight/drig-race-driver#100": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "PlayerBC/elio-website#26": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "PoweredUpLabs/Central#71": {
    "reverted": false,
    "reverted_at": null
   },
@@ -158,6 +174,10 @@
    "reverted_at": null
   },
   "TheBoardofProjectStewardship/-The-Board-of-Project-Stewardship#290": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "VH-Lab/DID-matlab#582": {
    "reverted": false,
    "reverted_at": null
   },
@@ -253,11 +273,19 @@
    "reverted": false,
    "reverted_at": null
   },
+  "blackviperxiii-ui/GrokHub#2535": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "bordenet/bordenet#14": {
    "reverted": false,
    "reverted_at": null
   },
   "bordenet/superpowers-plus#1445": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "bowerbird-app/RecordingStudio_attachable#98": {
    "reverted": false,
    "reverted_at": null
   },
@@ -290,6 +318,10 @@
    "reverted_at": null
   },
   "commoncurriculum/ch#15": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "cwsjlyl/frontend-oss-tools#1": {
    "reverted": false,
    "reverted_at": null
   },
@@ -341,11 +373,23 @@
    "reverted": false,
    "reverted_at": null
   },
+  "github/gh-aw#83398": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "glayned/investrolog#87": {
    "reverted": false,
    "reverted_at": null
   },
   "hczhu/stock-research#807": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "heavenly-tech/flightvis-client#30": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "heavenly-tech/flightvis-client#31": {
    "reverted": false,
    "reverted_at": null
   },
@@ -390,6 +434,10 @@
    "reverted_at": null
   },
   "jsonresume/mcp#9": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "kclaka/seedkit#41": {
    "reverted": false,
    "reverted_at": null
   },
@@ -449,6 +497,14 @@
    "reverted": false,
    "reverted_at": null
   },
+  "mocruha/coffee-monitor-live#35": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "mocruha/coffee-monitor-live#36": {
+   "reverted": false,
+   "reverted_at": null
+  },
   "mocruha/kanban-tui#21": {
    "reverted": false,
    "reverted_at": null
@@ -502,6 +558,14 @@
    "reverted_at": null
   },
   "quemao18/moto-sag#30": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "reddittitt/boardgame-menu#329": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "riya-amemiya/UMT#1164": {
    "reverted": false,
    "reverted_at": null
   },
@@ -598,6 +662,10 @@
    "reverted_at": null
   },
   "xiongnemo/anima#84": {
+   "reverted": false,
+   "reverted_at": null
+  },
+  "yutio8888/crawl-chn-ai-test#525": {
    "reverted": false,
    "reverted_at": null
   }
