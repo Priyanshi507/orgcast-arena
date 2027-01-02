@@ -1,4 +1,4 @@
-{"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-24T02:20:45Z", "merged_at": null, "number": 312756, "repo": "elastic/kibana", "title": "Update dependency qs to v6.17.2 (main)"}
+{"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-24T02:20:45Z", "merged_at": null, "number": 312756, "repo": "elastic/kibana", "title": "Update polyfills (main)"}
 {"author": "elastic-renovate-prod[bot]", "closed_at": null, "created_at": "2026-12-24T02:35:09Z", "merged_at": null, "number": 312757, "repo": "elastic/kibana", "title": "Update dependency globby to v17 (main)"}
 {"author": "yashmangukiya-png", "closed_at": null, "created_at": "2026-12-24T05:01:37Z", "merged_at": null, "number": 312758, "repo": "elastic/kibana", "title": "[Connectors] Add CAPE Sandbox connector"}
 {"author": "elastic-vault-github-plugin-prod[bot]", "closed_at": "2026-12-24T06:00:29Z", "created_at": "2026-12-24T05:09:40Z", "merged_at": "2026-12-24T06:00:29Z", "number": 312759, "repo": "elastic/kibana", "title": "[Scout] Update test config manifests"}

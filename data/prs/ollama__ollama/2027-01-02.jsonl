@@ -1,0 +1,7 @@
+{"author": "matteocelani", "closed_at": null, "created_at": "2027-01-02T01:07:26Z", "merged_at": null, "number": 21240, "repo": "ollama/ollama", "title": "README: update Quock description in Mobile community integrations"}
+{"author": "mrfentmen", "closed_at": null, "created_at": "2027-01-02T01:16:38Z", "merged_at": null, "number": 21241, "repo": "ollama/ollama", "title": "modelref: preserve bare cloud suffix"}
+{"author": "jmorganca", "closed_at": "2027-01-02T06:26:37Z", "created_at": "2027-01-02T02:44:58Z", "merged_at": "2027-01-02T06:26:37Z", "number": 21242, "repo": "ollama/ollama", "title": "llama.cpp: version bump b13895"}
+{"author": "jmorganca", "closed_at": "2027-01-02T06:26:27Z", "created_at": "2027-01-02T02:51:28Z", "merged_at": "2027-01-02T06:26:27Z", "number": 21243, "repo": "ollama/ollama", "title": "llama/server: remove C++ string delimiters from bundled licenses"}
+{"author": "Zeknes", "closed_at": null, "created_at": "2027-01-02T04:20:13Z", "merged_at": null, "number": 21244, "repo": "ollama/ollama", "title": "llm: avoid copying prompt when checking special token overlap"}
+{"author": "Rosheed124", "closed_at": null, "created_at": "2027-01-02T05:36:40Z", "merged_at": null, "number": 21245, "repo": "ollama/ollama", "title": "docs: run the Windows installer from the current PowerShell directory"}
+{"author": "Neksand", "closed_at": null, "created_at": "2027-01-02T06:41:56Z", "merged_at": null, "number": 21246, "repo": "ollama/ollama", "title": "docs: add TrueHalo to Desktop community integrations"}

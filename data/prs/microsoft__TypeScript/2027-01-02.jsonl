@@ -1,0 +1,4 @@
+{"author": "mrfentmen", "closed_at": null, "created_at": "2027-01-02T01:25:10Z", "merged_at": null, "number": 66157, "repo": "microsoft/TypeScript", "title": "Guard against cyclic package.json imports targets"}
+{"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-02T03:21:04Z", "merged_at": null, "number": 66158, "repo": "microsoft/TypeScript", "title": "fix(checker): don't cache provisional types from in-flight inference"}
+{"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-02T05:59:51Z", "merged_at": null, "number": 66159, "repo": "microsoft/TypeScript", "title": "fix(checker): don't skip instantiation for seemingly-thisless symbols under a this-only mapper"}
+{"author": "Unknown420-alt", "closed_at": null, "created_at": "2027-01-02T06:24:57Z", "merged_at": null, "number": 66160, "repo": "microsoft/TypeScript", "title": "fix(checker): don't cache provisional circularity errors as variable types"}

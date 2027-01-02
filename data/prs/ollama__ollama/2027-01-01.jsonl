@@ -7,7 +7,7 @@
 {"author": "xSnehank", "closed_at": null, "created_at": "2027-01-01T05:11:05Z", "merged_at": null, "number": 21186, "repo": "ollama/ollama", "title": "llm: use f16 when a model can't use OLLAMA_KV_CACHE_TYPE"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T05:33:49Z", "merged_at": null, "number": 21187, "repo": "ollama/ollama", "title": "app/ui: keep trailing CJK punctuation out of bare Markdown links"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T05:38:36Z", "merged_at": null, "number": 21188, "repo": "ollama/ollama", "title": "app/ui: release deleted chat drafts when Undo expires"}
-{"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T05:51:27Z", "merged_at": null, "number": 21189, "repo": "ollama/ollama", "title": "app/ui: keep the latest chat open when requests finish out of order"}
+{"author": "rishabhhgit", "closed_at": "2027-01-01T21:05:12Z", "created_at": "2027-01-01T05:51:27Z", "merged_at": "2027-01-01T21:05:12Z", "number": 21189, "repo": "ollama/ollama", "title": "app/ui: keep the latest chat open when requests finish out of order"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T06:12:09Z", "merged_at": null, "number": 21190, "repo": "ollama/ollama", "title": "app/ui: keep Find responsive in long code blocks"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T06:13:31Z", "merged_at": null, "number": 21191, "repo": "ollama/ollama", "title": "middleware: preserve assistant text before web searches in /v1/messages"}
 {"author": "volkan-creator", "closed_at": null, "created_at": "2027-01-01T06:39:10Z", "merged_at": null, "number": 21192, "repo": "ollama/ollama", "title": "template: detect message references in chained expressions"}
@@ -23,7 +23,7 @@
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:25:06Z", "merged_at": null, "number": 21206, "repo": "ollama/ollama", "title": "parser: avoid copying long Modelfile values at every space and newline"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:26:31Z", "merged_at": null, "number": 21207, "repo": "ollama/ollama", "title": "app/ui: stop the open chat from requesting a removed model"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:26:58Z", "merged_at": null, "number": 21208, "repo": "ollama/ollama", "title": "anthropic: exclude unloaded tools from input token estimates"}
-{"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:33:17Z", "merged_at": null, "number": 21209, "repo": "ollama/ollama", "title": "server: preserve chat logprobs across split thinking tags"}
+{"author": "rishabhhgit", "closed_at": "2027-01-01T21:07:00Z", "created_at": "2027-01-01T11:33:17Z", "merged_at": "2027-01-01T21:07:00Z", "number": 21209, "repo": "ollama/ollama", "title": "server: preserve chat logprobs across split thinking tags"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:33:26Z", "merged_at": null, "number": 21210, "repo": "ollama/ollama", "title": "app/ui: keep text saved with tool calls when reopening chats"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:35:22Z", "merged_at": null, "number": 21211, "repo": "ollama/ollama", "title": "cmd/bench: validate image inputs before writing results"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T11:35:47Z", "merged_at": null, "number": 21212, "repo": "ollama/ollama", "title": "middleware: preserve token counts in streamed web search follow-ups"}
@@ -34,7 +34,7 @@
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T12:26:24Z", "merged_at": null, "number": 21217, "repo": "ollama/ollama", "title": "anthropic: skip request trace formatting when tracing is disabled"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T12:26:30Z", "merged_at": null, "number": 21218, "repo": "ollama/ollama", "title": "server: avoid a second full copy of uploaded audio"}
 {"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T12:26:35Z", "merged_at": null, "number": 21219, "repo": "ollama/ollama", "title": "app/ui: avoid copying the full reply on every streamed chunk"}
-{"author": "rishabhhgit", "closed_at": null, "created_at": "2027-01-01T12:27:12Z", "merged_at": null, "number": 21220, "repo": "ollama/ollama", "title": "cmd: avoid copying streamed agent replies to track tool spacing"}
+{"author": "rishabhhgit", "closed_at": "2027-01-01T21:04:05Z", "created_at": "2027-01-01T12:27:12Z", "merged_at": "2027-01-01T21:04:05Z", "number": 21220, "repo": "ollama/ollama", "title": "cmd: avoid copying streamed agent replies to track tool spacing"}
 {"author": "Shahidkhan-0708", "closed_at": null, "created_at": "2027-01-01T12:48:11Z", "merged_at": null, "number": 21221, "repo": "ollama/ollama", "title": "envconfig: treat the OLLAMA_HOST scheme case-insensitively"}
 {"author": "nickboy", "closed_at": null, "created_at": "2027-01-01T14:32:17Z", "merged_at": null, "number": 21224, "repo": "ollama/ollama", "title": "cmd: accept a plain number of seconds in run --keepalive"}
 {"author": "drenlabs", "closed_at": null, "created_at": "2027-01-01T17:14:51Z", "merged_at": null, "number": 21225, "repo": "ollama/ollama", "title": "README: add DREN to desktop community integrations"}
@@ -43,3 +43,10 @@
 {"author": "doofzoff", "closed_at": null, "created_at": "2027-01-01T19:24:49Z", "merged_at": null, "number": 21229, "repo": "ollama/ollama", "title": "llama/compat: support the thx03 decision architecture"}
 {"author": "ALikesToCode", "closed_at": null, "created_at": "2027-01-01T20:13:24Z", "merged_at": null, "number": 21230, "repo": "ollama/ollama", "title": "server: unblock concurrent pushes when upload preparation fails"}
 {"author": "Joestarsan", "closed_at": null, "created_at": "2027-01-01T20:16:40Z", "merged_at": null, "number": 21231, "repo": "ollama/ollama", "title": "cmd: show ** in math and code, and bold Chinese text, in ollama run -x"}
+{"author": "SDEAvinash", "closed_at": null, "created_at": "2027-01-01T21:06:29Z", "merged_at": null, "number": 21232, "repo": "ollama/ollama", "title": "README.md: add tokencity to observability and monitoring"}
+{"author": "caspianmd", "closed_at": null, "created_at": "2027-01-01T21:16:09Z", "merged_at": null, "number": 21233, "repo": "ollama/ollama", "title": "README: add Caspian to Code Editors & Development"}
+{"author": "Anurag-S1ngh", "closed_at": null, "created_at": "2027-01-01T21:49:37Z", "merged_at": null, "number": 21234, "repo": "ollama/ollama", "title": "docs: add guide for OpenAI-compatible providers"}
+{"author": "Anurag-S1ngh", "closed_at": null, "created_at": "2027-01-01T21:50:12Z", "merged_at": null, "number": 21235, "repo": "ollama/ollama", "title": "docs: add creative content generation tutorial"}
+{"author": "Anurag-S1ngh", "closed_at": null, "created_at": "2027-01-01T23:06:27Z", "merged_at": null, "number": 21236, "repo": "ollama/ollama", "title": "docs(api): explain how to find embedding dimensions"}
+{"author": "Anurag-S1ngh", "closed_at": null, "created_at": "2027-01-01T23:08:02Z", "merged_at": null, "number": 21237, "repo": "ollama/ollama", "title": "docs(modelfile): list accepted FROM sources and file formats"}
+{"author": "z27mohammed", "closed_at": null, "created_at": "2027-01-01T23:13:09Z", "merged_at": null, "number": 21238, "repo": "ollama/ollama", "title": "cmd/tui: do not query the terminal when a command starts"}

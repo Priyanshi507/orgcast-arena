@@ -12,3 +12,5 @@
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2027-01-01T17:30:18Z", "merged_at": null, "number": 69678, "repo": "ray-project/ray", "title": "[RLlib] Give the stateless CartPole APPO GPU test a longer time limit"}
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2027-01-01T17:57:41Z", "merged_at": null, "number": 69679, "repo": "ray-project/ray", "title": "[RLlib] Fix PPO crash and hang with two Learners and agents that act in turns"}
 {"author": "soffer-anyscale", "closed_at": null, "created_at": "2027-01-01T20:06:35Z", "merged_at": null, "number": 69680, "repo": "ray-project/ray", "title": "[Data] Split aggregate.py into a package with one module per API section"}
+{"author": "soffer-anyscale", "closed_at": null, "created_at": "2027-01-01T21:37:43Z", "merged_at": null, "number": 69681, "repo": "ray-project/ray", "title": "[RLlib] Keep the last steps of agents that end without an observation"}
+{"author": "GNITOAHC", "closed_at": null, "created_at": "2027-01-01T21:44:25Z", "merged_at": null, "number": 69682, "repo": "ray-project/ray", "title": "[serve] Keep rolling window buckets on a fixed time grid"}

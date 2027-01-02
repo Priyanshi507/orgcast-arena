@@ -1,4 +1,4 @@
-{"author": "elastic-vault-github-plugin-prod[bot]", "closed_at": null, "created_at": "2027-01-01T05:04:10Z", "merged_at": null, "number": 313494, "repo": "elastic/kibana", "title": "[Scout] Update test config manifests"}
+{"author": "elastic-vault-github-plugin-prod[bot]", "closed_at": "2027-01-02T06:19:45Z", "created_at": "2027-01-01T05:04:10Z", "merged_at": "2027-01-02T06:19:44Z", "number": 313494, "repo": "elastic/kibana", "title": "[Scout] Update test config manifests"}
 {"author": "CoenWarmer", "closed_at": null, "created_at": "2027-01-01T08:50:19Z", "merged_at": null, "number": 313502, "repo": "elastic/kibana", "title": "[Connectors] Record the Dynatrace connector from its public OpenAPI spec"}
 {"author": "CoenWarmer", "closed_at": null, "created_at": "2027-01-01T10:18:51Z", "merged_at": null, "number": 313503, "repo": "elastic/kibana", "title": "[Inference management] Fix useDefaultModelValidation test that expired on 2027-01-01"}
 {"author": "CoenWarmer", "closed_at": null, "created_at": "2027-01-01T10:29:11Z", "merged_at": null, "number": 313504, "repo": "elastic/kibana", "title": "[Connectors] Record Defender for Endpoint from Microsoft Learn's API reference"}
@@ -14,3 +14,4 @@
 {"author": "shahargl", "closed_at": null, "created_at": "2027-01-01T13:26:30Z", "merged_at": null, "number": 313521, "repo": "elastic/kibana", "title": "[One Workflow] Run as: propose Owner on eligible blank drafts when enabled"}
 {"author": "shahargl", "closed_at": null, "created_at": "2027-01-01T13:38:13Z", "merged_at": null, "number": 313522, "repo": "elastic/kibana", "title": "[One Workflow] Run as: execute Initiator workflows as their authenticated caller"}
 {"author": "shahargl", "closed_at": "2027-01-01T15:20:49Z", "created_at": "2027-01-01T14:32:56Z", "merged_at": "2027-01-01T15:20:49Z", "number": 313523, "repo": "elastic/kibana", "title": "Update NOTICE.txt copyright year to 2027"}
+{"author": "rudolf", "closed_at": null, "created_at": "2027-01-01T20:30:58Z", "merged_at": null, "number": 313524, "repo": "elastic/kibana", "title": "[Core] Preserve plugin shutdown dependencies regardless of registration order"}

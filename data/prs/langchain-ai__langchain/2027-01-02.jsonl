@@ -1,0 +1,2 @@
+{"author": "bragee7", "closed_at": "2027-01-02T02:46:47Z", "created_at": "2027-01-02T02:46:21Z", "merged_at": null, "number": 42779, "repo": "langchain-ai/langchain", "title": "fix(core): support uuid-utils 1.x in uuid7 nanosecond calls"}
+{"author": "Gwsq", "closed_at": "2027-01-02T03:03:21Z", "created_at": "2027-01-02T03:02:54Z", "merged_at": null, "number": 42780, "repo": "langchain-ai/langchain", "title": "fix(core): exclude standard tool_call content blocks in filter_messages"}

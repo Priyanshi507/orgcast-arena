@@ -25,3 +25,20 @@
 {"author": "dependabot[bot]", "closed_at": null, "created_at": "2027-01-01T18:39:56Z", "merged_at": null, "number": 68789, "repo": "nodejs/node", "title": "meta: bump step-security/harden-runner from 2.23.0 to 2.24.1"}
 {"author": "dependabot[bot]", "closed_at": null, "created_at": "2027-01-01T18:41:06Z", "merged_at": null, "number": 68790, "repo": "nodejs/node", "title": "tools: bump the eslint group in /tools/eslint with 9 updates"}
 {"author": "Puppo", "closed_at": null, "created_at": "2027-01-01T18:51:08Z", "merged_at": null, "number": 68791, "repo": "nodejs/node", "title": "url: optimize URLSearchParams iterable pair insertion"}
+{"author": "BountyHunter2525", "closed_at": null, "created_at": "2027-01-01T21:13:07Z", "merged_at": null, "number": 68793, "repo": "nodejs/node", "title": "url: read internal pathname for blob URL origin"}
+{"author": "BountyHunter2525", "closed_at": null, "created_at": "2027-01-01T21:23:57Z", "merged_at": null, "number": 68794, "repo": "nodejs/node", "title": "url: read #searchParams after argument conversion"}
+{"author": "hybrist", "closed_at": null, "created_at": "2027-01-01T21:26:13Z", "merged_at": null, "number": 68795, "repo": "nodejs/node", "title": "test: add known issue test for ESM uncaught exception pause"}
+{"author": "BountyHunter2525", "closed_at": null, "created_at": "2027-01-01T21:32:32Z", "merged_at": null, "number": 68796, "repo": "nodejs/node", "title": "errors: guard determineSpecificType against throwing getters"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:21:35Z", "merged_at": null, "number": 68797, "repo": "nodejs/node", "title": "crypto: do not look for PEM text in DER input"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:21:42Z", "merged_at": null, "number": 68798, "repo": "nodejs/node", "title": "fs: reset FileHandle pointer in pooled read wraps"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:21:50Z", "merged_at": null, "number": 68799, "repo": "nodejs/node", "title": "http: emit upgrade events after pending responses"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:21:57Z", "merged_at": null, "number": 68800, "repo": "nodejs/node", "title": "http2: close compat HEAD responses with the session"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:05Z", "merged_at": null, "number": 68801, "repo": "nodejs/node", "title": "http2: destroy compat request with undelivered data"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:12Z", "merged_at": null, "number": 68802, "repo": "nodejs/node", "title": "http2: do not drain unread HEAD request bodies early"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:19Z", "merged_at": null, "number": 68803, "repo": "nodejs/node", "title": "http2: do not emit 'end' on incomplete streams"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:26Z", "merged_at": null, "number": 68804, "repo": "nodejs/node", "title": "http2: fix NgRcBufPointer move constructor"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:33Z", "merged_at": null, "number": 68805, "repo": "nodejs/node", "title": "http2: ignore input while session close is pending"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:39Z", "merged_at": null, "number": 68806, "repo": "nodejs/node", "title": "http2: wait for pending writes before using a socket"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:46Z", "merged_at": null, "number": 68807, "repo": "nodejs/node", "title": "tls: close asynchronously if parent handle is gone"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:22:53Z", "merged_at": null, "number": 68808, "repo": "nodejs/node", "title": "tls: verify clients of directly created TLSSockets"}
+{"author": "mcollina", "closed_at": null, "created_at": "2027-01-01T23:23:47Z", "merged_at": null, "number": 68809, "repo": "nodejs/node", "title": "src: stop sampling heap profiler with the Environment"}

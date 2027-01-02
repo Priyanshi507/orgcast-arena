@@ -8,7 +8,7 @@
 {"author": "xigang", "closed_at": null, "created_at": "2027-01-01T14:44:42Z", "merged_at": null, "number": 145587, "repo": "kubernetes/kubernetes", "title": "kubelet: remove unused parameters from getSeccompProfile"}
 {"author": "Aakashwije", "closed_at": null, "created_at": "2027-01-01T16:21:25Z", "merged_at": null, "number": 145588, "repo": "kubernetes/kubernetes", "title": "api: migrate PodSpec.DNSConfig list limits to declarative validation"}
 {"author": "thc1006", "closed_at": null, "created_at": "2027-01-01T17:21:25Z", "merged_at": null, "number": 145589, "repo": "kubernetes/kubernetes", "title": "daemonset: keep the backoff for failed pods with maxSurge"}
-{"author": "fsmunoz", "closed_at": null, "created_at": "2027-01-01T17:38:36Z", "merged_at": null, "number": 145590, "repo": "kubernetes/kubernetes", "title": "Update release team subproject lead alias"}
+{"author": "fsmunoz", "closed_at": "2027-01-01T20:39:11Z", "created_at": "2027-01-01T17:38:36Z", "merged_at": null, "number": 145590, "repo": "kubernetes/kubernetes", "title": "Update release team subproject lead alias"}
 {"author": "shyamkrishna21", "closed_at": null, "created_at": "2027-01-01T17:56:27Z", "merged_at": null, "number": 145591, "repo": "kubernetes/kubernetes", "title": "Validate Pod supplementalGroupsPolicy declaratively"}
 {"author": "CoderOggy78", "closed_at": null, "created_at": "2027-01-01T17:56:37Z", "merged_at": null, "number": 145592, "repo": "kubernetes/kubernetes", "title": "cri-client: avoid defer inside ReadLogs loop on log rotation"}
 {"author": "CoderOggy78", "closed_at": null, "created_at": "2027-01-01T17:57:20Z", "merged_at": null, "number": 145593, "repo": "kubernetes/kubernetes", "title": "client-gen: use strings.TrimPrefix in version sorting"}
@@ -17,3 +17,4 @@
 {"author": "thc1006", "closed_at": null, "created_at": "2027-01-01T18:27:35Z", "merged_at": null, "number": 145596, "repo": "kubernetes/kubernetes", "title": "Automated cherry pick of #145193: test/integration/examples: wait for BanFlunder to see the Fischer"}
 {"author": "shyamkrishna21", "closed_at": null, "created_at": "2027-01-01T18:31:33Z", "merged_at": null, "number": 145597, "repo": "kubernetes/kubernetes", "title": "added declarative validation for two Pod topology spread policies"}
 {"author": "kirilurbonas", "closed_at": null, "created_at": "2027-01-01T18:54:50Z", "merged_at": null, "number": 145598, "repo": "kubernetes/kubernetes", "title": "kubectl auth can-i: keep the API group of undiscovered resources"}
+{"author": "fsmunoz", "closed_at": null, "created_at": "2027-01-01T20:42:45Z", "merged_at": null, "number": 145599, "repo": "kubernetes/kubernetes", "title": "Update release team subproject lead in OWNERS_ALIASES"}

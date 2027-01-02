@@ -1,0 +1,2 @@
+{"author": "cilcenk", "closed_at": null, "created_at": "2027-01-02T01:20:35Z", "merged_at": null, "number": 145601, "repo": "kubernetes/kubernetes", "title": "podautoscaler: delete the desired_replicas series of deleted HPAs"}
+{"author": "cilcenk", "closed_at": null, "created_at": "2027-01-02T04:28:37Z", "merged_at": null, "number": 145603, "repo": "kubernetes/kubernetes", "title": "kubelet: continue the trace context of incoming HTTP requests"}

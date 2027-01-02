@@ -1,0 +1,5 @@
+{"author": "saethlin", "closed_at": null, "created_at": "2027-01-02T01:03:02Z", "merged_at": null, "number": 168475, "repo": "rust-lang/rust", "title": "Pad formatted StableCrateId to 16 places"}
+{"author": "Zalathar", "closed_at": null, "created_at": "2027-01-02T03:02:56Z", "merged_at": null, "number": 168476, "repo": "rust-lang/rust", "title": "Rollup of 3 pull requests"}
+{"author": "devnexen", "closed_at": null, "created_at": "2027-01-02T03:57:10Z", "merged_at": null, "number": 168477, "repo": "rust-lang/rust", "title": "std: retry io::copy kernel fast paths on EINTR"}
+{"author": "sargunv", "closed_at": null, "created_at": "2027-01-02T05:45:28Z", "merged_at": null, "number": 168478, "repo": "rust-lang/rust", "title": "Eliminate 10KiB table in dec2flt when optimize_for_size"}
+{"author": "hxaxd", "closed_at": null, "created_at": "2027-01-02T06:41:31Z", "merged_at": null, "number": 168480, "repo": "rust-lang/rust", "title": "Drop array pattern bindings after `..` in reverse declaration order"}

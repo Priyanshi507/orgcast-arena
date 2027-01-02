@@ -4,7 +4,7 @@
 {"author": "ronag", "closed_at": null, "created_at": "2026-12-31T13:53:46Z", "merged_at": null, "number": 68741, "repo": "nodejs/node", "title": "test: retain timeout signals until AbortSignal.any() runs"}
 {"author": "ronag", "closed_at": null, "created_at": "2026-12-31T13:53:48Z", "merged_at": null, "number": 68742, "repo": "nodejs/node", "title": "[v26.x backport] lib: fix retention of timeout signals by AbortSignal.any()"}
 {"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-12-31T15:55:11Z", "merged_at": null, "number": 68743, "repo": "nodejs/node", "title": "tools: bump js-yaml from 4.3.2 to 4.3.3 in /tools/eslint"}
-{"author": "dependabot[bot]", "closed_at": null, "created_at": "2026-12-31T15:55:16Z", "merged_at": null, "number": 68744, "repo": "nodejs/node", "title": "tools: bump @isaacs/nonrecursive-glob-match from 1.1.10 to 1.1.14 in /tools/eslint"}
+{"author": "dependabot[bot]", "closed_at": "2027-01-01T23:38:59Z", "created_at": "2026-12-31T15:55:16Z", "merged_at": null, "number": 68744, "repo": "nodejs/node", "title": "tools: bump @isaacs/nonrecursive-glob-match from 1.1.10 to 1.1.14 in /tools/eslint"}
 {"author": "alexicum", "closed_at": null, "created_at": "2026-12-31T17:09:36Z", "merged_at": null, "number": 68745, "repo": "nodejs/node", "title": "doc: document wildcard specificity priority in subpath patterns"}
 {"author": "aduh95", "closed_at": null, "created_at": "2026-12-31T17:17:49Z", "merged_at": null, "number": 68746, "repo": "nodejs/node", "title": "tools: do not run coverage job on linter changes"}
 {"author": "jasnell", "closed_at": null, "created_at": "2026-12-31T17:30:05Z", "merged_at": null, "number": 68747, "repo": "nodejs/node", "title": "test,src: deflake a handful of tests and fix bugs"}

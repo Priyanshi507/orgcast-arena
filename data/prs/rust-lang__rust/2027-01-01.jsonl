@@ -4,10 +4,15 @@
 {"author": "Zalathar", "closed_at": "2027-01-01T17:03:02Z", "created_at": "2027-01-01T13:24:45Z", "merged_at": "2027-01-01T17:03:02Z", "number": 168457, "repo": "rust-lang/rust", "title": "Rollup of 2 pull requests"}
 {"author": "Kobzol", "closed_at": null, "created_at": "2027-01-01T15:06:11Z", "merged_at": null, "number": 168459, "repo": "rust-lang/rust", "title": "Deduplicate encoded spans in the query cache"}
 {"author": "ChrisDenton", "closed_at": null, "created_at": "2027-01-01T15:29:05Z", "merged_at": null, "number": 168460, "repo": "rust-lang/rust", "title": "bootstrap: don't panic on Windows if lock is held"}
-{"author": "JonathanBrouwer", "closed_at": null, "created_at": "2027-01-01T15:33:38Z", "merged_at": null, "number": 168461, "repo": "rust-lang/rust", "title": "Rollup of 2 pull requests"}
+{"author": "JonathanBrouwer", "closed_at": "2027-01-01T22:04:53Z", "created_at": "2027-01-01T15:33:38Z", "merged_at": null, "number": 168461, "repo": "rust-lang/rust", "title": "Rollup of 2 pull requests"}
 {"author": "dy-cl", "closed_at": null, "created_at": "2027-01-01T16:51:46Z", "merged_at": null, "number": 168463, "repo": "rust-lang/rust", "title": "Add `offset` in storing `node_types` as an `IndexVec`"}
 {"author": "folkertdev", "closed_at": null, "created_at": "2027-01-01T16:53:06Z", "merged_at": null, "number": 168464, "repo": "rust-lang/rust", "title": "make `atomic_compare_exchange` `inline(always)`"}
-{"author": "cyrgani", "closed_at": null, "created_at": "2027-01-01T18:21:08Z", "merged_at": null, "number": 168466, "repo": "rust-lang/rust", "title": "inline `UnsafeSource` into `BlockCheckMode`"}
+{"author": "cyrgani", "closed_at": "2027-01-02T01:03:42Z", "created_at": "2027-01-01T18:21:08Z", "merged_at": "2027-01-02T01:03:42Z", "number": 168466, "repo": "rust-lang/rust", "title": "inline `UnsafeSource` into `BlockCheckMode`"}
 {"author": "zakrad", "closed_at": null, "created_at": "2027-01-01T19:09:03Z", "merged_at": null, "number": 168467, "repo": "rust-lang/rust", "title": "Do not treat a type followed by a name as a const argument"}
 {"author": "folkertdev", "closed_at": null, "created_at": "2027-01-01T20:12:39Z", "merged_at": null, "number": 168468, "repo": "rust-lang/rust", "title": "supernightly"}
 {"author": "clarfonthey", "closed_at": null, "created_at": "2027-01-01T20:13:08Z", "merged_at": null, "number": 168469, "repo": "rust-lang/rust", "title": "Stabilize `partition_dedup` returning `usize`"}
+{"author": "estebank", "closed_at": null, "created_at": "2027-01-01T21:08:16Z", "merged_at": null, "number": 168470, "repo": "rust-lang/rust", "title": "[tiny] Fix ICE by not downgrading WF error on assoc type with generic params"}
+{"author": "JonathanBrouwer", "closed_at": "2027-01-02T01:03:42Z", "created_at": "2027-01-01T22:04:29Z", "merged_at": "2027-01-02T01:03:42Z", "number": 168471, "repo": "rust-lang/rust", "title": "Rollup of 4 pull requests"}
+{"author": "DanielEScherzer", "closed_at": null, "created_at": "2027-01-01T22:26:11Z", "merged_at": null, "number": 168472, "repo": "rust-lang/rust", "title": "rustc_attr_parsing `ConfusablesParser`: remove unused `first_span`"}
+{"author": "estebank", "closed_at": "2027-01-02T03:58:39Z", "created_at": "2027-01-01T22:57:49Z", "merged_at": "2027-01-02T03:58:39Z", "number": 168473, "repo": "rust-lang/rust", "title": "[tiny] Remove unnecessary `.into()` calls"}
+{"author": "ecarrlee", "closed_at": null, "created_at": "2027-01-01T23:03:12Z", "merged_at": null, "number": 168474, "repo": "rust-lang/rust", "title": "Fix missing let chain error message."}

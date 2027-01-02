@@ -1,0 +1,7 @@
+{"author": "RehanMohammed985", "closed_at": null, "created_at": "2027-01-02T01:28:07Z", "merged_at": null, "number": 80349, "repo": "apache/airflow", "title": "Fix deferred ECS task failing when container_name is not set"}
+{"author": "benjamin-naderi-gh", "closed_at": null, "created_at": "2027-01-02T02:31:58Z", "merged_at": null, "number": 80350, "repo": "apache/airflow", "title": "Preserve branch return values when skipping downstream tasks"}
+{"author": "github-actions[bot]", "closed_at": null, "created_at": "2027-01-02T03:16:47Z", "merged_at": null, "number": 80351, "repo": "apache/airflow", "title": "[main] Upgrade important CI environment"}
+{"author": "bollenlee89-blip", "closed_at": null, "created_at": "2027-01-02T03:35:55Z", "merged_at": null, "number": 80352, "repo": "apache/airflow", "title": "Fix stale test-location example in AGENTS.md"}
+{"author": "aaron-y-chen", "closed_at": null, "created_at": "2027-01-02T04:51:11Z", "merged_at": null, "number": 80353, "repo": "apache/airflow", "title": "Increase API operation timeout in EdgeWorker tests to prevent flakiness"}
+{"author": "palakbhati", "closed_at": null, "created_at": "2027-01-02T06:05:35Z", "merged_at": null, "number": 80354, "repo": "apache/airflow", "title": "Close failed connections and IAP tunnels in ComputeEngineSSHHook"}
+{"author": "Quasarier", "closed_at": null, "created_at": "2027-01-02T06:18:40Z", "merged_at": null, "number": 80355, "repo": "apache/airflow", "title": "Explain how to test a rollback before upgrading Airflow"}

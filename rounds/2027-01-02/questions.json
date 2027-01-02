@@ -1,0 +1,1294 @@
+{
+ "asked_at": "2027-01-02T07:00:00Z",
+ "resolve_at": "2027-01-16T07:00:00Z",
+ "question": "Will this pull request be merged by 2027-01-16T07:00:00Z?",
+ "questions": [
+  {
+   "id": "kubernetes/kubernetes#145592@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145592,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145592",
+   "title": "cri-client: avoid defer inside ReadLogs loop on log rotation",
+   "author": "CoderOggy78",
+   "created_at": "2027-01-01T17:56:37Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145588@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145588,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145588",
+   "title": "api: migrate PodSpec.DNSConfig list limits to declarative validation",
+   "author": "Aakashwije",
+   "created_at": "2027-01-01T16:21:25Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145579@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145579,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145579",
+   "title": "apiextensions: guard nil OpenAPIV3Schema when validating selectableFields",
+   "author": "kevin9327",
+   "created_at": "2027-01-01T09:16:28Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145598@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145598,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145598",
+   "title": "kubectl auth can-i: keep the API group of undiscovered resources",
+   "author": "kirilurbonas",
+   "created_at": "2027-01-01T18:54:50Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145591@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145591,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145591",
+   "title": "Validate Pod supplementalGroupsPolicy declaratively",
+   "author": "shyamkrishna21",
+   "created_at": "2027-01-01T17:56:27Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145585@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145585,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145585",
+   "title": "Fix - Field names in validation errors",
+   "author": "b1scu1td3stroy3r",
+   "created_at": "2027-01-01T13:47:49Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145593@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145593,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145593",
+   "title": "client-gen: use strings.TrimPrefix in version sorting",
+   "author": "CoderOggy78",
+   "created_at": "2027-01-01T17:57:20Z"
+  },
+  {
+   "id": "kubernetes/kubernetes#145595@2027-01-02",
+   "repo": "kubernetes/kubernetes",
+   "number": 145595,
+   "url": "https://github.com/kubernetes/kubernetes/pull/145595",
+   "title": "Automated cherry pick of #145107: apimachinery: keep the proxy connection open during TestIsConnectionReset",
+   "author": "thc1006",
+   "created_at": "2027-01-01T18:27:16Z"
+  },
+  {
+   "id": "vllm-project/vllm#79578@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79578,
+   "url": "https://github.com/vllm-project/vllm/pull/79578",
+   "title": "[Benchmark] Add --num-cache-fill-prompts to vllm bench serve",
+   "author": "Pb314314",
+   "created_at": "2027-01-01T15:44:54Z"
+  },
+  {
+   "id": "vllm-project/vllm#79531@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79531,
+   "url": "https://github.com/vllm-project/vllm/pull/79531",
+   "title": "fix: append max_model_len to request_tokens histogram buckets",
+   "author": "creazyfrog",
+   "created_at": "2027-01-01T09:06:34Z"
+  },
+  {
+   "id": "vllm-project/vllm#79624@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79624,
+   "url": "https://github.com/vllm-project/vllm/pull/79624",
+   "title": "[ROCm][Perf] Run DeepEP HT intranode kernels on 64 CUs at EP8 on MI300X",
+   "author": "AndreasKaratzas",
+   "created_at": "2027-01-01T21:39:06Z"
+  },
+  {
+   "id": "vllm-project/vllm#79592@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79592,
+   "url": "https://github.com/vllm-project/vllm/pull/79592",
+   "title": "[Bugfix][Attention] Gate FLASHINFER_TS q/k/v scales on FP8 query and quantized KV cache",
+   "author": "Zeknes",
+   "created_at": "2027-01-01T17:53:15Z"
+  },
+  {
+   "id": "vllm-project/vllm#79629@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79629,
+   "url": "https://github.com/vllm-project/vllm/pull/79629",
+   "title": "[Bugfix][Frontend] Fail aborted or errored Whisper language detection",
+   "author": "ceshihao",
+   "created_at": "2027-01-01T22:44:40Z"
+  },
+  {
+   "id": "vllm-project/vllm#79560@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79560,
+   "url": "https://github.com/vllm-project/vllm/pull/79560",
+   "title": "[ROCm][Kimi-K3.1] MI355X TP8 C1 mono decode kernel: matches GPT-Ada AgentX P90 interactivity (571.4 tok/s/user)",
+   "author": "Fangzhou-Ai",
+   "created_at": "2027-01-01T14:02:24Z"
+  },
+  {
+   "id": "vllm-project/vllm#79558@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79558,
+   "url": "https://github.com/vllm-project/vllm/pull/79558",
+   "title": "[Docs] Clarify which Triton ptxas override to use for sm_110a errors",
+   "author": "massif-01",
+   "created_at": "2027-01-01T13:26:04Z"
+  },
+  {
+   "id": "vllm-project/vllm#79596@2027-01-02",
+   "repo": "vllm-project/vllm",
+   "number": 79596,
+   "url": "https://github.com/vllm-project/vllm/pull/79596",
+   "title": "[KV Offload] Fail fast on disk mode without pinned staging",
+   "author": "rikvanriel",
+   "created_at": "2027-01-01T18:20:09Z"
+  },
+  {
+   "id": "huggingface/transformers#52550@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52550,
+   "url": "https://github.com/huggingface/transformers/pull/52550",
+   "title": "[Zonos3Mini] Fix speaker encoder BatchNorm crash in train mode with input_features_mask",
+   "author": "ducnt3",
+   "created_at": "2027-01-02T03:27:32Z"
+  },
+  {
+   "id": "huggingface/transformers#52549@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52549,
+   "url": "https://github.com/huggingface/transformers/pull/52549",
+   "title": "Use unit_colwise/unit_rowwise TP plan for Qwen3-VL & Qwen3-VL-MoE",
+   "author": "Gwsq",
+   "created_at": "2027-01-02T02:09:52Z"
+  },
+  {
+   "id": "huggingface/transformers#52539@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52539,
+   "url": "https://github.com/huggingface/transformers/pull/52539",
+   "title": "Fix Keras-style BatchNorm momentum in EfficientNet, ALIGN, and MobileNet",
+   "author": "Apartman36",
+   "created_at": "2027-01-01T12:25:04Z"
+  },
+  {
+   "id": "huggingface/transformers#52553@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52553,
+   "url": "https://github.com/huggingface/transformers/pull/52553",
+   "title": "[CB] Skip waiting queue scans when active requests fill the batch",
+   "author": "Rockyeast",
+   "created_at": "2027-01-02T05:22:57Z"
+  },
+  {
+   "id": "huggingface/transformers#52544@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52544,
+   "url": "https://github.com/huggingface/transformers/pull/52544",
+   "title": "OpenVINO exporter: convert `rfft` natively on OpenVINO 2026.5",
+   "author": "vishwakt",
+   "created_at": "2027-01-01T21:19:39Z"
+  },
+  {
+   "id": "huggingface/transformers#52554@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52554,
+   "url": "https://github.com/huggingface/transformers/pull/52554",
+   "title": "Fix StopIteration when a cached Qwen-VL conversation adds a new image",
+   "author": "David-Wu1119",
+   "created_at": "2027-01-02T05:58:37Z"
+  },
+  {
+   "id": "huggingface/transformers#52543@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52543,
+   "url": "https://github.com/huggingface/transformers/pull/52543",
+   "title": "Warn when DataCollatorForLanguageModeling(mlm=False) gets pad_token == eos_token",
+   "author": "Siddhantdamre",
+   "created_at": "2027-01-01T17:48:57Z"
+  },
+  {
+   "id": "huggingface/transformers#52548@2027-01-02",
+   "repo": "huggingface/transformers",
+   "number": 52548,
+   "url": "https://github.com/huggingface/transformers/pull/52548",
+   "title": "Fix Qwen2.5-Omni & Qwen3-Omni audio-in-video RoPE mismatch after bf16 cast",
+   "author": "Gwsq",
+   "created_at": "2027-01-02T01:58:35Z"
+  },
+  {
+   "id": "microsoft/vscode#355273@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355273,
+   "url": "https://github.com/microsoft/vscode/pull/355273",
+   "title": "fix: memory leak in notebookProviderInfoStore",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T12:20:19Z"
+  },
+  {
+   "id": "microsoft/vscode#355326@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355326,
+   "url": "https://github.com/microsoft/vscode/pull/355326",
+   "title": "fix: memory leak in extHostMcp",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T13:13:11Z"
+  },
+  {
+   "id": "microsoft/vscode#355304@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355304,
+   "url": "https://github.com/microsoft/vscode/pull/355304",
+   "title": "fix: memory leak in chatTreeContentPart",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T12:48:08Z"
+  },
+  {
+   "id": "microsoft/vscode#355345@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355345,
+   "url": "https://github.com/microsoft/vscode/pull/355345",
+   "title": "fix: memory leak in links",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T13:31:18Z"
+  },
+  {
+   "id": "microsoft/vscode#355340@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355340,
+   "url": "https://github.com/microsoft/vscode/pull/355340",
+   "title": "fix: memory leak in notebookExecutionStateServiceImpl",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T13:23:43Z"
+  },
+  {
+   "id": "microsoft/vscode#355278@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355278,
+   "url": "https://github.com/microsoft/vscode/pull/355278",
+   "title": "fix: memory leak in languageConfigurationExtensionPoint",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T12:28:14Z"
+  },
+  {
+   "id": "microsoft/vscode#355363@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355363,
+   "url": "https://github.com/microsoft/vscode/pull/355363",
+   "title": "fix: memory leak in languageStatus",
+   "author": "SimonSiefke",
+   "created_at": "2027-01-01T13:47:53Z"
+  },
+  {
+   "id": "microsoft/vscode#355375@2027-01-02",
+   "repo": "microsoft/vscode",
+   "number": 355375,
+   "url": "https://github.com/microsoft/vscode/pull/355375",
+   "title": "Leave attachments out of new session titles",
+   "author": "benibenj",
+   "created_at": "2027-01-01T14:23:44Z"
+  },
+  {
+   "id": "rust-lang/rust#168464@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168464,
+   "url": "https://github.com/rust-lang/rust/pull/168464",
+   "title": "make `atomic_compare_exchange` `inline(always)`",
+   "author": "folkertdev",
+   "created_at": "2027-01-01T16:53:06Z"
+  },
+  {
+   "id": "rust-lang/rust#168468@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168468,
+   "url": "https://github.com/rust-lang/rust/pull/168468",
+   "title": "supernightly",
+   "author": "folkertdev",
+   "created_at": "2027-01-01T20:12:39Z"
+  },
+  {
+   "id": "rust-lang/rust#168470@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168470,
+   "url": "https://github.com/rust-lang/rust/pull/168470",
+   "title": "[tiny] Fix ICE by not downgrading WF error on assoc type with generic params",
+   "author": "estebank",
+   "created_at": "2027-01-01T21:08:16Z"
+  },
+  {
+   "id": "rust-lang/rust#168467@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168467,
+   "url": "https://github.com/rust-lang/rust/pull/168467",
+   "title": "Do not treat a type followed by a name as a const argument",
+   "author": "zakrad",
+   "created_at": "2027-01-01T19:09:03Z"
+  },
+  {
+   "id": "rust-lang/rust#168459@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168459,
+   "url": "https://github.com/rust-lang/rust/pull/168459",
+   "title": "Deduplicate encoded spans in the query cache",
+   "author": "Kobzol",
+   "created_at": "2027-01-01T15:06:11Z"
+  },
+  {
+   "id": "rust-lang/rust#168480@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168480,
+   "url": "https://github.com/rust-lang/rust/pull/168480",
+   "title": "Drop array pattern bindings after `..` in reverse declaration order",
+   "author": "hxaxd",
+   "created_at": "2027-01-02T06:41:31Z"
+  },
+  {
+   "id": "rust-lang/rust#168460@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168460,
+   "url": "https://github.com/rust-lang/rust/pull/168460",
+   "title": "bootstrap: don't panic on Windows if lock is held",
+   "author": "ChrisDenton",
+   "created_at": "2027-01-01T15:29:05Z"
+  },
+  {
+   "id": "rust-lang/rust#168478@2027-01-02",
+   "repo": "rust-lang/rust",
+   "number": 168478,
+   "url": "https://github.com/rust-lang/rust/pull/168478",
+   "title": "Eliminate 10KiB table in dec2flt when optimize_for_size",
+   "author": "sargunv",
+   "created_at": "2027-01-02T05:45:28Z"
+  },
+  {
+   "id": "nodejs/node#68814@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68814,
+   "url": "https://github.com/nodejs/node/pull/68814",
+   "title": "src: write only one report when running out of memory",
+   "author": "jasnell",
+   "created_at": "2027-01-02T01:16:52Z"
+  },
+  {
+   "id": "nodejs/node#68803@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68803,
+   "url": "https://github.com/nodejs/node/pull/68803",
+   "title": "http2: do not emit 'end' on incomplete streams",
+   "author": "mcollina",
+   "created_at": "2027-01-01T23:22:19Z"
+  },
+  {
+   "id": "nodejs/node#68791@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68791,
+   "url": "https://github.com/nodejs/node/pull/68791",
+   "title": "url: optimize URLSearchParams iterable pair insertion",
+   "author": "Puppo",
+   "created_at": "2027-01-01T18:51:08Z"
+  },
+  {
+   "id": "nodejs/node#68773@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68773,
+   "url": "https://github.com/nodejs/node/pull/68773",
+   "title": "url: avoid reading callback.call in URLSearchParams.forEach",
+   "author": "Puppo",
+   "created_at": "2027-01-01T17:32:24Z"
+  },
+  {
+   "id": "nodejs/node#68811@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68811,
+   "url": "https://github.com/nodejs/node/pull/68811",
+   "title": "test,src: deflake additional tests and fix stuff",
+   "author": "jasnell",
+   "created_at": "2027-01-02T00:56:02Z"
+  },
+  {
+   "id": "nodejs/node#68800@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68800,
+   "url": "https://github.com/nodejs/node/pull/68800",
+   "title": "http2: close compat HEAD responses with the session",
+   "author": "mcollina",
+   "created_at": "2027-01-01T23:21:57Z"
+  },
+  {
+   "id": "nodejs/node#68808@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68808,
+   "url": "https://github.com/nodejs/node/pull/68808",
+   "title": "tls: verify clients of directly created TLSSockets",
+   "author": "mcollina",
+   "created_at": "2027-01-01T23:22:53Z"
+  },
+  {
+   "id": "nodejs/node#68810@2027-01-02",
+   "repo": "nodejs/node",
+   "number": 68810,
+   "url": "https://github.com/nodejs/node/pull/68810",
+   "title": "test: deflake multiple tests",
+   "author": "jasnell",
+   "created_at": "2027-01-02T00:34:49Z"
+  },
+  {
+   "id": "home-assistant/core#201044@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 201044,
+   "url": "https://github.com/home-assistant/core/pull/201044",
+   "title": "Add charge current limit to Victron BLE",
+   "author": "disruptivepatternmaterial",
+   "created_at": "2027-01-02T01:17:31Z"
+  },
+  {
+   "id": "home-assistant/core#201040@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 201040,
+   "url": "https://github.com/home-assistant/core/pull/201040",
+   "title": "Test SSDP discovery for Control4",
+   "author": "davidrecordon",
+   "created_at": "2027-01-02T00:42:37Z"
+  },
+  {
+   "id": "home-assistant/core#200918@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 200918,
+   "url": "https://github.com/home-assistant/core/pull/200918",
+   "title": "Offer the Shabat preset only to a unit that reports the flag",
+   "author": "noamokman",
+   "created_at": "2027-01-01T10:08:36Z"
+  },
+  {
+   "id": "home-assistant/core#201059@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 201059,
+   "url": "https://github.com/home-assistant/core/pull/201059",
+   "title": "Give the TP-Link temperature offset a temperature unit",
+   "author": "Rustam751",
+   "created_at": "2027-01-02T04:05:37Z"
+  },
+  {
+   "id": "home-assistant/core#200930@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 200930,
+   "url": "https://github.com/home-assistant/core/pull/200930",
+   "title": "Keep a KNX 1.x lock object from taking a command by elimination",
+   "author": "Ecronika",
+   "created_at": "2027-01-01T12:14:36Z"
+  },
+  {
+   "id": "home-assistant/core#200985@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 200985,
+   "url": "https://github.com/home-assistant/core/pull/200985",
+   "title": "Keep the KNX setpoint beside a second temperature input",
+   "author": "Ecronika",
+   "created_at": "2027-01-01T18:44:14Z"
+  },
+  {
+   "id": "home-assistant/core#201057@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 201057,
+   "url": "https://github.com/home-assistant/core/pull/201057",
+   "title": "Fix Minut Point setup when a device has no sound sensor",
+   "author": "AryaTawara",
+   "created_at": "2027-01-02T03:43:30Z"
+  },
+  {
+   "id": "home-assistant/core#200925@2027-01-02",
+   "repo": "home-assistant/core",
+   "number": 200925,
+   "url": "https://github.com/home-assistant/core/pull/200925",
+   "title": "Add reauthentication flow to SFTP Storage",
+   "author": "Vortitron",
+   "created_at": "2027-01-01T11:27:00Z"
+  },
+  {
+   "id": "llvm/llvm-project#258192@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258192,
+   "url": "https://github.com/llvm/llvm-project/pull/258192",
+   "title": "[LoongArch] Lower `VECTOR_SHUFFLE_VAR` to `vshuf`",
+   "author": "folkertdev",
+   "created_at": "2027-01-02T00:06:07Z"
+  },
+  {
+   "id": "llvm/llvm-project#258001@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258001,
+   "url": "https://github.com/llvm/llvm-project/pull/258001",
+   "title": "[SelectionDAG] Give visitADDLike's new nodes the replaced node's location",
+   "author": "JackyHe-07001",
+   "created_at": "2027-01-01T08:16:59Z"
+  },
+  {
+   "id": "llvm/llvm-project#258184@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258184,
+   "url": "https://github.com/llvm/llvm-project/pull/258184",
+   "title": "[CodeGen] Use the index before any debug instruction in Distribute",
+   "author": "njriasan",
+   "created_at": "2027-01-01T22:58:20Z"
+  },
+  {
+   "id": "llvm/llvm-project#257999@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 257999,
+   "url": "https://github.com/llvm/llvm-project/pull/257999",
+   "title": "[clang] Move const by-value coroutine parameters into the frame",
+   "author": "abdurrafay3",
+   "created_at": "2027-01-01T07:52:09Z"
+  },
+  {
+   "id": "llvm/llvm-project#258032@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258032,
+   "url": "https://github.com/llvm/llvm-project/pull/258032",
+   "title": "[lldb] Fix printing wide strings with another byte order",
+   "author": "brad0",
+   "created_at": "2027-01-01T10:10:00Z"
+  },
+  {
+   "id": "llvm/llvm-project#258009@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258009,
+   "url": "https://github.com/llvm/llvm-project/pull/258009",
+   "title": "[DivRemPairs][X86] Pair expanded vXi64 div/rem, including reassociate\u2026",
+   "author": "0xPaarth",
+   "created_at": "2027-01-01T08:50:31Z"
+  },
+  {
+   "id": "llvm/llvm-project#258113@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258113,
+   "url": "https://github.com/llvm/llvm-project/pull/258113",
+   "title": "[PowerPC][test] Use FileCheck in and-imm.ll and small-arguments.ll",
+   "author": "brad0",
+   "created_at": "2027-01-01T16:53:40Z"
+  },
+  {
+   "id": "llvm/llvm-project#258186@2027-01-02",
+   "repo": "llvm/llvm-project",
+   "number": 258186,
+   "url": "https://github.com/llvm/llvm-project/pull/258186",
+   "title": "[clang-tidy] Add bugprone-overloaded-address-of-operator as base for google alias",
+   "author": "vbvictor",
+   "created_at": "2027-01-01T23:10:17Z"
+  },
+  {
+   "id": "ollama/ollama#21212@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21212,
+   "url": "https://github.com/ollama/ollama/pull/21212",
+   "title": "middleware: preserve token counts in streamed web search follow-ups",
+   "author": "rishabhhgit",
+   "created_at": "2027-01-01T11:35:47Z"
+  },
+  {
+   "id": "ollama/ollama#21199@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21199,
+   "url": "https://github.com/ollama/ollama/pull/21199",
+   "title": "server: skip split model dir pruning when OLLAMA_NOPRUNE is set",
+   "author": "shreyanshrathaur",
+   "created_at": "2027-01-01T07:45:17Z"
+  },
+  {
+   "id": "ollama/ollama#21203@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21203,
+   "url": "https://github.com/ollama/ollama/pull/21203",
+   "title": "server: do not forward cookies or trace headers to the cloud",
+   "author": "peakaton",
+   "created_at": "2027-01-01T10:15:51Z"
+  },
+  {
+   "id": "ollama/ollama#21232@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21232,
+   "url": "https://github.com/ollama/ollama/pull/21232",
+   "title": "README.md: add tokencity to observability and monitoring",
+   "author": "SDEAvinash",
+   "created_at": "2027-01-01T21:06:29Z"
+  },
+  {
+   "id": "ollama/ollama#21205@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21205,
+   "url": "https://github.com/ollama/ollama/pull/21205",
+   "title": "cmd: decode file URLs once when attaching images",
+   "author": "rishabhhgit",
+   "created_at": "2027-01-01T11:23:44Z"
+  },
+  {
+   "id": "ollama/ollama#21213@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21213,
+   "url": "https://github.com/ollama/ollama/pull/21213",
+   "title": "middleware: keep earlier web search results when a later search fails",
+   "author": "rishabhhgit",
+   "created_at": "2027-01-01T11:43:34Z"
+  },
+  {
+   "id": "ollama/ollama#21240@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21240,
+   "url": "https://github.com/ollama/ollama/pull/21240",
+   "title": "README: update Quock description in Mobile community integrations",
+   "author": "matteocelani",
+   "created_at": "2027-01-02T01:07:26Z"
+  },
+  {
+   "id": "ollama/ollama#21206@2027-01-02",
+   "repo": "ollama/ollama",
+   "number": 21206,
+   "url": "https://github.com/ollama/ollama/pull/21206",
+   "title": "parser: avoid copying long Modelfile values at every space and newline",
+   "author": "rishabhhgit",
+   "created_at": "2027-01-01T11:25:06Z"
+  },
+  {
+   "id": "grafana/grafana#141467@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141467,
+   "url": "https://github.com/grafana/grafana/pull/141467",
+   "title": "Logs: Keep details open while streaming",
+   "author": "alvarovillalbaa",
+   "created_at": "2027-01-01T21:00:44Z"
+  },
+  {
+   "id": "grafana/grafana#141461@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141461,
+   "url": "https://github.com/grafana/grafana/pull/141461",
+   "title": "fix: harden Zip Slip path traversal protection in plugin extraction (re-submission of #137893)",
+   "author": "LeonxLJX",
+   "created_at": "2027-01-01T15:01:57Z"
+  },
+  {
+   "id": "grafana/grafana#141466@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141466,
+   "url": "https://github.com/grafana/grafana/pull/141466",
+   "title": "Table: Improve target size of header controls and stacked data links",
+   "author": "jabercrombia",
+   "created_at": "2027-01-01T17:18:06Z"
+  },
+  {
+   "id": "grafana/grafana#141463@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141463,
+   "url": "https://github.com/grafana/grafana/pull/141463",
+   "title": "Transformations: Fix Transpose crash when a query returns no rows",
+   "author": "RealAdhi",
+   "created_at": "2027-01-01T16:00:48Z"
+  },
+  {
+   "id": "grafana/grafana#141465@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141465,
+   "url": "https://github.com/grafana/grafana/pull/141465",
+   "title": "Alerting: offer Loki data sources when importing rules from a Prometheus YAML file",
+   "author": "kyupark",
+   "created_at": "2027-01-01T16:15:40Z"
+  },
+  {
+   "id": "grafana/grafana#141464@2027-01-02",
+   "repo": "grafana/grafana",
+   "number": 141464,
+   "url": "https://github.com/grafana/grafana/pull/141464",
+   "title": "Transformations: Honour the Histogram bucket count option",
+   "author": "mia03ther",
+   "created_at": "2027-01-01T16:12:42Z"
+  },
+  {
+   "id": "apache/airflow#80350@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80350,
+   "url": "https://github.com/apache/airflow/pull/80350",
+   "title": "Preserve branch return values when skipping downstream tasks",
+   "author": "benjamin-naderi-gh",
+   "created_at": "2027-01-02T02:31:58Z"
+  },
+  {
+   "id": "apache/airflow#80324@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80324,
+   "url": "https://github.com/apache/airflow/pull/80324",
+   "title": "Strengthen pool deletion and usage checks in UI end-to-end tests",
+   "author": "voidmatcha",
+   "created_at": "2027-01-01T13:22:32Z"
+  },
+  {
+   "id": "apache/airflow#80337@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80337,
+   "url": "https://github.com/apache/airflow/pull/80337",
+   "title": "Allow setting partition keys when yielding asset Metadata",
+   "author": "aurangzaib048",
+   "created_at": "2027-01-01T18:54:10Z"
+  },
+  {
+   "id": "apache/airflow#80353@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80353,
+   "url": "https://github.com/apache/airflow/pull/80353",
+   "title": "Increase API operation timeout in EdgeWorker tests to prevent flakiness",
+   "author": "aaron-y-chen",
+   "created_at": "2027-01-02T04:51:11Z"
+  },
+  {
+   "id": "apache/airflow#80345@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80345,
+   "url": "https://github.com/apache/airflow/pull/80345",
+   "title": "Handle high-precision fractional seconds in FTPHook.get_mod_time",
+   "author": "9ShekharAditya",
+   "created_at": "2027-01-01T20:41:10Z"
+  },
+  {
+   "id": "apache/airflow#80320@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80320,
+   "url": "https://github.com/apache/airflow/pull/80320",
+   "title": "Fix nested TimeoutPosix dropping outer execution_timeout",
+   "author": "Mjlonir29",
+   "created_at": "2027-01-01T12:58:21Z"
+  },
+  {
+   "id": "apache/airflow#80330@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80330,
+   "url": "https://github.com/apache/airflow/pull/80330",
+   "title": "Fix new airflow-core mypy errors under SQLAlchemy 2.1",
+   "author": "shahar1",
+   "created_at": "2027-01-01T17:12:01Z"
+  },
+  {
+   "id": "apache/airflow#80318@2027-01-02",
+   "repo": "apache/airflow",
+   "number": 80318,
+   "url": "https://github.com/apache/airflow/pull/80318",
+   "title": "Fix zero max retry delay handling",
+   "author": "Atishsharma04",
+   "created_at": "2027-01-01T12:13:45Z"
+  },
+  {
+   "id": "elastic/kibana#313515@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313515,
+   "url": "https://github.com/elastic/kibana/pull/313515",
+   "title": "[DateRangePicker] Stop date range picker tests depending on the current year",
+   "author": "kibanamachine",
+   "created_at": "2027-01-01T11:11:55Z"
+  },
+  {
+   "id": "elastic/kibana#313506@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313506,
+   "url": "https://github.com/elastic/kibana/pull/313506",
+   "title": "[Connectors] Record the Forescout eyeSight connector from its Web API HTML reference",
+   "author": "CoenWarmer",
+   "created_at": "2027-01-01T10:38:30Z"
+  },
+  {
+   "id": "elastic/kibana#313514@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313514,
+   "url": "https://github.com/elastic/kibana/pull/313514",
+   "title": "[DateRangePicker] Pin the clock in the getOptionDisplayLabel timePrecision test",
+   "author": "kibanamachine",
+   "created_at": "2027-01-01T11:11:28Z"
+  },
+  {
+   "id": "elastic/kibana#313503@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313503,
+   "url": "https://github.com/elastic/kibana/pull/313503",
+   "title": "[Inference management] Fix useDefaultModelValidation test that expired on 2027-01-01",
+   "author": "CoenWarmer",
+   "created_at": "2027-01-01T10:18:51Z"
+  },
+  {
+   "id": "elastic/kibana#313524@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313524,
+   "url": "https://github.com/elastic/kibana/pull/313524",
+   "title": "[Core] Preserve plugin shutdown dependencies regardless of registration order",
+   "author": "rudolf",
+   "created_at": "2027-01-01T20:30:58Z"
+  },
+  {
+   "id": "elastic/kibana#313522@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313522,
+   "url": "https://github.com/elastic/kibana/pull/313522",
+   "title": "[One Workflow] Run as: execute Initiator workflows as their authenticated caller",
+   "author": "shahargl",
+   "created_at": "2027-01-01T13:38:13Z"
+  },
+  {
+   "id": "elastic/kibana#313521@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313521,
+   "url": "https://github.com/elastic/kibana/pull/313521",
+   "title": "[One Workflow] Run as: propose Owner on eligible blank drafts when enabled",
+   "author": "shahargl",
+   "created_at": "2027-01-01T13:26:30Z"
+  },
+  {
+   "id": "elastic/kibana#313516@2027-01-02",
+   "repo": "elastic/kibana",
+   "number": 313516,
+   "url": "https://github.com/elastic/kibana/pull/313516",
+   "title": "[Agent Builder] Show the cause when an MCP tool call fails",
+   "author": "erpiyushkr",
+   "created_at": "2027-01-01T11:11:59Z"
+  },
+  {
+   "id": "ray-project/ray#69687@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69687,
+   "url": "https://github.com/ray-project/ray/pull/69687",
+   "title": "[Data] Emit updated block schema when schema changes within a map task",
+   "author": "Zeknes",
+   "created_at": "2027-01-02T04:27:10Z"
+  },
+  {
+   "id": "ray-project/ray#69680@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69680,
+   "url": "https://github.com/ray-project/ray/pull/69680",
+   "title": "[Data] Split aggregate.py into a package with one module per API section",
+   "author": "soffer-anyscale",
+   "created_at": "2027-01-01T20:06:35Z"
+  },
+  {
+   "id": "ray-project/ray#69681@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69681,
+   "url": "https://github.com/ray-project/ray/pull/69681",
+   "title": "[RLlib] Keep the last steps of agents that end without an observation",
+   "author": "soffer-anyscale",
+   "created_at": "2027-01-01T21:37:43Z"
+  },
+  {
+   "id": "ray-project/ray#69670@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69670,
+   "url": "https://github.com/ray-project/ray/pull/69670",
+   "title": "[Data] Migrate read_images to DataSource V2",
+   "author": "Hyunoh-Yeo",
+   "created_at": "2027-01-01T10:19:59Z"
+  },
+  {
+   "id": "ray-project/ray#69679@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69679,
+   "url": "https://github.com/ray-project/ray/pull/69679",
+   "title": "[RLlib] Fix PPO crash and hang with two Learners and agents that act in turns",
+   "author": "soffer-anyscale",
+   "created_at": "2027-01-01T17:57:41Z"
+  },
+  {
+   "id": "ray-project/ray#69672@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69672,
+   "url": "https://github.com/ray-project/ray/pull/69672",
+   "title": "[RLlib] Fix dict and scalar weight handling in MultiAgentPrioritizedEpisodeReplayBuffer.add",
+   "author": "ApacheWang",
+   "created_at": "2027-01-01T12:10:07Z"
+  },
+  {
+   "id": "ray-project/ray#69677@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69677,
+   "url": "https://github.com/ray-project/ray/pull/69677",
+   "title": "[RLlib] Limit the episode length in the custom_evaluation example",
+   "author": "soffer-anyscale",
+   "created_at": "2027-01-01T17:22:40Z"
+  },
+  {
+   "id": "ray-project/ray#69676@2027-01-02",
+   "repo": "ray-project/ray",
+   "number": 69676,
+   "url": "https://github.com/ray-project/ray/pull/69676",
+   "title": "[RLlib] Keep agents' done flags when slicing a MultiAgentEpisode",
+   "author": "soffer-anyscale",
+   "created_at": "2027-01-01T16:08:36Z"
+  },
+  {
+   "id": "sgl-project/sglang#64048@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 64048,
+   "url": "https://github.com/sgl-project/sglang/pull/64048",
+   "title": "[Fix] HiCache: Reuse confirmed host releases before allocating storage hits",
+   "author": "zooeyQAQ",
+   "created_at": "2027-01-02T04:07:29Z"
+  },
+  {
+   "id": "sgl-project/sglang#63979@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63979,
+   "url": "https://github.com/sgl-project/sglang/pull/63979",
+   "title": "[Fix] diffusion: Reject ModelOpt output paths that overlap checkpoints",
+   "author": "williamwangpeng64-tech",
+   "created_at": "2027-01-01T21:14:00Z"
+  },
+  {
+   "id": "sgl-project/sglang#63923@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63923,
+   "url": "https://github.com/sgl-project/sglang/pull/63923",
+   "title": "[Perf] warmup: Add config-driven Qwen4 MoE and QSA startup warmup",
+   "author": "Creativecole",
+   "created_at": "2027-01-01T15:45:45Z"
+  },
+  {
+   "id": "sgl-project/sglang#63950@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63950,
+   "url": "https://github.com/sgl-project/sglang/pull/63950",
+   "title": "[Fix] ci: Handle zero TPOT in Slurm benchmark reports",
+   "author": "williamwangpeng64-tech",
+   "created_at": "2027-01-01T17:14:04Z"
+  },
+  {
+   "id": "sgl-project/sglang#63913@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63913,
+   "url": "https://github.com/sgl-project/sglang/pull/63913",
+   "title": "[Fix] ci: Deduplicate benchmark result paths",
+   "author": "williamwangpeng64-tech",
+   "created_at": "2027-01-01T15:04:50Z"
+  },
+  {
+   "id": "sgl-project/sglang#63929@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63929,
+   "url": "https://github.com/sgl-project/sglang/pull/63929",
+   "title": "[Fix] ci: Correct queue backlog at hourly boundaries",
+   "author": "williamwangpeng64-tech",
+   "created_at": "2027-01-01T16:14:12Z"
+  },
+  {
+   "id": "sgl-project/sglang#63982@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 63982,
+   "url": "https://github.com/sgl-project/sglang/pull/63982",
+   "title": "[Fix] [Intel] quantization: Run AutoRound int4 dense layers on the XPU int4 kernels",
+   "author": "adithyaarvind-intel",
+   "created_at": "2027-01-01T21:39:37Z"
+  },
+  {
+   "id": "sgl-project/sglang#64016@2027-01-02",
+   "repo": "sgl-project/sglang",
+   "number": 64016,
+   "url": "https://github.com/sgl-project/sglang/pull/64016",
+   "title": "[Perf] hicache: Prefetch L3 for the queue head instead of on arrival",
+   "author": "ischencheng",
+   "created_at": "2027-01-02T02:11:04Z"
+  },
+  {
+   "id": "astral-sh/ruff#32401@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32401,
+   "url": "https://github.com/astral-sh/ruff/pull/32401",
+   "title": "[`flynt`] Preserve valid raw strings and escape unsafe ones in `FLY002`",
+   "author": "zaidrain06",
+   "created_at": "2027-01-02T02:45:25Z"
+  },
+  {
+   "id": "astral-sh/ruff#32396@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32396,
+   "url": "https://github.com/astral-sh/ruff/pull/32396",
+   "title": "Add `ruff git-format` for formatting changed lines",
+   "author": "trim21",
+   "created_at": "2027-01-01T18:23:28Z"
+  },
+  {
+   "id": "astral-sh/ruff#32395@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32395,
+   "url": "https://github.com/astral-sh/ruff/pull/32395",
+   "title": "[flake8-pie] Avoid false positives for distinct `object()` enum values (PIE796)",
+   "author": "Rhovian",
+   "created_at": "2027-01-01T17:22:45Z"
+  },
+  {
+   "id": "astral-sh/ruff#32399@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32399,
+   "url": "https://github.com/astral-sh/ruff/pull/32399",
+   "title": "[flake8-type-checking] Preserve trailing comments when unquoting TC008/TC010 annotations",
+   "author": "Gwsq",
+   "created_at": "2027-01-02T00:33:52Z"
+  },
+  {
+   "id": "astral-sh/ruff#32403@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32403,
+   "url": "https://github.com/astral-sh/ruff/pull/32403",
+   "title": "[`ruff`] Preserve non-`Literal` subscript members in `traverse_literal`",
+   "author": "Zeknes",
+   "created_at": "2027-01-02T04:25:35Z"
+  },
+  {
+   "id": "astral-sh/ruff#32398@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32398,
+   "url": "https://github.com/astral-sh/ruff/pull/32398",
+   "title": "[ruff_server] Clear notebook cell diagnostics on notebookDocument/didClose",
+   "author": "fastcoder218",
+   "created_at": "2027-01-01T20:00:52Z"
+  },
+  {
+   "id": "astral-sh/ruff#32402@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32402,
+   "url": "https://github.com/astral-sh/ruff/pull/32402",
+   "title": "[`refurb`] Document fix safety for `unnecessary-enumerate` (`FURB148`)",
+   "author": "dust2duck",
+   "created_at": "2027-01-02T03:40:42Z"
+  },
+  {
+   "id": "astral-sh/ruff#32397@2027-01-02",
+   "repo": "astral-sh/ruff",
+   "number": 32397,
+   "url": "https://github.com/astral-sh/ruff/pull/32397",
+   "title": "[ty] Prevent stack overflow comparing growing nominal class to growing protocol",
+   "author": "SynthReaper",
+   "created_at": "2027-01-01T19:33:06Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66151@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66151,
+   "url": "https://github.com/microsoft/TypeScript/pull/66151",
+   "title": "Generate a valid identifier for URL module specifiers",
+   "author": "mrfentmen",
+   "created_at": "2027-01-01T11:27:13Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66160@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66160,
+   "url": "https://github.com/microsoft/TypeScript/pull/66160",
+   "title": "fix(checker): don't cache provisional circularity errors as variable types",
+   "author": "Unknown420-alt",
+   "created_at": "2027-01-02T06:24:57Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66158@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66158,
+   "url": "https://github.com/microsoft/TypeScript/pull/66158",
+   "title": "fix(checker): don't cache provisional types from in-flight inference",
+   "author": "Unknown420-alt",
+   "created_at": "2027-01-02T03:21:04Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66150@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66150,
+   "url": "https://github.com/microsoft/TypeScript/pull/66150",
+   "title": "Preserve NUL in non-file URI bases when decoding dynamic path segments",
+   "author": "mrfentmen",
+   "created_at": "2027-01-01T11:09:34Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66157@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66157,
+   "url": "https://github.com/microsoft/TypeScript/pull/66157",
+   "title": "Guard against cyclic package.json imports targets",
+   "author": "mrfentmen",
+   "created_at": "2027-01-02T01:25:10Z"
+  },
+  {
+   "id": "microsoft/TypeScript#66159@2027-01-02",
+   "repo": "microsoft/TypeScript",
+   "number": 66159,
+   "url": "https://github.com/microsoft/TypeScript/pull/66159",
+   "title": "fix(checker): don't skip instantiation for seemingly-thisless symbols under a this-only mapper",
+   "author": "Unknown420-alt",
+   "created_at": "2027-01-02T05:59:51Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36505@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36505,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36505",
+   "title": "common : fix CPU threadpool affinity for MoE cache, draft contexts, and MTP verification",
+   "author": "Marwan7042",
+   "created_at": "2027-01-01T14:57:24Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36515@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36515,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36515",
+   "title": "models : add River-1 text support",
+   "author": "notforu777",
+   "created_at": "2027-01-01T17:48:01Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36539@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36539,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36539",
+   "title": "sycl : fix out-of-bounds access in MXFP4 row dequantization",
+   "author": "WaterBongo",
+   "created_at": "2027-01-01T21:41:25Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36534@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36534,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36534",
+   "title": "opencl: two-row q6_K decode GEMV for the kernel-library layout",
+   "author": "wanghqc",
+   "created_at": "2027-01-01T20:09:49Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36538@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36538,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36538",
+   "title": "llama : enable prism.hadamard for gemma4 and inkling2_loop",
+   "author": "DESpear262",
+   "created_at": "2027-01-01T20:56:35Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36561@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36561,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36561",
+   "title": "CUDA: count the scratch of the MUL_MAT_ID fallback in the compute buffer",
+   "author": "carmenlok",
+   "created_at": "2027-01-02T05:54:44Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36484@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36484,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36484",
+   "title": "model : fix parallel sequences in plamo2",
+   "author": "klausarent",
+   "created_at": "2027-01-01T09:35:28Z"
+  },
+  {
+   "id": "ggml-org/llama.cpp#36554@2027-01-02",
+   "repo": "ggml-org/llama.cpp",
+   "number": 36554,
+   "url": "https://github.com/ggml-org/llama.cpp/pull/36554",
+   "title": "common : build optional object property rules bottom-up in json-schema-to-grammar",
+   "author": "loremcdmx",
+   "created_at": "2027-01-02T04:15:16Z"
+  },
+  {
+   "id": "meshery/meshery#28147@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28147,
+   "url": "https://github.com/meshery/meshery/pull/28147",
+   "title": "fix(ui): read the import form's field names in filter import",
+   "author": "berreyazgi",
+   "created_at": "2027-01-01T19:55:14Z"
+  },
+  {
+   "id": "meshery/meshery#28047@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28047,
+   "url": "https://github.com/meshery/meshery/pull/28047",
+   "title": "fix(ui): request the visible days in performance calendar views",
+   "author": "tanishgodbole",
+   "created_at": "2027-01-01T13:52:31Z"
+  },
+  {
+   "id": "meshery/meshery#28032@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28032,
+   "url": "https://github.com/meshery/meshery/pull/28032",
+   "title": "test(mesheryctl): check file close errors in Darwin archive ACL tests",
+   "author": "Naveen-Boddepalli",
+   "created_at": "2027-01-01T11:47:14Z"
+  },
+  {
+   "id": "meshery/meshery#28165@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28165,
+   "url": "https://github.com/meshery/meshery/pull/28165",
+   "title": "[Server] Preserve provider Retry-After metadata in remaining list and write handlers",
+   "author": "noxlys",
+   "created_at": "2027-01-02T01:27:03Z"
+  },
+  {
+   "id": "meshery/meshery#28021@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28021,
+   "url": "https://github.com/meshery/meshery/pull/28021",
+   "title": "[Server] Fix ConvertToJSONCompatible panic on non-string YAML map keys",
+   "author": "FreemanBoss",
+   "created_at": "2027-01-01T10:30:52Z"
+  },
+  {
+   "id": "meshery/meshery#28126@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28126,
+   "url": "https://github.com/meshery/meshery/pull/28126",
+   "title": "fix(server): list a local profile's results newest first",
+   "author": "tanishgodbole",
+   "created_at": "2027-01-01T18:17:39Z"
+  },
+  {
+   "id": "meshery/meshery#28056@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28056,
+   "url": "https://github.com/meshery/meshery/pull/28056",
+   "title": "[Docs] Newcomer introduction: Ahmad Kurniawan",
+   "author": "ahkurdev",
+   "created_at": "2027-01-01T14:40:10Z"
+  },
+  {
+   "id": "meshery/meshery#28190@2027-01-02",
+   "repo": "meshery/meshery",
+   "number": 28190,
+   "url": "https://github.com/meshery/meshery/pull/28190",
+   "title": "fix(mesheryctl): bound remote authentication and clean up callback server",
+   "author": "srishtimishra520-beep",
+   "created_at": "2027-01-02T05:19:12Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#4168@2027-01-02",
+   "repo": "Project-HAMi/HAMi",
+   "number": 4168,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/4168",
+   "title": "fix(ascend): follow the node policy in the Ascend910 network score",
+   "author": "Samar-Singla",
+   "created_at": "2027-01-01T16:37:13Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#4173@2027-01-02",
+   "repo": "Project-HAMi/HAMi",
+   "number": 4173,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/4173",
+   "title": "fix(nvidia): let gpumem take precedence over gpumem-percentage when defaulting cores",
+   "author": "TheWor1d877",
+   "created_at": "2027-01-02T04:12:04Z"
+  },
+  {
+   "id": "Project-HAMi/HAMi#4172@2027-01-02",
+   "repo": "Project-HAMi/HAMi",
+   "number": 4172,
+   "url": "https://github.com/Project-HAMi/HAMi/pull/4172",
+   "title": "fix(benchmark): request token usage from vLLM",
+   "author": "jeuub",
+   "created_at": "2027-01-01T23:28:15Z"
+  }
+ ]
+}

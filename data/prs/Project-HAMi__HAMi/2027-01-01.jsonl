@@ -2,3 +2,4 @@
 {"author": "Samar-Singla", "closed_at": null, "created_at": "2027-01-01T16:37:13Z", "merged_at": null, "number": 4168, "repo": "Project-HAMi/HAMi", "title": "fix(ascend): follow the node policy in the Ascend910 network score"}
 {"author": "dependabot[bot]", "closed_at": "2027-01-01T19:27:42Z", "created_at": "2027-01-01T17:42:31Z", "merged_at": "2027-01-01T19:27:42Z", "number": 4169, "repo": "Project-HAMi/HAMi", "title": "build(deps): bump github.com/onsi/gomega from 1.47.6 to 1.47.7"}
 {"author": "dependabot[bot]", "closed_at": null, "created_at": "2027-01-01T17:42:42Z", "merged_at": null, "number": 4170, "repo": "Project-HAMi/HAMi", "title": "build(deps): bump github.com/onsi/ginkgo/v2 from 2.41.0 to 2.41.1"}
+{"author": "jeuub", "closed_at": null, "created_at": "2027-01-01T23:28:15Z", "merged_at": null, "number": 4172, "repo": "Project-HAMi/HAMi", "title": "fix(benchmark): request token usage from vLLM"}
